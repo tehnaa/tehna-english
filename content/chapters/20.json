@@ -1,0 +1,1745 @@
+{
+  "number": 20,
+  "level": "A2",
+  "title_fr": "La banque et le téléphone",
+  "title_en": "The bank and the phone",
+  "can_do_fr": "Je sais ouvrir un compte en banque et demander un forfait téléphone",
+  "vocab": [
+    "balance",
+    "register",
+    "delay",
+    "response",
+    "brief",
+    "due",
+    "instruction",
+    "sheet",
+    "secretary",
+    "invest",
+    "trust",
+    "lawyer",
+    "national",
+    "institution",
+    "corporate",
+    "evidence",
+    "responsibility",
+    "commit",
+    "intend",
+    "assume",
+    "attempt",
+    "advance",
+    "release",
+    "photograph",
+    "image",
+    "click",
+    "platform",
+    "mobile",
+    "telephone",
+    "spell",
+    "precise",
+    "accurate",
+    "tool",
+    "peak",
+    "pause",
+    "care",
+    "struggle",
+    "alternative",
+    "rarely",
+    "virtually"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Mr. Davis",
+        "persona_id": "davis",
+        "voice": "am_fenrir"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Mr. Davis",
+        "en": "Good morning! How can I help you today?",
+        "fr": "Bonjour ! Comment puis-je vous aider aujourd'hui ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Hi! I'd like to open an account, please.",
+        "fr": "Bonjour ! Je voudrais ouvrir un compte, s'il vous plaît."
+      },
+      {
+        "speaker": "Mr. Davis",
+        "en": "Sure. What documents do you have with you?",
+        "fr": "Bien sûr. Quels documents avez-vous avec vous ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "I have my passport and a letter from my school. What else do I need?",
+        "fr": "J'ai mon passeport et une lettre de mon école. Il me faut quoi d'autre ?"
+      },
+      {
+        "speaker": "Mr. Davis",
+        "en": "A proof of address, like your lease. Do you have a US phone number?",
+        "fr": "Un justificatif de domicile, comme votre bail. Vous avez un numéro de téléphone américain ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Not yet. Can I open the account without it?",
+        "fr": "Pas encore. Je peux ouvrir le compte sans ?"
+      },
+      {
+        "speaker": "Mr. Davis",
+        "en": "Yes, but you need it for the bank app. The phone store next door has a student plan, and the first month is free.",
+        "fr": "Oui, mais il vous le faut pour l'appli de la banque. La boutique de téléphones d'à côté a un forfait étudiant, et le premier mois est gratuit."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Thanks! Is there a monthly fee for the account?",
+        "fr": "Merci ! Il y a des frais mensuels pour le compte ?"
+      },
+      {
+        "speaker": "Mr. Davis",
+        "en": "Not for students. Your account is free.",
+        "fr": "Pas pour les étudiants. Votre compte est gratuit."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Great. When do I get my debit card?",
+        "fr": "Super. Quand est-ce que je reçois ma carte de débit ?"
+      },
+      {
+        "speaker": "Mr. Davis",
+        "en": "In about seven days, by mail. Here is a sheet with the instructions. Please sign here.",
+        "fr": "Dans environ sept jours, par la poste. Voici une feuille avec les consignes. Signez ici, s'il vous plaît."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Done! Thank you very much.",
+        "fr": "Voilà ! Merci beaucoup."
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'd like to open an account, please.",
+      "question_fr": "Que veut {name} ?",
+      "choices_fr": [
+        "Ouvrir un compte",
+        "Fermer un compte",
+        "Changer de banque"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} has a US phone number.",
+      "statement_fr": "{name} a un numéro de téléphone américain.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "A proof of address, like your lease.",
+      "question_fr": "Que demande M. Davis ?",
+      "choices_fr": [
+        "Un justificatif de domicile, comme le bail",
+        "Une pièce d'identité, comme le passeport",
+        "Une photo, comme pour la carte étudiante"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The first month of the phone plan is free.",
+      "statement_fr": "Le premier mois du forfait est gratuit.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Is there a monthly fee for the account?",
+      "question_fr": "Que demande {name} ?",
+      "choices_fr": [
+        "Si le compte a des frais par mois",
+        "Si le compte ouvre le matin",
+        "Si la carte arrive par la poste"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The debit card arrives in seven days.",
+      "statement_fr": "La carte de débit arrive en sept jours.",
+      "answer": true
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} has a passport and a letter from {his|her} school.",
+      "statement_fr": "{name} a un passeport et une lettre de son école.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What documents do you have with you?",
+      "question_fr": "Que demande M. Davis ?",
+      "choices_fr": [
+        "Quels documents tu as avec toi ?",
+        "Quels documents tu veux ?",
+        "Quels documents tu signes ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} needs a proof of address.",
+      "statement_fr": "{name} a besoin d'un justificatif de domicile.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{He|She} has a US phone number already.",
+      "statement_fr": "{Il|Elle} a déjà un numéro de téléphone américain.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Can I open the account without it?",
+      "question_fr": "Que demande {name} ?",
+      "choices_fr": [
+        "Si on peut ouvrir le compte sans numéro américain",
+        "Si on peut fermer le compte",
+        "Si on peut acheter un téléphone ici"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "A US phone number is useful for the bank app.",
+      "statement_fr": "Un numéro américain est utile pour l'appli de la banque.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "The first month is free.",
+      "question_fr": "Que dit M. Davis du forfait étudiant ?",
+      "choices_fr": [
+        "Le premier mois est gratuit.",
+        "Le premier mois est rapide.",
+        "Le premier mois est difficile."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The student account has a monthly fee.",
+      "statement_fr": "Le compte étudiant a des frais mensuels.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "In about seven days, by mail.",
+      "question_fr": "Que dit M. Davis ?",
+      "choices_fr": [
+        "Dans environ sept jours, par la poste.",
+        "Dans environ sept heures, par e-mail.",
+        "Dans environ sept mois, par la poste."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} signs a paper at the end.",
+      "statement_fr": "À la fin, {name} signe un document.",
+      "answer": true
+    }
+  ],
+  "chunks": [
+    {
+      "en": "I'd like to open an account.",
+      "fr": "Je voudrais ouvrir un compte.",
+      "note_fr": "I'd like est plus poli que I want. Tu peux l'utiliser pour tout demander."
+    },
+    {
+      "en": "What documents do I need?",
+      "fr": "Quels documents il me faut ?",
+      "note_fr": "Documents ressemble au français, mais l'accent tombe sur la première syllabe : DOCuments."
+    },
+    {
+      "en": "Here's a letter from my school.",
+      "fr": "Voici une lettre de mon école.",
+      "note_fr": "Here's veut dire « voici ». Remplace a letter from my school par my passport."
+    },
+    {
+      "en": "I don't have a phone number yet.",
+      "fr": "Je n'ai pas encore de numéro de téléphone.",
+      "note_fr": "Yet à la fin d'une phrase négative veut dire « pas encore »."
+    },
+    {
+      "en": "Where can I get a phone plan?",
+      "fr": "Où est-ce que je peux avoir un forfait téléphone ?",
+      "note_fr": "Plan veut dire « forfait » ici. Get veut dire « obtenir »."
+    },
+    {
+      "en": "Is there a monthly fee?",
+      "fr": "Il y a des frais mensuels ?",
+      "note_fr": "Fee veut dire « frais ». Monthly : par mois."
+    },
+    {
+      "en": "Can you spell that, please?",
+      "fr": "Pouvez-vous épeler ça, s'il vous plaît ?",
+      "note_fr": "Très utile pour un nom ou une adresse que tu ne comprends pas."
+    },
+    {
+      "en": "What's my balance?",
+      "fr": "Quel est mon solde ?",
+      "note_fr": "Balance veut dire « solde » dans une banque."
+    },
+    {
+      "en": "When do I get my debit card?",
+      "fr": "Quand est-ce que je reçois ma carte de débit ?",
+      "note_fr": "Get veut dire « recevoir », ici."
+    },
+    {
+      "en": "Where do I sign?",
+      "fr": "Où est-ce que je signe ?",
+      "note_fr": "Sign : on ne prononce pas le g. Dis « saïne »."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "I'd like to open an account.",
+      "text_fr": "Je voudrais ouvrir un compte."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What documents do I need?",
+      "choices_fr": [
+        "Quels documents il me faut ?",
+        "Quels documents tu as ?",
+        "Quels documents je signe ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu voudrais ouvrir un compte.",
+      "accepted_en": [
+        "I'd like to open an account.",
+        "I'd like to open an account, please.",
+        "I want to open an account.",
+        "Can I open an account?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je n'ai pas encore de numéro de téléphone.",
+      "choices_en": [
+        "I don't have phone number already.",
+        "I don't have a phone number yet.",
+        "I have not a phone number yet."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I don't have a phone number yet.",
+      "text_fr": "Je n'ai pas encore de numéro de téléphone."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Where can I get a phone plan?",
+      "choices_fr": [
+        "À quoi sert le forfait ?",
+        "Où est-ce que je peux avoir un forfait téléphone ?",
+        "Quand est-ce que je reçois mon téléphone ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande où tu peux avoir un forfait téléphone.",
+      "accepted_en": [
+        "Where can I get a phone plan?",
+        "Where do I get a phone plan?",
+        "Where can I get a plan?"
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "account",
+          "fr": "compte"
+        },
+        {
+          "en": "balance",
+          "fr": "solde"
+        },
+        {
+          "en": "fee",
+          "fr": "frais"
+        },
+        {
+          "en": "debit card",
+          "fr": "carte de débit"
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Is there a monthly fee?",
+      "text_fr": "Il y a des frais mensuels ?"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Quels documents il me faut ?",
+      "choices_en": [
+        "What documents do I need?",
+        "What documents I need?",
+        "Which documents need I?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande s'il y a des frais mensuels.",
+      "accepted_en": [
+        "Is there a monthly fee?",
+        "Is there a monthly fee for the account?",
+        "Are there monthly fees?",
+        "Is the account free?"
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Can you spell that, please?",
+      "choices_fr": [
+        "Pouvez-vous épeler ça ?",
+        "Pouvez-vous répéter ça ?",
+        "Pouvez-vous écrire ça ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Can you spell that, please?",
+      "text_fr": "Pouvez-vous épeler ça, s'il vous plaît ?"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande ton solde.",
+      "accepted_en": [
+        "What's my balance?",
+        "What is my balance?",
+        "What's the balance?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Quand est-ce que je reçois ma carte de débit ?",
+      "choices_en": [
+        "When I get my card of debit?",
+        "When do I get my card debit?",
+        "When do I get my debit card?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "When do I get my debit card?",
+      "choices_fr": [
+        "Quand est-ce que je reçois ma carte de débit ?",
+        "Où est-ce que je prends ma carte de débit ?",
+        "Combien coûte la carte de débit ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande où tu dois signer.",
+      "accepted_en": [
+        "Where do I sign?",
+        "Where should I sign?",
+        "Where can I sign?"
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Where do I sign?",
+      "text_fr": "Où est-ce que je signe ?"
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Where do I sign?",
+          "fr": "Où est-ce que je signe ?"
+        },
+        {
+          "en": "What's my balance?",
+          "fr": "Quel est mon solde ?"
+        },
+        {
+          "en": "I don't have a phone number yet.",
+          "fr": "Je n'ai pas encore de numéro de téléphone."
+        },
+        {
+          "en": "Is there a monthly fee?",
+          "fr": "Il y a des frais mensuels ?"
+        }
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : voici une lettre de mon école.",
+      "accepted_en": [
+        "Here's a letter from my school.",
+        "Here is a letter from my school.",
+        "This is a letter from my school."
+      ]
+    }
+  ],
+  "pattern": {
+    "title_fr": "Demander poliment et dire ce qu'il te faut",
+    "explain_fr": "Pour demander poliment, dis I'd like to + un verbe : I'd like to open an account. Pour dire ce qui est obligatoire, utilise I need to ou I have to, et pour demander ce qu'il faut, dis Do I need… ?",
+    "examples": [
+      {
+        "en": "I'd like to open an account.",
+        "fr": "Je voudrais ouvrir un compte."
+      },
+      {
+        "en": "I'd like to send money to France.",
+        "fr": "Je voudrais envoyer de l'argent en France."
+      },
+      {
+        "en": "Do I need a phone number to open an account?",
+        "fr": "Il me faut un numéro de téléphone pour ouvrir un compte ?"
+      },
+      {
+        "en": "I have to bring a letter from my school.",
+        "fr": "Je dois apporter une lettre de mon école."
+      },
+      {
+        "en": "I need to register for online banking.",
+        "fr": "Je dois m'inscrire aux services bancaires en ligne."
+      },
+      {
+        "en": "I opened my account yesterday.",
+        "fr": "J'ai ouvert mon compte hier."
+      },
+      {
+        "en": "I've already chosen a phone plan.",
+        "fr": "J'ai déjà choisi un forfait téléphone."
+      },
+      {
+        "en": "I'm waiting for a response from the bank.",
+        "fr": "J'attends une réponse de la banque."
+      },
+      {
+        "en": "I don't want to commit to a long contract.",
+        "fr": "Je ne veux pas m'engager sur un long contrat."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Je voudrais ouvrir un compte.",
+      "answer_en": "I'd like to open an account."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I'd like to open an account.",
+      "gap": "like",
+      "choices_en": [
+        "want",
+        "like",
+        "need"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je voudrais envoyer de l'argent en France.",
+      "accepted_en": [
+        "I'd like to send money to France.",
+        "I would like to send money to France.",
+        "I want to send money to France.",
+        "Can I send money to France?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Est-ce qu'il me faut un numéro de téléphone ?",
+      "choices_en": [
+        "Do I need a phone number?",
+        "I need a phone number?",
+        "Do I need to a phone number?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'd like open an account.",
+      "choices_en": [
+        "I'd like opening an account.",
+        "I'd liking to open an account.",
+        "I'd like to open an account."
+      ],
+      "answer": 2,
+      "explain_fr": "Après I'd like, il faut to avant le verbe : I'd like to open."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Est-ce qu'il me faut un numéro de téléphone ?",
+      "answer_en": "Do I need a phone number?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "You have to bring your passport.",
+      "gap": "have",
+      "choices_en": [
+        "have",
+        "has",
+        "having"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je dois m'inscrire aux services en ligne.",
+      "accepted_en": [
+        "I need to register for online banking.",
+        "I have to register for online banking.",
+        "I need to register online.",
+        "I have to register online."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je dois apporter mon passeport.",
+      "choices_en": [
+        "I have bring my passport.",
+        "I must to bring my passport.",
+        "I have to bring my passport."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I have to brings my passport.",
+      "choices_en": [
+        "I have to bring my passport.",
+        "I have to bringing my passport.",
+        "I has to bring my passport."
+      ],
+      "answer": 0,
+      "explain_fr": "Après have to, le verbe reste à la forme de base : bring."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "J'ai ouvert un compte hier.",
+      "answer_en": "I opened an account yesterday."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I opened an account yesterday.",
+      "gap": "opened",
+      "choices_en": [
+        "open",
+        "opened",
+        "opening"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'ai ouvert un compte hier.",
+      "accepted_en": [
+        "I opened an account yesterday.",
+        "Yesterday I opened an account.",
+        "I opened a bank account yesterday."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai déjà ouvert un compte.",
+      "choices_en": [
+        "I've already opened an account.",
+        "I already open an account.",
+        "I have already open an account."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I have opened an account yesterday.",
+      "choices_en": [
+        "I have open an account yesterday.",
+        "I opened an account yesterday.",
+        "I opening an account yesterday."
+      ],
+      "answer": 1,
+      "explain_fr": "Avec yesterday, on utilise le passé simple : I opened. Le present perfect ne va pas avec une date précise."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "J'attends une réponse de la banque.",
+      "answer_en": "I'm waiting for a response from the bank."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I'm waiting for a response.",
+      "gap": "for",
+      "choices_en": [
+        "for",
+        "to",
+        "at"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je ne veux pas m'engager sur un long contrat.",
+      "accepted_en": [
+        "I don't want to commit to a long contract.",
+        "I don't want a long contract.",
+        "I can't commit to a long contract."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est gratuit, donc je le prends.",
+      "choices_en": [
+        "It's free, because I'll take it.",
+        "It's free, but I'll take it.",
+        "It's free, so I'll take it."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I have a passport, so I don't have a phone number.",
+      "choices_en": [
+        "I have a passport, but I don't have a phone number.",
+        "I have a passport, because I don't have a phone number.",
+        "I have a passport, or I don't have a phone number."
+      ],
+      "answer": 0,
+      "explain_fr": "But oppose deux idées : j'ai un passeport, mais pas de numéro de téléphone."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je compte rester un an.",
+      "accepted_en": [
+        "I intend to stay a year.",
+        "I intend to stay for a year.",
+        "I'm going to stay for a year.",
+        "I plan to stay for a year.",
+        "I intend to stay for one year."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je n'ai pas encore reçu ma carte.",
+      "choices_en": [
+        "I haven't received my card yet.",
+        "I don't receive my card yet.",
+        "I didn't received my card yet."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Pouvez-vous épeler votre nom, s'il vous plaît ?",
+      "answer_en": "Could you spell your name, please?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Could you spell your name, please?",
+      "gap": "Could",
+      "choices_en": [
+        "Would",
+        "Should",
+        "Could"
+      ]
+    }
+  ],
+  "sound": {
+    "contrast_id": "th-s",
+    "tip_fr": "Dans ce chapitre, thanks, three, month et Thursday ont le th sourd : mets le bout de la langue entre les dents et souffle. Attention à ne pas dire s : thanks deviendrait « sanks », et think deviendrait sink. Pour sign et safe, au contraire, la langue reste derrière les dents.",
+    "words": [
+      "thanks",
+      "three",
+      "month",
+      "think",
+      "Thursday",
+      "something",
+      "sign",
+      "safe"
+    ],
+    "sentences": [
+      "Thanks, I think I need three forms.",
+      "I can sign something on Thursday.",
+      "The monthly fee is zero this month.",
+      "I think my card is safe."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "What do you need?",
+      "natural": "Whaddaya need?",
+      "tip_fr": "What do you se colle en « whaddaya »."
+    },
+    {
+      "careful": "Do you have a phone number?",
+      "natural": "D'ya have a phone number?",
+      "tip_fr": "Do you se réduit à « d'ya »."
+    },
+    {
+      "careful": "I don't know.",
+      "natural": "I dunno.",
+      "tip_fr": "I don't know devient « I dunno », avec presque rien au milieu."
+    },
+    {
+      "careful": "Let me check.",
+      "natural": "Lemme check.",
+      "tip_fr": "Let me se dit « lemme »."
+    },
+    {
+      "careful": "I'm going to sign here.",
+      "natural": "I'm gonna sign here.",
+      "tip_fr": "Going to devient « gonna »."
+    },
+    {
+      "careful": "Could you spell that?",
+      "natural": "Couldja spell that?",
+      "tip_fr": "Could you se colle en « couldja »."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Tu veux ouvrir un compte en banque.",
+      "accepted_en": [
+        "I'd like to open an account.",
+        "I'd like to open an account, please.",
+        "I want to open an account.",
+        "Can I open an account?"
+      ]
+    },
+    {
+      "prompt_fr": "Le conseiller demande : « What documents do you have? » Tu as ton passeport et une lettre de ton école.",
+      "accepted_en": [
+        "I have my passport and a letter from my school.",
+        "Here's my passport and a letter from my school.",
+        "My passport and a letter from my school.",
+        "I have my passport and my school letter."
+      ]
+    },
+    {
+      "prompt_fr": "Le conseiller demande : « Do you have a US phone number? » Tu n'en as pas encore.",
+      "accepted_en": [
+        "Not yet.",
+        "No, not yet.",
+        "I don't have a phone number yet.",
+        "I don't have one yet."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir où avoir un forfait téléphone.",
+      "accepted_en": [
+        "Where can I get a phone plan?",
+        "Where do I get a phone plan?",
+        "Where can I get a plan?",
+        "How can I get a phone plan?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir s'il y a des frais mensuels.",
+      "accepted_en": [
+        "Is there a monthly fee?",
+        "Is there a monthly fee for the account?",
+        "Are there monthly fees?",
+        "Is the account free?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu n'as pas compris. Demande de répéter.",
+      "accepted_en": [
+        "Sorry, can you repeat that, please?",
+        "Could you repeat that, please?",
+        "Can you say that again?",
+        "Sorry, what?",
+        "Can you repeat, please?"
+      ]
+    },
+    {
+      "prompt_fr": "Le conseiller dit une adresse que tu ne comprends pas. Demande de l'épeler.",
+      "accepted_en": [
+        "Can you spell that, please?",
+        "Could you spell that, please?",
+        "How do you spell that?",
+        "Can you spell that?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir quand tu reçois ta carte de débit.",
+      "accepted_en": [
+        "When do I get my debit card?",
+        "When will I get my debit card?",
+        "When do I get my card?",
+        "When will I get my card?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux connaître ton solde.",
+      "accepted_en": [
+        "What's my balance?",
+        "What is my balance?",
+        "What's the balance?",
+        "What is the balance?"
+      ]
+    },
+    {
+      "prompt_fr": "Le conseiller demande combien de temps tu restes à New York. Tu comptes rester un an.",
+      "accepted_en": [
+        "I intend to stay a year.",
+        "I intend to stay for a year.",
+        "I'm going to stay for a year.",
+        "I plan to stay for a year.",
+        "I'm staying for a year.",
+        "For a year."
+      ]
+    },
+    {
+      "prompt_fr": "Tu voudrais plus tard investir un peu d'argent. Tu le dis poliment.",
+      "accepted_en": [
+        "I'd like to invest a little money later.",
+        "I'd like to invest some money later.",
+        "I'd like to invest a little later.",
+        "I want to invest a little money later."
+      ]
+    },
+    {
+      "prompt_fr": "Tout est signé. Tu remercies et tu dis que c'est tout.",
+      "accepted_en": [
+        "That's all, thank you.",
+        "That's it, thanks.",
+        "That's all, thanks.",
+        "No, thank you. That's all.",
+        "That's everything, thank you."
+      ]
+    }
+  ],
+  "dictation": [
+    "I'd like to open an account, please.",
+    "What documents do I need?",
+    "Here is my passport and a letter from my school.",
+    "I don't have a phone number yet.",
+    "You can get a plan at the phone store.",
+    "Is there a monthly fee?",
+    "Can you spell that, please?",
+    "My balance is two hundred dollars.",
+    "The form is due on Friday.",
+    "Please take a photograph of your passport.",
+    "The school secretary gave me a letter.",
+    "I'll get my card in seven days."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "davis",
+      "text_en": "Hello {name}, this is Mr. Davis from the bank. Your account is open, but there is a delay with your card. It will arrive next week. Please register for online banking: click the link in your email. It is your responsibility to keep your password safe. Do you have a US phone number now? Please call me back.",
+      "text_fr": "Bonjour {name}, ici M. Davis de la banque. Votre compte est ouvert, mais il y a un retard pour votre carte. Elle arrivera la semaine prochaine. Inscrivez-vous aux services en ligne : cliquez sur le lien dans votre e-mail. C'est à vous de garder votre mot de passe en sécurité. Vous avez un numéro de téléphone américain maintenant ? Rappelez-moi, s'il vous plaît.",
+      "expected_keywords": [
+        "phone",
+        "yes",
+        "no",
+        "have",
+        "number",
+        "got",
+        "yet",
+        "card"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}, it's Jess! I went to the phone store for my new plan. Don't go at peak hours, because the line is huge! I waited an hour, but it was virtually painless, and the first month was free. Did you open a bank account yet? Tell me everything!",
+      "text_fr": "Salut {name}, c'est Jess ! Je suis allée à la boutique de téléphones pour mon nouveau forfait. N'y va pas aux heures de pointe, parce que la file est énorme ! J'ai attendu une heure, mais ça s'est fait quasiment sans douleur, et le premier mois était gratuit. Tu as déjà ouvert un compte en banque ? Raconte-moi tout !",
+      "expected_keywords": [
+        "account",
+        "bank",
+        "yes",
+        "no",
+        "open",
+        "opened",
+        "yet",
+        "card"
+      ]
+    },
+    {
+      "persona_id": "priya",
+      "text_en": "Hi {name}, it's Priya! I struggle with all this paperwork. My dad is a lawyer, and he says: always read the sheet before you sign. Can you give me a brief answer? What documents do I need to open an account?",
+      "text_fr": "Salut {name}, c'est Priya ! J'ai du mal avec toute cette paperasse. Mon père est avocat, et il dit : lis toujours la feuille avant de signer. Tu peux me répondre en deux mots ? Quels documents il me faut pour ouvrir un compte ?",
+      "expected_keywords": [
+        "passport",
+        "school",
+        "address",
+        "proof",
+        "letter",
+        "lease",
+        "documents",
+        "ID"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "article",
+    "text_en": "Opening a bank account in the US: four steps for students. Step 1: Choose an institution. The big national banks are easy to find, and a local credit union is a good alternative. Step 2: Book an appointment in advance. Bring your passport, a letter from your school, and your lease. Give accurate information, and be precise with your address. Step 3: Register for online banking on the bank's platform. Click the link, and follow the instructions on the sheet. The mobile app is a useful tool. You can see your balance, deposit a check with an image, and pause your card if you lose it. After three attempts with the wrong password, the app locks. Step 4: Take care of your information. Banks rarely call clients, so don't trust a message that asks for your PIN. Take a photograph of your documents for yourself, but never send it by text. If your card isn't released on time, call the telephone number on the bank's website. Don't assume that a delay is normal.",
+    "text_fr": "Ouvrir un compte en banque aux États-Unis : quatre étapes pour les étudiants. Étape 1 : choisis un établissement. Les grandes banques nationales sont faciles à trouver, et une petite banque coopérative du quartier (credit union) est une bonne alternative. Étape 2 : prends rendez-vous à l'avance. Apporte ton passeport, une lettre de ton école et ton bail. Donne des informations exactes, et sois {précis|précise} avec ton adresse. Étape 3 : inscris-toi aux services en ligne sur la plateforme de la banque. Clique sur le lien et suis les consignes de la feuille. L'appli mobile est un outil pratique. Tu peux voir ton solde, déposer un chèque avec une image et mettre ta carte en pause si tu la perds. Après trois essais avec un mauvais mot de passe, l'appli se bloque. Étape 4 : prends soin de tes informations. Les banques appellent rarement leurs clients, alors ne fais pas confiance à un message qui te demande ton code. Prends tes documents en photo pour toi, mais ne les envoie jamais par texto. Si ta carte n'est pas livrée à temps, appelle le numéro de téléphone du site de la banque. Ne suppose pas qu'un retard est normal.",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Quelle alternative aux grandes banques est citée ?",
+        "choices_en": [
+          "A local credit union",
+          "A student club",
+          "A phone company"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "You should book an appointment in advance.",
+        "statement_fr": "Il faut prendre rendez-vous à l'avance.",
+        "answer": true
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "Bring your passport, a letter from your school, and your lease.",
+        "question_fr": "Que faut-il apporter ?",
+        "choices_fr": [
+          "Carte de crédit et facture",
+          "Passeport, lettre de l'école et bail",
+          "Passeport, diplôme et CV"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Banks often call clients to ask for a PIN.",
+        "statement_fr": "Les banques appellent souvent pour demander le code de la carte.",
+        "answer": false
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Que peut-on faire avec l'appli ?",
+        "choices_en": [
+          "Buy a plane ticket",
+          "See your balance and pause your card",
+          "Get a phone plan"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The app locks after three attempts with the wrong password.",
+        "statement_fr": "L'appli se bloque après trois essais avec un mauvais mot de passe.",
+        "answer": true
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Dis : je n'ai pas encore de numéro de téléphone.",
+        "accepted_en": [
+          "I don't have a phone number yet.",
+          "I don't have one yet.",
+          "I have no phone number yet."
+        ]
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "Don't assume that a delay is normal.",
+        "text_fr": "Ne suppose pas qu'un retard est normal."
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "davis",
+    "scenario_en": "You are Mr. Davis, a friendly bank advisor in New York. {name}, a student who is spending a year in New York, wants to open a student account. Ask what documents {he|she} has. {He|She} has a passport, a letter from {his|her} school and a lease, but no US phone number yet. Tell {him|her} {he|she} can open the account anyway, but needs a US number for the bank app: the phone store next door has a student plan, and the first month is free. The student account has no monthly fee. The debit card arrives by mail in about seven days. If {name} says {he|she} works for a web agency, say that the agency can pay {him|her} into this account and that the corporate team works with many companies. Speak clearly, in short sentences.",
+    "tutor_goal_en": "Help {name} open a bank account in English: say what {he|she} wants, name {his|her} documents, say {he|she} has no US phone number yet, ask where to get a phone plan, ask about fees and about the debit card. Be polite and patient.",
+    "learner_goal_fr": "Tu ouvres un compte avec M. Davis : tu dis ce que tu veux, tu donnes tes documents, tu dis que tu n'as pas encore de numéro américain, tu demandes où avoir un forfait, puis tu poses tes questions sur les frais et la carte.",
+    "success_criteria": [
+      "{name} said {he|she} wants to open an account",
+      "{name} named {his|her} documents (passport or school letter)",
+      "{name} said {he|she} does not have a US phone number yet",
+      "{name} asked where to get a phone plan or asked about fees",
+      "{name} asked when {he|she} gets {his|her} debit card"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Good morning! How can I help you today?",
+        "tutor_fr": "Bonjour ! Comment puis-je vous aider aujourd'hui ?",
+        "learner_en": "Hi! I'd like to open an account, please.",
+        "learner_fr": "Bonjour ! Je voudrais ouvrir un compte, s'il vous plaît.",
+        "accepted_en": [
+          "Hi! I'd like to open an account, please.",
+          "I'd like to open an account, please.",
+          "I'd like to open an account.",
+          "I want to open an account.",
+          "Hello! I want to open a bank account."
+        ]
+      },
+      {
+        "tutor_en": "Of course. What documents do you have with you?",
+        "tutor_fr": "Bien sûr. Quels documents avez-vous avec vous ?",
+        "learner_en": "I have my passport and a letter from my school.",
+        "learner_fr": "J'ai mon passeport et une lettre de mon école.",
+        "accepted_en": [
+          "I have my passport and a letter from my school.",
+          "Here's my passport and a letter from my school.",
+          "My passport and a letter from my school.",
+          "I have my passport, a letter from my school and my lease.",
+          "Here's my passport."
+        ]
+      },
+      {
+        "tutor_en": "Perfect. Do you have a US phone number?",
+        "tutor_fr": "Parfait. Vous avez un numéro de téléphone américain ?",
+        "learner_en": "Not yet. Where can I get a phone plan?",
+        "learner_fr": "Pas encore. Où est-ce que je peux avoir un forfait téléphone ?",
+        "accepted_en": [
+          "Not yet. Where can I get a phone plan?",
+          "I don't have a phone number yet. Where can I get one?",
+          "No, not yet. Where can I get a phone plan?",
+          "Not yet. Where do I get a phone plan?",
+          "I don't have one yet. Where can I get it?"
+        ]
+      },
+      {
+        "tutor_en": "At the phone store next door. The first month is free.",
+        "tutor_fr": "À la boutique de téléphones d'à côté. Le premier mois est gratuit.",
+        "learner_en": "Is there a monthly fee for the account?",
+        "learner_fr": "Il y a des frais mensuels pour le compte ?",
+        "accepted_en": [
+          "Is there a monthly fee for the account?",
+          "Is there a monthly fee?",
+          "Are there monthly fees?",
+          "Is the account free?",
+          "Thanks! Is there a monthly fee?"
+        ]
+      },
+      {
+        "tutor_en": "Not for students. Your account is free. Anything else?",
+        "tutor_fr": "Pas pour les étudiants. Votre compte est gratuit. Autre chose ?",
+        "learner_en": "I work for a web agency. Can they pay me here?",
+        "learner_fr": "Je travaille pour une agence web. Elle peut me payer sur ce compte ?",
+        "accepted_en": [
+          "I work for a web agency. Can they pay me here?",
+          "I work for a web agency. Can they pay me into this account?",
+          "Can my web agency pay me here?",
+          "I work for Bluebird Studio. Can they pay me here?",
+          "Can my salary go into this account?"
+        ]
+      },
+      {
+        "tutor_en": "Of course! Our corporate team works with many companies. You'll get a response by email in two days. Please sign here.",
+        "tutor_fr": "Bien sûr ! Notre équipe entreprises travaille avec beaucoup de sociétés. Vous aurez une réponse par e-mail dans deux jours. Signez ici, s'il vous plaît.",
+        "learner_en": "Done! When do I get my debit card?",
+        "learner_fr": "Voilà ! Quand est-ce que je reçois ma carte de débit ?",
+        "accepted_en": [
+          "Done! When do I get my debit card?",
+          "When do I get my debit card?",
+          "When will I get my debit card?",
+          "Done! When do I get my card?",
+          "Where do I sign? And when do I get my card?"
+        ]
+      },
+      {
+        "tutor_en": "In about seven days, by mail. Welcome to the bank, {name}!",
+        "tutor_fr": "Dans environ sept jours, par la poste. Bienvenue à la banque, {name} !",
+        "learner_en": "Thank you very much!",
+        "learner_fr": "Merci beaucoup !",
+        "accepted_en": [
+          "Thank you very much!",
+          "Thank you, Mr. Davis!",
+          "Thanks a lot!",
+          "Thank you! Have a nice day!",
+          "Thanks! That is all."
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Good morning! How can I help you today?",
+        "tutor_fr": "Bonjour ! Comment puis-je vous aider aujourd'hui ?",
+        "hint_fr": "Dis poliment que tu voudrais ouvrir un compte.",
+        "accepted_en": [
+          "Hi! I'd like to open an account, please.",
+          "I'd like to open an account, please.",
+          "I'd like to open an account.",
+          "I want to open an account.",
+          "Hello! I want to open a bank account."
+        ]
+      },
+      {
+        "tutor_en": "Of course. What documents do you have with you?",
+        "tutor_fr": "Bien sûr. Quels documents avez-vous avec vous ?",
+        "hint_fr": "Donne ton passeport et la lettre de ton école.",
+        "accepted_en": [
+          "I have my passport and a letter from my school.",
+          "Here's my passport and a letter from my school.",
+          "My passport and a letter from my school.",
+          "I have my passport, a letter from my school and my lease.",
+          "Here's my passport."
+        ]
+      },
+      {
+        "tutor_en": "Perfect. Do you have a US phone number?",
+        "tutor_fr": "Parfait. Vous avez un numéro de téléphone américain ?",
+        "hint_fr": "Dis que tu n'en as pas encore et demande où avoir un forfait téléphone.",
+        "accepted_en": [
+          "Not yet. Where can I get a phone plan?",
+          "I don't have a phone number yet. Where can I get one?",
+          "No, not yet. Where can I get a phone plan?",
+          "Not yet. Where do I get a phone plan?",
+          "I don't have one yet. Where can I get it?"
+        ]
+      },
+      {
+        "tutor_en": "At the phone store next door. The first month is free.",
+        "tutor_fr": "À la boutique de téléphones d'à côté. Le premier mois est gratuit.",
+        "hint_fr": "Demande s'il y a des frais mensuels.",
+        "accepted_en": [
+          "Is there a monthly fee for the account?",
+          "Is there a monthly fee?",
+          "Are there monthly fees?",
+          "Is the account free?",
+          "Thanks! Is there a monthly fee?"
+        ]
+      },
+      {
+        "tutor_en": "Not for students. Your account is free. Anything else?",
+        "tutor_fr": "Pas pour les étudiants. Votre compte est gratuit. Autre chose ?",
+        "hint_fr": "Dis que tu travailles pour une agence web et demande si elle peut te payer sur ce compte.",
+        "accepted_en": [
+          "I work for a web agency. Can they pay me here?",
+          "I work for a web agency. Can they pay me into this account?",
+          "Can my web agency pay me here?",
+          "I work for Bluebird Studio. Can they pay me here?",
+          "Can my salary go into this account?"
+        ]
+      },
+      {
+        "tutor_en": "Of course! Our corporate team works with many companies. You'll get a response by email in two days. Please sign here.",
+        "tutor_fr": "Bien sûr ! Notre équipe entreprises travaille avec beaucoup de sociétés. Vous aurez une réponse par e-mail dans deux jours. Signez ici, s'il vous plaît.",
+        "hint_fr": "Dis que c'est signé et demande quand tu reçois ta carte.",
+        "accepted_en": [
+          "Done! When do I get my debit card?",
+          "When do I get my debit card?",
+          "When will I get my debit card?",
+          "Done! When do I get my card?",
+          "Where do I sign? And when do I get my card?"
+        ]
+      },
+      {
+        "tutor_en": "In about seven days, by mail. Welcome to the bank, {name}!",
+        "tutor_fr": "Dans environ sept jours, par la poste. Bienvenue à la banque, {name} !",
+        "hint_fr": "Remercie M. Davis.",
+        "accepted_en": [
+          "Thank you very much!",
+          "Thank you, Mr. Davis!",
+          "Thanks a lot!",
+          "Thank you! Have a nice day!",
+          "Thanks! That is all."
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "I want a card of debit.",
+      "right": "I want a debit card.",
+      "explain_fr": "En anglais, le mot qui précise passe avant : a debit card, pas a card of debit."
+    },
+    {
+      "wrong": "What documents I need?",
+      "right": "What documents do I need?",
+      "explain_fr": "Dans une question, il faut do après le mot de la question : What documents do I need?"
+    },
+    {
+      "wrong": "My balance is of two hundred dollars.",
+      "right": "My balance is two hundred dollars.",
+      "explain_fr": "Pas de of : My balance is two hundred dollars."
+    },
+    {
+      "wrong": "I pay five dollars by month.",
+      "right": "I pay five dollars a month.",
+      "explain_fr": "« Par mois » se dit a month ou per month, jamais by month."
+    },
+    {
+      "wrong": "I'm waiting my card.",
+      "right": "I'm waiting for my card.",
+      "explain_fr": "Waiting est toujours suivi de for : I'm waiting for my card."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I want a card of debit.",
+      "choices_en": [
+        "I want a debit card.",
+        "I want a debit of card.",
+        "I want a card debit."
+      ],
+      "answer": 0,
+      "explain_fr": "On dit a debit card."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "balance",
+      "choices_fr": [
+        "le solde du compte",
+        "la balance pour peser",
+        "une facture"
+      ],
+      "answer": 0,
+      "explain_fr": "À la banque, balance veut dire « solde ». Pour peser, on dit scale."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Quels documents il me faut ?",
+      "choices_en": [
+        "What documents I need?",
+        "What need I documents?",
+        "What documents do I need?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "false_friend",
+      "word_en": "evidence",
+      "choices_fr": [
+        "une preuve, des preuves",
+        "l'évidence",
+        "un témoin"
+      ],
+      "answer": 0,
+      "explain_fr": "Evidence veut dire « preuve ». Pour « l'évidence », on dit the obvious."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "My balance is of two hundred dollars.",
+      "choices_en": [
+        "My balance is at two hundred dollars.",
+        "My balance is two hundred dollars.",
+        "My balance has two hundred dollars."
+      ],
+      "answer": 1,
+      "explain_fr": "Pas de of."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je paie cinq dollars par mois.",
+      "choices_en": [
+        "I pay five dollars a month.",
+        "I pay five dollars by month.",
+        "I pay five dollars for month."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "false_friend",
+      "word_en": "attempt",
+      "choices_fr": [
+        "une attente",
+        "une tentative",
+        "un attentat"
+      ],
+      "answer": 1,
+      "explain_fr": "Attempt veut dire « tentative ». Pour « attentat », on dit attack."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm waiting my card.",
+      "choices_en": [
+        "I'm waiting for my card.",
+        "I'm waiting to my card.",
+        "I wait my card."
+      ],
+      "answer": 0,
+      "explain_fr": "Waiting est suivi de for."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "assume",
+      "choices_fr": [
+        "supposer",
+        "assumer (prendre en charge)",
+        "assurer"
+      ],
+      "answer": 0,
+      "explain_fr": "Assume veut dire « supposer ». Pour « assumer », on dit take responsibility."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'attends ma carte.",
+      "choices_en": [
+        "I'm waiting for my card.",
+        "I'm waiting my card.",
+        "I wait to my card."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "What documents I need?",
+      "choices_en": [
+        "What documents need I?",
+        "What documents am I need?",
+        "What documents do I need?"
+      ],
+      "answer": 2,
+      "explain_fr": "Dans une question, il faut do : What documents do I need?"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Une carte de débit",
+      "choices_en": [
+        "A debit card",
+        "A card of debit",
+        "A debited card"
+      ],
+      "answer": 0
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte ta visite à la banque : ce que tu as demandé, les documents et ce qui reste à faire.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ],
+    "sentences": [
+      "I went to the bank to open an account.",
+      "I showed my passport and a letter from my school.",
+      "I don't have a phone number yet, so I'll go to the phone store.",
+      "The account is free because I'm a student.",
+      "I'll get my debit card in seven days, and I'll sign the sheet today."
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'd like to open an account.",
+      "question_fr": "Que dit-on ?",
+      "choices_fr": [
+        "Je voudrais ouvrir un compte.",
+        "Je voudrais fermer un compte.",
+        "Je voudrais changer de carte."
+      ],
+      "answer": 0
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Where can I get a phone plan?",
+      "question_fr": "Que demande-t-on ?",
+      "choices_fr": [
+        "Où est-ce que je peux avoir un forfait téléphone ?",
+        "Où est-ce que je peux payer ?",
+        "Combien coûte un forfait ?"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "A US phone number is useful for the bank app.",
+      "statement_fr": "Un numéro américain est utile pour l'appli de la banque.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "The first month of the phone plan costs fifty dollars.",
+      "statement_fr": "Le premier mois du forfait coûte cinquante dollars.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "What documents do I need?"
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Is there a monthly fee?"
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "Thanks, I think I need three forms.",
+      "gap": "three",
+      "choices_en": [
+        "three",
+        "tree",
+        "free"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "th-s",
+      "heard": "think",
+      "other": "sink"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis que tu voudrais ouvrir un compte.",
+      "accepted_en": [
+        "I'd like to open an account.",
+        "I'd like to open an account, please.",
+        "I want to open an account."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis que tu n'as pas encore de numéro de téléphone.",
+      "accepted_en": [
+        "I don't have a phone number yet.",
+        "I don't have one yet.",
+        "Not yet."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Where can I get a phone plan?",
+      "text_fr": "Où est-ce que je peux avoir un forfait téléphone ?"
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "What's my balance?",
+      "text_fr": "Quel est mon solde ?"
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu veux savoir s'il y a des frais mensuels.",
+      "accepted_en": [
+        "Is there a monthly fee?",
+        "Is there a monthly fee for the account?",
+        "Is the account free?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu n'as pas compris le nom. Demande de l'épeler.",
+      "accepted_en": [
+        "Can you spell that, please?",
+        "Could you spell that, please?",
+        "How do you spell that?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu veux savoir quand tu reçois ta carte.",
+      "accepted_en": [
+        "When do I get my debit card?",
+        "When will I get my debit card?",
+        "When do I get my card?"
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "account",
+          "fr": "compte"
+        },
+        {
+          "en": "balance",
+          "fr": "solde"
+        },
+        {
+          "en": "fee",
+          "fr": "frais"
+        },
+        {
+          "en": "debit card",
+          "fr": "carte de débit"
+        },
+        {
+          "en": "lease",
+          "fr": "bail"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "un formulaire",
+      "choices_en": [
+        "a format",
+        "a form",
+        "a fork"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "balance",
+      "choices_fr": [
+        "le solde du compte",
+        "la balance pour peser",
+        "une facture"
+      ],
+      "answer": 0,
+      "explain_fr": "À la banque, balance veut dire « solde ». Pour peser, on dit scale."
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "evidence",
+      "choices_fr": [
+        "une preuve, des preuves",
+        "l'évidence",
+        "un témoin"
+      ],
+      "answer": 0,
+      "explain_fr": "Evidence veut dire « preuve ». Pour « l'évidence », on dit the obvious."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "signer",
+      "choices_en": [
+        "to sign",
+        "to sing",
+        "to sit"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "un avocat",
+      "choices_en": [
+        "a lawn",
+        "a layer",
+        "a lawyer"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "en avance",
+      "choices_en": [
+        "in advance",
+        "in advice",
+        "in adventure"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Je voudrais ouvrir un compte.",
+      "answer_en": "I'd like to open an account."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Est-ce qu'il me faut un numéro de téléphone ?",
+      "answer_en": "Do I need a phone number?"
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "I have to bring my passport.",
+      "gap": "to",
+      "choices_en": [
+        "for",
+        "to",
+        "at"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "What documents I need?",
+      "choices_en": [
+        "What documents need I?",
+        "What documents am I need?",
+        "What documents do I need?"
+      ],
+      "answer": 2,
+      "explain_fr": "Dans une question, il faut do : What documents do I need?"
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm waiting my card.",
+      "choices_en": [
+        "I'm waiting for my card.",
+        "I'm waiting to my card.",
+        "I wait my card."
+      ],
+      "answer": 0,
+      "explain_fr": "Waiting est suivi de for."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai ouvert un compte hier.",
+      "choices_en": [
+        "I opened an account yesterday.",
+        "I have opened an account yesterday.",
+        "I open an account yesterday."
+      ],
+      "answer": 0
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je n'ai pas encore reçu ma carte.",
+      "choices_en": [
+        "I don't receive my card yet.",
+        "I haven't received my card yet.",
+        "I didn't received my card yet."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est gratuit, donc je le prends.",
+      "choices_en": [
+        "It's free, because I'll take it.",
+        "It's free, but I'll take it.",
+        "It's free, so I'll take it."
+      ],
+      "answer": 2
+    }
+  ],
+  "culture_fr": "Aux États-Unis, beaucoup de banques proposent un compte étudiant sans frais mensuels : compare avant de choisir. Pour un séjour d'un an, ton passeport, une lettre de ton école et ton bail suffisent souvent. On paie presque tout par carte, mais le chèque (check) sert encore pour le loyer ! Côté téléphone, un forfait prépayé sans engagement est parfait pour un an.",
+  "tip_ids": [
+    "tip-h-silent-137",
+    "tip-checking-account-155",
+    "tip-debit-card-166",
+    "tip-contactless-176"
+  ],
+  "mission_ids": [
+    "mission-bank-site-24",
+    "mission-bank-visit-53"
+  ]
+}

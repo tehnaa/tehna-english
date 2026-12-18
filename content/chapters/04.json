@@ -1,0 +1,1653 @@
+{
+  "number": 4,
+  "level": "A0",
+  "title_fr": "Les nombres et les prix",
+  "title_en": "Numbers and prices",
+  "can_do_fr": "Je sais comprendre un prix, un numéro et l'heure",
+  "vocab": [
+    "how",
+    "much",
+    "what",
+    "time",
+    "number",
+    "one",
+    "two",
+    "three",
+    "four",
+    "five",
+    "six",
+    "seven",
+    "eight",
+    "nine",
+    "ten",
+    "twelve",
+    "fifteen",
+    "twenty",
+    "thirty",
+    "forty",
+    "fifty",
+    "dollar",
+    "free",
+    "cost"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      },
+      {
+        "name": "Marc",
+        "persona_id": "marc",
+        "voice": "am_michael"
+      },
+      {
+        "name": "Jess",
+        "persona_id": "jess",
+        "voice": "af_heart"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "{name}",
+        "en": "Hi! How much is the croissant?",
+        "fr": "Salut ! Il coûte combien, le croissant ?"
+      },
+      {
+        "speaker": "Marc",
+        "en": "It's four fifty.",
+        "fr": "Ça fait quatre cinquante (4,50 $)."
+      },
+      {
+        "speaker": "{name}",
+        "en": "OK. Here you go. What time is it?",
+        "fr": "D'accord. Voilà. Il est quelle heure ?"
+      },
+      {
+        "speaker": "Marc",
+        "en": "It's ten thirty.",
+        "fr": "Il est dix heures trente."
+      },
+      {
+        "speaker": "Jess",
+        "en": "Hey, {name}! What's your number?",
+        "fr": "Salut, {name} ! C'est quoi ton numéro ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "My number is two one two. Five five five. Zero one four seven.",
+        "fr": "Mon numéro, c'est le deux un deux. Cinq cinq cinq. Zéro un quatre sept."
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "How much is the croissant?",
+      "question_fr": "Qu'est-ce que {name} demande ?",
+      "choices_fr": [
+        "Où est le croissant ?",
+        "Combien coûte le croissant ?",
+        "Qui veut un croissant ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's four fifty.",
+      "question_fr": "Combien coûte le croissant ?",
+      "choices_fr": [
+        "14,50 $",
+        "5,40 $",
+        "4,50 $"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} asks the time.",
+      "statement_fr": "{name} demande l'heure.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's ten thirty.",
+      "question_fr": "Quelle heure est-il ?",
+      "choices_fr": [
+        "10 h 30",
+        "3 h 10",
+        "10 h 13"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Marc asks for {name}'s number.",
+      "statement_fr": "Marc demande le numéro de {name}.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What's your number?",
+      "question_fr": "Que demande Jess ?",
+      "choices_fr": [
+        "Le prix du croissant",
+        "Le numéro de {name}",
+        "L'heure qu'il est"
+      ],
+      "answer": 1
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "The croissant is four fifty.",
+      "statement_fr": "Le croissant coûte 4,50 $.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The croissant is fourteen fifty.",
+      "statement_fr": "Le croissant coûte 14,50 $.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Marc says it's ten thirty.",
+      "statement_fr": "Marc dit qu'il est dix heures trente.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Marc says it's three o'clock.",
+      "statement_fr": "Marc dit qu'il est trois heures pile.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} asks the time first.",
+      "statement_fr": "{name} demande d'abord l'heure.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess asks for {name}'s number.",
+      "statement_fr": "Jess demande le numéro de {name}.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Zero one four seven.",
+      "question_fr": "Quels sont les derniers chiffres du numéro de {name} ?",
+      "choices_fr": [
+        "0 1 7 4",
+        "1 0 4 7",
+        "0 1 4 7"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name}'s number starts with two one two.",
+      "statement_fr": "Le numéro de {name} commence par deux un deux.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name}'s number ends with nine.",
+      "statement_fr": "Le numéro de {name} finit par neuf.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Here you go.",
+      "question_fr": "Quand dit-on « Here you go » ?",
+      "choices_fr": [
+        "Quand on dit au revoir",
+        "Quand on donne quelque chose",
+        "Quand on demande l'heure"
+      ],
+      "answer": 1
+    }
+  ],
+  "chunks": [
+    {
+      "en": "How much is it?",
+      "fr": "C'est combien ?",
+      "note_fr": "Tu peux aussi dire « How much is this? »."
+    },
+    {
+      "en": "It's four fifty.",
+      "fr": "Ça fait quatre cinquante.",
+      "note_fr": "On dit les deux nombres : four fifty, c'est 4,50 $. Pas besoin de dire « dollars »."
+    },
+    {
+      "en": "It's free!",
+      "fr": "C'est gratuit !",
+      "note_fr": "Pratique pour les fêtes et les activités d'étudiants."
+    },
+    {
+      "en": "It's expensive!",
+      "fr": "C'est cher !"
+    },
+    {
+      "en": "Here you go.",
+      "fr": "Voilà.",
+      "note_fr": "Tu le dis quand tu donnes quelque chose, comme ton argent."
+    },
+    {
+      "en": "What time is it?",
+      "fr": "Quelle heure est-il ?",
+      "note_fr": "On dit time, pas hour : What time is it?"
+    },
+    {
+      "en": "It's ten thirty.",
+      "fr": "Il est dix heures trente.",
+      "note_fr": "Comme pour les prix, on dit juste les deux nombres."
+    },
+    {
+      "en": "It's three o'clock.",
+      "fr": "Il est trois heures pile.",
+      "note_fr": "On dit o'clock quand il n'y a pas de minutes."
+    },
+    {
+      "en": "What's your number?",
+      "fr": "C'est quoi ton numéro ?"
+    },
+    {
+      "en": "My number is two one two.",
+      "fr": "Mon numéro, c'est le deux un deux.",
+      "note_fr": "Un numéro de téléphone se dit chiffre par chiffre. Le zéro se dit souvent « oh ». Et 212, c'est l'indicatif de Manhattan."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "How much is it?",
+      "text_fr": "C'est combien ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's six fifty.",
+      "question_fr": "Combien ça coûte ?",
+      "choices_fr": [
+        "6,15 $",
+        "6,50 $",
+        "16,50 $"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande le prix.",
+      "accepted_en": [
+        "How much is it?",
+        "How much is this?",
+        "How much is that?",
+        "How much does it cost?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Quelle heure est-il ?",
+      "choices_en": [
+        "What's your number?",
+        "How much is it?",
+        "What time is it?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "How much is it?",
+          "fr": "C'est combien ?"
+        },
+        {
+          "en": "What time is it?",
+          "fr": "Quelle heure est-il ?"
+        },
+        {
+          "en": "What's your number?",
+          "fr": "C'est quoi ton numéro ?"
+        },
+        {
+          "en": "Here you go.",
+          "fr": "Voilà."
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "It's four fifty.",
+      "text_fr": "Ça fait quatre cinquante."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's expensive!",
+      "choices_fr": [
+        "C'est cher !",
+        "C'est gratuit !",
+        "C'est fermé !"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : c'est gratuit !",
+      "accepted_en": [
+        "It's free!",
+        "It is free!"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ça fait sept cinquante.",
+      "choices_en": [
+        "It's seven fifteen.",
+        "It's seven fifty.",
+        "It's five seventy."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "What time is it?",
+      "text_fr": "Quelle heure est-il ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's three o'clock.",
+      "question_fr": "Quelle heure est-il ?",
+      "choices_fr": [
+        "3 h 30",
+        "2 h pile",
+        "3 h pile"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : il est trois heures pile.",
+      "accepted_en": [
+        "It's three o'clock.",
+        "It is three o'clock."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est cher !",
+      "choices_en": [
+        "It's expensive!",
+        "It's free!",
+        "It's three o'clock."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Here you go.",
+      "text_fr": "Voilà."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What's your number?",
+      "question_fr": "On te demande quoi ?",
+      "choices_fr": [
+        "Ton âge",
+        "Ton numéro",
+        "Ton nom"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : mon numéro, c'est le deux un deux.",
+      "accepted_en": [
+        "My number is two one two.",
+        "My number's two one two.",
+        "My number is 212."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's free!",
+      "choices_fr": [
+        "C'est cher !",
+        "C'est trois dollars.",
+        "C'est gratuit !"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande l'heure.",
+      "accepted_en": [
+        "What time is it?",
+        "Excuse me, what time is it?",
+        "What time is it, please?",
+        "Do you have the time?"
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "It's four fifty.",
+          "fr": "Ça fait 4,50 $."
+        },
+        {
+          "en": "It's ten thirty.",
+          "fr": "Il est 10 h 30."
+        },
+        {
+          "en": "It's three o'clock.",
+          "fr": "Il est 3 h pile."
+        },
+        {
+          "en": "It's free!",
+          "fr": "C'est gratuit !"
+        }
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Il est dix heures trente.",
+      "choices_en": [
+        "It's ten thirty.",
+        "It's ten thirteen.",
+        "It's three ten."
+      ],
+      "answer": 0
+    }
+  ],
+  "pattern": {
+    "title_fr": "Demander un prix ou l'heure",
+    "explain_fr": "Tu demandes un prix avec « How much is it? » et l'heure avec « What time is it? ». Pour répondre, tu dis « It's » puis les nombres : It's four fifty. It's ten thirty.",
+    "examples": [
+      {
+        "en": "How much is the sandwich?",
+        "fr": "Combien coûte le sandwich ?"
+      },
+      {
+        "en": "It's seven fifty.",
+        "fr": "Ça fait sept cinquante (7,50 $)."
+      },
+      {
+        "en": "What time is it?",
+        "fr": "Quelle heure est-il ?"
+      },
+      {
+        "en": "It's nine fifteen.",
+        "fr": "Il est neuf heures quinze."
+      },
+      {
+        "en": "It's twelve dollars.",
+        "fr": "Ça coûte douze dollars."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "C'est combien ?",
+      "answer_en": "How much is it?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "How much is it?",
+      "gap": "much",
+      "choices_en": [
+        "many",
+        "much",
+        "more"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : ça fait sept cinquante.",
+      "accepted_en": [
+        "It's seven fifty.",
+        "It is seven fifty.",
+        "Seven fifty.",
+        "It's $7.50."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Combien coûte le sandwich ?",
+      "choices_en": [
+        "What is the sandwich?",
+        "How much is the sandwich?",
+        "Who is the sandwich?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "How many is it?",
+      "choices_en": [
+        "How much it is?",
+        "How many it is?",
+        "How much is it?"
+      ],
+      "answer": 2,
+      "explain_fr": "Pour un prix, on dit much. Many sert à compter des objets : « How many croissants? »"
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Quelle heure est-il ?",
+      "answer_en": "What time is it?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "It's ten thirty.",
+      "gap": "thirty",
+      "choices_en": [
+        "thirteen",
+        "thirty",
+        "three"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : il est neuf heures quinze.",
+      "accepted_en": [
+        "It's nine fifteen.",
+        "It is nine fifteen.",
+        "Nine fifteen.",
+        "It's 9:15."
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Ça fait quatre cinquante.",
+      "answer_en": "It's four fifty."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ça coûte quinze dollars.",
+      "choices_en": [
+        "It's fifteen dollars.",
+        "It's fifty dollars.",
+        "It's five dollars."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "What hour is it?",
+      "choices_en": [
+        "What time it is?",
+        "What time is it?",
+        "Which hour is it?"
+      ],
+      "answer": 1,
+      "explain_fr": "Pour demander l'heure, on dit time, pas hour. Hour, c'est une durée de 60 minutes."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande le prix du sandwich.",
+      "accepted_en": [
+        "How much is the sandwich?",
+        "How much is this sandwich?",
+        "How much is that sandwich?",
+        "How much is it?"
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "It's twelve dollars.",
+      "gap": "twelve",
+      "choices_en": [
+        "twenty",
+        "two",
+        "twelve"
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Il est neuf heures quinze.",
+      "answer_en": "It's nine fifteen."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Il est six heures trente.",
+      "choices_en": [
+        "It's sixteen thirty.",
+        "It's three sixty.",
+        "It's six thirty."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : ça coûte douze dollars.",
+      "accepted_en": [
+        "It's twelve dollars.",
+        "It is twelve dollars.",
+        "Twelve dollars.",
+        "It's $12."
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "What time is it?",
+      "gap": "time",
+      "choices_en": [
+        "much",
+        "number",
+        "time"
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "It's four hours.",
+      "choices_en": [
+        "It's four o'clock.",
+        "It's four hour.",
+        "It's four times."
+      ],
+      "answer": 0,
+      "explain_fr": "Pour une heure pile, on dit o'clock. Hours parle d'une durée : four hours, c'est quatre heures de temps."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Combien coûte le sandwich ?",
+      "answer_en": "How much is the sandwich?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "It's fifteen dollars.",
+      "gap": "fifteen",
+      "choices_en": [
+        "fifty",
+        "fifteen",
+        "five"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande l'heure.",
+      "accepted_en": [
+        "What time is it?",
+        "Excuse me, what time is it?",
+        "What time is it, please?",
+        "Do you have the time?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ça fait deux dollars.",
+      "choices_en": [
+        "It's twelve dollars.",
+        "It's two dollars.",
+        "It's twenty dollars."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : ça fait deux dollars.",
+      "accepted_en": [
+        "It's two dollars.",
+        "It is two dollars.",
+        "Two dollars.",
+        "It's $2."
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "How much costs it?",
+      "choices_en": [
+        "How much is it?",
+        "How much it is?",
+        "How is much it?"
+      ],
+      "answer": 0,
+      "explain_fr": "Pour demander un prix, on dit How much is it? Pas de cost collé à la française."
+    }
+  ],
+  "sound": {
+    "contrast_id": "th-t",
+    "tip_fr": "Pour le « th », pose le bout de ta langue entre tes dents et souffle doucement. Pour le « t », ta langue touche derrière les dents et l'air part d'un coup. Three veut dire « trois », tree veut dire « arbre » : ne transforme pas tes chiffres en forêt !",
+    "words": [
+      "three",
+      "thirty",
+      "thirteen",
+      "thank",
+      "thanks"
+    ],
+    "sentences": [
+      "Thanks! It's thirty dollars.",
+      "It's three thirty. Thank you!",
+      "Three, thirteen, thirty. Thank you!",
+      "It's thirteen dollars, not thirty."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "How much is it?",
+      "natural": "How much izzit?",
+      "tip_fr": "« Is it » se colle et sonne « izzit ». Tu l'entendras tout le temps."
+    },
+    {
+      "careful": "What time is it?",
+      "natural": "What time izzit?",
+      "tip_fr": "Même chose ici. Et les deux « t » de what time se fondent en un seul."
+    },
+    {
+      "careful": "It's thirty dollars.",
+      "natural": "It's thirdy dollars.",
+      "tip_fr": "Entre deux voyelles, le « t » de thirty sonne presque comme un « d ». Pareil pour forty : « fordy »."
+    },
+    {
+      "careful": "It's twenty dollars.",
+      "natural": "It's twenny dollars.",
+      "tip_fr": "Le « t » de twenty presque disparaît : on entend « twenny »."
+    },
+    {
+      "careful": "It's four fifty.",
+      "natural": "Four fifty.",
+      "tip_fr": "Pour un prix, on dit souvent juste les nombres, sans « It's »."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Tu veux connaître le prix d'un croissant. Qu'est-ce que tu demandes ?",
+      "accepted_en": [
+        "How much is the croissant?",
+        "How much is it?",
+        "How much is this?",
+        "How much is that?",
+        "How much does it cost?"
+      ]
+    },
+    {
+      "prompt_fr": "Marc te dit : « It's four fifty. » Tu vérifies le prix en le répétant.",
+      "accepted_en": [
+        "Four fifty?",
+        "It's four fifty?",
+        "Four fifty? OK.",
+        "Four fifty, OK.",
+        "$4.50?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir l'heure. Tu demandes à quelqu'un dans la rue.",
+      "accepted_en": [
+        "What time is it?",
+        "Excuse me, what time is it?",
+        "Excuse me. What time is it?",
+        "What time is it, please?",
+        "Do you have the time?"
+      ]
+    },
+    {
+      "prompt_fr": "Jess te demande ton numéro : le 212 555 0147. Tu le dis.",
+      "accepted_en": [
+        "My number is two one two. Five five five. Zero one four seven.",
+        "My number is two one two. Five five five. Oh one four seven.",
+        "Two one two. Five five five. Zero one four seven.",
+        "Two one two. Five five five. Oh one four seven.",
+        "My number is 212-555-0147."
+      ]
+    },
+    {
+      "prompt_fr": "Un ami demande : « How much is it? » Le ticket coûte deux dollars. Tu réponds quoi ?",
+      "accepted_en": [
+        "It's two dollars.",
+        "Two dollars.",
+        "It is two dollars.",
+        "It's two.",
+        "It's $2."
+      ]
+    },
+    {
+      "prompt_fr": "Il est dix heures trente. Un ami te demande l'heure. Tu réponds quoi ?",
+      "accepted_en": [
+        "It's ten thirty.",
+        "Ten thirty.",
+        "It is ten thirty.",
+        "It's 10:30."
+      ]
+    },
+    {
+      "prompt_fr": "Tout est gratuit à cette fête. Un ami te demande le prix. Tu réponds quoi ?",
+      "accepted_en": [
+        "It's free!",
+        "Free!",
+        "It is free!",
+        "It's free for everyone!"
+      ]
+    },
+    {
+      "prompt_fr": "Tu trouves que le café est trop cher. Tu dis quoi ?",
+      "accepted_en": [
+        "It's expensive!",
+        "That's expensive!",
+        "Wow, it's expensive!",
+        "It's very expensive!",
+        "Wow! That's expensive!"
+      ]
+    },
+    {
+      "prompt_fr": "Il est trois heures pile. On te demande l'heure. Tu réponds quoi ?",
+      "accepted_en": [
+        "It's three o'clock.",
+        "Three o'clock.",
+        "It is three o'clock.",
+        "It's 3:00."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux demander son numéro à Jess.",
+      "accepted_en": [
+        "What's your number?",
+        "What is your number?",
+        "Jess, what's your number?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu dis à quelqu'un que le prix est quinze dollars.",
+      "accepted_en": [
+        "It's fifteen dollars.",
+        "Fifteen dollars.",
+        "It is fifteen dollars.",
+        "It's $15."
+      ]
+    },
+    {
+      "prompt_fr": "Tu donnes ton argent à Marc. Tu dis quoi ?",
+      "accepted_en": [
+        "Here you go.",
+        "Here you go!",
+        "Here you are.",
+        "OK. Here you go."
+      ]
+    }
+  ],
+  "dictation": [
+    "How much is it?",
+    "It's four fifty.",
+    "What time is it?",
+    "It's ten thirty.",
+    "It's three o'clock.",
+    "My number is two one two.",
+    "It's four dollars and fifty cents.",
+    "It's free for students.",
+    "The sandwich is fifteen dollars.",
+    "What's your number?",
+    "Thanks! It's thirty dollars.",
+    "It's twelve dollars, not twenty."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "jess",
+      "text_en": "Hi {name}, it's Jess! Quick question about Marc's croissant. Is it four fifty? Or fourteen fifty? Fourteen fifty? No way! Help me, please.",
+      "text_fr": "Salut {name}, c'est Jess ! Petite question sur le croissant de Marc. C'est quatre cinquante ? Ou quatorze cinquante ? Quatorze cinquante ? Pas possible ! Aide-moi, s'il te plaît.",
+      "expected_keywords": [
+        "four",
+        "fifty",
+        "fourteen",
+        "croissant",
+        "price",
+        "cost"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}, it's Jess! I'm at the café with Marc. I don't have my phone. What time is it? Look at your phone, please!",
+      "text_fr": "Salut {name}, c'est Jess ! Je suis au café avec Marc. Je n'ai pas mon téléphone. Il est quelle heure ? Regarde ton téléphone, s'il te plaît !",
+      "expected_keywords": [
+        "it's",
+        "time",
+        "half",
+        "past",
+        "quarter",
+        "thirty",
+        "noon"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hi {name}, it's Jess! Here's my number. Six four six. Five five five. Zero one eight two. Say it back to me, please!",
+      "text_fr": "Salut {name}, c'est Jess ! Voici mon numéro. Six quatre six. Cinq cinq cinq. Zéro un huit deux. Répète-le-moi, s'il te plaît !",
+      "expected_keywords": [
+        "six",
+        "five",
+        "four",
+        "eight",
+        "two",
+        "zero",
+        "one",
+        "number"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "menu",
+    "text_en": "Marc's Café\nCroissant $4.50\nSandwich $9\nTea $2.50\nWater FREE!",
+    "text_fr": "Café de Marc\nCroissant 4,50 $\nSandwich 9 $\nThé 2,50 $\nEau GRATUITE !",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Combien coûte le croissant ?",
+        "choices_en": [
+          "It's three fifty.",
+          "It's four fifty.",
+          "It's fourteen fifty."
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The sandwich is nine dollars.",
+        "statement_fr": "Le sandwich coûte 9 $.",
+        "answer": true
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The tea is five dollars.",
+        "statement_fr": "Le thé coûte 5 $.",
+        "answer": false
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Qu'est-ce qui est gratuit ?",
+        "choices_en": [
+          "The tea",
+          "The croissant",
+          "The water"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Lis le prix du thé à voix haute.",
+        "accepted_en": [
+          "It's two fifty.",
+          "Two fifty.",
+          "It is two fifty.",
+          "It's $2.50."
+        ]
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Qu'est-ce qui coûte le plus cher ?",
+        "choices_en": [
+          "The sandwich",
+          "The croissant",
+          "The tea"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The croissant is free.",
+        "statement_fr": "Le croissant est gratuit.",
+        "answer": false
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Dis le prix du sandwich.",
+        "accepted_en": [
+          "It's nine dollars.",
+          "Nine dollars.",
+          "It's nine.",
+          "It is nine dollars.",
+          "It's $9."
+        ]
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "marc",
+    "scenario_en": "You are Marc, a barista in Brooklyn. {name} is a complete beginner. {He|She} wants a croissant. It costs four fifty. It is ten thirty now. Speak slowly.",
+    "tutor_goal_en": "Help {name} ask the price and the time. Use short sentences. Say numbers slowly. Praise every try.",
+    "learner_goal_fr": "Tu demandes le prix d'un croissant, tu paies, puis tu demandes l'heure.",
+    "success_criteria": [
+      "{name} asked the price with How much",
+      "{name} understood four fifty",
+      "{name} asked what time it is",
+      "{name} said thanks to Marc"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hi there! Can I help you?",
+        "tutor_fr": "Bonjour ! Je peux vous aider ?",
+        "learner_en": "Hi! How much is the croissant?",
+        "learner_fr": "Salut ! Il coûte combien, le croissant ?",
+        "accepted_en": [
+          "Hi! How much is the croissant?",
+          "How much is the croissant?",
+          "Hi! How much is it?",
+          "How much is it?",
+          "How much is this croissant?"
+        ]
+      },
+      {
+        "tutor_en": "It's four fifty.",
+        "tutor_fr": "Ça fait quatre cinquante.",
+        "learner_en": "Four fifty? OK. Here you go.",
+        "learner_fr": "Quatre cinquante ? D'accord. Voilà.",
+        "accepted_en": [
+          "Four fifty? OK. Here you go.",
+          "OK. Here you go.",
+          "OK, here you go.",
+          "Here you go.",
+          "Here you are."
+        ]
+      },
+      {
+        "tutor_en": "Thank you! Here's your croissant.",
+        "tutor_fr": "Merci ! Voici votre croissant.",
+        "learner_en": "Thanks! What time is it?",
+        "learner_fr": "Merci ! Il est quelle heure ?",
+        "accepted_en": [
+          "Thanks! What time is it?",
+          "Thank you! What time is it?",
+          "What time is it?",
+          "Thanks. What time is it?",
+          "Excuse me, what time is it?"
+        ]
+      },
+      {
+        "tutor_en": "It's ten thirty.",
+        "tutor_fr": "Il est dix heures trente.",
+        "learner_en": "Ten thirty? Thank you, Marc!",
+        "learner_fr": "Dix heures trente ? Merci, Marc !",
+        "accepted_en": [
+          "Ten thirty? Thank you, Marc!",
+          "Thank you, Marc!",
+          "Thanks, Marc!",
+          "Thank you!",
+          "Thanks!"
+        ]
+      },
+      {
+        "tutor_en": "You're welcome! Have a good one.",
+        "tutor_fr": "De rien ! Bonne journée.",
+        "learner_en": "You too! Bye!",
+        "learner_fr": "Toi aussi ! Au revoir !",
+        "accepted_en": [
+          "You too! Bye!",
+          "You too!",
+          "Thanks, you too!",
+          "Bye!",
+          "Bye, Marc!"
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hi there! Can I help you?",
+        "tutor_fr": "Bonjour ! Je peux vous aider ?",
+        "hint_fr": "Demande le prix du croissant.",
+        "accepted_en": [
+          "How much is the croissant?",
+          "Hi! How much is the croissant?",
+          "How much is it?",
+          "How much is this croissant?",
+          "Hi! How much is it?"
+        ]
+      },
+      {
+        "tutor_en": "It's four fifty.",
+        "tutor_fr": "Ça fait quatre cinquante.",
+        "hint_fr": "Dis OK, puis donne ton argent : « Voilà ».",
+        "accepted_en": [
+          "OK. Here you go.",
+          "Here you go.",
+          "OK, here you go.",
+          "Four fifty? OK. Here you go.",
+          "Here you are."
+        ]
+      },
+      {
+        "tutor_en": "Thank you! Here's your croissant.",
+        "tutor_fr": "Merci ! Voici votre croissant.",
+        "hint_fr": "Remercie Marc, puis demande l'heure.",
+        "accepted_en": [
+          "Thanks! What time is it?",
+          "Thank you! What time is it?",
+          "What time is it?",
+          "Thanks. What time is it?",
+          "Excuse me, what time is it?"
+        ]
+      },
+      {
+        "tutor_en": "It's ten thirty.",
+        "tutor_fr": "Il est dix heures trente.",
+        "hint_fr": "Remercie Marc.",
+        "accepted_en": [
+          "Thank you, Marc!",
+          "Thanks, Marc!",
+          "Thank you!",
+          "Thanks!",
+          "Ten thirty? Thank you, Marc!"
+        ]
+      },
+      {
+        "tutor_en": "You're welcome! Have a good one.",
+        "tutor_fr": "De rien ! Bonne journée.",
+        "hint_fr": "Dis « toi aussi » et au revoir.",
+        "accepted_en": [
+          "You too! Bye!",
+          "You too!",
+          "Thanks, you too!",
+          "Bye!",
+          "Bye, Marc!"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "How many is it?",
+      "right": "How much is it?",
+      "explain_fr": "Pour un prix, on dit much. Many sert à compter des objets : « How many croissants? »"
+    },
+    {
+      "wrong": "What hour is it?",
+      "right": "What time is it?",
+      "explain_fr": "Hour, c'est une durée de 60 minutes. Pour demander l'heure, on dit What time is it?"
+    },
+    {
+      "wrong": "It's four hours.",
+      "right": "It's four o'clock.",
+      "explain_fr": "Pour une heure pile, on dit o'clock. Four hours, c'est une durée : quatre heures entières."
+    },
+    {
+      "wrong": "My number is two hundred twelve.",
+      "right": "My number is two one two.",
+      "explain_fr": "Un numéro de téléphone se dit chiffre par chiffre : two, one, two."
+    },
+    {
+      "wrong": "It's four hundred fifty.",
+      "right": "It's four fifty.",
+      "explain_fr": "Four fifty, c'est 4,50 $. Four hundred fifty, ce serait 450 $ : aïe, le croissant !"
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "How many is the croissant?",
+      "choices_en": [
+        "How much the croissant is?",
+        "How much is the croissant?",
+        "How many the croissant is?"
+      ],
+      "answer": 1,
+      "explain_fr": "Pour un prix, on dit How much. Many sert à compter des objets."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Il est quatre heures pile.",
+      "choices_en": [
+        "It's four o'clock.",
+        "It's four hours.",
+        "It's four times."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "false_friend",
+      "word_en": "cent",
+      "choices_fr": [
+        "le nombre 100",
+        "la monnaie en général",
+        "un centième de dollar"
+      ],
+      "answer": 2,
+      "explain_fr": "Un cent, c'est un centime : 100 cents font un dollar. Le nombre 100 se dit hundred."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "What is the hour?",
+      "choices_en": [
+        "What time is it?",
+        "What is the time it?",
+        "What the hour is?"
+      ],
+      "answer": 0,
+      "explain_fr": "On ne demande pas l'heure avec hour. On dit What time is it?"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Mon numéro, c'est le deux un deux.",
+      "choices_en": [
+        "My number is two hundred twelve.",
+        "My number is twenty-two.",
+        "My number is two one two."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "false_friend",
+      "word_en": "sale",
+      "choices_fr": [
+        "pas propre",
+        "en solde, en promotion",
+        "une salle"
+      ],
+      "answer": 1,
+      "explain_fr": "Sale veut dire « en solde » ou « une vente ». Pour « pas propre », on dit dirty."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "My number is two hundred twelve.",
+      "choices_en": [
+        "My number is two twelve.",
+        "My number are two one two.",
+        "My number is two one two."
+      ],
+      "answer": 2,
+      "explain_fr": "Un numéro de téléphone se dit chiffre par chiffre : two, one, two."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ça fait quatre cinquante (4,50 $).",
+      "choices_en": [
+        "It's four hundred fifty.",
+        "It's four fifty.",
+        "It's forty five."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Quelle heure est-il ?",
+      "choices_en": [
+        "What time is it?",
+        "What hour is it?",
+        "How time is it?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "It's ten hours thirty.",
+      "choices_en": [
+        "It's ten hour thirty.",
+        "It's ten thirty.",
+        "It's hours ten thirty."
+      ],
+      "answer": 1,
+      "explain_fr": "Pas besoin de hours : on dit juste les deux nombres, ten thirty."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Il est neuf heures cinquante.",
+      "choices_en": [
+        "It's nine fifteen.",
+        "It's five nine.",
+        "It's nine fifty."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "How much cost it?",
+      "choices_en": [
+        "How much is it?",
+        "How much it cost?",
+        "How cost much it?"
+      ],
+      "answer": 0,
+      "explain_fr": "En anglais, on dit How much is it? Le mot-à-mot « combien ça coûte » ne marche pas ici."
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte ta visite au café de Marc, phrase après phrase.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ],
+    "sentences": [
+      "I'm at Marc's café.",
+      "How much is the croissant?",
+      "It's four fifty. Here you go.",
+      "Thanks! What time is it? It's ten thirty.",
+      "Jess says hi. She asks for my number.",
+      "My number is two one two. Five five five. Zero one four seven."
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's fifteen dollars.",
+      "question_fr": "Combien ça coûte ?",
+      "choices_fr": [
+        "50 $",
+        "15 $",
+        "5 $"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's nine thirty.",
+      "question_fr": "Quelle heure est-il ?",
+      "choices_fr": [
+        "9 h 30",
+        "9 h 13",
+        "3 h 09"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Ten plus ten is twenty.",
+      "statement_fr": "Dix plus dix font vingt.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Twenty plus ten is forty.",
+      "statement_fr": "Vingt plus dix font quarante.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "It's seven fifty."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "What's your number?",
+      "gap": "number",
+      "choices_en": [
+        "name",
+        "time",
+        "number"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "My number is two one two.",
+      "question_fr": "Par quoi commence le numéro ?",
+      "choices_fr": [
+        "1 2 2",
+        "2 2 1",
+        "2 1 2"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "The croissant is four fifty.",
+      "statement_fr": "Le croissant coûte 4,50 $.",
+      "answer": true
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Demande le prix.",
+      "accepted_en": [
+        "How much is it?",
+        "How much is this?",
+        "How much is that?",
+        "How much does it cost?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : il est dix heures trente.",
+      "accepted_en": [
+        "It's ten thirty.",
+        "It is ten thirty.",
+        "Ten thirty.",
+        "It's 10:30."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "It's three o'clock.",
+      "text_fr": "Il est trois heures pile."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Un ami te demande l'heure. Il est neuf heures quinze. Tu réponds quoi ?",
+      "accepted_en": [
+        "It's nine fifteen.",
+        "Nine fifteen.",
+        "It is nine fifteen.",
+        "It's 9:15."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "My number is two one two.",
+      "text_fr": "Mon numéro, c'est le deux un deux."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Quelqu'un te demande ton numéro : le 917 555 0182. Tu le dis.",
+      "accepted_en": [
+        "My number is nine one seven. Five five five. Zero one eight two.",
+        "My number is nine one seven. Five five five. Oh one eight two.",
+        "Nine one seven. Five five five. Zero one eight two.",
+        "Nine one seven. Five five five. Oh one eight two.",
+        "My number is 917-555-0182."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Un client demande le prix du thé : deux dollars. Tu réponds quoi ?",
+      "accepted_en": [
+        "It's two dollars.",
+        "Two dollars.",
+        "It is two dollars.",
+        "It's $2."
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "fifteen",
+          "fr": "quinze"
+        },
+        {
+          "en": "thirty",
+          "fr": "trente"
+        },
+        {
+          "en": "forty",
+          "fr": "quarante"
+        },
+        {
+          "en": "fifty",
+          "fr": "cinquante"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "gratuit",
+      "choices_en": [
+        "Five",
+        "Free",
+        "Fifty"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "quarante",
+      "choices_en": [
+        "forty",
+        "fourteen",
+        "fifty"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "cent",
+      "choices_fr": [
+        "le nombre 100",
+        "la monnaie en général",
+        "un centième de dollar"
+      ],
+      "answer": 2,
+      "explain_fr": "Un cent, c'est un centime : 100 cents font un dollar. Le nombre 100 se dit hundred."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "cher",
+      "choices_en": [
+        "Free",
+        "Expensive",
+        "Number"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "free",
+          "fr": "gratuit"
+        },
+        {
+          "en": "expensive",
+          "fr": "cher"
+        },
+        {
+          "en": "number",
+          "fr": "numéro"
+        },
+        {
+          "en": "time",
+          "fr": "l'heure qu'il est"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "douze",
+      "choices_en": [
+        "two",
+        "twenty",
+        "twelve"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Combien coûte le croissant ?",
+      "answer_en": "How much is the croissant?"
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Il est neuf heures trente.",
+      "answer_en": "It's nine thirty."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "How much is the sandwich?",
+      "gap": "How",
+      "choices_en": [
+        "Who",
+        "How",
+        "What"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "My number are two one two.",
+      "choices_en": [
+        "My number is two one two.",
+        "My numbers is two one two.",
+        "My number be two one two."
+      ],
+      "answer": 0,
+      "explain_fr": "Number est au singulier : My number is."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "It's three o'clock.",
+      "gap": "o'clock",
+      "choices_en": [
+        "hours",
+        "o'clock",
+        "time"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est quoi ton numéro ?",
+      "choices_en": [
+        "What's your name?",
+        "What's your number?",
+        "What time is it?"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "C'est quoi ton numéro ?",
+      "answer_en": "What's your number?"
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "What the time is?",
+      "choices_en": [
+        "What time is it?",
+        "What is time the?",
+        "What time it is?"
+      ],
+      "answer": 0,
+      "explain_fr": "La question garde toujours cet ordre : What time is it?"
+    }
+  ],
+  "culture_fr": "Aux États-Unis, le prix affiché n'inclut pas la taxe : à New York, tu paies environ 9 % de plus à la caisse. Et au restaurant, on ajoute un pourboire (tip), souvent 15 à 20 %. Ton croissant à 4,50 $ coûte donc un peu plus que prévu !",
+  "tip_ids": [
+    "tip-decimal-point-47",
+    "tip-time-h-48",
+    "tip-hour-time-64",
+    "tip-teen-ty-115",
+    "tip-fifteen-fifty-116",
+    "tip-quarter-dime-159",
+    "tip-celsius-162",
+    "tip-how-much-283"
+  ],
+  "mission_ids": [
+    "mission-count-7",
+    "mission-prices-12",
+    "mission-how-much-39"
+  ]
+}

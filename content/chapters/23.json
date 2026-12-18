@@ -1,0 +1,1759 @@
+{
+  "number": 23,
+  "level": "A2",
+  "title_fr": "Un job étudiant",
+  "title_en": "Part-time job",
+  "can_do_fr": "Je sais décrocher un job étudiant",
+  "vocab": [
+    "salary",
+    "position",
+    "volunteer",
+    "assistant",
+    "successful",
+    "greet",
+    "safety",
+    "fee",
+    "membership",
+    "advertise",
+    "health",
+    "machine",
+    "heavy",
+    "swim",
+    "mirror",
+    "crew",
+    "cousin",
+    "promise",
+    "reasonable",
+    "recommendation",
+    "preference",
+    "adapt",
+    "maintenance",
+    "empty",
+    "wet",
+    "surface",
+    "typically",
+    "generally",
+    "strongly",
+    "partly",
+    "spot",
+    "status",
+    "fire",
+    "snow",
+    "deliver",
+    "equally",
+    "versus",
+    "flat",
+    "hello",
+    "proceed"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Mike",
+        "persona_id": "mike",
+        "voice": "am_echo"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Mike",
+        "en": "Hello, {name}! Thanks for coming. Please sit down.",
+        "fr": "Bonjour, {name} ! Merci d'être {venu|venue}. Asseyez-vous."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Thank you for seeing me. You advertised a front desk position, and I'm very interested.",
+        "fr": "Merci de me recevoir. Vous avez publié une annonce pour un poste à l'accueil, et ça m'intéresse beaucoup."
+      },
+      {
+        "speaker": "Mike",
+        "en": "Great. Why do you want this job?",
+        "fr": "Super. Pourquoi voulez-vous ce poste ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Partly because I love sports, and partly because I need practice in English.",
+        "fr": "En partie parce que j'adore le sport, et en partie parce que j'ai besoin de m'entraîner en anglais."
+      },
+      {
+        "speaker": "Mike",
+        "en": "Fair enough! Do you have any experience in customer service?",
+        "fr": "Honnête ! Vous avez de l'expérience dans le service client ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Yes. I worked in a café for two summers, and I greeted customers every day.",
+        "fr": "Oui. J'ai travaillé dans un café pendant deux étés, et j'accueillais les clients tous les jours."
+      },
+      {
+        "speaker": "Mike",
+        "en": "Good. When are you available?",
+        "fr": "Bien. Quand êtes-vous disponible ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "I'm available on weekends and on weekday evenings. I have classes in the morning.",
+        "fr": "Je suis disponible le week-end et en semaine le soir. J'ai cours le matin."
+      },
+      {
+        "speaker": "Mike",
+        "en": "Perfect. The job pays seventeen dollars an hour. Is that reasonable for you?",
+        "fr": "Parfait. Le poste paie dix-sept dollars de l'heure. C'est raisonnable pour vous ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Yes, that's reasonable. When can I start?",
+        "fr": "Oui, c'est raisonnable. Quand est-ce que je peux commencer ?"
+      },
+      {
+        "speaker": "Mike",
+        "en": "Next Monday. Welcome to the crew!",
+        "fr": "Lundi prochain. Bienvenue dans l'équipe !"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Thank you! I promise I'll work hard.",
+        "fr": "Merci ! Je promets que je travaillerai dur."
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Please sit down.",
+      "question_fr": "Que dit Mike ?",
+      "choices_fr": [
+        "Asseyez-vous, s'il vous plaît.",
+        "Levez-vous, s'il vous plaît.",
+        "Entrez, s'il vous plaît."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} wants a job at the front desk.",
+      "statement_fr": "{name} veut un poste à l'accueil.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "When are you available?",
+      "question_fr": "Que demande Mike ?",
+      "choices_fr": [
+        "Où habitez-vous ?",
+        "Quand êtes-vous disponible ?",
+        "Combien voulez-vous gagner ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} is available on weekday mornings.",
+      "statement_fr": "{name} est disponible en semaine le matin.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "The job pays seventeen dollars an hour.",
+      "question_fr": "Que dit Mike ?",
+      "choices_fr": [
+        "Le poste dure dix-sept heures.",
+        "Le poste commence à dix-sept heures.",
+        "Le poste paie dix-sept dollars de l'heure."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Mike gives {name} the job.",
+      "statement_fr": "Mike donne le poste à {name}.",
+      "answer": true
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} says thank you for seeing {him|her}.",
+      "statement_fr": "{name} remercie Mike de l'avoir {reçu|reçue}.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} wants the job only for the money.",
+      "statement_fr": "{name} veut le poste seulement pour l'argent.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Why do you want this job?",
+      "question_fr": "Que demande Mike ?",
+      "choices_fr": [
+        "Pourquoi voulez-vous ce poste ?",
+        "Quand voulez-vous commencer ?",
+        "Où avez-vous travaillé ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} loves sports.",
+      "statement_fr": "{name} adore le sport.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} worked in a restaurant.",
+      "statement_fr": "{name} a travaillé dans un restaurant.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} worked in a café for two summers.",
+      "statement_fr": "{name} a travaillé dans un café pendant deux étés.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I greeted customers every day.",
+      "question_fr": "Que dit {name} ?",
+      "choices_fr": [
+        "Je servais les clients le dimanche.",
+        "J'accueillais les clients tous les jours.",
+        "J'appelais les clients tous les soirs."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} has classes in the morning.",
+      "statement_fr": "{name} a cours le matin.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Is that reasonable for you?",
+      "question_fr": "Que demande Mike ?",
+      "choices_fr": [
+        "C'est trop loin pour vous ?",
+        "C'est possible lundi ?",
+        "C'est raisonnable pour vous ?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} can start next week.",
+      "statement_fr": "{name} peut commencer la semaine prochaine.",
+      "answer": true
+    }
+  ],
+  "chunks": [
+    {
+      "en": "I'm applying for the position.",
+      "fr": "Je postule pour le poste.",
+      "note_fr": "On dit apply for : applying for the job, for the position."
+    },
+    {
+      "en": "I'm available on weekends.",
+      "fr": "Je suis disponible le week-end.",
+      "note_fr": "Pour les jours de la semaine, on garde on : on weekends, on Mondays."
+    },
+    {
+      "en": "I have experience in customer service.",
+      "fr": "J'ai de l'expérience dans le service client.",
+      "note_fr": "Customer service, c'est le service client : tout ce qui sert à aider les clients."
+    },
+    {
+      "en": "Tell me about yourself.",
+      "fr": "Parlez-moi de vous.",
+      "note_fr": "La première question de presque tous les entretiens. Prépare 3 phrases."
+    },
+    {
+      "en": "I learn fast, and I adapt quickly.",
+      "fr": "J'apprends vite, et je m'adapte rapidement.",
+      "note_fr": "Une phrase en or pour parler de tes qualités."
+    },
+    {
+      "en": "What would the schedule be?",
+      "fr": "Quels seraient les horaires ?",
+      "note_fr": "Would rend la question polie, parfaite en entretien."
+    },
+    {
+      "en": "What's the hourly pay?",
+      "fr": "Quel est le salaire horaire ?",
+      "note_fr": "Pay est le mot courant pour parler de l'argent gagné à l'heure."
+    },
+    {
+      "en": "When can I start?",
+      "fr": "Quand est-ce que je peux commencer ?",
+      "note_fr": "Une question qui montre que tu es {motivé|motivée}."
+    },
+    {
+      "en": "Thank you for your time.",
+      "fr": "Merci d'avoir pris du temps pour moi.",
+      "note_fr": "À dire à la fin de l'entretien, avec un sourire."
+    },
+    {
+      "en": "I'd be happy to work evenings.",
+      "fr": "Je serais {ravi|ravie} de travailler le soir.",
+      "note_fr": "I'd veut dire I would. C'est poli et positif."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "I'm applying for the position.",
+      "text_fr": "Je postule pour le poste."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm available on weekends.",
+      "choices_fr": [
+        "Je suis disponible le week-end.",
+        "Je suis libre le soir.",
+        "Je suis {fatigué|fatiguée} le week-end."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu es disponible le week-end.",
+      "accepted_en": [
+        "I'm available on weekends.",
+        "I am available on weekends.",
+        "I'm available on the weekend."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai de l'expérience dans le service client.",
+      "choices_en": [
+        "I have experience on customer service.",
+        "I have experience in customer service.",
+        "I have an experience in customer service."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I have experience in customer service.",
+      "text_fr": "J'ai de l'expérience dans le service client."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Tell me about yourself.",
+      "choices_fr": [
+        "Parlez-moi de votre travail.",
+        "Dites-moi où vous habitez.",
+        "Parlez-moi de vous."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu apprends vite et que tu t'adaptes.",
+      "accepted_en": [
+        "I learn fast, and I adapt quickly.",
+        "I learn fast and I adapt quickly.",
+        "I'm a fast learner, and I adapt quickly."
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "position",
+          "fr": "poste"
+        },
+        {
+          "en": "schedule",
+          "fr": "horaires"
+        },
+        {
+          "en": "hourly pay",
+          "fr": "salaire horaire"
+        },
+        {
+          "en": "customer service",
+          "fr": "service client"
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "What would the schedule be?",
+      "text_fr": "Quels seraient les horaires ?"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Quels seraient les horaires ?",
+      "choices_en": [
+        "What would the schedule be?",
+        "What would be the schedule?",
+        "How would the schedule be?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What's the hourly pay?",
+      "choices_fr": [
+        "Quelle est l'heure de début ?",
+        "Quel est le salaire horaire ?",
+        "Combien d'heures par jour ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande quel est le salaire horaire.",
+      "accepted_en": [
+        "What's the hourly pay?",
+        "What is the hourly pay?",
+        "What's the pay per hour?",
+        "How much is the pay per hour?"
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "When can I start?",
+      "text_fr": "Quand est-ce que je peux commencer ?"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Quand est-ce que je peux commencer ?",
+      "choices_en": [
+        "When I can start?",
+        "When can I to start?",
+        "When can I start?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Thank you for your time.",
+      "choices_fr": [
+        "Merci d'avoir pris du temps pour moi.",
+        "Merci de ton aide.",
+        "Merci pour le café."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis merci à Mike pour son temps.",
+      "accepted_en": [
+        "Thank you for your time.",
+        "Thanks for your time.",
+        "Thank you for your time, Mike."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'd be happy to work evenings.",
+      "choices_fr": [
+        "J'étais {content|contente} de travailler le soir.",
+        "Je serais {ravi|ravie} de travailler le soir.",
+        "Je suis {fatigué|fatiguée} de travailler le soir."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu serais {ravi|ravie} de travailler le soir.",
+      "accepted_en": [
+        "I'd be happy to work evenings.",
+        "I would be happy to work evenings.",
+        "I'd be happy to work in the evenings."
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Tell me about yourself.",
+          "fr": "Parlez-moi de vous."
+        },
+        {
+          "en": "When can I start?",
+          "fr": "Quand est-ce que je peux commencer ?"
+        },
+        {
+          "en": "Thank you for your time.",
+          "fr": "Merci d'avoir pris du temps pour moi."
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I'd be happy to work evenings.",
+      "text_fr": "Je serais {ravi|ravie} de travailler le soir."
+    }
+  ],
+  "pattern": {
+    "title_fr": "Parler de toi : I have, I can, I'm available",
+    "explain_fr": "Pour te vendre, utilise trois débuts de phrase : I have + ce que tu as (I have experience), I can + un verbe tout seul (I can start Monday) et I'm available + quand. Pour le passé, ajoute -ed : I worked in a café.",
+    "examples": [
+      {
+        "en": "I have experience in customer service.",
+        "fr": "J'ai de l'expérience dans le service client."
+      },
+      {
+        "en": "I have three years of experience.",
+        "fr": "J'ai trois ans d'expérience."
+      },
+      {
+        "en": "I can start next Monday.",
+        "fr": "Je peux commencer lundi prochain."
+      },
+      {
+        "en": "I can work on weekends.",
+        "fr": "Je peux travailler le week-end."
+      },
+      {
+        "en": "I'm available on weekday evenings.",
+        "fr": "Je suis disponible en semaine le soir."
+      },
+      {
+        "en": "I'm good with people.",
+        "fr": "Je suis à l'aise avec les gens."
+      },
+      {
+        "en": "I volunteered at a sports club last year.",
+        "fr": "J'ai été bénévole dans un club de sport l'an dernier."
+      },
+      {
+        "en": "I always deliver good service.",
+        "fr": "Je rends toujours un bon service."
+      },
+      {
+        "en": "Generally, I work well under pressure.",
+        "fr": "En général, je travaille bien sous pression."
+      },
+      {
+        "en": "My old boss can write a recommendation.",
+        "fr": "Mon ancien patron peut écrire une recommandation."
+      },
+      {
+        "en": "Part-time versus full-time: I prefer part-time.",
+        "fr": "Temps partiel ou temps plein : je préfère le temps partiel."
+      },
+      {
+        "en": "What's the status of my application?",
+        "fr": "Où en est ma candidature ?"
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "J'ai de l'expérience dans le service client.",
+      "answer_en": "I have experience in customer service."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I'm available on weekends.",
+      "gap": "on",
+      "choices_en": [
+        "in",
+        "at",
+        "on"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu peux commencer lundi.",
+      "accepted_en": [
+        "I can start on Monday.",
+        "I can start Monday.",
+        "I can start next Monday.",
+        "I'm able to start on Monday."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis disponible le soir.",
+      "choices_en": [
+        "I'm available in the evenings.",
+        "I'm available the evenings.",
+        "I have available in the evening."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I have experience since three years.",
+      "choices_en": [
+        "I have experience for three years ago.",
+        "I have three years of experience.",
+        "I have three years experience of."
+      ],
+      "answer": 1,
+      "explain_fr": "« Depuis trois ans » ne se dit pas ainsi ici. Dis I have three years of experience."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je peux travailler le week-end.",
+      "answer_en": "I can work on weekends."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I can work on weekends.",
+      "gap": "can",
+      "choices_en": [
+        "am",
+        "have",
+        "can"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu as de l'expérience dans un café.",
+      "accepted_en": [
+        "I have experience in a café.",
+        "I have experience working in a café.",
+        "I worked in a café.",
+        "I have experience in a coffee shop."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'apprends vite.",
+      "choices_en": [
+        "I learn fast.",
+        "I learn fastly.",
+        "I am learn fast."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I am available the weekend.",
+      "choices_en": [
+        "I available on weekends.",
+        "I'm available on weekends.",
+        "I'm available in weekends."
+      ],
+      "answer": 1,
+      "explain_fr": "Pour les jours, on dit on weekends. Et il faut I'm : I'm available."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je serais {ravi|ravie} de travailler le soir.",
+      "answer_en": "I'd be happy to work evenings."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I'd be happy to work evenings.",
+      "gap": "happy",
+      "choices_en": [
+        "hungry",
+        "sorry",
+        "happy"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu as travaillé dans un café pendant deux étés.",
+      "accepted_en": [
+        "I worked in a café for two summers.",
+        "I worked at a café for two summers.",
+        "I worked in a coffee shop for two summers."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai travaillé là-bas pendant un an.",
+      "choices_en": [
+        "I worked there for a year.",
+        "I worked there since a year.",
+        "I work there for a year."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I work in a café last summer.",
+      "choices_en": [
+        "I working in a café last summer.",
+        "I worked in a café last summer.",
+        "I have work in a café last summer."
+      ],
+      "answer": 1,
+      "explain_fr": "Last summer parle du passé : il faut worked."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je cherche un emploi étudiant.",
+      "answer_en": "I'm looking for a student job."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I search a student job.",
+      "choices_en": [
+        "I look a student job.",
+        "I'm searching for student a job.",
+        "I'm looking for a student job."
+      ],
+      "answer": 2,
+      "explain_fr": "On ne dit pas search a job. Pour « chercher un emploi », on dit look for."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu aimes travailler avec les gens.",
+      "accepted_en": [
+        "I like working with people.",
+        "I enjoy working with people.",
+        "I love working with people.",
+        "I'm good with people."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je peux commencer la semaine prochaine.",
+      "choices_en": [
+        "I can start next week.",
+        "I can to start next week.",
+        "I can starting next week."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I can start next week.",
+      "gap": "start",
+      "choices_en": [
+        "starts",
+        "start",
+        "started"
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Quel est le salaire horaire ?",
+      "answer_en": "What's the hourly pay?"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande quand tu peux commencer.",
+      "accepted_en": [
+        "When can I start?",
+        "When can I begin?",
+        "When could I start?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Mon ancien patron peut écrire une recommandation.",
+      "choices_en": [
+        "My old boss can writing a recommendation.",
+        "My old boss can writes a recommendation.",
+        "My old boss can write a recommendation."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I can to work on weekends.",
+      "choices_en": [
+        "I can work on weekends.",
+        "I can working on weekends.",
+        "I can works on weekends."
+      ],
+      "answer": 0,
+      "explain_fr": "Après can, le verbe reste tout seul, sans to."
+    }
+  ],
+  "sound": {
+    "contrast_id": "h",
+    "tip_fr": "Le h anglais est un petit souffle, comme quand tu fais de la buée sur une vitre. En français, le h ne se prononce jamais : attention à ne pas l'oublier dans hello ou have ! Mais dans hour et honest, il reste muet, comme chez toi.",
+    "words": [
+      "hello",
+      "have",
+      "help",
+      "hire",
+      "happy",
+      "hockey",
+      "hour"
+    ],
+    "sentences": [
+      "Hello, I'm happy to be here.",
+      "I have experience at the front desk.",
+      "The manager hired him last week.",
+      "How many hours do you have?",
+      "He helped his friend in the hall."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "I want to work here.",
+      "natural": "I wanna work here.",
+      "tip_fr": "Want to devient « wanna »."
+    },
+    {
+      "careful": "I have to work on Saturday.",
+      "natural": "I hafta work on Saturday.",
+      "tip_fr": "Have to se prononce « hafta »."
+    },
+    {
+      "careful": "Do you have any experience?",
+      "natural": "D'ya have any experience?",
+      "tip_fr": "Do you se réduit à « d'ya », très rapide."
+    },
+    {
+      "careful": "I have a lot of experience.",
+      "natural": "I have a lotta experience.",
+      "tip_fr": "A lot of se colle en « a lotta »."
+    },
+    {
+      "careful": "I've got to go.",
+      "natural": "I've gotta go.",
+      "tip_fr": "Got to devient « gotta »."
+    },
+    {
+      "careful": "I'm kind of nervous.",
+      "natural": "I'm kinda nervous.",
+      "tip_fr": "Kind of se prononce « kinda » et veut dire « un peu »."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Mike te dit : « Tell me about yourself. » Tu es {étudiant|étudiante}, tu viens de France et tu passes un an à New York.",
+      "accepted_en": [
+        "I'm a student from France. I'm spending a year in New York.",
+        "I'm a student from France, and I'm here for a year.",
+        "I'm {name}. I'm a student, and I'm spending a year in New York."
+      ]
+    },
+    {
+      "prompt_fr": "Mike demande : « Do you have experience in customer service? » Tu as travaillé dans un café.",
+      "accepted_en": [
+        "Yes, I worked in a café for two summers.",
+        "Yes. I worked in a café.",
+        "Yes, I have experience. I worked in a coffee shop."
+      ]
+    },
+    {
+      "prompt_fr": "Mike demande : « When are you available? » Tu es libre le week-end et le soir.",
+      "accepted_en": [
+        "I'm available on weekends and on weekday evenings.",
+        "I'm available on weekends and in the evenings.",
+        "I can work on weekends and evenings."
+      ]
+    },
+    {
+      "prompt_fr": "Mike demande : « Why do you want this job? » Tu aimes le sport.",
+      "accepted_en": [
+        "I love sports.",
+        "Because I love sports.",
+        "Partly because I love sports.",
+        "I love sports, and I like working with people."
+      ]
+    },
+    {
+      "prompt_fr": "Mike demande : « What are your strengths? » Tu apprends vite.",
+      "accepted_en": [
+        "I learn fast, and I'm good with people.",
+        "I'm a fast learner.",
+        "I adapt quickly, and I'm very organized.",
+        "I'm good with people."
+      ]
+    },
+    {
+      "prompt_fr": "Mike demande : « Do you have a preference, mornings or evenings? » Tu préfères le soir.",
+      "accepted_en": [
+        "I prefer evenings.",
+        "Evenings, please.",
+        "I prefer evenings because I have classes in the morning.",
+        "Evenings are better for me."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir quels seraient tes horaires.",
+      "accepted_en": [
+        "What would the schedule be?",
+        "What would my schedule be?",
+        "What are the hours?",
+        "What would the hours be?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir combien tu seras {payé|payée} de l'heure.",
+      "accepted_en": [
+        "What's the hourly pay?",
+        "How much is the pay per hour?",
+        "How much does the job pay?",
+        "What's the pay?"
+      ]
+    },
+    {
+      "prompt_fr": "Mike dit : « Welcome to the crew! » Tu remercies et tu promets de bien travailler.",
+      "accepted_en": [
+        "Thank you! I promise I'll work hard.",
+        "Thanks! I'll work hard, I promise.",
+        "Thank you so much!",
+        "Thank you! I'm very happy."
+      ]
+    },
+    {
+      "prompt_fr": "Mike demande : « Any questions? » Tu veux savoir quand tu commences.",
+      "accepted_en": [
+        "Yes. When can I start?",
+        "Yes, one question. When can I start?",
+        "When can I start?",
+        "Yes. When do I start?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu as envoyé ton CV il y a une semaine. Demande où en est ta candidature.",
+      "accepted_en": [
+        "What's the status of my application?",
+        "I'm calling about my application. What's the status?",
+        "Could you tell me the status of my application?",
+        "Is there any news about my application?"
+      ]
+    },
+    {
+      "prompt_fr": "L'entretien est fini. Remercie Mike pour son temps.",
+      "accepted_en": [
+        "Thank you for your time.",
+        "Thanks for your time, Mike.",
+        "Thank you for your time. Have a good day!",
+        "Thank you for seeing me."
+      ]
+    }
+  ],
+  "dictation": [
+    "I'm applying for the position.",
+    "Tell me about yourself.",
+    "I have experience in customer service.",
+    "I'm available on weekends and on weekday evenings.",
+    "I worked in a café for two summers.",
+    "I greeted customers every day.",
+    "The job pays seventeen dollars an hour.",
+    "That's a reasonable salary for a student.",
+    "When can I start?",
+    "I learn fast, and I adapt quickly.",
+    "Thank you for your time.",
+    "I promise I'll work hard."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "mike",
+      "text_en": "Hi {name}, it's Mike from Fit Brooklyn. Thanks for coming yesterday! We'd like to offer you the job. Can you start next Monday? And do you have a preference, mornings or evenings? Oh, and it's snowing hard, so leave early!",
+      "text_fr": "Salut {name}, c'est Mike de Fit Brooklyn. Merci d'être {venu|venue} hier ! On aimerait te proposer le poste. Tu peux commencer lundi prochain ? Et tu as une préférence, matins ou soirs ? Ah, et il neige fort, alors pars tôt !",
+      "expected_keywords": [
+        "start",
+        "yes",
+        "Monday",
+        "mornings",
+        "evenings",
+        "morning",
+        "evening",
+        "prefer"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}, it's Jess! My cousin works at a bookstore, and they need someone on weekends. Part-time versus full-time? I strongly think a student needs time to study. Do you want me to send her your resume?",
+      "text_fr": "Salut {name}, c'est Jess ! Ma cousine travaille dans une librairie, et ils cherchent quelqu'un le week-end. Temps partiel ou temps plein ? Je pense vraiment qu'un étudiant a besoin de temps pour étudier. Tu veux que je lui envoie ton CV ?",
+      "expected_keywords": [
+        "send",
+        "yes",
+        "no",
+        "resume",
+        "please",
+        "thanks",
+        "sure",
+        "weekends"
+      ]
+    },
+    {
+      "persona_id": "marc",
+      "text_en": "Hey {name}, it's Marc. The café needs someone this Saturday. You said you're available on weekends, right? It's eighteen dollars an hour, and the coffee is free! Can you come at eight?",
+      "text_fr": "Salut {name}, c'est Marc. Le café cherche quelqu'un samedi. Tu as dit que tu es disponible le week-end, non ? C'est dix-huit dollars de l'heure, et le café est gratuit ! Tu peux venir à huit heures ?",
+      "expected_keywords": [
+        "can",
+        "yes",
+        "no",
+        "sure",
+        "eight",
+        "come",
+        "okay",
+        "there"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "announcement",
+    "text_en": "NOW HIRING: Front Desk Assistant. The Fit Brooklyn health club is looking for a friendly student to join our crew. This is a part-time job, typically twelve to fifteen hours a week, on weekends and weekday evenings. What you do: greet members at the front desk, answer the phone and check memberships. You also help with light maintenance. Clean the mirrors, the machines and the surfaces, and empty the bins. Sometimes you carry heavy boxes. Keep the floors dry, because wet floors are a safety problem. Know where the fire exits are. We need someone who can deliver good service. Teamwork and a smile are equally important. Salary: seventeen dollars an hour. Staff get a free membership with no fee, and free swim. To apply, proceed to our website and send your resume. The successful candidate starts in January.",
+    "text_fr": "ON RECRUTE : assistant(e) à l'accueil. Le club de sport Fit Brooklyn cherche un étudiant sympathique pour rejoindre son équipe. C'est un emploi à temps partiel, en général de douze à quinze heures par semaine, le week-end et en semaine le soir. Ce que tu fais : accueillir les membres à l'accueil, répondre au téléphone et vérifier les abonnements. Tu aides aussi pour l'entretien léger. Nettoie les miroirs, les machines et les surfaces, et vide les poubelles. Parfois, tu portes des boîtes lourdes. Garde les sols secs, car les sols mouillés posent un problème de sécurité. Sache où sont les issues de secours. Nous cherchons quelqu'un qui rend un bon service. L'esprit d'équipe et le sourire comptent autant l'un que l'autre. Salaire : dix-sept dollars de l'heure. L'équipe a un abonnement gratuit, sans frais, et la piscine gratuite. Pour postuler, va sur notre site et envoie ton CV. Le candidat retenu commence en janvier.",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Quel poste est proposé ?",
+        "choices_en": [
+          "Personal trainer.",
+          "Front desk assistant.",
+          "Swimming teacher."
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The job is full-time.",
+        "statement_fr": "L'emploi est à temps plein.",
+        "answer": false
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "Typically twelve to fifteen hours a week.",
+        "question_fr": "Combien d'heures par semaine, en général ?",
+        "choices_fr": [
+          "Trente heures",
+          "Cinq heures",
+          "Douze à quinze heures"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Staff pay a membership fee.",
+        "statement_fr": "Le personnel paie des frais d'abonnement.",
+        "answer": false
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Quel est le salaire ?",
+        "choices_en": [
+          "Seventeen dollars an hour.",
+          "Twelve dollars an hour.",
+          "Twenty dollars an hour."
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "Wet floors are a safety problem.",
+        "question_fr": "Pourquoi garder les sols secs ?",
+        "choices_fr": [
+          "Pour la décoration",
+          "Pour la sécurité",
+          "Pour économiser l'eau"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Dis que tu postules pour ce poste.",
+        "accepted_en": [
+          "I'm applying for the position.",
+          "I'm applying for the front desk job.",
+          "I'm interested in the position."
+        ]
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "Staff get a free membership.",
+        "text_fr": "Le personnel a un abonnement gratuit."
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "mike",
+    "scenario_en": "You are Mike, the manager of Fit Brooklyn, a gym in New York. You are interviewing {name} for a part-time front desk job. The job is on weekends and weekday evenings, and it pays a flat rate of seventeen dollars an hour. You have a spot ready on weekends. Be friendly. Ask short, clear questions, one at a time.",
+    "tutor_goal_en": "Help {name} practice a job interview. Ask: Tell me about yourself. Do you have experience in customer service? Why do you want this job? When are you available? Do you have a recommendation? Then offer {him|her} the job. If {he|she} makes a mistake, repeat the sentence correctly and kindly.",
+    "learner_goal_fr": "Tu passes un entretien pour un job étudiant dans une salle de sport : tu te présentes, tu parles de ton expérience, tu dis quand tu es disponible, puis tu demandes quand tu peux commencer.",
+    "success_criteria": [
+      "{name} introduced {himself|herself}",
+      "{name} talked about {his|her} experience",
+      "{name} said when {he|she} is available",
+      "{name} asked when {he|she} can start",
+      "{name} thanked Mike"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hello, {name}! Please sit down. So, tell me about yourself.",
+        "tutor_fr": "Bonjour, {name} ! Asseyez-vous. Alors, parlez-moi de vous.",
+        "learner_en": "Thank you. I'm a student from France, and I'm spending a year in New York.",
+        "learner_fr": "Merci. Je suis {étudiant|étudiante}, je viens de France, et je passe un an à New York.",
+        "accepted_en": [
+          "Thank you. I'm a student from France, and I'm spending a year in New York.",
+          "I'm a student from France. I'm spending a year in New York.",
+          "I'm {name}. I'm a student, and I'm here for a year.",
+          "Thanks! I'm a student from France, and I'm here for a year.",
+          "I'm a student from France, and I love sports."
+        ]
+      },
+      {
+        "tutor_en": "Interesting! Do you have any experience in customer service?",
+        "tutor_fr": "Intéressant ! Vous avez de l'expérience dans le service client ?",
+        "learner_en": "Yes. I worked in a café for two summers, and I greeted customers every day.",
+        "learner_fr": "Oui. J'ai travaillé dans un café pendant deux étés, et j'accueillais les clients tous les jours.",
+        "accepted_en": [
+          "Yes. I worked in a café for two summers, and I greeted customers every day.",
+          "Yes, I worked in a café for two summers.",
+          "Yes, I have experience. I worked in a café.",
+          "Yes. I worked in a coffee shop for two summers.",
+          "Yes, I worked at a café last summer."
+        ]
+      },
+      {
+        "tutor_en": "Great. Why do you want this job?",
+        "tutor_fr": "Super. Pourquoi voulez-vous ce poste ?",
+        "learner_en": "Partly because I love sports, and partly because I need practice in English.",
+        "learner_fr": "En partie parce que j'adore le sport, et en partie parce que j'ai besoin de m'entraîner en anglais.",
+        "accepted_en": [
+          "Partly because I love sports, and partly because I need practice in English.",
+          "I love sports, and I need practice in English.",
+          "Because I love sports.",
+          "I love sports, and I like working with people.",
+          "Because I love sports, and I need a job."
+        ]
+      },
+      {
+        "tutor_en": "I see. When are you available? We have a spot on weekends.",
+        "tutor_fr": "Je vois. Quand êtes-vous disponible ? Nous avons une place le week-end.",
+        "learner_en": "I'm available on weekends and on weekday evenings.",
+        "learner_fr": "Je suis disponible le week-end et en semaine le soir.",
+        "accepted_en": [
+          "I'm available on weekends and on weekday evenings.",
+          "I'm available on weekends.",
+          "I'm available on weekends and in the evenings.",
+          "I can work on weekends and on weekday evenings.",
+          "I'm available on Saturdays and Sundays."
+        ]
+      },
+      {
+        "tutor_en": "Perfect. Do you have a recommendation from your old boss?",
+        "tutor_fr": "Parfait. Vous avez une recommandation de votre ancien patron ?",
+        "learner_en": "Yes, my old boss can write a recommendation.",
+        "learner_fr": "Oui, mon ancien patron peut écrire une recommandation.",
+        "accepted_en": [
+          "Yes, my old boss can write a recommendation.",
+          "Yes, my old boss can write one.",
+          "Yes, I can send a recommendation.",
+          "Yes, I have a recommendation.",
+          "Yes, my old boss can give you a recommendation."
+        ]
+      },
+      {
+        "tutor_en": "Good. It's a flat rate: seventeen dollars an hour. Any questions?",
+        "tutor_fr": "Bien. C'est un taux fixe : dix-sept dollars de l'heure. Des questions ?",
+        "learner_en": "Yes. When can I start?",
+        "learner_fr": "Oui. Quand est-ce que je peux commencer ?",
+        "accepted_en": [
+          "Yes. When can I start?",
+          "Yes, one question. When can I start?",
+          "Yes. When can I begin?",
+          "When can I start?",
+          "Yes. What would the schedule be?"
+        ]
+      },
+      {
+        "tutor_en": "Next Monday. Welcome to the crew!",
+        "tutor_fr": "Lundi prochain. Bienvenue dans l'équipe !",
+        "learner_en": "Thank you! I promise I'll work hard.",
+        "learner_fr": "Merci ! Je promets que je travaillerai dur.",
+        "accepted_en": [
+          "Thank you! I promise I'll work hard.",
+          "Thank you! I'll work hard, I promise.",
+          "Thanks! I promise I'll work hard.",
+          "Thank you very much! I'm very happy.",
+          "Thank you for your time!"
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hello, {name}! Please sit down. So, tell me about yourself.",
+        "tutor_fr": "Bonjour, {name} ! Asseyez-vous. Alors, parlez-moi de vous.",
+        "hint_fr": "Dis que tu es {étudiant|étudiante}, que tu viens de France et que tu passes un an à New York.",
+        "accepted_en": [
+          "Thank you. I'm a student from France, and I'm spending a year in New York.",
+          "I'm a student from France. I'm spending a year in New York.",
+          "I'm {name}. I'm a student, and I'm here for a year.",
+          "Thanks! I'm a student from France, and I'm here for a year.",
+          "I'm a student from France, and I love sports."
+        ]
+      },
+      {
+        "tutor_en": "Interesting! Do you have any experience in customer service?",
+        "tutor_fr": "Intéressant ! Vous avez de l'expérience dans le service client ?",
+        "hint_fr": "Dis que tu as travaillé dans un café deux étés.",
+        "accepted_en": [
+          "Yes. I worked in a café for two summers, and I greeted customers every day.",
+          "Yes, I worked in a café for two summers.",
+          "Yes, I have experience. I worked in a café.",
+          "Yes. I worked in a coffee shop for two summers.",
+          "Yes, I worked at a café last summer."
+        ]
+      },
+      {
+        "tutor_en": "Great. Why do you want this job?",
+        "tutor_fr": "Super. Pourquoi voulez-vous ce poste ?",
+        "hint_fr": "Dis que tu aimes le sport, et que tu as besoin de pratiquer l'anglais.",
+        "accepted_en": [
+          "Partly because I love sports, and partly because I need practice in English.",
+          "I love sports, and I need practice in English.",
+          "Because I love sports.",
+          "I love sports, and I like working with people.",
+          "Because I love sports, and I need a job."
+        ]
+      },
+      {
+        "tutor_en": "I see. When are you available? We have a spot on weekends.",
+        "tutor_fr": "Je vois. Quand êtes-vous disponible ? Nous avons une place le week-end.",
+        "hint_fr": "Dis que tu es disponible le week-end et le soir en semaine.",
+        "accepted_en": [
+          "I'm available on weekends and on weekday evenings.",
+          "I'm available on weekends.",
+          "I'm available on weekends and in the evenings.",
+          "I can work on weekends and on weekday evenings.",
+          "I'm available on Saturdays and Sundays."
+        ]
+      },
+      {
+        "tutor_en": "Perfect. Do you have a recommendation from your old boss?",
+        "tutor_fr": "Parfait. Vous avez une recommandation de votre ancien patron ?",
+        "hint_fr": "Dis que ton ancien patron peut écrire une recommandation.",
+        "accepted_en": [
+          "Yes, my old boss can write a recommendation.",
+          "Yes, my old boss can write one.",
+          "Yes, I can send a recommendation.",
+          "Yes, I have a recommendation.",
+          "Yes, my old boss can give you a recommendation."
+        ]
+      },
+      {
+        "tutor_en": "Good. It's a flat rate: seventeen dollars an hour. Any questions?",
+        "tutor_fr": "Bien. C'est un taux fixe : dix-sept dollars de l'heure. Des questions ?",
+        "hint_fr": "Demande quand tu peux commencer.",
+        "accepted_en": [
+          "Yes. When can I start?",
+          "Yes, one question. When can I start?",
+          "Yes. When can I begin?",
+          "When can I start?",
+          "Yes. What would the schedule be?"
+        ]
+      },
+      {
+        "tutor_en": "Next Monday. Welcome to the crew!",
+        "tutor_fr": "Lundi prochain. Bienvenue dans l'équipe !",
+        "hint_fr": "Remercie Mike et promets de bien travailler.",
+        "accepted_en": [
+          "Thank you! I promise I'll work hard.",
+          "Thank you! I'll work hard, I promise.",
+          "Thanks! I promise I'll work hard.",
+          "Thank you very much! I'm very happy.",
+          "Thank you for your time!"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "I have experience since three years.",
+      "right": "I have three years of experience.",
+      "explain_fr": "On ne dit pas since three years. Le plus simple : I have three years of experience."
+    },
+    {
+      "wrong": "I search a job.",
+      "right": "I'm looking for a job.",
+      "explain_fr": "Pour « chercher un emploi », on dit look for. Search a job ne se dit pas."
+    },
+    {
+      "wrong": "I am available the weekend.",
+      "right": "I'm available on weekends.",
+      "explain_fr": "Pour les jours de la semaine, il faut on : on weekends, on Mondays."
+    },
+    {
+      "wrong": "I have a formation in design.",
+      "right": "I have training in design.",
+      "explain_fr": "En anglais, formation désigne une disposition (une formation de joueurs, de rochers). Pour une formation professionnelle, on dit training."
+    },
+    {
+      "wrong": "I work fifteen hours by week.",
+      "right": "I work fifteen hours a week.",
+      "explain_fr": "« Par semaine » se dit a week : fifteen hours a week."
+    },
+    {
+      "wrong": "I work here since January.",
+      "right": "I've worked here since January.",
+      "explain_fr": "Pour une action qui continue depuis un moment, on utilise I've worked, pas I work, avec since."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I have experience since three years.",
+      "choices_en": [
+        "I have experience for three years ago.",
+        "I have three years experience of.",
+        "I have three years of experience."
+      ],
+      "answer": 2,
+      "explain_fr": "On ne dit pas since three years. Dis I have three years of experience."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je cherche un job étudiant.",
+      "choices_en": [
+        "I'm looking for a student job.",
+        "I search a student job.",
+        "I look a student job."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "false_friend",
+      "word_en": "resume",
+      "choices_fr": [
+        "un résumé de texte",
+        "un CV",
+        "une reprise"
+      ],
+      "answer": 1,
+      "explain_fr": "Aux États-Unis, un resume est un CV. Pour « résumer un texte », on dit summarize."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I am available the weekend.",
+      "choices_en": [
+        "I available on weekends.",
+        "I'm available in weekends.",
+        "I'm available on weekends."
+      ],
+      "answer": 2,
+      "explain_fr": "Pour les jours de la semaine, il faut on : on weekends."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai une formation en design.",
+      "choices_en": [
+        "I have training in design.",
+        "I have a formation in design.",
+        "I have a training of design."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "false_friend",
+      "word_en": "formation",
+      "choices_fr": [
+        "une formation professionnelle",
+        "la façon dont quelque chose se forme",
+        "un diplôme"
+      ],
+      "answer": 1,
+      "explain_fr": "Formation désigne une disposition (une formation de joueurs, de rochers). Pour une formation professionnelle, dis training."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I work here since January.",
+      "choices_en": [
+        "I worked here since January.",
+        "I'm working here since January.",
+        "I've worked here since January."
+      ],
+      "answer": 2,
+      "explain_fr": "Avec since, on utilise le present perfect : I've worked here since January."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je travaille quinze heures par semaine.",
+      "choices_en": [
+        "I work fifteen hours a week.",
+        "I work fifteen hours by week.",
+        "I work fifteen hours per the week."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "false_friend",
+      "word_en": "position",
+      "choices_fr": [
+        "une place assise",
+        "un poste",
+        "une opinion"
+      ],
+      "answer": 1,
+      "explain_fr": "Position veut aussi dire « poste » : I'm applying for a position."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I work fifteen hours by week.",
+      "choices_en": [
+        "I work fifteen hours at week.",
+        "I work fifteen hours of week.",
+        "I work fifteen hours a week."
+      ],
+      "answer": 2,
+      "explain_fr": "« Par semaine » se dit a week."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis à l'aise avec les gens.",
+      "choices_en": [
+        "I'm good with people.",
+        "I'm comfortable with the people.",
+        "I am good to the people."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Il travaille ici depuis trois ans.",
+      "choices_en": [
+        "He works here since three years.",
+        "He's worked here for three years.",
+        "He's worked here since three years."
+      ],
+      "answer": 1
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte ton entretien chez Fit Brooklyn : ce que Mike t'a demandé, ce que tu as répondu et comment ça s'est fini.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ],
+    "sentences": [
+      "I had a job interview at Fit Brooklyn.",
+      "Mike asked me to tell him about myself.",
+      "I said I'm a student and I worked in a café.",
+      "I'm available on weekends and on weekday evenings.",
+      "Mike offered me the job, and I can start next Monday.",
+      "I'm so happy, and I promised I'll work hard."
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm available on weekends.",
+      "choices_fr": [
+        "Je suis libre le soir.",
+        "Je suis {fatigué|fatiguée} le week-end.",
+        "Je suis disponible le week-end."
+      ],
+      "answer": 2
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "When can I start?",
+      "question_fr": "Que demande-t-on ?",
+      "choices_fr": [
+        "Quand est-ce que je peux commencer ?",
+        "Quand est-ce que ça finit ?",
+        "Où est-ce que je dois aller ?"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Mike offers {name} the job.",
+      "statement_fr": "Mike propose le poste à {name}.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "{name} is available on weekday mornings.",
+      "statement_fr": "{name} est disponible en semaine le matin.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Tell me about yourself."
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "I have experience in customer service."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "I'm available on weekends.",
+      "gap": "available",
+      "choices_en": [
+        "able",
+        "available",
+        "valuable"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "h",
+      "heard": "hat",
+      "other": "at"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis que tu es disponible le week-end.",
+      "accepted_en": [
+        "I'm available on weekends.",
+        "I am available on weekends.",
+        "I'm available on the weekend."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "I'm applying for the position.",
+      "text_fr": "Je postule pour le poste."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Mike te dit : « Tell me about yourself. » Tu es {étudiant|étudiante} et tu passes un an à New York.",
+      "accepted_en": [
+        "I'm a student from France. I'm spending a year in New York.",
+        "I'm a student, and I'm here for a year.",
+        "I'm {name}. I'm a student, and I'm spending a year in New York."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Mike demande : « Do you have experience in customer service? » Tu as travaillé dans un café.",
+      "accepted_en": [
+        "Yes, I worked in a café for two summers.",
+        "Yes. I worked in a café.",
+        "Yes, I have experience. I worked in a coffee shop."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu veux savoir quand tu peux commencer.",
+      "accepted_en": [
+        "When can I start?",
+        "When can I begin?",
+        "When could I start?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Au café, Marc te demande : « What can I get you? » Tu veux un petit chocolat chaud.",
+      "accepted_en": [
+        "Can I get a small hot chocolate, please?",
+        "A small hot chocolate, please.",
+        "I'd like a small hot chocolate, please."
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "salary",
+          "fr": "salaire"
+        },
+        {
+          "en": "position",
+          "fr": "poste"
+        },
+        {
+          "en": "resume",
+          "fr": "CV"
+        },
+        {
+          "en": "training",
+          "fr": "formation"
+        },
+        {
+          "en": "crew",
+          "fr": "équipe"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "un emploi étudiant",
+      "choices_en": [
+        "a job student",
+        "an employ student",
+        "a student job"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "resume",
+      "choices_fr": [
+        "un CV",
+        "un résumé de texte",
+        "une reprise"
+      ],
+      "answer": 0,
+      "explain_fr": "Aux États-Unis, un resume est un CV. Pour « résumer un texte », on dit summarize."
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Tell me about yourself.",
+          "fr": "Parlez-moi de vous."
+        },
+        {
+          "en": "When can I start?",
+          "fr": "Quand est-ce que je peux commencer ?"
+        },
+        {
+          "en": "Thank you for your time.",
+          "fr": "Merci d'avoir pris du temps pour moi."
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "disponible",
+      "choices_en": [
+        "able",
+        "available",
+        "avoidable"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "position",
+      "choices_fr": [
+        "une place assise",
+        "une opinion",
+        "un poste"
+      ],
+      "answer": 2,
+      "explain_fr": "Position veut aussi dire « poste » : I'm applying for a position."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "le service client",
+      "choices_en": [
+        "customer service",
+        "client service",
+        "customer servicing"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "embaucher quelqu'un",
+      "choices_en": [
+        "to engage someone",
+        "to hire someone",
+        "to employ at someone"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "J'ai de l'expérience dans le service client.",
+      "answer_en": "I have experience in customer service."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Quand est-ce que je peux commencer ?",
+      "answer_en": "When can I start?"
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "I can work on weekends.",
+      "gap": "can",
+      "choices_en": [
+        "am",
+        "have",
+        "can"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I search a job.",
+      "choices_en": [
+        "I'm looking for a job.",
+        "I look a job.",
+        "I'm searching a job for."
+      ],
+      "answer": 0,
+      "explain_fr": "Pour « chercher un emploi », on dit look for."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis disponible le week-end.",
+      "choices_en": [
+        "I'm available the weekend.",
+        "I'm available on weekends.",
+        "I have available on weekends."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I work here since January.",
+      "choices_en": [
+        "I worked here since January.",
+        "I'm working here since January.",
+        "I've worked here since January."
+      ],
+      "answer": 2,
+      "explain_fr": "Avec since, on utilise le present perfect : I've worked here."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Hier, j'ai travaillé au café.",
+      "choices_en": [
+        "Yesterday, I worked at the café.",
+        "Yesterday, I have worked at the café.",
+        "Yesterday, I am work at the café."
+      ],
+      "answer": 0
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je vais postuler demain.",
+      "choices_en": [
+        "I go to apply tomorrow.",
+        "I'm going to apply tomorrow.",
+        "I'm going apply tomorrow."
+      ],
+      "answer": 1
+    }
+  ],
+  "culture_fr": "Aux États-Unis, le CV s'appelle resume. Il tient sur une page, sans photo ni âge. On y met son expérience, même un job d'été ou du bénévolat. Les employeurs demandent souvent des references : des personnes qui peuvent dire du bien de toi. Le salaire minimum se compte à l'heure et change selon l'État. À New York, il est parmi les plus hauts du pays.",
+  "tip_ids": [
+    "tip-win-money-79",
+    "tip-formation-training-108"
+  ],
+  "mission_ids": [
+    "mission-job-ask-58"
+  ]
+}

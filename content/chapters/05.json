@@ -1,0 +1,1644 @@
+{
+  "number": 5,
+  "level": "A0",
+  "title_fr": "Où est… ?",
+  "title_en": "Where is...?",
+  "can_do_fr": "Je sais demander où se trouve quelque chose",
+  "vocab": [
+    "where",
+    "go",
+    "turn",
+    "right",
+    "straight",
+    "far",
+    "close",
+    "outside",
+    "there",
+    "then",
+    "area",
+    "university",
+    "help",
+    "open",
+    "here",
+    "bus",
+    "stop",
+    "minute",
+    "away",
+    "class"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      },
+      {
+        "name": "Jess",
+        "persona_id": "jess",
+        "voice": "af_heart"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "{name}",
+        "en": "Excuse me! Where's the restroom?",
+        "fr": "Excuse-moi ! Où sont les toilettes ?"
+      },
+      {
+        "speaker": "Jess",
+        "en": "Go straight, then turn left.",
+        "fr": "Va tout droit, puis tourne à gauche."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Is it far?",
+        "fr": "C'est loin ?"
+      },
+      {
+        "speaker": "Jess",
+        "en": "No, it's right there!",
+        "fr": "Non, c'est juste là !"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Thanks! Where's the smoking area?",
+        "fr": "Merci ! Où est la zone fumeurs ?"
+      },
+      {
+        "speaker": "Jess",
+        "en": "It's far! Go outside, then turn right.",
+        "fr": "C'est loin ! Sors, puis tourne à droite."
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Where's the restroom?",
+      "question_fr": "Qu'est-ce que {name} cherche ?",
+      "choices_fr": [
+        "Le métro",
+        "Les toilettes",
+        "La bibliothèque"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Go straight, then turn left.",
+      "question_fr": "Que dit Jess ?",
+      "choices_fr": [
+        "Tourne à droite, puis va tout droit.",
+        "Tourne à gauche, puis va tout droit.",
+        "Va tout droit, puis tourne à gauche."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} asks if it's far.",
+      "statement_fr": "{name} demande si c'est loin.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "No, it's right there!",
+      "question_fr": "C'est loin ?",
+      "choices_fr": [
+        "Non, c'est juste là",
+        "Oui, très loin",
+        "On ne sait pas"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess says the restroom is far.",
+      "statement_fr": "Jess dit que les toilettes sont loin.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Where's the smoking area?",
+      "question_fr": "Qu'est-ce que {name} cherche maintenant ?",
+      "choices_fr": [
+        "La sortie du métro",
+        "La zone fumeurs",
+        "L'université"
+      ],
+      "answer": 1
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} asks about the restroom first.",
+      "statement_fr": "{name} pose d'abord une question sur les toilettes.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Turn right for the restroom.",
+      "statement_fr": "Pour les toilettes, tourne à droite.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Go straight, then turn left.",
+      "statement_fr": "Va tout droit, puis tourne à gauche.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The restroom is far.",
+      "statement_fr": "Les toilettes sont loin.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The restroom is right there.",
+      "statement_fr": "Les toilettes sont juste là.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} asks about the smoking area.",
+      "statement_fr": "{name} pose une question sur la zone fumeurs.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The smoking area is close.",
+      "statement_fr": "La zone fumeurs est près.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Go outside, then turn right.",
+      "question_fr": "Où faut-il aller ?",
+      "choices_fr": [
+        "Dedans, puis à droite",
+        "Dehors, puis à gauche",
+        "Dehors, puis à droite"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "For the smoking area, turn right.",
+      "statement_fr": "Pour la zone fumeurs, tourne à droite.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Excuse me! Where's the restroom?",
+      "question_fr": "Que dit {name} ?",
+      "choices_fr": [
+        "Merci ! Où est le métro ?",
+        "Excuse-moi ! Où sont les toilettes ?",
+        "Excuse-moi ! C'est loin ?"
+      ],
+      "answer": 1
+    }
+  ],
+  "chunks": [
+    {
+      "en": "Where's the restroom?",
+      "fr": "Où sont les toilettes ?",
+      "note_fr": "Dans un lieu public, on dit restroom. Chez quelqu'un, on dit bathroom."
+    },
+    {
+      "en": "Where's the smoking area?",
+      "fr": "Où est la zone fumeurs ?",
+      "note_fr": "Tu connais déjà « Where is the smoking zone? ». On te comprendrait, mais on dit plutôt smoking area."
+    },
+    {
+      "en": "Where's the subway?",
+      "fr": "Où est le métro ?"
+    },
+    {
+      "en": "Is it far?",
+      "fr": "C'est loin ?",
+      "note_fr": "Pour répondre : No, it's close. (Non, c'est tout près.)"
+    },
+    {
+      "en": "It's not far.",
+      "fr": "Ce n'est pas loin."
+    },
+    {
+      "en": "Go straight, then turn left.",
+      "fr": "Va tout droit, puis tourne à gauche.",
+      "note_fr": "Go et turn sont des ordres : pas de sujet devant."
+    },
+    {
+      "en": "Turn right.",
+      "fr": "Tourne à droite."
+    },
+    {
+      "en": "It's on the left.",
+      "fr": "C'est à gauche.",
+      "note_fr": "On dit on the left et on the right."
+    },
+    {
+      "en": "It's right there.",
+      "fr": "C'est juste là.",
+      "note_fr": "Ici, right ne veut pas dire « droite » mais « juste »."
+    },
+    {
+      "en": "I'm lost.",
+      "fr": "Je suis {perdu|perdue}.",
+      "note_fr": "En anglais, lost ne change pas : même phrase pour un garçon ou une fille."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "Where's the restroom?",
+      "text_fr": "Où sont les toilettes ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Turn right.",
+      "choices_fr": [
+        "Tourne à gauche.",
+        "Va tout droit.",
+        "Tourne à droite."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande où sont les toilettes.",
+      "accepted_en": [
+        "Where's the restroom?",
+        "Excuse me, where's the restroom?",
+        "Where is the restroom?",
+        "Excuse me. Where's the restroom?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est loin ?",
+      "choices_en": [
+        "Where is it?",
+        "Is it far?",
+        "Is it close?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Turn left.",
+          "fr": "Tourne à gauche."
+        },
+        {
+          "en": "Turn right.",
+          "fr": "Tourne à droite."
+        },
+        {
+          "en": "Go straight.",
+          "fr": "Va tout droit."
+        },
+        {
+          "en": "Is it far?",
+          "fr": "C'est loin ?"
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Go straight, then turn left.",
+      "text_fr": "Va tout droit, puis tourne à gauche."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's not far.",
+      "choices_fr": [
+        "Ce n'est pas loin.",
+        "C'est très loin.",
+        "C'est à gauche."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : tourne à droite.",
+      "accepted_en": [
+        "Turn right.",
+        "Turn right!",
+        "Just turn right."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis {perdu|perdue}.",
+      "choices_en": [
+        "I'm late.",
+        "I'm left.",
+        "I'm lost."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Where's the smoking area?",
+      "text_fr": "Où est la zone fumeurs ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Where's the subway?",
+      "question_fr": "On cherche quoi ?",
+      "choices_fr": [
+        "Le métro",
+        "Le bus",
+        "Le café"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande où est la zone fumeurs.",
+      "accepted_en": [
+        "Where's the smoking area?",
+        "Excuse me, where's the smoking area?",
+        "Where is the smoking area?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est juste là.",
+      "choices_en": [
+        "It's far.",
+        "It's right there.",
+        "It's on the left."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "It's on the left.",
+      "text_fr": "C'est à gauche."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's right there.",
+      "choices_fr": [
+        "C'est juste là.",
+        "C'est à droite.",
+        "C'est loin."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je suis {perdu|perdue}.",
+      "accepted_en": [
+        "I'm lost.",
+        "I am lost.",
+        "Sorry, I'm lost."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est à gauche.",
+      "choices_en": [
+        "It's on the right.",
+        "It's straight.",
+        "It's on the left."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande si c'est loin.",
+      "accepted_en": [
+        "Is it far?",
+        "Is it far from here?",
+        "Is it far away?"
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Where's the restroom?",
+          "fr": "Où sont les toilettes ?"
+        },
+        {
+          "en": "Where's the subway?",
+          "fr": "Où est le métro ?"
+        },
+        {
+          "en": "I'm lost.",
+          "fr": "Je suis {perdu|perdue}."
+        },
+        {
+          "en": "It's right there.",
+          "fr": "C'est juste là."
+        }
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Is it far?",
+      "question_fr": "Que demande-t-on ?",
+      "choices_fr": [
+        "Où est-ce ?",
+        "C'est loin ?",
+        "C'est cher ?"
+      ],
+      "answer": 1
+    }
+  ],
+  "pattern": {
+    "title_fr": "Demander où c'est, et suivre le chemin",
+    "explain_fr": "Tu demandes un endroit avec « Where's… ? » et tu poses une question oui ou non avec « Is it… ? ». Pour indiquer le chemin, on commence par le verbe : Go straight. Turn left.",
+    "examples": [
+      {
+        "en": "Where's the library?",
+        "fr": "Où est la bibliothèque ?"
+      },
+      {
+        "en": "Is it open?",
+        "fr": "C'est ouvert ?"
+      },
+      {
+        "en": "Is it close?",
+        "fr": "C'est près ?"
+      },
+      {
+        "en": "Go straight.",
+        "fr": "Va tout droit."
+      },
+      {
+        "en": "Turn right here.",
+        "fr": "Tourne à droite ici."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Où est le métro ?",
+      "answer_en": "Where's the subway?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Where's the restroom?",
+      "gap": "Where's",
+      "choices_en": [
+        "What's",
+        "Where's",
+        "Who's"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande où est la bibliothèque.",
+      "accepted_en": [
+        "Where's the library?",
+        "Excuse me, where's the library?",
+        "Where is the library?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est ouvert ?",
+      "choices_en": [
+        "Is it open?",
+        "Is it far?",
+        "It's open."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Where the subway is?",
+      "choices_en": [
+        "Where's subway the?",
+        "Where's the subway?",
+        "Where subway's the?"
+      ],
+      "answer": 1,
+      "explain_fr": "Dans une question, where vient en premier, puis is, puis le lieu : Where's the subway?"
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Tourne à gauche.",
+      "answer_en": "Turn left."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Go straight, then turn left.",
+      "gap": "straight",
+      "choices_en": [
+        "straight",
+        "right",
+        "start"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : va tout droit.",
+      "accepted_en": [
+        "Go straight.",
+        "Go straight ahead.",
+        "Just go straight."
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Va tout droit, puis tourne à droite.",
+      "answer_en": "Go straight, then turn right."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tourne à droite ici.",
+      "choices_en": [
+        "Turn left here.",
+        "Go straight here.",
+        "Turn right here."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Is far?",
+      "choices_en": [
+        "Far it is?",
+        "Is it far?",
+        "Is far it?"
+      ],
+      "answer": 1,
+      "explain_fr": "Il faut toujours le petit mot it : Is it far?"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande si c'est ouvert.",
+      "accepted_en": [
+        "Is it open?",
+        "Is it open now?"
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Is it far?",
+      "gap": "Is",
+      "choices_en": [
+        "Are",
+        "Is",
+        "Do"
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "C'est loin ?",
+      "answer_en": "Is it far?"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Où est l'université ?",
+      "choices_en": [
+        "Where's the university?",
+        "What's the university?",
+        "Who's the university?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : tourne à gauche.",
+      "accepted_en": [
+        "Turn left.",
+        "Just turn left.",
+        "Turn left here."
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Turn right here.",
+      "gap": "right",
+      "choices_en": [
+        "light",
+        "right",
+        "night"
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Turn at left.",
+      "choices_en": [
+        "Turn on left.",
+        "Turn to left.",
+        "Turn left."
+      ],
+      "answer": 2,
+      "explain_fr": "Pas de at ni de to : on dit directement Turn left."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Va tout droit.",
+      "answer_en": "Go straight."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Va tout droit, puis tourne à gauche.",
+      "choices_en": [
+        "Turn left, then go straight.",
+        "Go straight, then turn left.",
+        "Go left, then turn straight."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande où est l'arrêt de bus.",
+      "accepted_en": [
+        "Where's the bus stop?",
+        "Excuse me, where's the bus stop?",
+        "Where is the bus stop?"
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Is it close?",
+      "gap": "close",
+      "choices_en": [
+        "open",
+        "close",
+        "far"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Où est la zone fumeurs ?",
+      "choices_en": [
+        "Where's the smoking area?",
+        "Who's the smoking area?",
+        "What's the smoking area?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : c'est à droite.",
+      "accepted_en": [
+        "It's on the right.",
+        "On the right.",
+        "It is on the right."
+      ]
+    }
+  ],
+  "sound": {
+    "contrast_id": "r-l",
+    "tip_fr": "Le « r » anglais ne se dit pas dans la gorge : recourbe la langue vers l'arrière sans toucher le palais, et avance un peu les lèvres. Pour le « l », le bout de ta langue touche le haut des dents. Right (droite) et light (lumière) sont deux mots bien différents.",
+    "words": [
+      "right",
+      "left",
+      "turn",
+      "far",
+      "lost",
+      "library",
+      "restroom"
+    ],
+    "sentences": [
+      "Turn left. Then turn right.",
+      "The library is on the left.",
+      "It's right there, on the right.",
+      "Is it far? It's really far!"
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "Where is the restroom?",
+      "natural": "Where's thuh restroom?",
+      "tip_fr": "Where is devient where's, et le petit mot the sonne presque « thuh »."
+    },
+    {
+      "careful": "Where is the smoking area?",
+      "natural": "Where's thuh smokin' area?",
+      "tip_fr": "À l'oral, la fin -ing sonne souvent « -in »."
+    },
+    {
+      "careful": "Is it far?",
+      "natural": "Izzit far?",
+      "tip_fr": "Is it se colle : on entend « izzit »."
+    },
+    {
+      "careful": "Go straight, then turn left.",
+      "natural": "Go straight, then take a left.",
+      "tip_fr": "Les Américains disent souvent take a left ou take a right pour « tourner »."
+    },
+    {
+      "careful": "I do not know.",
+      "natural": "I dunno.",
+      "tip_fr": "Quand on te demande ton chemin et que tu ne sais pas, tu entendras souvent « I dunno »."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Tu cherches les toilettes. Tu demandes à quelqu'un.",
+      "accepted_en": [
+        "Excuse me, where's the restroom?",
+        "Where's the restroom?",
+        "Where is the restroom?",
+        "Excuse me. Where's the restroom?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu cherches la zone fumeurs. Tu demandes.",
+      "accepted_en": [
+        "Where's the smoking area?",
+        "Excuse me, where's the smoking area?",
+        "Where is the smoking area?",
+        "Excuse me. Where's the smoking area?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir si le métro est loin.",
+      "accepted_en": [
+        "Is it far?",
+        "Is the subway far?",
+        "Is it far from here?",
+        "Is the subway far from here?"
+      ]
+    },
+    {
+      "prompt_fr": "Quelqu'un cherche le métro. C'est tout droit, puis à gauche. Tu expliques.",
+      "accepted_en": [
+        "Go straight, then turn left.",
+        "Go straight, then left.",
+        "Go straight, then take a left.",
+        "Straight, then turn left."
+      ]
+    },
+    {
+      "prompt_fr": "Tu dis à un ami de tourner à droite.",
+      "accepted_en": [
+        "Turn right.",
+        "Turn right here.",
+        "Turn right!",
+        "Just turn right."
+      ]
+    },
+    {
+      "prompt_fr": "Un ami te demande : « Is it far? » C'est tout près.",
+      "accepted_en": [
+        "No, it's close.",
+        "No, it's not far.",
+        "It's not far.",
+        "No, it's right there."
+      ]
+    },
+    {
+      "prompt_fr": "Un ami te demande : « Is it far? » C'est très loin.",
+      "accepted_en": [
+        "Yes, it's far.",
+        "Yes, it's far!",
+        "It's far.",
+        "Yes, it is far."
+      ]
+    },
+    {
+      "prompt_fr": "Tu es {perdu|perdue}. Tu le dis.",
+      "accepted_en": [
+        "I'm lost.",
+        "I'm lost!",
+        "I am lost.",
+        "Sorry, I'm lost."
+      ]
+    },
+    {
+      "prompt_fr": "Tu cherches l'arrêt de bus. Tu demandes.",
+      "accepted_en": [
+        "Where's the bus stop?",
+        "Excuse me, where's the bus stop?",
+        "Where is the bus stop?"
+      ]
+    },
+    {
+      "prompt_fr": "Jess te demande où est la bibliothèque. Elle est à gauche.",
+      "accepted_en": [
+        "It's on the left.",
+        "On the left.",
+        "It's on the left, there."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir si la bibliothèque est ouverte.",
+      "accepted_en": [
+        "Is it open?",
+        "Is the library open?",
+        "Is the library open now?"
+      ]
+    },
+    {
+      "prompt_fr": "Quelqu'un te remercie pour tes indications : « Thanks a lot! »",
+      "accepted_en": [
+        "You're welcome.",
+        "No problem.",
+        "No worries.",
+        "You're welcome!"
+      ]
+    }
+  ],
+  "dictation": [
+    "Where's the restroom?",
+    "Where's the smoking area?",
+    "Is it far?",
+    "Go straight, then turn left.",
+    "Turn right.",
+    "It's on the left.",
+    "It's right there.",
+    "Excuse me, where's the library?",
+    "No, it's not far.",
+    "Go straight and turn right.",
+    "I'm lost. Can you help me?",
+    "It's five minutes away."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}, it's Jess! We study at the library today. I'm already there. Are you lost? Ask me where it is!",
+      "text_fr": "Salut {name}, c'est Jess ! On étudie à la bibliothèque aujourd'hui. Je suis déjà là. Tu es {perdu|perdue} ? Demande-moi où c'est !",
+      "expected_keywords": [
+        "where",
+        "library",
+        "please",
+        "excuse",
+        "how",
+        "find",
+        "way"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hi {name}, it's Jess again! I'm lost. I'm at the university. Where's the restroom? You know this place. Can you help me?",
+      "text_fr": "Salut {name}, c'est encore Jess ! Je suis perdue. Je suis à l'université. Où sont les toilettes ? Tu connais l'endroit. Tu peux m'aider ?",
+      "expected_keywords": [
+        "straight",
+        "left",
+        "right",
+        "restroom",
+        "floor",
+        "down",
+        "there"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}, it's Jess! My friend asks me a question. Where's the smoking area? I don't know. Is it far? Tell me, please!",
+      "text_fr": "Salut {name}, c'est Jess ! Mon ami me pose une question. Où est la zone fumeurs ? Je ne sais pas. C'est loin ? Dis-le-moi, s'il te plaît !",
+      "expected_keywords": [
+        "far",
+        "outside",
+        "right",
+        "no",
+        "yes",
+        "near",
+        "walk",
+        "left"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "sign",
+    "text_en": "University Center\nRestrooms: go straight, turn left.\nLibrary: turn right. It's close!\nSmoking area: go outside, turn right.\nSubway: go straight. It's not far.",
+    "text_fr": "Bâtiment central de l'université\nToilettes : tout droit, puis à gauche.\nBibliothèque : à droite. C'est tout près !\nZone fumeurs : dehors, puis à droite.\nMétro : tout droit. Ce n'est pas loin.",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Comment aller aux toilettes ?",
+        "choices_en": [
+          "Go outside, turn right.",
+          "Go straight, turn left.",
+          "Turn right. It's close."
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The library is close.",
+        "statement_fr": "La bibliothèque est tout près.",
+        "answer": true
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The smoking area is on the left.",
+        "statement_fr": "La zone fumeurs est à gauche.",
+        "answer": false
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Dis comment aller aux toilettes.",
+        "accepted_en": [
+          "Go straight, then turn left.",
+          "Go straight, turn left.",
+          "Go straight and turn left.",
+          "Go straight, then left."
+        ]
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "Subway: go straight. It's not far.",
+        "question_fr": "Comment aller au métro ?",
+        "choices_fr": [
+          "Tourne à droite, c'est loin.",
+          "Va tout droit, c'est loin.",
+          "Va tout droit, ce n'est pas loin."
+        ],
+        "answer": 2
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "La bibliothèque : où ?",
+        "choices_en": [
+          "Turn right.",
+          "Turn left.",
+          "Go straight."
+        ],
+        "answer": 0
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The restrooms are on the right.",
+        "statement_fr": "Les toilettes sont à droite.",
+        "answer": false
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Dis comment aller à la zone fumeurs.",
+        "accepted_en": [
+          "Go outside, then turn right.",
+          "Go outside, turn right.",
+          "Go outside and turn right.",
+          "Go outside, then right."
+        ]
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "jess",
+    "scenario_en": "You are Jess, a student in New York. {name} is lost near the subway. {He|She} needs three places. The university, the restroom and the smoking area. Speak slowly in short sentences.",
+    "tutor_goal_en": "Help {name} ask where things are. Give short directions with go and turn. Check that {he|she} asks if it is far.",
+    "learner_goal_fr": "Tu es {perdu|perdue} : demande où sont l'université, les toilettes et la zone fumeurs, et comprends le chemin.",
+    "success_criteria": [
+      "{name} asked where a place is",
+      "{name} asked about the restroom and the smoking area",
+      "{name} asked if it is far",
+      "{name} thanked Jess"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hi {name}! Are you lost?",
+        "tutor_fr": "Salut {name} ! Tu es {perdu|perdue} ?",
+        "learner_en": "Yes! Where's the university?",
+        "learner_fr": "Oui ! Où est l'université ?",
+        "accepted_en": [
+          "Yes! Where's the university?",
+          "Yes, I'm lost. Where's the university?",
+          "Where's the university?",
+          "Yes. Where's the university?",
+          "I'm lost. Where's the university?"
+        ]
+      },
+      {
+        "tutor_en": "Go straight, then turn right.",
+        "tutor_fr": "Va tout droit, puis tourne à droite.",
+        "learner_en": "Is it far?",
+        "learner_fr": "C'est loin ?",
+        "accepted_en": [
+          "Is it far?",
+          "Is it far from here?",
+          "Is it far away?",
+          "Is the university far?"
+        ]
+      },
+      {
+        "tutor_en": "No, it's five minutes away.",
+        "tutor_fr": "Non, c'est à cinq minutes.",
+        "learner_en": "Thanks! And where's the restroom?",
+        "learner_fr": "Merci ! Et où sont les toilettes ?",
+        "accepted_en": [
+          "Thanks! And where's the restroom?",
+          "Thanks! Where's the restroom?",
+          "Where's the restroom?",
+          "Thank you! Where's the restroom?",
+          "And where's the restroom?"
+        ]
+      },
+      {
+        "tutor_en": "Go straight, then turn left.",
+        "tutor_fr": "Va tout droit, puis tourne à gauche.",
+        "learner_en": "Thanks! Where's the smoking area?",
+        "learner_fr": "Merci ! Où est la zone fumeurs ?",
+        "accepted_en": [
+          "Thanks! Where's the smoking area?",
+          "Where's the smoking area?",
+          "And where's the smoking area?",
+          "Thank you! Where's the smoking area?"
+        ]
+      },
+      {
+        "tutor_en": "Go outside, then turn right. It's far!",
+        "tutor_fr": "Sors, puis tourne à droite. C'est loin !",
+        "learner_en": "Far? OK. Thanks a lot!",
+        "learner_fr": "Loin ? D'accord. Merci beaucoup !",
+        "accepted_en": [
+          "Far? OK. Thanks a lot!",
+          "Thanks a lot!",
+          "Thanks a lot, Jess!",
+          "Thank you, Jess!",
+          "OK. Thanks!"
+        ]
+      },
+      {
+        "tutor_en": "No problem! See you in class.",
+        "tutor_fr": "Pas de souci ! À tout à l'heure en cours.",
+        "learner_en": "See you! Bye!",
+        "learner_fr": "À tout à l'heure ! Salut !",
+        "accepted_en": [
+          "See you! Bye!",
+          "See you!",
+          "Bye!",
+          "Bye, Jess!",
+          "See you in class!"
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hi {name}! Are you lost?",
+        "tutor_fr": "Salut {name} ! Tu es {perdu|perdue} ?",
+        "hint_fr": "Dis oui, et demande où est l'université.",
+        "accepted_en": [
+          "Yes! Where's the university?",
+          "Yes, I'm lost. Where's the university?",
+          "Where's the university?",
+          "I'm lost. Where's the university?",
+          "Yes. Where's the university?"
+        ]
+      },
+      {
+        "tutor_en": "Go straight, then turn right.",
+        "tutor_fr": "Va tout droit, puis tourne à droite.",
+        "hint_fr": "Demande si c'est loin.",
+        "accepted_en": [
+          "Is it far?",
+          "Is it far from here?",
+          "Is it far away?",
+          "Is the university far?"
+        ]
+      },
+      {
+        "tutor_en": "No, it's five minutes away.",
+        "tutor_fr": "Non, c'est à cinq minutes.",
+        "hint_fr": "Remercie Jess, puis demande où sont les toilettes.",
+        "accepted_en": [
+          "Thanks! Where's the restroom?",
+          "Thanks! And where's the restroom?",
+          "Where's the restroom?",
+          "Thank you! Where's the restroom?"
+        ]
+      },
+      {
+        "tutor_en": "Go straight, then turn left.",
+        "tutor_fr": "Va tout droit, puis tourne à gauche.",
+        "hint_fr": "Remercie, puis demande où est la zone fumeurs.",
+        "accepted_en": [
+          "Thanks! Where's the smoking area?",
+          "Where's the smoking area?",
+          "And where's the smoking area?",
+          "Thank you! Where's the smoking area?"
+        ]
+      },
+      {
+        "tutor_en": "Go outside, then turn right. It's far!",
+        "tutor_fr": "Sors, puis tourne à droite. C'est loin !",
+        "hint_fr": "Remercie Jess chaleureusement.",
+        "accepted_en": [
+          "Thanks a lot!",
+          "Thanks a lot, Jess!",
+          "Thank you, Jess!",
+          "OK. Thanks!",
+          "Far? OK. Thanks a lot!"
+        ]
+      },
+      {
+        "tutor_en": "No problem! See you in class.",
+        "tutor_fr": "Pas de souci ! À tout à l'heure en cours.",
+        "hint_fr": "Dis au revoir à Jess.",
+        "accepted_en": [
+          "See you! Bye!",
+          "See you!",
+          "Bye!",
+          "Bye, Jess!",
+          "See you in class!"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "Where is the smoking zone?",
+      "right": "Where's the smoking area?",
+      "explain_fr": "On te comprendrait avec zone, mais les Américains disent smoking area."
+    },
+    {
+      "wrong": "Where's the toilet?",
+      "right": "Where's the restroom?",
+      "explain_fr": "Toilet désigne l'objet lui-même, ça sonne brut. Dans un lieu public, on dit restroom."
+    },
+    {
+      "wrong": "Where's the librairie?",
+      "right": "Where's the library?",
+      "explain_fr": "Library, c'est la bibliothèque. Une librairie se dit bookstore."
+    },
+    {
+      "wrong": "Turn at left.",
+      "right": "Turn left.",
+      "explain_fr": "Pas de at ni de to : on dit directement Turn left ou Turn right."
+    },
+    {
+      "wrong": "It's at the left.",
+      "right": "It's on the left.",
+      "explain_fr": "« À gauche » se dit on the left. De même : on the right."
+    },
+    {
+      "wrong": "Is it far of here?",
+      "right": "Is it far from here?",
+      "explain_fr": "« Loin de » se dit far from."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Where is the smoking zone?",
+      "choices_en": [
+        "Where's the smoking area?",
+        "Where's the zone smoking?",
+        "Where is smoking the area?"
+      ],
+      "answer": 0,
+      "explain_fr": "On te comprendrait avec zone, mais on dit smoking area."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Où sont les toilettes ?",
+      "choices_en": [
+        "Where's the restaurant?",
+        "Where's the restroom?",
+        "Where's the water?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "false_friend",
+      "word_en": "library",
+      "choices_fr": [
+        "une librairie",
+        "un livre",
+        "une bibliothèque"
+      ],
+      "answer": 2,
+      "explain_fr": "Library, c'est la bibliothèque. Une librairie se dit bookstore."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Turn at left.",
+      "choices_en": [
+        "Turn on left.",
+        "Turn to left.",
+        "Turn left."
+      ],
+      "answer": 2,
+      "explain_fr": "Pas de at ni de to : on dit Turn left."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est à gauche.",
+      "choices_en": [
+        "It's at the left.",
+        "It's on the left.",
+        "It's in left."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "false_friend",
+      "word_en": "lecture",
+      "choices_fr": [
+        "un cours à l'université",
+        "une lecture (un livre à lire)",
+        "une leçon de conduite"
+      ],
+      "answer": 0,
+      "explain_fr": "Lecture veut dire « cours en amphi ». Pour « une lecture », on dit reading."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Où est la bibliothèque ?",
+      "choices_en": [
+        "Where's the bookstore?",
+        "Where's the library?",
+        "Where's the librairie?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "It's at the right.",
+      "choices_en": [
+        "It's on the right.",
+        "It's in right.",
+        "It's to right."
+      ],
+      "answer": 0,
+      "explain_fr": "On dit on the right, comme on the left."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis {perdu|perdue}.",
+      "choices_en": [
+        "I lost.",
+        "I'm lose.",
+        "I'm lost."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "false_friend",
+      "word_en": "college",
+      "choices_fr": [
+        "un collège (11 à 15 ans)",
+        "des études après le lycée, comme l'université",
+        "un lycée"
+      ],
+      "answer": 1,
+      "explain_fr": "College, c'est l'enseignement après le lycée. Le collège français se dit middle school."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Is it far of here?",
+      "choices_en": [
+        "Is it far in here?",
+        "Is it far to here?",
+        "Is it far from here?"
+      ],
+      "answer": 2,
+      "explain_fr": "« Loin de » se dit far from."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est loin d'ici ?",
+      "choices_en": [
+        "Is it far from here?",
+        "Is it far of here?",
+        "Is it far to here?"
+      ],
+      "answer": 0
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte comment tu trouves les toilettes et la zone fumeurs.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ],
+    "sentences": [
+      "I'm lost.",
+      "Where's the restroom?",
+      "Go straight, then turn left.",
+      "Is it far? No, it's right there!",
+      "Thanks! Where's the smoking area? Is it far?",
+      "Go outside, then turn right. It's far! Thanks a lot!"
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Go straight, then turn right.",
+      "question_fr": "Que dit-on ?",
+      "choices_fr": [
+        "Va tout droit, puis tourne à gauche.",
+        "Va tout droit, puis tourne à droite.",
+        "Tourne à droite, puis va tout droit."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's on the left.",
+      "choices_fr": [
+        "C'est à droite.",
+        "C'est tout droit.",
+        "C'est à gauche."
+      ],
+      "answer": 2
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "To find the restroom, turn left.",
+      "statement_fr": "Pour trouver les toilettes, tourne à gauche.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "The smoking area is close.",
+      "statement_fr": "La zone fumeurs est près.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Is it far?"
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Go straight, then turn left."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "Turn left here.",
+      "gap": "left",
+      "choices_en": [
+        "right",
+        "left",
+        "lift"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "No, it's right there!",
+      "question_fr": "C'est loin ?",
+      "choices_fr": [
+        "Non, c'est juste là",
+        "Oui, très loin",
+        "On ne sait pas"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Demande où sont les toilettes.",
+      "accepted_en": [
+        "Where's the restroom?",
+        "Excuse me, where's the restroom?",
+        "Where is the restroom?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : va tout droit, puis tourne à gauche.",
+      "accepted_en": [
+        "Go straight, then turn left.",
+        "Go straight, then left.",
+        "Go straight, then take a left."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Where's the smoking area?",
+      "text_fr": "Où est la zone fumeurs ?"
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu cherches le métro. Tu demandes.",
+      "accepted_en": [
+        "Where's the subway?",
+        "Excuse me, where's the subway?",
+        "Where is the subway?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Un ami te demande si c'est loin. C'est tout près.",
+      "accepted_en": [
+        "No, it's close.",
+        "No, it's not far.",
+        "It's not far.",
+        "No, it's right there."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "It's right there.",
+      "text_fr": "C'est juste là."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu veux dire à un ami de tourner à droite.",
+      "accepted_en": [
+        "Turn right.",
+        "Turn right here.",
+        "Just turn right."
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "left",
+          "fr": "gauche"
+        },
+        {
+          "en": "right",
+          "fr": "droite"
+        },
+        {
+          "en": "straight",
+          "fr": "tout droit"
+        },
+        {
+          "en": "far",
+          "fr": "loin"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "loin",
+      "choices_en": [
+        "far",
+        "near",
+        "left"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "library",
+      "choices_fr": [
+        "une librairie",
+        "une bibliothèque",
+        "un livre"
+      ],
+      "answer": 1,
+      "explain_fr": "Library, c'est la bibliothèque. Une librairie se dit bookstore."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "dehors",
+      "choices_en": [
+        "Straight",
+        "Left",
+        "Outside"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "restroom",
+          "fr": "toilettes"
+        },
+        {
+          "en": "subway",
+          "fr": "métro"
+        },
+        {
+          "en": "smoking area",
+          "fr": "zone fumeurs"
+        },
+        {
+          "en": "university",
+          "fr": "université"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "près",
+      "choices_en": [
+        "far",
+        "close",
+        "right"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "gauche",
+      "choices_en": [
+        "right",
+        "light",
+        "left"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Où est la zone fumeurs ?",
+      "answer_en": "Where's the smoking area?"
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Va tout droit, puis tourne à gauche.",
+      "answer_en": "Go straight, then turn left."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "Where's the library?",
+      "gap": "Where's",
+      "choices_en": [
+        "Who's",
+        "Where's",
+        "What's"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "Where the library is?",
+      "choices_en": [
+        "Where's the library?",
+        "Where's library the?",
+        "Where library's the?"
+      ],
+      "answer": 0,
+      "explain_fr": "Dans une question, where vient en premier, puis is, puis le lieu."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "It's at the left.",
+      "choices_en": [
+        "It's in left.",
+        "It's on the left.",
+        "It's at left."
+      ],
+      "answer": 1,
+      "explain_fr": "« À gauche » se dit on the left."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tourne à droite, puis va tout droit.",
+      "choices_en": [
+        "Turn left, then go straight.",
+        "Go right, then turn straight.",
+        "Turn right, then go straight."
+      ],
+      "answer": 2
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "Is it open?",
+      "gap": "open",
+      "choices_en": [
+        "open",
+        "far",
+        "free"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "C'est à gauche.",
+      "answer_en": "It's on the left."
+    }
+  ],
+  "culture_fr": "À New York, on dit restroom pour les toilettes publiques, et le métro (subway) roule jour et nuit. Fumer est interdit dans les parcs de la ville et sur beaucoup de campus : la zone fumeurs est souvent loin, comme dans le dialogue !",
+  "tip_ids": [
+    "tip-plural-agreement-20",
+    "tip-wait-for-36",
+    "tip-search-look-for-80",
+    "tip-where-th-119",
+    "tip-lost-phrases-198"
+  ],
+  "mission_ids": [
+    "mission-map-13",
+    "mission-ask-way-33",
+    "mission-restroom-36"
+  ]
+}

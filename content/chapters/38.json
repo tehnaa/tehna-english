@@ -1,0 +1,1754 @@
+{
+  "number": 38,
+  "level": "B1",
+  "title_fr": "Les infos",
+  "title_en": "The news",
+  "can_do_fr": "Je sais comprendre une info, la raconter et réagir : Did you hear about...? Apparently...",
+  "vocab": [
+    "fact",
+    "system",
+    "policy",
+    "continue",
+    "board",
+    "affect",
+    "rise",
+    "organization",
+    "growth",
+    "file",
+    "independent",
+    "radio",
+    "collect",
+    "warn",
+    "annual",
+    "driver",
+    "neighbor",
+    "aid",
+    "hurt",
+    "capacity",
+    "complain",
+    "resident",
+    "approve",
+    "opposition",
+    "researcher",
+    "complaint",
+    "update",
+    "restore",
+    "mortgage",
+    "trigger",
+    "controversial",
+    "summarize",
+    "attendance",
+    "blog",
+    "detail",
+    "emerge",
+    "gradually",
+    "react",
+    "declare",
+    "candidate"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Marc",
+        "persona_id": "marc",
+        "voice": "am_michael"
+      },
+      {
+        "name": "Priya",
+        "persona_id": "priya",
+        "voice": "af_bella"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Marc",
+        "en": "Morning, you two! Did you hear about the storm last night?",
+        "fr": "Salut, vous deux ! Vous avez entendu parler de la tempête d'hier soir ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "No. I slept through the whole thing. What happened?",
+        "fr": "Non. J'ai dormi pendant tout ça. Qu'est-ce qui s'est passé ?"
+      },
+      {
+        "speaker": "Marc",
+        "en": "Apparently, forty thousand homes lost power. The radio said it could take until noon to fix.",
+        "fr": "Apparemment, quarante mille foyers ont perdu le courant. À la radio, ils ont dit que ça pouvait durer jusqu'à midi."
+      },
+      {
+        "speaker": "Priya",
+        "en": "I read about it online. According to the news, nobody was hurt, but a tree fell on a bus.",
+        "fr": "J'ai lu ça en ligne. D'après les infos, personne n'a été blessé, mais un arbre est tombé sur un bus."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Wow, that's scary. Is the subway running?",
+        "fr": "Ouah, ça fait peur. Le métro fonctionne ?"
+      },
+      {
+        "speaker": "Marc",
+        "en": "Mostly. They restored the L train around eight, but there are still delays.",
+        "fr": "En gros, oui. Ils ont rétabli la ligne L vers huit heures, mais il y a encore des retards."
+      },
+      {
+        "speaker": "Priya",
+        "en": "Typical! Oh, and did you hear about the new bike lane downtown? Some residents are already complaining.",
+        "fr": "Comme d'habitude ! Ah, et vous avez entendu parler de la nouvelle piste cyclable du centre-ville ? Des résidents se plaignent déjà."
+      },
+      {
+        "speaker": "Marc",
+        "en": "It's controversial. Drivers say they'll lose parking, and cyclists say it's about time.",
+        "fr": "Ça fait polémique. Les automobilistes disent qu'ils vont perdre des places de stationnement, et les cyclistes disent qu'il était temps."
+      },
+      {
+        "speaker": "Priya",
+        "en": "Wait, is that really true? I saw a post saying the city canceled the whole project.",
+        "fr": "Attends, c'est vraiment vrai ? J'ai vu une publication qui disait que la ville avait annulé tout le projet."
+      },
+      {
+        "speaker": "Marc",
+        "en": "That one was fake. The mayor said yesterday that the project would continue.",
+        "fr": "Celle-là était fausse. Le maire a dit hier que le projet continuerait."
+      },
+      {
+        "speaker": "Priya",
+        "en": "Thank goodness. I always check a second source before I share anything.",
+        "fr": "Ouf. Je vérifie toujours une deuxième source avant de partager quoi que ce soit."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Good habit. I'll copy you. Marc, can I get a large iced coffee, please?",
+        "fr": "Bonne habitude. Je vais t'imiter. Marc, je peux avoir un grand café glacé, s'il te plaît ?"
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Did you hear about the storm last night?",
+      "question_fr": "Que demande Marc ?",
+      "choices_fr": [
+        "Si tu as dormi pendant la tempête.",
+        "Si tu veux rentrer avant la tempête.",
+        "Si tu as entendu parler de la tempête d'hier soir."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Forty thousand homes lost power.",
+      "statement_fr": "Quarante mille foyers ont perdu le courant.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "According to the news, nobody was hurt.",
+      "question_fr": "Que dit Priya ?",
+      "choices_fr": [
+        "Personne n'a été blessé.",
+        "Plusieurs personnes ont été blessées.",
+        "Le bus était vide."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The subway is completely closed.",
+      "statement_fr": "Le métro est complètement fermé.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Some residents are already complaining.",
+      "question_fr": "Que se passe-t-il ?",
+      "choices_fr": [
+        "Des résidents partent en vacances.",
+        "Des résidents se plaignent déjà.",
+        "Des résidents applaudissent le projet."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The city canceled the bike lane project.",
+      "statement_fr": "La ville a annulé le projet de piste cyclable.",
+      "answer": false
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} heard about the storm before.",
+      "statement_fr": "{name} avait déjà entendu parler de la tempête.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The radio said the repairs could take until noon.",
+      "statement_fr": "La radio a dit que les réparations pouvaient durer jusqu'à midi.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "A tree fell on a bus.",
+      "statement_fr": "Un arbre est tombé sur un bus.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The L train is still closed.",
+      "statement_fr": "La ligne L est toujours fermée.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya read about the storm online.",
+      "statement_fr": "Priya a lu des articles sur la tempête en ligne.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Drivers are happy about the bike lane.",
+      "statement_fr": "Les automobilistes sont contents de la piste cyclable.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Cyclists think the bike lane is a good idea.",
+      "statement_fr": "Les cyclistes trouvent la piste cyclable utile.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The post about the canceled project was true.",
+      "statement_fr": "La publication sur le projet annulé était vraie.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I always check a second source before I share anything.",
+      "question_fr": "Que fait Priya ?",
+      "choices_fr": [
+        "Elle partage tout très vite.",
+        "Elle vérifie une deuxième source avant de partager.",
+        "Elle ne lit jamais les infos."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "The mayor said yesterday that the project would continue.",
+      "question_fr": "Que dit le maire ?",
+      "choices_fr": [
+        "Que le projet est annulé.",
+        "Que le projet commence demain.",
+        "Que le projet va continuer."
+      ],
+      "answer": 2
+    }
+  ],
+  "chunks": [
+    {
+      "en": "Did you hear about the storm?",
+      "fr": "Tu as entendu parler de la tempête ?",
+      "note_fr": "Did you hear about + le sujet, c'est une façon courante de lancer une info. Tu peux aussi dire Have you heard about it?"
+    },
+    {
+      "en": "Apparently, the subway is down.",
+      "fr": "Apparemment, le métro est en panne.",
+      "note_fr": "Apparently veut dire « à ce qu'on dit » : tu répètes une info sans en être {sûr|sûre} à cent pour cent. Down, pour un service ou une machine, veut dire « en panne »."
+    },
+    {
+      "en": "According to the news, nobody was hurt.",
+      "fr": "D'après les infos, personne n'a été blessé.",
+      "note_fr": "According to + la source. Le to est obligatoire."
+    },
+    {
+      "en": "I read that the project was canceled.",
+      "fr": "J'ai lu que le projet a été annulé.",
+      "note_fr": "Après I read that ou I heard that, le verbe recule souvent d'un temps : is devient was. Aux États-Unis, canceled s'écrit avec un seul l. Avec deux l, c'est l'orthographe britannique."
+    },
+    {
+      "en": "Is that really true?",
+      "fr": "C'est vraiment vrai ?",
+      "note_fr": "La voix monte à la fin. Pour demander une confirmation, tu peux aussi dire Are you sure?"
+    },
+    {
+      "en": "Where did you hear that?",
+      "fr": "Tu as entendu ça où ?",
+      "note_fr": "Pratique pour demander la source. Did est déjà au passé, donc hear reste simple."
+    },
+    {
+      "en": "It's all over the news.",
+      "fr": "On ne parle que de ça aux infos.",
+      "note_fr": "All over veut dire « partout ». Même idée avec It's all over social media."
+    },
+    {
+      "en": "I'm not surprised.",
+      "fr": "Ça ne m'étonne pas.",
+      "note_fr": "Se dit d'un ton calme, un peu las, avec la voix qui descend. Pour l'inverse, dis No way! ou I'm shocked."
+    },
+    {
+      "en": "Thankfully, nobody got hurt.",
+      "fr": "Heureusement, personne n'a été blessé.",
+      "note_fr": "Thankfully veut dire « heureusement ». Got hurt sonne plus oral que was hurt."
+    },
+    {
+      "en": "Can you summarize it for me?",
+      "fr": "Tu peux me le résumer ?",
+      "note_fr": "Summarize veut dire « résumer ». À l'oral, tu peux aussi demander Can I get the short version?"
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "Did you hear about the storm?",
+      "text_fr": "Tu as entendu parler de la tempête ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Apparently, the subway is down.",
+      "choices_fr": [
+        "Évidemment, le métro est fermé.",
+        "Apparemment, le métro est en panne.",
+        "Heureusement, le métro marche."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : d'après les infos, personne n'a été blessé.",
+      "accepted_en": [
+        "According to the news, nobody was hurt.",
+        "According to the news, nobody got hurt.",
+        "According to the news, no one was hurt.",
+        "According to the news, no one got hurt."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est vraiment vrai ?",
+      "choices_en": [
+        "Is that true really?",
+        "Is that really true?",
+        "Does that really true?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Where did you hear that?",
+      "text_fr": "Tu as entendu ça où ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's all over the news.",
+      "choices_fr": [
+        "C'est fini aux infos.",
+        "Les infos sont terminées.",
+        "On ne parle que de ça aux infos."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande à Priya où elle a entendu ça.",
+      "accepted_en": [
+        "Where did you hear that?",
+        "Where did you hear that, Priya?",
+        "Where did you read that?",
+        "Where did you hear it?"
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Did you hear about...?",
+          "fr": "Tu as entendu parler de... ?"
+        },
+        {
+          "en": "Apparently,...",
+          "fr": "Apparemment,..."
+        },
+        {
+          "en": "According to...",
+          "fr": "D'après..."
+        },
+        {
+          "en": "I'm not surprised.",
+          "fr": "Ça ne m'étonne pas."
+        }
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Heureusement, personne n'a été blessé.",
+      "choices_en": [
+        "Thankfully, nobody got hurt.",
+        "Happily, nobody has hurt.",
+        "Thankful, nobody hurted."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Can you summarize it for me?",
+      "text_fr": "Tu peux me le résumer ?"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : ça ne m'étonne pas.",
+      "accepted_en": [
+        "I'm not surprised.",
+        "I am not surprised.",
+        "That doesn't surprise me.",
+        "I'm not surprised at all."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I read that the project was canceled.",
+      "choices_fr": [
+        "J'ai lu le projet annulé.",
+        "Je lirai que le projet est annulé.",
+        "J'ai lu que le projet a été annulé."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : on ne parle que de ça aux infos.",
+      "accepted_en": [
+        "It's all over the news.",
+        "It's all over the news!",
+        "Everyone's talking about it on the news.",
+        "It's all anyone talks about."
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "nobody got hurt",
+          "fr": "personne n'a été blessé"
+        },
+        {
+          "en": "all over the news",
+          "fr": "partout aux infos"
+        },
+        {
+          "en": "summarize",
+          "fr": "résumer"
+        },
+        {
+          "en": "Is that really true?",
+          "fr": "C'est vraiment vrai ?"
+        }
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu peux me le résumer ?",
+      "choices_en": [
+        "Can you summary it me?",
+        "Do you can summarize it?",
+        "Can you summarize it for me?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande si c'est vraiment vrai.",
+      "accepted_en": [
+        "Is that really true?",
+        "Is that true?",
+        "Is it really true?",
+        "Is that actually true?"
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Where did you hear that?",
+      "choices_fr": [
+        "Tu as entendu ça où ?",
+        "Tu l'as entendu quand ?",
+        "Qui t'a dit ça ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Thankfully, nobody got hurt.",
+      "text_fr": "Heureusement, personne n'a été blessé."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : apparemment, le métro est en panne.",
+      "accepted_en": [
+        "Apparently, the subway is down.",
+        "Apparently, the subway's down.",
+        "Apparently the subway is down.",
+        "I heard the subway is down."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "D'après la radio, il va neiger.",
+      "choices_en": [
+        "According the radio, it's going to snow.",
+        "Accord to the radio, it goes snow.",
+        "According to the radio, it's going to snow."
+      ],
+      "answer": 2
+    }
+  ],
+  "pattern": {
+    "title_fr": "Rapporter une info : Apparently, According to, They say",
+    "explain_fr": "Pour lancer une info, demande Did you hear about + le sujet ? puis dis d'où elle vient : Apparently,... (on me l'a dit), According to + la source,... (d'après) ou They say (that)... Quand tu répètes ce que quelqu'un a dit, le verbe recule souvent d'un temps : « Le métro est en panne » devient He said the subway was down.",
+    "examples": [
+      {
+        "en": "Did you hear about the new bike lane?",
+        "fr": "Tu as entendu parler de la nouvelle piste cyclable ?"
+      },
+      {
+        "en": "Apparently, the storm knocked out power for thousands of homes.",
+        "fr": "Apparemment, la tempête a coupé le courant dans des milliers de foyers."
+      },
+      {
+        "en": "According to the radio, the subway is back to normal.",
+        "fr": "D'après la radio, le métro fonctionne de nouveau normalement."
+      },
+      {
+        "en": "They say it's going to snow all weekend.",
+        "fr": "On dit qu'il va neiger tout le week-end."
+      },
+      {
+        "en": "She said the concert was canceled.",
+        "fr": "Elle a dit que le concert était annulé."
+      },
+      {
+        "en": "He told me the store was closing.",
+        "fr": "Il m'a dit que le magasin fermait."
+      },
+      {
+        "en": "I heard the city is going to build a new library.",
+        "fr": "J'ai entendu dire que la ville allait construire une nouvelle bibliothèque."
+      },
+      {
+        "en": "The mayor said the project would continue.",
+        "fr": "Le maire a dit que le projet continuerait."
+      },
+      {
+        "en": "The opposition says the plan will cost too much.",
+        "fr": "L'opposition dit que le plan coûtera trop cher."
+      },
+      {
+        "en": "One candidate for mayor says the bike lane is a mistake.",
+        "fr": "Un candidat à la mairie dit que la piste cyclable est une erreur."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Tu as entendu parler de la tempête ?",
+      "answer_en": "Did you hear about the storm?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Apparently, forty thousand homes lost power.",
+      "gap": "Apparently",
+      "choices_en": [
+        "Apparently",
+        "Obviously",
+        "Honestly"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "On dit qu'il va neiger tout le week-end.",
+      "choices_en": [
+        "They say it goes to snow all weekend.",
+        "They said me it will snow all weekend.",
+        "They say it's going to snow all weekend."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : apparemment, tout le monde en parle.",
+      "accepted_en": [
+        "Apparently, everyone is talking about it.",
+        "Apparently, everybody's talking about it.",
+        "Apparently, everyone's talking about it.",
+        "Apparently, everybody is talking about it."
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "According the news, it's true.",
+      "choices_en": [
+        "According to the news, it's true.",
+        "According at the news, it's true.",
+        "According of the news, it's true."
+      ],
+      "answer": 0,
+      "explain_fr": "Après according, il faut to : according to the news."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "D'après les infos, personne n'a été blessé.",
+      "answer_en": "According to the news, nobody was hurt."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "According to the radio, it's going to snow.",
+      "gap": "to",
+      "choices_en": [
+        "to",
+        "at",
+        "for"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Il m'a dit que le magasin fermait.",
+      "choices_en": [
+        "He said me the store was closing.",
+        "He told me the store was closing.",
+        "He told that the store was closing."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : d'après la radio, le métro est de nouveau ouvert.",
+      "accepted_en": [
+        "According to the radio, the subway is open again.",
+        "According to the radio, the subway is running again.",
+        "According to the radio, the subway is back.",
+        "According to the radio, the trains are running again."
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "She said me that the store was closed.",
+      "choices_en": [
+        "She told me the store was closed.",
+        "She said me the store was closing.",
+        "She told that the store was closed."
+      ],
+      "answer": 0,
+      "explain_fr": "Avec said, on ne met pas de personne juste après. Pour dire à qui, utilise told : She told me."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Apparemment, le métro est fermé ce week-end.",
+      "answer_en": "Apparently, the subway is closed this weekend."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "She said the store was closed.",
+      "gap": "was",
+      "choices_en": [
+        "was",
+        "is",
+        "were"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai entendu dire que la ville allait construire une bibliothèque.",
+      "choices_en": [
+        "I listened the city is going to build a library.",
+        "I heard that the city builds a library.",
+        "I heard the city is going to build a library."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : elle a dit que le concert était annulé.",
+      "accepted_en": [
+        "She said the concert was canceled.",
+        "She said the concert was canceled.",
+        "She said that the concert was canceled.",
+        "She told me the concert was canceled."
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Did you heard about the storm?",
+      "choices_en": [
+        "Do you heard about the storm?",
+        "Did you hearing about the storm?",
+        "Did you hear about the storm?"
+      ],
+      "answer": 2,
+      "explain_fr": "Après did, le verbe reste simple : Did you hear ? Le passé est déjà dans did."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Elle a dit que le magasin était fermé.",
+      "answer_en": "She said the store was closed."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I heard that the city is building a new library.",
+      "gap": "heard",
+      "choices_en": [
+        "heard",
+        "hear",
+        "hearing"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande à Marc s'il a entendu parler de la nouvelle piste cyclable.",
+      "accepted_en": [
+        "Did you hear about the new bike lane?",
+        "Did you hear about the new bike lane, Marc?",
+        "Have you heard about the new bike lane?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Selon la ville, l'histoire est fausse.",
+      "choices_en": [
+        "According the city, the story is false.",
+        "Depending the city, the story is false.",
+        "According to the city, the story is false."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "He said that the subway is down yesterday.",
+      "choices_en": [
+        "He says yesterday that the subway is down.",
+        "He said yesterday that the subway was down.",
+        "He said yesterday the subway will be down."
+      ],
+      "answer": 1,
+      "explain_fr": "Pour rapporter ce qui a été dit hier, le verbe recule : is devient was."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "On dit qu'il va neiger ce soir.",
+      "answer_en": "They say it's going to snow tonight."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "He told me the concert was canceled.",
+      "gap": "told",
+      "choices_en": [
+        "told",
+        "said",
+        "talked"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Le maire a dit que le projet continuerait.",
+      "choices_en": [
+        "The mayor said the project would continue.",
+        "The mayor said me the project would continue.",
+        "The mayor says the project would continued."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : il m'a dit que son vol était annulé.",
+      "accepted_en": [
+        "He told me his flight was canceled.",
+        "He told me his flight was canceled.",
+        "He told me that his flight was canceled.",
+        "He said his flight was canceled."
+      ]
+    }
+  ],
+  "sound": {
+    "contrast_id": "stress",
+    "tip_fr": "En anglais, chaque mot a une syllabe plus forte, et ça change tout. Beaucoup de mots de l'actualité sont des noms accentués au début (a PROtest, an INcrease, a REcord) et des verbes accentués à la fin (to proTEST, to inCREASE, to reCORD). Dans une même famille, l'accent peut aussi bouger : eCOnomy, mais ecoNOMic.",
+    "words": [
+      "protest",
+      "increase",
+      "record",
+      "reporter",
+      "announcement",
+      "decision",
+      "economy"
+    ],
+    "sentences": [
+      "They plan a protest, and many will protest on Saturday.",
+      "There was an increase in calls, and prices will increase.",
+      "The reporter talked about the economy.",
+      "The mayor's announcement surprised everyone."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "Did you hear about the storm?",
+      "natural": "Ya hear about the storm?",
+      "tip_fr": "À l'oral, on avale souvent did : You hear about... ? avec la voix qui monte."
+    },
+    {
+      "careful": "It's out of control.",
+      "natural": "It's outta control.",
+      "tip_fr": "Out of devient « outta » : le of est très faible."
+    },
+    {
+      "careful": "I'm not surprised because it happens every year.",
+      "natural": "I'm not surprised 'cause it happens every year.",
+      "tip_fr": "Because se raccourcit en « 'cause »."
+    },
+    {
+      "careful": "You have got to read this article.",
+      "natural": "You gotta read this article.",
+      "tip_fr": "Got to se dit « gotta »."
+    },
+    {
+      "careful": "What is going on?",
+      "natural": "Whatsgoin' on?",
+      "tip_fr": "What is going on ? se dit presque comme un seul mot, et le g de going tombe."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Tu veux savoir si ton ami a entendu parler de la tempête. Demande-le.",
+      "accepted_en": [
+        "Did you hear about the storm?",
+        "Did you hear about the snowstorm?",
+        "Have you heard about the storm?",
+        "Did you hear about last night's storm?"
+      ]
+    },
+    {
+      "prompt_fr": "On t'a dit que le métro est en panne, mais tu n'en es pas {sûr|sûre}. Annonce-le avec prudence.",
+      "accepted_en": [
+        "Apparently, the subway is down.",
+        "Apparently, the subway's down.",
+        "Apparently the subway is down.",
+        "I heard the subway is down."
+      ]
+    },
+    {
+      "prompt_fr": "Tu cites ta source : d'après la radio, il va neiger demain.",
+      "accepted_en": [
+        "According to the radio, it's going to snow tomorrow.",
+        "According to the radio, it will snow tomorrow.",
+        "The radio says it's going to snow tomorrow.",
+        "According to the radio, it's going to snow."
+      ]
+    },
+    {
+      "prompt_fr": "Un ami dit que le festival est annulé. Tu doutes. Demande si c'est vrai.",
+      "accepted_en": [
+        "Is that really true?",
+        "Is that true?",
+        "Really? Is that true?",
+        "Are you sure about that?"
+      ]
+    },
+    {
+      "prompt_fr": "Demande à un ami où il a entendu cette info.",
+      "accepted_en": [
+        "Where did you hear that?",
+        "Where did you hear that from?",
+        "Where did you read that?",
+        "Where did you hear it?"
+      ]
+    },
+    {
+      "prompt_fr": "Ton ami annonce une mauvaise nouvelle qui revient chaque année. Tu n'es pas {surpris|surprise}.",
+      "accepted_en": [
+        "I'm not surprised.",
+        "Honestly, I'm not surprised.",
+        "That doesn't surprise me.",
+        "I'm not surprised at all."
+      ]
+    },
+    {
+      "prompt_fr": "Personne n'a été blessé dans un accident. Dis « heureusement ».",
+      "accepted_en": [
+        "Thankfully, nobody got hurt.",
+        "Thankfully, nobody was hurt.",
+        "Luckily, nobody was hurt.",
+        "Luckily, nobody got hurt."
+      ]
+    },
+    {
+      "prompt_fr": "Tu n'as pas eu le temps de lire un article. Demande à Priya de te le résumer.",
+      "accepted_en": [
+        "Can you summarize it for me?",
+        "Could you summarize it for me?",
+        "Can you give me the short version?",
+        "Can you summarize the article for me?"
+      ]
+    },
+    {
+      "prompt_fr": "Priya te raconte quelque chose d'incroyable. Réagis.",
+      "accepted_en": [
+        "No way!",
+        "That's crazy!",
+        "Are you serious?",
+        "Seriously?",
+        "Wow, that's crazy!"
+      ]
+    },
+    {
+      "prompt_fr": "Tu rapportes à Jess ce que Marc t'a dit : le café ferme à six heures aujourd'hui.",
+      "accepted_en": [
+        "Marc said the café closes at six today.",
+        "Marc told me the café closes at six today.",
+        "Marc said the café was closing at six today.",
+        "Marc told me the café was closing at six."
+      ]
+    },
+    {
+      "prompt_fr": "On t'apprend que l'histoire vue sur le web est fausse. Dis que c'est une fausse info.",
+      "accepted_en": [
+        "That's fake news.",
+        "That was fake news.",
+        "That's fake.",
+        "It's fake news.",
+        "That's not true. It's fake news."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux dire que tu as lu l'info sur ton téléphone ce matin.",
+      "accepted_en": [
+        "I read it on my phone this morning.",
+        "I saw it on my phone this morning.",
+        "I read it online this morning.",
+        "I saw it online this morning."
+      ]
+    }
+  ],
+  "dictation": [
+    "Did you hear about the storm last night?",
+    "Apparently, forty thousand homes lost power.",
+    "According to the radio, nobody was hurt.",
+    "The mayor said the project would continue.",
+    "The city board approved the new bike lane.",
+    "Researchers say the river could rise again this week.",
+    "The bank warned that mortgage rates would rise.",
+    "The report shows slow growth in the economy.",
+    "Neighbors complained about the noise last night.",
+    "The company will update its policy on Monday.",
+    "A local organization is collecting aid for families.",
+    "The news website went down because its server was overloaded."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}, it's Jess! Did you hear about the free concert downtown? Apparently, thousands of people showed up, so the attendance was a record, and the crowd went over capacity. I read that the organizers made a decision: the annual festival moves to Central Park next year. How did people react? What do you think?",
+      "text_fr": "Salut {name}, c'est Jess ! Tu as entendu parler du concert gratuit au centre-ville ? Apparemment, des milliers de personnes sont venues : la fréquentation a battu un record et la foule a dépassé la capacité. J'ai lu que les organisateurs ont pris une décision : le festival annuel passe à Central Park l'an prochain. Comment les gens ont réagi ? Tu en penses quoi ?",
+      "expected_keywords": [
+        "think",
+        "concert",
+        "crowd",
+        "excited",
+        "happy",
+        "surprised",
+        "people",
+        "festival"
+      ]
+    },
+    {
+      "persona_id": "priya",
+      "text_en": "Hi {name}, Priya here. I saw a post on a blog saying the school will close for a week. It triggered a small panic, but the school says it's not true. How do you check the news? Do you trust independent sites?",
+      "text_fr": "Salut {name}, c'est Priya. J'ai vu une publication sur un blog qui disait que l'école fermerait pendant une semaine. Ça a déclenché une petite panique, mais l'école dit que c'est faux. Comment tu vérifies les infos, toi ? Tu fais confiance aux sites indépendants ?",
+      "expected_keywords": [
+        "check",
+        "source",
+        "sources",
+        "trust",
+        "verify",
+        "news",
+        "facts",
+        "official"
+      ]
+    },
+    {
+      "persona_id": "marc",
+      "text_en": "Hi {name}, it's Marc. Did you hear that the café next door is closing at the end of the month? Apparently, the landlord raised the rent. The neighbors are going to file a complaint with the city. Have you heard anything? Call me back!",
+      "text_fr": "Salut {name}, c'est Marc. Tu as entendu dire que le café d'à côté ferme à la fin du mois ? Apparemment, le propriétaire a augmenté le loyer. Les voisins vont déposer une plainte auprès de la ville. Tu as entendu quelque chose ? Rappelle-moi !",
+      "expected_keywords": [
+        "hear",
+        "heard",
+        "yes",
+        "no",
+        "closing",
+        "rent",
+        "sad",
+        "sorry"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "article",
+    "text_en": "Subway back on track after overnight storm. Strong winds hit New York overnight, and around forty thousand homes lost power. The storm also affected the transit system, but the subway is now back to normal. The power company says crews restored electricity to most areas by noon, and it received a record number of calls. More details emerged this morning. Some residents downtown were still waiting for an update in the afternoon. Nobody was seriously hurt, but a tree fell on a bus, and several drivers were stuck for hours. A reader sent us a photo of the fallen tree. The transit agency warned riders to expect delays on the L train until tomorrow morning. According to a local reporter, the repairs could cost millions of dollars. The mayor is expected to declare a state of emergency on Friday, and the announcement should include an increase in the city's emergency budget. Meanwhile, a group of residents plans a protest about the new bike lane on Saturday, although the city says the project will continue. The winds will gradually calm down tonight, but a second storm is possible next week. Officials ask everyone to charge their phones and to check the facts before sharing photos online. This is a developing story.",
+    "text_fr": "Le métro est de nouveau sur les rails après la tempête de la nuit. De forts vents ont frappé New York pendant la nuit, et environ quarante mille foyers ont perdu le courant. La tempête a aussi touché le réseau de transport, mais le métro fonctionne de nouveau normalement. La compagnie d'électricité dit que ses équipes ont rétabli le courant dans la plupart des secteurs avant midi, et qu'elle a reçu un nombre record d'appels. De nouveaux détails sont apparus ce matin. Certains résidents du centre-ville attendaient encore des nouvelles en début d'après-midi. Personne n'a été gravement blessé, mais un arbre est tombé sur un bus et plusieurs conducteurs sont restés bloqués pendant des heures. Un lecteur nous a envoyé une photo de l'arbre tombé. La société de transport a prévenu les usagers de s'attendre à des retards sur la ligne L jusqu'à demain matin. Selon un journaliste local, les réparations pourraient coûter des millions de dollars. Le maire devrait déclarer l'état d'urgence vendredi, et son annonce devrait inclure une hausse du budget d'urgence de la ville. Pendant ce temps, un groupe de résidents prévoit une manifestation samedi contre la nouvelle piste cyclable, même si la ville affirme que le projet va continuer. Les vents vont se calmer petit à petit cette nuit, mais une deuxième tempête est possible la semaine prochaine. Les autorités demandent à chacun de charger son téléphone et de vérifier les faits avant de partager des photos en ligne. L'histoire est encore en train d'évoluer.",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Combien de foyers ont perdu le courant ?",
+        "choices_en": [
+          "About four thousand.",
+          "About forty thousand.",
+          "About four hundred thousand."
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Several drivers were stuck for hours.",
+        "statement_fr": "Plusieurs conducteurs sont restés bloqués pendant des heures.",
+        "answer": true
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "The transit agency warned riders to expect delays.",
+        "question_fr": "Que dit la société de transport ?",
+        "choices_fr": [
+          "Que tout est rétabli.",
+          "Que le métro ferme demain.",
+          "De s'attendre à des retards."
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Nobody was seriously hurt.",
+        "statement_fr": "Personne n'a été gravement blessé.",
+        "answer": true
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Qu'est-ce qui est attendu vendredi ?",
+        "choices_en": [
+          "A second storm.",
+          "An announcement from the mayor.",
+          "A concert downtown."
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The city says the bike lane project is canceled.",
+        "statement_fr": "La ville dit que le projet de piste cyclable est annulé.",
+        "answer": false
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Dis : le métro fonctionne de nouveau normalement.",
+        "accepted_en": [
+          "The subway is back to normal.",
+          "Subway service is back to normal.",
+          "The subway is running normally again.",
+          "The subway is working normally again."
+        ]
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "Some residents were still waiting for an update.",
+        "text_fr": "Certains résidents attendaient encore des nouvelles."
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "marc",
+    "scenario_en": "You are Marc, the friendly barista at a café in Brooklyn. It is a quiet Monday morning, and {name} is your first customer. You love sharing local news. Today you heard that the bakery across the street is closing, and that a famous basketball player is opening a restaurant nearby. You are sure about the first story, but you only saw the second one on social media. Speak naturally, in short sentences.",
+    "tutor_goal_en": "Help {name} react to news and check it. Tell {him|her} each story with 'Apparently' or 'I read that'. Let {him|her} ask whether it is true and where you saw it. Then ask if {he|she} has any news, and listen. Be warm and a little funny.",
+    "learner_goal_fr": "Marc te raconte deux infos du quartier. Tu réagis, tu demandes si c'est vrai et d'où ça vient. Puis tu lui annonces ta propre info avec Did you hear about...?",
+    "success_criteria": [
+      "{name} reacted to a piece of news",
+      "{name} asked if the news is true or where it came from",
+      "{name} said {he|she} would check or wait for another source",
+      "{name} started {his|her} own news with 'Did you hear about...?'"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Morning, {name}! Did you hear about the bakery across the street?",
+        "tutor_fr": "Salut {name} ! Tu as entendu parler de la boulangerie d'en face ?",
+        "learner_en": "No. What happened?",
+        "learner_fr": "Non. Qu'est-ce qui s'est passé ?",
+        "accepted_en": [
+          "No. What happened?",
+          "No, what happened?",
+          "No, I didn't. What happened?",
+          "What happened?",
+          "No, tell me!"
+        ]
+      },
+      {
+        "tutor_en": "Apparently, it's closing at the end of the month. The owner is retiring.",
+        "tutor_fr": "Apparemment, elle ferme à la fin du mois. Le propriétaire prend sa retraite.",
+        "learner_en": "Oh no, that's sad! I loved their croissants.",
+        "learner_fr": "Oh non, c'est triste ! J'adorais leurs croissants.",
+        "accepted_en": [
+          "Oh no, that's sad! I loved their croissants.",
+          "Oh no, that's sad!",
+          "That's too bad!",
+          "Oh no! That's too bad.",
+          "Really? That's sad."
+        ]
+      },
+      {
+        "tutor_en": "I know! And there's more. I read that a famous basketball player is opening a restaurant nearby.",
+        "tutor_fr": "Je sais ! Et ce n'est pas tout. J'ai lu qu'un joueur de basket célèbre ouvre un restaurant dans le coin.",
+        "learner_en": "Really? Is that true?",
+        "learner_fr": "Vraiment ? C'est vrai ?",
+        "accepted_en": [
+          "Really? Is that true?",
+          "Is that really true?",
+          "No way! Is that true?",
+          "Is that true?",
+          "Really? Are you sure?"
+        ]
+      },
+      {
+        "tutor_en": "I'm not sure. I only saw it on social media.",
+        "tutor_fr": "Je ne suis pas sûr. Je l'ai seulement vu sur les réseaux sociaux.",
+        "learner_en": "Where did you see that?",
+        "learner_fr": "Tu as vu ça où ?",
+        "accepted_en": [
+          "Where did you see that?",
+          "Where did you hear that?",
+          "Where did you read that?",
+          "Who posted it?",
+          "Where did you see it?"
+        ]
+      },
+      {
+        "tutor_en": "On a fan page. Maybe it's just a rumor.",
+        "tutor_fr": "Sur une page de fans. C'est peut-être juste une rumeur.",
+        "learner_en": "Then let's wait. I'll check another source.",
+        "learner_fr": "Alors attendons. Je vérifierai une autre source.",
+        "accepted_en": [
+          "Then let's wait. I'll check another source.",
+          "Let's wait and check another source.",
+          "I'll check another source.",
+          "I'll check the news.",
+          "Let's wait for more information."
+        ]
+      },
+      {
+        "tutor_en": "Smart. Okay, what about you? Any news?",
+        "tutor_fr": "Bien vu. Et toi ? Des nouvelles ?",
+        "learner_en": "Yes! Did you hear about our studio? I got my first client!",
+        "learner_fr": "Oui ! Tu as entendu parler de notre studio ? J'ai décroché mon premier client !",
+        "accepted_en": [
+          "Yes! Did you hear about our studio? I got my first client!",
+          "Did you hear about our studio?",
+          "Did you hear about my job?",
+          "Yes! I got my first client.",
+          "Did you hear about Bluebird Studio? I have a new client!"
+        ]
+      },
+      {
+        "tutor_en": "No way! Congratulations! The coffee's on me. Large iced coffee?",
+        "tutor_fr": "Pas possible ! Félicitations ! Le café est pour moi. Un grand café glacé ?",
+        "learner_en": "Yes, please! Thank you, Marc!",
+        "learner_fr": "Oui, s'il te plaît ! Merci, Marc !",
+        "accepted_en": [
+          "Yes, please! Thank you, Marc!",
+          "Yes, please!",
+          "Thanks, Marc! Yes, please.",
+          "Thank you! A large iced coffee, please.",
+          "Yes, please. Thanks a lot!"
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Morning, {name}! Did you hear about the bakery across the street?",
+        "tutor_fr": "Salut {name} ! Tu as entendu parler de la boulangerie d'en face ?",
+        "hint_fr": "Dis que tu n'es pas au courant et demande ce qui s'est passé.",
+        "accepted_en": [
+          "No. What happened?",
+          "No, what happened?",
+          "No, I didn't. What happened?",
+          "What happened?",
+          "No, tell me!"
+        ]
+      },
+      {
+        "tutor_en": "Apparently, it's closing at the end of the month. The owner is retiring.",
+        "tutor_fr": "Apparemment, elle ferme à la fin du mois. Le propriétaire prend sa retraite.",
+        "hint_fr": "Réagis : c'est triste, tu adorais leurs croissants.",
+        "accepted_en": [
+          "Oh no, that's sad! I loved their croissants.",
+          "Oh no, that's sad!",
+          "That's too bad!",
+          "Oh no! That's too bad.",
+          "Really? That's sad."
+        ]
+      },
+      {
+        "tutor_en": "I know! And there's more. I read that a famous basketball player is opening a restaurant nearby.",
+        "tutor_fr": "Je sais ! Et ce n'est pas tout. J'ai lu qu'un joueur de basket célèbre ouvre un restaurant dans le coin.",
+        "hint_fr": "Demande si c'est vrai.",
+        "accepted_en": [
+          "Really? Is that true?",
+          "Is that really true?",
+          "No way! Is that true?",
+          "Is that true?",
+          "Really? Are you sure?"
+        ]
+      },
+      {
+        "tutor_en": "I'm not sure. I only saw it on social media.",
+        "tutor_fr": "Je ne suis pas sûr. Je l'ai seulement vu sur les réseaux sociaux.",
+        "hint_fr": "Demande à Marc où il a vu ça.",
+        "accepted_en": [
+          "Where did you see that?",
+          "Where did you hear that?",
+          "Where did you read that?",
+          "Who posted it?",
+          "Where did you see it?"
+        ]
+      },
+      {
+        "tutor_en": "On a fan page. Maybe it's just a rumor.",
+        "tutor_fr": "Sur une page de fans. C'est peut-être juste une rumeur.",
+        "hint_fr": "Dis qu'on va attendre et que tu vas vérifier une autre source.",
+        "accepted_en": [
+          "Then let's wait. I'll check another source.",
+          "Let's wait and check another source.",
+          "I'll check another source.",
+          "I'll check the news.",
+          "Let's wait for more information."
+        ]
+      },
+      {
+        "tutor_en": "Smart. Okay, what about you? Any news?",
+        "tutor_fr": "Bien vu. Et toi ? Des nouvelles ?",
+        "hint_fr": "Annonce à Marc que tu as décroché ton premier client pour Bluebird Studio. Commence par Did you hear about...?",
+        "accepted_en": [
+          "Yes! Did you hear about our studio? I got my first client!",
+          "Did you hear about our studio?",
+          "Did you hear about my job?",
+          "Yes! I got my first client.",
+          "Did you hear about Bluebird Studio? I have a new client!"
+        ]
+      },
+      {
+        "tutor_en": "No way! Congratulations! The coffee's on me. Large iced coffee?",
+        "tutor_fr": "Pas possible ! Félicitations ! Le café est pour moi. Un grand café glacé ?",
+        "hint_fr": "Accepte le café et remercie Marc.",
+        "accepted_en": [
+          "Yes, please! Thank you, Marc!",
+          "Yes, please!",
+          "Thanks, Marc! Yes, please.",
+          "Thank you! A large iced coffee, please.",
+          "Yes, please. Thanks a lot!"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "According the news, it's true.",
+      "right": "According to the news, it's true.",
+      "explain_fr": "Après according, il faut to : according to the news. On ne dit pas « according the »."
+    },
+    {
+      "wrong": "She said me that the store was closed.",
+      "right": "She told me the store was closed.",
+      "explain_fr": "Say n'accepte pas de personne juste derrière : She said that... Pour dire à qui, utilise tell : She told me."
+    },
+    {
+      "wrong": "I listened the news this morning.",
+      "right": "I listened to the news this morning.",
+      "explain_fr": "Listen est toujours suivi de to : listen to the news. Pour « entendre sans le vouloir », dis hear."
+    },
+    {
+      "wrong": "I heard it in the radio.",
+      "right": "I heard it on the radio.",
+      "explain_fr": "À la radio, à la télé et aux infos, on dit on : on the radio, on TV, on the news. On garde in pour le papier : in the newspaper."
+    },
+    {
+      "wrong": "The news are bad today.",
+      "right": "The news is bad today.",
+      "explain_fr": "News finit par un s, mais le mot reste singulier : the news is. Même chose pour information."
+    },
+    {
+      "wrong": "I have an interesting news.",
+      "right": "I have some interesting news.",
+      "explain_fr": "News ne se compte pas, donc pas de a. Dis some news ou a piece of news."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "According the news, it's true.",
+      "choices_en": [
+        "According at the news, it's true.",
+        "According to the news, it's true.",
+        "According of the news, it's true."
+      ],
+      "answer": 1,
+      "explain_fr": "Après according, il faut to : according to the news."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "actual",
+      "choices_fr": [
+        "actuel, d'aujourd'hui",
+        "réel, véritable",
+        "actif"
+      ],
+      "answer": 1,
+      "explain_fr": "Actual veut dire « réel ». Pour « actuel », dis current."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "She said me that the store was closed.",
+      "choices_en": [
+        "She told me the store was closed.",
+        "She said me the store was closing.",
+        "She told that the store was closed."
+      ],
+      "answer": 0,
+      "explain_fr": "Pour dire à qui, utilise told : She told me."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je l'ai entendu à la radio.",
+      "choices_en": [
+        "I heard it in the radio.",
+        "I heard it on the radio.",
+        "I heard it at the radio."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "The news are bad today.",
+      "choices_en": [
+        "The news be bad today.",
+        "The new are bad today.",
+        "The news is bad today."
+      ],
+      "answer": 2,
+      "explain_fr": "News reste singulier : the news is."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai une bonne nouvelle.",
+      "choices_en": [
+        "I have a good news.",
+        "I have good newses.",
+        "I have some good news."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I listened the news this morning.",
+      "choices_en": [
+        "I listen the news this morning.",
+        "I listened to the news this morning.",
+        "I heard the news this morning to."
+      ],
+      "answer": 1,
+      "explain_fr": "Listen est toujours suivi de to : listen to the news."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "journal",
+      "choices_fr": [
+        "journal télévisé",
+        "carnet, revue spécialisée",
+        "journaliste"
+      ],
+      "answer": 1,
+      "explain_fr": "Journal veut dire « carnet » ou « revue spécialisée ». Le journal télévisé se dit the news."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis les infos sur mon téléphone.",
+      "choices_en": [
+        "I follow the news on my phone.",
+        "I follow the news in my phone.",
+        "I follow the informations on my phone."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Selon la radio, le pont est fermé.",
+      "choices_en": [
+        "According the radio, the bridge is closed.",
+        "Following the radio, the bridge is closed.",
+        "According to the radio, the bridge is closed."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "false_friend",
+      "word_en": "demand",
+      "choices_fr": [
+        "demander poliment",
+        "exiger, réclamer",
+        "démentir"
+      ],
+      "answer": 1,
+      "explain_fr": "Demand veut dire « exiger ». Pour « demander », dis ask."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I have an interesting news.",
+      "choices_en": [
+        "I have an interesting new.",
+        "I have some interesting news.",
+        "I have interestings news."
+      ],
+      "answer": 1,
+      "explain_fr": "News ne se compte pas : dis some news ou a piece of news."
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte une info que tu as lue ou entendue cette semaine : ce qui s'est passé, d'où elle vient et ce que tu en penses.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Apparently, forty thousand homes lost power.",
+      "question_fr": "Que dit-on ?",
+      "choices_fr": [
+        "Le courant va être coupé demain.",
+        "Quarante mille foyers ont perdu le courant, à ce qu'on dit.",
+        "Quarante mille foyers ont retrouvé le courant."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "According to the radio, the subway is back to normal.",
+      "choices_fr": [
+        "La radio annonce la fermeture du métro.",
+        "La radio parle d'un nouveau métro.",
+        "D'après la radio, le métro fonctionne de nouveau normalement."
+      ],
+      "answer": 2
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Priya saw a post about a canceled project.",
+      "statement_fr": "Priya a vu une publication sur un projet annulé.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "The post about the bike lane was true.",
+      "statement_fr": "La publication sur la piste cyclable était vraie.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Did you hear about the storm?"
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Thankfully, nobody got hurt."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "Apparently, the concert was canceled.",
+      "gap": "Apparently",
+      "choices_en": [
+        "Absolutely",
+        "Apparently",
+        "Actually"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "stress",
+      "heard": "a protest",
+      "other": "to protest"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : tu as entendu parler de la tempête ?",
+      "accepted_en": [
+        "Did you hear about the storm?",
+        "Have you heard about the storm?",
+        "Did you hear about the snowstorm?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : apparemment, le festival est annulé.",
+      "accepted_en": [
+        "Apparently, the festival is canceled.",
+        "Apparently, the festival is canceled.",
+        "Apparently, the festival was canceled.",
+        "Apparently the festival is canceled."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "According to the news, nobody was hurt.",
+      "text_fr": "D'après les infos, personne n'a été blessé."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Un ami te dit que le métro est fermé toute la semaine. Tu doutes : demande si c'est vrai.",
+      "accepted_en": [
+        "Is that really true?",
+        "Is that true?",
+        "Really? Is that true?",
+        "Are you sure?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu veux savoir d'où vient l'info de Jess.",
+      "accepted_en": [
+        "Where did you hear that?",
+        "Where did you read that?",
+        "Where did you hear it?",
+        "Where did you hear that from?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Can you summarize it for me?",
+      "text_fr": "Tu peux me le résumer ?"
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu réagis à une info incroyable : le festival a attiré cent mille personnes.",
+      "accepted_en": [
+        "No way!",
+        "That's crazy!",
+        "Wow, that's crazy!",
+        "Are you serious?",
+        "Seriously?"
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "resident",
+          "fr": "résident, habitant"
+        },
+        {
+          "en": "driver",
+          "fr": "conducteur"
+        },
+        {
+          "en": "update",
+          "fr": "mise à jour, nouvelles"
+        },
+        {
+          "en": "reporter",
+          "fr": "journaliste"
+        },
+        {
+          "en": "record",
+          "fr": "record"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "avertir, prévenir",
+      "choices_en": [
+        "warn",
+        "wear",
+        "worry"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "actual",
+      "choices_fr": [
+        "actuel, d'aujourd'hui",
+        "réel, véritable",
+        "actif"
+      ],
+      "answer": 1,
+      "explain_fr": "Actual veut dire « réel ». Pour « actuel », dis current."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "se plaindre",
+      "choices_en": [
+        "compare",
+        "complain",
+        "complete"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "hurt",
+          "fr": "blessé"
+        },
+        {
+          "en": "restore",
+          "fr": "rétablir"
+        },
+        {
+          "en": "rise",
+          "fr": "augmenter, monter"
+        },
+        {
+          "en": "approve",
+          "fr": "approuver"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "journal",
+      "choices_fr": [
+        "journal télévisé",
+        "carnet, revue spécialisée",
+        "journaliste"
+      ],
+      "answer": 1,
+      "explain_fr": "Journal veut dire « carnet » ou « revue spécialisée ». Le journal télévisé se dit the news."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "controversé, qui fait polémique",
+      "choices_en": [
+        "convenient",
+        "controversial",
+        "contrary"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "demand",
+      "choices_fr": [
+        "demander poliment",
+        "exiger, réclamer",
+        "démentir"
+      ],
+      "answer": 1,
+      "explain_fr": "Demand veut dire « exiger ». Pour « demander », dis ask."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "D'après la radio, il va neiger.",
+      "answer_en": "According to the radio, it's going to snow."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Elle m'a dit que le magasin était fermé.",
+      "answer_en": "She told me the store was closed."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "He told me the concert was canceled.",
+      "gap": "told",
+      "choices_en": [
+        "said",
+        "told",
+        "talked"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "According the news, it's true.",
+      "choices_en": [
+        "According to the news, it's true.",
+        "According at the news, it's true.",
+        "According of the news, it's true."
+      ],
+      "answer": 0,
+      "explain_fr": "Après according, il faut to."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I have an interesting news.",
+      "choices_en": [
+        "I have an interesting new.",
+        "I have some interesting news.",
+        "I have interestings news."
+      ],
+      "answer": 1,
+      "explain_fr": "News ne se compte pas : dis some news."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "The news are bad today.",
+      "choices_en": [
+        "The news be bad today.",
+        "The new are bad today.",
+        "The news is bad today."
+      ],
+      "answer": 2,
+      "explain_fr": "News reste singulier : the news is."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai lu ça dans le journal.",
+      "choices_en": [
+        "I read it on the newspaper.",
+        "I read it at the newspaper.",
+        "I read it in the newspaper."
+      ],
+      "answer": 2
+    }
+  ],
+  "culture_fr": "À New York, tu peux suivre les infos en anglais à la radio publique ou sur les chaînes locales, et beaucoup de quartiers ont leur petit journal gratuit. En hiver, la météo fait souvent la une : une tempête de neige se dit a snowstorm, et un avertissement officiel se dit a weather warning. Et quand le métro a un souci, toute la ville en parle : The trains are delayed again!",
+  "tip_ids": [
+    "tip-a-news-59"
+  ],
+  "mission_ids": []
+}

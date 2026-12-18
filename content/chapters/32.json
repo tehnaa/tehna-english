@@ -1,0 +1,1766 @@
+{
+  "number": 32,
+  "level": "B1",
+  "title_fr": "Parler à un client",
+  "title_en": "Talking to a client",
+  "can_do_fr": "Je sais mener un premier appel client pour un site web : budget, délais, reformuler",
+  "vocab": [
+    "account",
+    "advantage",
+    "attach",
+    "basic",
+    "capability",
+    "clearly",
+    "confidence",
+    "consistent",
+    "creative",
+    "criteria",
+    "digital",
+    "discuss",
+    "discussion",
+    "extension",
+    "extensive",
+    "extremely",
+    "financial",
+    "further",
+    "improve",
+    "maximum",
+    "outline",
+    "page",
+    "primary",
+    "profile",
+    "quote",
+    "rate",
+    "reduction",
+    "relevant",
+    "responsible",
+    "risk",
+    "target",
+    "task",
+    "technical",
+    "trend",
+    "trial",
+    "vary",
+    "weekly",
+    "monthly",
+    "precisely",
+    "relatively"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      },
+      {
+        "name": "Sarah",
+        "persona_id": "sarah",
+        "voice": "af_sarah"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "{name}",
+        "en": "Hi Sarah, this is {name} from Bluebird Studio. Thanks for taking the time to talk.",
+        "fr": "Bonjour Sarah, c'est {name} de Bluebird Studio. Merci de prendre le temps de me parler."
+      },
+      {
+        "speaker": "Sarah",
+        "en": "Hi {name}! Of course. So, I make handmade candles, and I need a better website. My old page is a mess.",
+        "fr": "Bonjour {name} ! Bien sûr. Alors, je fabrique des bougies artisanales et j'ai besoin d'un meilleur site. Ma vieille page est un désastre."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Got it. Can you tell me a bit more about your business?",
+        "fr": "Compris. Pouvez-vous m'en dire un peu plus sur votre entreprise ?"
+      },
+      {
+        "speaker": "Sarah",
+        "en": "Sure. I sell mostly through my social media account, but people keep asking for an online store. I want to show my products clearly, and I want it to look creative.",
+        "fr": "Bien sûr. Je vends surtout via mon compte sur les réseaux sociaux, mais les gens me demandent toujours une boutique en ligne. Je veux présenter mes produits clairement, avec un look créatif."
+      },
+      {
+        "speaker": "{name}",
+        "en": "That makes sense. What's your budget for this project?",
+        "fr": "Je comprends. Quel est votre budget pour ce projet ?"
+      },
+      {
+        "speaker": "Sarah",
+        "en": "I was thinking around three thousand dollars. Is that realistic?",
+        "fr": "Je pensais à environ trois mille dollars. C'est réaliste ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "For a basic online store, yes. And when do you need it by?",
+        "fr": "Pour une boutique en ligne simple, oui. Et pour quand en avez-vous besoin ?"
+      },
+      {
+        "speaker": "Sarah",
+        "en": "Ideally by the end of November, before the holiday rush. Is that possible?",
+        "fr": "Idéalement avant la fin novembre, avant la ruée des fêtes. C'est possible ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "It's tight, but it's doable. Let me make sure I got that right. You need an online store with payments, a budget around three thousand, and a launch by November 30.",
+        "fr": "C'est serré, mais faisable. Laissez-moi vérifier que j'ai bien compris. Vous voulez une boutique en ligne avec paiement, un budget d'environ trois mille dollars et un lancement avant le 30 novembre."
+      },
+      {
+        "speaker": "Sarah",
+        "en": "Precisely! That's exactly it.",
+        "fr": "Exactement ! C'est tout à fait ça."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Great. I'll send you a quote and a short outline by Friday. Does that work?",
+        "fr": "Parfait. Je vous envoie un devis et un petit plan d'ici vendredi. Ça vous convient ?"
+      },
+      {
+        "speaker": "Sarah",
+        "en": "That works. Looking forward to it!",
+        "fr": "Ça me va. J'ai hâte !"
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I make handmade candles.",
+      "question_fr": "Que vend Sarah ?",
+      "choices_fr": [
+        "Des savons",
+        "Des bougies artisanales",
+        "Des gâteaux"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Sarah mostly sells through social media.",
+      "statement_fr": "Sarah vend surtout via les réseaux sociaux.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What's your budget for this project?",
+      "question_fr": "Que demande {name} ?",
+      "choices_fr": [
+        "Quand le site doit être prêt",
+        "Quelle couleur elle préfère",
+        "Combien Sarah veut dépenser"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Sarah needs the website before the holiday rush.",
+      "statement_fr": "Sarah a besoin du site avant la ruée des fêtes.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Let me make sure I got that right.",
+      "question_fr": "Pourquoi {name} dit ça ?",
+      "choices_fr": [
+        "Pour vérifier qu'{il|elle} a bien compris",
+        "Pour changer de sujet",
+        "Pour refuser le projet"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} will send the quote on Monday.",
+      "statement_fr": "{name} enverra le devis lundi.",
+      "answer": false
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "Sarah's old page is great.",
+      "statement_fr": "La vieille page de Sarah est excellente.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Sarah wants an online store.",
+      "statement_fr": "Sarah veut une boutique en ligne.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Sarah's budget is around three thousand dollars.",
+      "statement_fr": "Le budget de Sarah est d'environ trois mille dollars.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Sarah needs the site by the end of December.",
+      "statement_fr": "Sarah a besoin du site avant la fin décembre.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} thinks the deadline is easy.",
+      "statement_fr": "{name} pense que le délai est facile.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} says the deadline is tight, but doable.",
+      "statement_fr": "{name} dit que le délai est serré, mais faisable.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Sarah wants to take payments on the site.",
+      "statement_fr": "Sarah veut pouvoir encaisser des paiements sur le site.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Sarah agrees with {name}'s summary.",
+      "statement_fr": "Sarah est d'accord avec le résumé de {name}.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'll send you a quote and a short outline by Friday.",
+      "question_fr": "Que va envoyer {name} ?",
+      "choices_fr": [
+        "Un contrat signé",
+        "Une facture",
+        "Un devis et un plan"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Looking forward to it!",
+      "question_fr": "Que veut dire Sarah ?",
+      "choices_fr": [
+        "Elle est inquiète.",
+        "Elle a hâte.",
+        "Elle n'est pas sûre."
+      ],
+      "answer": 1
+    }
+  ],
+  "chunks": [
+    {
+      "en": "Thanks for taking the time to talk.",
+      "fr": "Merci de prendre le temps de me parler.",
+      "note_fr": "Une phrase d'ouverture très courante au début d'un appel d'affaires."
+    },
+    {
+      "en": "Can you tell me a bit more about your business?",
+      "fr": "Pouvez-vous m'en dire un peu plus sur votre entreprise ?",
+      "note_fr": "A bit more veut dire « un peu plus ». C'est poli et ça invite le client à parler."
+    },
+    {
+      "en": "What's your budget for this project?",
+      "fr": "Quel est votre budget pour ce projet ?",
+      "note_fr": "Une question directe, mais tout à fait normale en affaires. Budget se prononce « BUD-jit »."
+    },
+    {
+      "en": "When do you need it by?",
+      "fr": "Pour quand en avez-vous besoin ?",
+      "note_fr": "By + une date veut dire « au plus tard à cette date ». Le by reste à la fin de la phrase."
+    },
+    {
+      "en": "What's your main goal for the website?",
+      "fr": "Quel est l'objectif principal de votre site ?",
+      "note_fr": "Main goal veut dire « objectif principal ». Tu peux aussi dire primary goal."
+    },
+    {
+      "en": "It's tight, but it's doable.",
+      "fr": "C'est serré, mais c'est faisable.",
+      "note_fr": "Tight veut dire « serré », pour un délai ou un budget. Doable veut dire « faisable »."
+    },
+    {
+      "en": "Let me make sure I got that right.",
+      "fr": "Laissez-moi vérifier que j'ai bien compris.",
+      "note_fr": "I got that right veut dire « j'ai bien compris ». Parfait juste avant de reformuler."
+    },
+    {
+      "en": "Let's make sure we're on the same page.",
+      "fr": "Assurons-nous d'être d'accord.",
+      "note_fr": "On the same page veut dire « sur la même longueur d'onde ». Très courant en réunion."
+    },
+    {
+      "en": "I'll send you a quote by Friday.",
+      "fr": "Je vous envoie un devis d'ici vendredi.",
+      "note_fr": "Quote veut dire « devis ». Avec by, tu donnes une date limite précise."
+    },
+    {
+      "en": "Does that work for you?",
+      "fr": "Ça vous convient ?",
+      "note_fr": "Pratique pour confirmer une date, un prix ou un plan. La réponse classique : That works."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "Thanks for taking the time to talk.",
+      "text_fr": "Merci de prendre le temps de me parler."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What's your budget for this project?",
+      "choices_fr": [
+        "Quel est votre budget pour ce projet ?",
+        "Quel est votre délai pour ce projet ?",
+        "Quelle est votre priorité pour ce projet ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande son budget à la cliente.",
+      "accepted_en": [
+        "What's your budget for this project?",
+        "What's your budget?",
+        "What is your budget for this project?",
+        "What is your budget?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Pour quand en avez-vous besoin ?",
+      "choices_en": [
+        "When you need it by?",
+        "When do you need it by?",
+        "When do you need by it?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "It's tight, but it's doable.",
+      "text_fr": "C'est serré, mais c'est faisable."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Let me make sure I got that right.",
+      "choices_fr": [
+        "Laissez-moi vous rappeler.",
+        "Laissez-moi corriger mon erreur.",
+        "Laissez-moi vérifier que j'ai bien compris."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que le délai est serré mais faisable.",
+      "accepted_en": [
+        "It's tight, but it's doable.",
+        "It's tight, but doable.",
+        "It's tight, but we can do it.",
+        "It's tight, but possible."
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "a quote",
+          "fr": "un devis"
+        },
+        {
+          "en": "a deadline",
+          "fr": "une date limite"
+        },
+        {
+          "en": "a goal",
+          "fr": "un objectif"
+        },
+        {
+          "en": "tight",
+          "fr": "serré"
+        }
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Quel est l'objectif principal du site ?",
+      "choices_en": [
+        "What's the main goal of the website?",
+        "Which is the main goal of the website?",
+        "What's the goal main of the website?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Can you tell me a bit more about your business?",
+      "text_fr": "Pouvez-vous m'en dire un peu plus sur votre entreprise ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Does that work for you?",
+      "choices_fr": [
+        "Ça fonctionne sur votre ordinateur ?",
+        "Vous travaillez pour moi ?",
+        "Ça vous convient ?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : assurons-nous d'être d'accord.",
+      "accepted_en": [
+        "Let's make sure we're on the same page.",
+        "Let's make sure we are on the same page.",
+        "Let me make sure we're on the same page.",
+        "Are we on the same page?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je vous envoie un devis vendredi.",
+      "choices_en": [
+        "I send you a quote at Friday.",
+        "I'll send you a quote by Friday.",
+        "I'll send to you quote by Friday."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I'll send you a quote by Friday.",
+      "text_fr": "Je vous envoie un devis d'ici vendredi."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What's your main goal for the website?",
+      "question_fr": "Que demande {name} ?",
+      "choices_fr": [
+        "L'objectif principal du site",
+        "La couleur du site",
+        "Le prix du site"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande si ça lui convient.",
+      "accepted_en": [
+        "Does that work for you?",
+        "Does that work?",
+        "Is that OK with you?",
+        "Does this work for you?"
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "What's your budget?",
+          "fr": "Quel est votre budget ?"
+        },
+        {
+          "en": "When do you need it by?",
+          "fr": "Pour quand en avez-vous besoin ?"
+        },
+        {
+          "en": "It's tight.",
+          "fr": "C'est serré."
+        },
+        {
+          "en": "Does that work?",
+          "fr": "Ça vous convient ?"
+        }
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Assurons-nous d'être d'accord.",
+      "choices_en": [
+        "Let's make sure we are in the same page.",
+        "Let's make sure we're on the same page.",
+        "Let's do sure we're on the same page."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Remercie la cliente d'avoir pris du temps.",
+      "accepted_en": [
+        "Thanks for taking the time to talk.",
+        "Thank you for taking the time to talk.",
+        "Thanks for taking the time.",
+        "Thanks for your time."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's tight, but it's doable.",
+      "choices_fr": [
+        "C'est facile, mais long.",
+        "C'est cher, mais utile.",
+        "C'est serré, mais faisable."
+      ],
+      "answer": 2
+    }
+  ],
+  "pattern": {
+    "title_fr": "Reformuler pour vérifier : So you need..., right?",
+    "explain_fr": "Pour être {sûr|sûre} d'avoir bien compris, redis ce que le client a dit avec tes mots. Commence par So... ou If I understand correctly..., puis termine par right? ou is that correct? avec la voix qui monte.",
+    "examples": [
+      {
+        "en": "So you need an online store, right?",
+        "fr": "Donc vous avez besoin d'une boutique en ligne, c'est bien ça ?"
+      },
+      {
+        "en": "If I understand correctly, your budget is three thousand dollars.",
+        "fr": "Si je comprends bien, votre budget est de trois mille dollars."
+      },
+      {
+        "en": "Let me make sure I got that right: you need it by November 30.",
+        "fr": "Laissez-moi vérifier que j'ai bien compris : vous en avez besoin avant le 30 novembre."
+      },
+      {
+        "en": "So the main goal is to sell more online, is that correct?",
+        "fr": "Donc l'objectif principal est de vendre plus en ligne, c'est correct ?"
+      },
+      {
+        "en": "You're saying the old site is too slow, right?",
+        "fr": "Vous dites que l'ancien site est trop lent, c'est bien ça ?"
+      },
+      {
+        "en": "Just to confirm, you want payments in US dollars.",
+        "fr": "Juste pour confirmer, vous voulez des paiements en dollars américains."
+      },
+      {
+        "en": "So we agree on a weekly call. Is that right?",
+        "fr": "Donc on est d'accord sur un appel chaque semaine. C'est bien ça ?"
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Donc vous avez besoin d'une boutique en ligne, c'est ça ?",
+      "answer_en": "So you need an online store, right?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "So you need an online store, right?",
+      "gap": "right",
+      "choices_en": [
+        "right",
+        "wrong",
+        "sure"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Reformule : votre budget est d'environ trois mille dollars.",
+      "accepted_en": [
+        "So your budget is around three thousand dollars, right?",
+        "If I understand correctly, your budget is around three thousand dollars.",
+        "So your budget is about three thousand dollars, right?",
+        "Your budget is around three thousand dollars, correct?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Si je comprends bien, vous voulez lancer en novembre.",
+      "choices_en": [
+        "If I understand correctly, you want to launch in November.",
+        "If I understand good, you want to launch in November.",
+        "If I understand correctly, you want launching in November."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "So you want a website, isn't it?",
+      "choices_en": [
+        "So you want a website, is it?",
+        "So you want a website, no?",
+        "So you want a website, right?"
+      ],
+      "answer": 2,
+      "explain_fr": "En anglais, on ne dit pas « isn't it ? » ni « no ? » à la fin. Utilise right? ou is that correct?"
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Laissez-moi vérifier que j'ai bien compris.",
+      "answer_en": "Let me make sure I got that right."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "The main risk is the deadline.",
+      "gap": "risk",
+      "choices_en": [
+        "task",
+        "rate",
+        "risk"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : l'objectif principal est d'améliorer les ventes.",
+      "accepted_en": [
+        "The primary goal is to improve sales.",
+        "The main goal is to improve sales.",
+        "The main goal is to improve your sales.",
+        "The primary goal is to improve your sales."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Quel est votre budget maximum ?",
+      "choices_en": [
+        "What's your budget maximum?",
+        "What's your maximum budget?",
+        "What are your maximum budget?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Can we discuss about the budget?",
+      "choices_en": [
+        "Can we discuss the budget?",
+        "Can we discuss on the budget?",
+        "Can we discuss of the budget?"
+      ],
+      "answer": 0,
+      "explain_fr": "Discuss se construit sans préposition : discuss the budget. On dit en revanche have a discussion about the budget."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je vous envoie un devis cette semaine.",
+      "answer_en": "I'll send you a quote this week."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I'll attach the outline to my email.",
+      "gap": "attach",
+      "choices_en": [
+        "attach",
+        "attend",
+        "attack"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : les prix varient selon le projet.",
+      "accepted_en": [
+        "Prices vary depending on the project.",
+        "Prices vary from project to project.",
+        "The price varies depending on the project.",
+        "Prices vary by project."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "On fait un point chaque semaine.",
+      "choices_en": [
+        "We have a week check-in.",
+        "We have a weekly check-in.",
+        "We have a weeks check-in."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm completely agree with you.",
+      "choices_en": [
+        "I'm completely agreed with you.",
+        "I completely agree to you.",
+        "I completely agree with you."
+      ],
+      "answer": 2,
+      "explain_fr": "Agree est un verbe : pas de am devant. I agree with you."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : le délai est extrêmement serré.",
+      "accepted_en": [
+        "The deadline is extremely tight.",
+        "The deadline is really tight.",
+        "The deadline is very tight."
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "A basic site is relatively cheap.",
+      "gap": "relatively",
+      "choices_en": [
+        "relatively",
+        "relative",
+        "relation"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Pouvez-vous être plus précis sur le délai ?",
+      "choices_en": [
+        "Can you be more specific about the deadline?",
+        "Can you be more specifically about the deadline?",
+        "Can you precise the deadline?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Qui est responsable des photos ?",
+      "answer_en": "Who is responsible for the photos?"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : ça va améliorer la vitesse du site.",
+      "accepted_en": [
+        "It will improve the speed of the site.",
+        "It will improve the site speed.",
+        "This will improve the speed of your site.",
+        "It will improve the site's speed."
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "One advantage of a custom site is speed.",
+      "gap": "advantage",
+      "choices_en": [
+        "advance",
+        "advantage",
+        "average"
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Do you have any informations?",
+      "choices_en": [
+        "Do you have an information?",
+        "Do you have some informations?",
+        "Do you have any information?"
+      ],
+      "answer": 2,
+      "explain_fr": "Information ne prend jamais de s et on ne dit pas an information. Dis any information."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Si je comprends bien, vous voulez une réduction du prix.",
+      "choices_en": [
+        "If I understand correct, you want a price reduction.",
+        "If I understand correctly, you want a price reduction.",
+        "If I understand correctly, you want reduction price."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Donc on est d'accord sur le prix, c'est bien ça ?",
+      "answer_en": "So we agree on the price, is that correct?"
+    }
+  ],
+  "sound": {
+    "contrast_id": "intonation",
+    "tip_fr": "Une question qui attend oui ou non monte à la fin : Is that correct? Une question en what, when ou how descend : What's your budget? Pour vérifier avec right?, ta voix monte aussi. Une phrase qui affirme descend. Surtout, ne reste pas sur une note plate.",
+    "words": [
+      "budget",
+      "deadline",
+      "correct",
+      "right",
+      "payments",
+      "website"
+    ],
+    "sentences": [
+      "What's your budget?",
+      "So you need an online store, right?",
+      "Is that correct?",
+      "When do you need it by?"
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "Let me make sure I got that right.",
+      "natural": "Lemme make sure I got that right.",
+      "tip_fr": "Let me se colle en « lemme »."
+    },
+    {
+      "careful": "What are you looking for?",
+      "natural": "Whatcha lookin' for?",
+      "tip_fr": "What are you devient « whatcha » et le g de looking tombe."
+    },
+    {
+      "careful": "It's kind of tight.",
+      "natural": "It's kinda tight.",
+      "tip_fr": "Kind of se dit « kinda » : il adoucit la phrase."
+    },
+    {
+      "careful": "I'm going to send you a quote.",
+      "natural": "I'm gonna send you a quote.",
+      "tip_fr": "Going to devient « gonna » dans presque toutes les phrases parlées."
+    },
+    {
+      "careful": "Did you get my email?",
+      "natural": "Didja get my email?",
+      "tip_fr": "Did you se colle en « didja »."
+    },
+    {
+      "careful": "Do you want to talk about the budget?",
+      "natural": "Dya wanna talk about the budget?",
+      "tip_fr": "Do you want to se réduit en « dya wanna »."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Tu commences l'appel. Remercie Sarah de prendre le temps de te parler.",
+      "accepted_en": [
+        "Thanks for taking the time to talk.",
+        "Thank you for taking the time to talk.",
+        "Thanks for taking the time.",
+        "Thank you for your time."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux en savoir plus sur son entreprise.",
+      "accepted_en": [
+        "Can you tell me a bit more about your business?",
+        "Could you tell me more about your business?",
+        "Can you tell me more about your business?",
+        "Tell me a bit about your business."
+      ]
+    },
+    {
+      "prompt_fr": "Demande-lui son budget.",
+      "accepted_en": [
+        "What's your budget for this project?",
+        "What is your budget?",
+        "What's your budget?",
+        "What budget do you have in mind?"
+      ]
+    },
+    {
+      "prompt_fr": "Demande-lui pour quand elle a besoin du site.",
+      "accepted_en": [
+        "When do you need it by?",
+        "When do you need it?",
+        "What's your deadline?",
+        "When do you need the website by?"
+      ]
+    },
+    {
+      "prompt_fr": "Demande quel est l'objectif principal du site.",
+      "accepted_en": [
+        "What's your main goal for the website?",
+        "What's the main goal of the website?",
+        "What is your primary goal?",
+        "What's your primary goal for the website?"
+      ]
+    },
+    {
+      "prompt_fr": "Sarah dit : « I need it in two weeks. » Dis que c'est serré mais faisable.",
+      "accepted_en": [
+        "It's tight, but it's doable.",
+        "It's tight, but doable.",
+        "That's tight, but it's possible.",
+        "It's tight, but we can do it."
+      ]
+    },
+    {
+      "prompt_fr": "Sarah explique ce qu'elle veut. Reformule pour vérifier : une boutique en ligne avec paiement et trois mille dollars de budget.",
+      "accepted_en": [
+        "So you need an online store with payments, and your budget is around three thousand dollars, right?",
+        "Let me make sure I got that right. You need an online store with payments.",
+        "If I understand correctly, you need an online store, and your budget is three thousand.",
+        "So you need an online store, right?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux vérifier que vous êtes d'accord sur tout.",
+      "accepted_en": [
+        "Let's make sure we're on the same page.",
+        "Are we on the same page?",
+        "Just to make sure we're on the same page.",
+        "Are we on the same page, then?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu promets le devis pour vendredi.",
+      "accepted_en": [
+        "I'll send you a quote by Friday.",
+        "I'll send you the quote by Friday.",
+        "I'll send the quote by Friday.",
+        "You'll get the quote by Friday."
+      ]
+    },
+    {
+      "prompt_fr": "Sarah demande un prix tout de suite. Tu veux y réfléchir.",
+      "accepted_en": [
+        "Let me get back to you on that.",
+        "Let me get back to you.",
+        "I'll get back to you on that.",
+        "Let me think about it and get back to you."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir si un rendez-vous lundi lui convient.",
+      "accepted_en": [
+        "Does Monday work for you?",
+        "Does that work for you?",
+        "Would Monday work for you?",
+        "Is Monday OK for you?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu termines l'appel poliment.",
+      "accepted_en": [
+        "Thanks again. Talk soon!",
+        "Thanks again for your time.",
+        "Great talking to you. Talk soon!",
+        "Thank you! Talk to you soon."
+      ]
+    }
+  ],
+  "dictation": [
+    "Thanks for taking the time to talk today.",
+    "My old page is a mess, and I need a better one.",
+    "I want to show my products clearly.",
+    "What's your maximum budget for this project?",
+    "I'll attach the outline to my email.",
+    "Let's discuss the technical details on Monday.",
+    "Prices vary depending on the size of the project.",
+    "What are your criteria for a good website?",
+    "We can have a weekly call to share news.",
+    "Let me make sure I got that right.",
+    "Your target customers are mostly young women, right?",
+    "I'll send you a quote and a short outline by Friday."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "sarah",
+      "text_en": "Hi {name}, it's Sarah. I've been thinking about our call. I'm extremely excited about the project, but I'm not very good with digital stuff, and I'm a little worried about the deadline. Can you tell me what the biggest risk is? And what's the first thing you need from me?",
+      "text_fr": "Bonjour {name}, c'est Sarah. J'ai repensé à notre appel. Je suis extrêmement enthousiaste pour le projet, mais je ne suis pas très douée avec le numérique, et le délai m'inquiète un peu. Pouvez-vous me dire quel est le plus gros risque ? Et quelle est la première chose dont vous avez besoin de ma part ?",
+      "expected_keywords": [
+        "deadline",
+        "risk",
+        "photos",
+        "content",
+        "time",
+        "text",
+        "logo",
+        "need"
+      ]
+    },
+    {
+      "persona_id": "sarah",
+      "text_en": "Hi {name}, Sarah again. I got your quote, thank you. It's a bit above my budget, though. I have some financial limits right now. Is there any chance of a small reduction? I can send you all the relevant photos this week to save you time. Let me know what you think.",
+      "text_fr": "Bonjour {name}, c'est encore Sarah. J'ai reçu votre devis, merci. C'est un peu au-dessus de mon budget, pourtant. J'ai quelques limites financières en ce moment. Y a-t-il une chance d'avoir une petite réduction ? Je peux vous envoyer toutes les photos utiles cette semaine pour vous faire gagner du temps. Dites-moi ce que vous en pensez.",
+      "expected_keywords": [
+        "budget",
+        "discount",
+        "price",
+        "reduce",
+        "smaller",
+        "package",
+        "photos",
+        "yes"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}! I heard you had your first client call today. How did it go? What does your client need, and when does she need it? Tell me everything. I'm so proud of you!",
+      "text_fr": "Salut {name} ! Il paraît que tu as eu ton premier appel client aujourd'hui. Ça s'est passé comment ? De quoi ta cliente a-t-elle besoin, et pour quand ? Raconte-moi tout. Je suis trop fière de toi !",
+      "expected_keywords": [
+        "need",
+        "needs",
+        "website",
+        "wants",
+        "week",
+        "month",
+        "went",
+        "well"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "email",
+    "text_en": "Hi Sarah, thanks again for the call today. It was great to learn about your candle business. Here is a quick summary, to make sure we are on the same page. Goal: an online store with secure payments, so your customers can buy directly from your social media profile. The site will have the capability to accept cards and mobile payments. Budget: around 3,000 dollars. Deadline: November 30. Our first step is a short discussion about your brand. I will keep the design consistent with your packaging: warm colors, simple and creative. I will follow current design trends, but I will not overdo it. Your first task is to send me your logo and all relevant photos. After that, I will build the store in three weeks and send you a weekly update. Before launch, we will do a trial run of the checkout. I have attached a short outline and a quote. The quote includes hosting and one month of support. Monthly support after that is 60 dollars. Extra changes are charged at an hourly rate of 50 dollars. Please tell me if anything is wrong or if you need further information. Our studio has extensive experience with online stores, and I have full confidence that we can launch on time. Best, {name}, Bluebird Studio",
+    "text_fr": "Bonjour Sarah, merci encore pour l'appel d'aujourd'hui. C'était très intéressant de découvrir votre activité de bougies. Voici un petit résumé, pour être sûrs d'être d'accord. Objectif : une boutique en ligne avec paiement sécurisé, pour que vos clients puissent acheter directement depuis votre profil sur les réseaux sociaux. Le site pourra accepter les cartes et les paiements sur mobile. Budget : environ 3 000 dollars. Date limite : le 30 novembre. Notre première étape est une courte discussion sur votre marque. Je garderai un design cohérent avec vos emballages : des couleurs chaudes, simple et créatif. Je suivrai les tendances actuelles du design, mais sans en faire trop. Votre première tâche est de m'envoyer votre logo et toutes les photos utiles. Ensuite, je construirai la boutique en trois semaines et je vous enverrai un point chaque semaine. Avant le lancement, nous ferons un essai de la caisse en ligne. J'ai joint un petit plan et un devis. Le devis comprend l'hébergement et un mois de support. Le support mensuel ensuite coûte 60 dollars. Les modifications en plus sont facturées au tarif horaire de 50 dollars. Dites-moi si quelque chose ne va pas ou si vous avez besoin d'autres informations. Notre studio a une longue expérience des boutiques en ligne, et je suis tout à fait {confiant|confiante} que nous pourrons lancer à temps. Cordialement, {name}, Bluebird Studio",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Quel est l'objectif de la boutique ?",
+        "choices_en": [
+          "To let customers buy directly from social media",
+          "To publish a blog",
+          "To show photos only"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The budget is around 3,000 dollars.",
+        "statement_fr": "Le budget est d'environ 3 000 dollars.",
+        "answer": true
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The deadline is November 15.",
+        "statement_fr": "La date limite est le 15 novembre.",
+        "answer": false
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "I will send you a weekly update.",
+        "question_fr": "Que fera {name} chaque semaine ?",
+        "choices_fr": [
+          "Appeler un autre client",
+          "Envoyer un point sur le projet",
+          "Changer le prix"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Combien de temps pour construire la boutique ?",
+        "choices_en": [
+          "Three days",
+          "Three months",
+          "Three weeks"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The quote includes one month of support.",
+        "statement_fr": "Le devis comprend un mois de support.",
+        "answer": true
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Dis : je vous envoie un devis cette semaine.",
+        "accepted_en": [
+          "I'll send you a quote this week.",
+          "I'll send you the quote this week.",
+          "I'm sending you a quote this week."
+        ]
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "I have full confidence that we can launch on time.",
+        "text_fr": "Je suis tout à fait {confiant|confiante} que nous pourrons lancer à temps."
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "sarah",
+    "scenario_en": "You are Sarah, an American who makes handmade candles in Boston and sells them mostly on social media. {name} works at Bluebird Studio, a small web agency in Brooklyn, and is calling you for a first client call about an online store. Your budget is around three thousand dollars (you could go up to thirty-five hundred if needed) and you need the site by the end of November. You like designs that are creative but simple. Speak naturally at a normal pace, but rephrase if {name} doesn't understand. If {name} doesn't check the details, stay a little vague so {he|she} has to ask questions.",
+    "tutor_goal_en": "Help {name} run a first client call: thank the client, ask about her business, ask about the budget and the deadline, reformulate her needs to check them, and end by promising a quote. Correct {him|her} gently, one thing at a time.",
+    "learner_goal_fr": "Tu mènes le premier appel avec Sarah : tu la remercies, tu poses des questions sur son entreprise, son budget et son délai, tu reformules pour vérifier, puis tu promets un devis.",
+    "success_criteria": [
+      "{name} thanked Sarah and asked about her business",
+      "{name} asked about the budget",
+      "{name} asked when she needs the website",
+      "{name} reformulated what Sarah said to check it",
+      "{name} promised to send a quote"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hello, this is Sarah.",
+        "tutor_fr": "Allô, c'est Sarah.",
+        "learner_en": "Hi Sarah, this is {name} from Bluebird Studio. Thanks for taking the time to talk.",
+        "learner_fr": "Bonjour Sarah, c'est {name} de Bluebird Studio. Merci de prendre le temps de me parler.",
+        "accepted_en": [
+          "Hi Sarah, this is {name} from Bluebird Studio. Thanks for taking the time to talk.",
+          "Hi Sarah, this is {name} from Bluebird Studio.",
+          "Hello Sarah, this is {name}. Thanks for taking the time to talk.",
+          "Thanks for taking the time to talk.",
+          "Hi Sarah! Thanks for taking the time."
+        ]
+      },
+      {
+        "tutor_en": "Hi {name}! Of course. So, I make handmade candles, and I need an online store.",
+        "tutor_fr": "Bonjour {name} ! Bien sûr. Alors, je fabrique des bougies artisanales et j'ai besoin d'une boutique en ligne.",
+        "learner_en": "Great. Can you tell me a bit more about your business?",
+        "learner_fr": "Super. Pouvez-vous m'en dire un peu plus sur votre entreprise ?",
+        "accepted_en": [
+          "Great. Can you tell me a bit more about your business?",
+          "Can you tell me a bit more about your business?",
+          "Could you tell me more about your business?",
+          "Can you tell me more about your business?",
+          "Nice! Can you tell me more about your business?"
+        ]
+      },
+      {
+        "tutor_en": "Sure. I sell mostly on social media, but people keep asking for a real store.",
+        "tutor_fr": "Bien sûr. Je vends surtout sur les réseaux sociaux, mais les gens veulent une vraie boutique.",
+        "learner_en": "That makes sense. What's your budget for this project?",
+        "learner_fr": "Je comprends. Quel est votre budget pour ce projet ?",
+        "accepted_en": [
+          "That makes sense. What's your budget for this project?",
+          "What's your budget for this project?",
+          "What's your budget?",
+          "What is your budget for this project?",
+          "That makes sense. What's your budget?"
+        ]
+      },
+      {
+        "tutor_en": "I was thinking around three thousand dollars. Is that realistic?",
+        "tutor_fr": "Je pensais à environ trois mille dollars. C'est réaliste ?",
+        "learner_en": "For a basic store, yes. When do you need it by?",
+        "learner_fr": "Pour une boutique simple, oui. Pour quand en avez-vous besoin ?",
+        "accepted_en": [
+          "For a basic store, yes. When do you need it by?",
+          "Yes, that works. When do you need it by?",
+          "When do you need it by?",
+          "Yes, for a basic store. When do you need it?",
+          "That's realistic. When do you need it by?"
+        ]
+      },
+      {
+        "tutor_en": "Before the holidays, ideally. By the end of November.",
+        "tutor_fr": "Avant les fêtes, idéalement. Avant la fin novembre.",
+        "learner_en": "It's tight, but it's doable.",
+        "learner_fr": "C'est serré, mais c'est faisable.",
+        "accepted_en": [
+          "It's tight, but it's doable.",
+          "It's tight, but doable.",
+          "That's tight, but it's possible.",
+          "It's tight, but we can do it.",
+          "It's tight, but possible."
+        ]
+      },
+      {
+        "tutor_en": "I'm happy to hear that! I hope I explained everything clearly.",
+        "tutor_fr": "Je suis contente de l'entendre ! J'espère avoir tout bien expliqué.",
+        "learner_en": "Let me make sure I got that right. You need an online store, with a budget of three thousand dollars, by the end of November.",
+        "learner_fr": "Laissez-moi vérifier que j'ai bien compris. Vous voulez une boutique en ligne, avec un budget de trois mille dollars, avant la fin novembre.",
+        "accepted_en": [
+          "Let me make sure I got that right. You need an online store, with a budget of three thousand dollars, by the end of November.",
+          "Let me make sure I got that right. You need an online store, around three thousand dollars, by the end of November.",
+          "So you need an online store, with a budget of three thousand dollars, by the end of November, right?",
+          "If I understand correctly, you need an online store by the end of November, with a budget around three thousand.",
+          "Let me make sure I got that right. You need an online store by the end of November."
+        ]
+      },
+      {
+        "tutor_en": "Exactly! You got it.",
+        "tutor_fr": "Exactement ! Vous avez tout compris.",
+        "learner_en": "Great. I'll send you a quote by Friday. Does that work?",
+        "learner_fr": "Parfait. Je vous envoie un devis d'ici vendredi. Ça vous convient ?",
+        "accepted_en": [
+          "Great. I'll send you a quote by Friday. Does that work?",
+          "I'll send you a quote by Friday. Does that work?",
+          "I'll send you the quote by Friday. Does that work for you?",
+          "Great. I'll send you a quote by Friday.",
+          "I'll send you a quote and an outline by Friday. Does that work?"
+        ]
+      },
+      {
+        "tutor_en": "That works. Thank you, {name}!",
+        "tutor_fr": "Ça me va. Merci, {name} !",
+        "learner_en": "Thank you, Sarah. Talk soon!",
+        "learner_fr": "Merci, Sarah. À bientôt !",
+        "accepted_en": [
+          "Thank you, Sarah. Talk soon!",
+          "Thanks, Sarah. Talk soon!",
+          "Thanks again. Talk soon!",
+          "Thank you! Talk to you soon.",
+          "Thanks again for your time."
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hello, this is Sarah.",
+        "tutor_fr": "Allô, c'est Sarah.",
+        "hint_fr": "Présente-toi ({name} de Bluebird Studio) et remercie-la de prendre le temps de te parler.",
+        "accepted_en": [
+          "Hi Sarah, this is {name} from Bluebird Studio. Thanks for taking the time to talk.",
+          "Hi Sarah, this is {name} from Bluebird Studio.",
+          "Hello Sarah, this is {name}. Thanks for taking the time to talk.",
+          "Thanks for taking the time to talk.",
+          "Hi Sarah! Thanks for taking the time."
+        ]
+      },
+      {
+        "tutor_en": "Hi {name}! Of course. So, I make handmade candles, and I need an online store.",
+        "tutor_fr": "Bonjour {name} ! Bien sûr. Alors, je fabrique des bougies artisanales et j'ai besoin d'une boutique en ligne.",
+        "hint_fr": "Demande-lui d'en dire un peu plus sur son entreprise.",
+        "accepted_en": [
+          "Great. Can you tell me a bit more about your business?",
+          "Can you tell me a bit more about your business?",
+          "Could you tell me more about your business?",
+          "Can you tell me more about your business?",
+          "Nice! Can you tell me more about your business?"
+        ]
+      },
+      {
+        "tutor_en": "Sure. I sell mostly on social media, but people keep asking for a real store.",
+        "tutor_fr": "Bien sûr. Je vends surtout sur les réseaux sociaux, mais les gens veulent une vraie boutique.",
+        "hint_fr": "Demande-lui son budget pour le projet.",
+        "accepted_en": [
+          "That makes sense. What's your budget for this project?",
+          "What's your budget for this project?",
+          "What's your budget?",
+          "What is your budget for this project?",
+          "That makes sense. What's your budget?"
+        ]
+      },
+      {
+        "tutor_en": "I was thinking around three thousand dollars. Is that realistic?",
+        "tutor_fr": "Je pensais à environ trois mille dollars. C'est réaliste ?",
+        "hint_fr": "Dis oui pour une boutique simple, puis demande pour quand elle en a besoin.",
+        "accepted_en": [
+          "For a basic store, yes. When do you need it by?",
+          "Yes, that works. When do you need it by?",
+          "When do you need it by?",
+          "Yes, for a basic store. When do you need it?",
+          "That's realistic. When do you need it by?"
+        ]
+      },
+      {
+        "tutor_en": "Before the holidays, ideally. By the end of November.",
+        "tutor_fr": "Avant les fêtes, idéalement. Avant la fin novembre.",
+        "hint_fr": "Dis que c'est serré mais faisable.",
+        "accepted_en": [
+          "It's tight, but it's doable.",
+          "It's tight, but doable.",
+          "That's tight, but it's possible.",
+          "It's tight, but we can do it.",
+          "It's tight, but possible."
+        ]
+      },
+      {
+        "tutor_en": "I'm happy to hear that! I hope I explained everything clearly.",
+        "tutor_fr": "Je suis contente de l'entendre ! J'espère avoir tout bien expliqué.",
+        "hint_fr": "Reformule pour vérifier : boutique en ligne, trois mille dollars, avant la fin novembre.",
+        "accepted_en": [
+          "Let me make sure I got that right. You need an online store, with a budget of three thousand dollars, by the end of November.",
+          "Let me make sure I got that right. You need an online store, around three thousand dollars, by the end of November.",
+          "So you need an online store, with a budget of three thousand dollars, by the end of November, right?",
+          "If I understand correctly, you need an online store by the end of November, with a budget around three thousand.",
+          "Let me make sure I got that right. You need an online store by the end of November."
+        ]
+      },
+      {
+        "tutor_en": "Exactly! You got it.",
+        "tutor_fr": "Exactement ! Vous avez tout compris.",
+        "hint_fr": "Promets-lui un devis pour vendredi et demande si ça lui convient.",
+        "accepted_en": [
+          "Great. I'll send you a quote by Friday. Does that work?",
+          "I'll send you a quote by Friday. Does that work?",
+          "I'll send you the quote by Friday. Does that work for you?",
+          "Great. I'll send you a quote by Friday.",
+          "I'll send you a quote and an outline by Friday. Does that work?"
+        ]
+      },
+      {
+        "tutor_en": "That works. Thank you, {name}!",
+        "tutor_fr": "Ça me va. Merci, {name} !",
+        "hint_fr": "Remercie-la et dis à bientôt.",
+        "accepted_en": [
+          "Thank you, Sarah. Talk soon!",
+          "Thanks, Sarah. Talk soon!",
+          "Thanks again. Talk soon!",
+          "Thank you! Talk to you soon.",
+          "Thanks again for your time."
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "We need to discuss about the budget.",
+      "right": "We need to discuss the budget.",
+      "explain_fr": "Discuss n'a pas de préposition derrière : discuss the budget. En français, « discuter de » pousse à ajouter about, mais en anglais c'est inutile."
+    },
+    {
+      "wrong": "Do you have any informations?",
+      "right": "Do you have any information?",
+      "explain_fr": "Information ne prend jamais de s. On dit any information ou a piece of information."
+    },
+    {
+      "wrong": "Can you precise your budget?",
+      "right": "Can you be more specific about your budget?",
+      "explain_fr": "Le verbe « préciser » n'existe pas sous cette forme. Dis be more specific, ou give me more details."
+    },
+    {
+      "wrong": "I wait your answer.",
+      "right": "I'm waiting for your answer.",
+      "explain_fr": "Wait est toujours suivi de for : wait for. Et pour une attente en cours, on préfère I'm waiting."
+    },
+    {
+      "wrong": "I'll send you the quote until Friday.",
+      "right": "I'll send you the quote by Friday.",
+      "explain_fr": "Until veut dire « jusqu'à » (une durée). Pour « d'ici » ou « au plus tard », dis by."
+    },
+    {
+      "wrong": "The price is depending of the project.",
+      "right": "The price depends on the project.",
+      "explain_fr": "On dit depend on, jamais depend of. Et on met le verbe au présent simple : it depends."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "We need to discuss about the budget.",
+      "choices_en": [
+        "We need to discuss the budget.",
+        "We need to discuss on the budget.",
+        "We need to discuss of the budget."
+      ],
+      "answer": 0,
+      "explain_fr": "Discuss n'a pas de préposition derrière."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "demand",
+      "choices_fr": [
+        "dénoncer",
+        "demander",
+        "exiger"
+      ],
+      "answer": 2,
+      "explain_fr": "Demand veut dire « exiger ». Pour « demander », dis ask."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Pouvez-vous préciser votre budget ?",
+      "choices_en": [
+        "Can you precise your budget?",
+        "Can you be more specific about your budget?",
+        "Can you precisely your budget?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Do you have any informations?",
+      "choices_en": [
+        "Do you have any information?",
+        "Do you have any informations please?",
+        "Do you have any an information?"
+      ],
+      "answer": 0,
+      "explain_fr": "Information ne prend jamais de s."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I wait your answer.",
+      "choices_en": [
+        "I'm waiting your answer.",
+        "I'm waiting for your answer.",
+        "I'm wait for your answer."
+      ],
+      "answer": 1,
+      "explain_fr": "Wait est suivi de for : I'm waiting for your answer."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "agenda",
+      "choices_fr": [
+        "calendrier",
+        "carnet de rendez-vous",
+        "ordre du jour d'une réunion"
+      ],
+      "answer": 2,
+      "explain_fr": "Agenda veut dire « ordre du jour ». Pour « agenda », dis calendar ou planner."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je vous envoie le devis d'ici vendredi.",
+      "choices_en": [
+        "I'll send you the quote by Friday.",
+        "I'll send you the quote until Friday.",
+        "I'll send you the quote to Friday."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "The price is depending of the project.",
+      "choices_en": [
+        "The price depends of the project.",
+        "The price is depend on the project.",
+        "The price depends on the project."
+      ],
+      "answer": 2,
+      "explain_fr": "On dit depend on, et le verbe est au présent simple."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "resume",
+      "choices_fr": [
+        "résumer",
+        "reprendre",
+        "résilier"
+      ],
+      "answer": 1,
+      "explain_fr": "Resume veut dire « reprendre ». Pour « résumer », dis summarize."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ça dépend du projet.",
+      "choices_en": [
+        "It depends on the project.",
+        "It depends of the project.",
+        "It's depending to the project."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "He explained me the problem.",
+      "choices_en": [
+        "He explained me about the problem.",
+        "He explained the problem to me.",
+        "He explained for me the problem."
+      ],
+      "answer": 1,
+      "explain_fr": "Avec explain, on dit explain something to someone : explain the problem to me."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis d'accord avec vous.",
+      "choices_en": [
+        "I agree to you.",
+        "I am agree with you.",
+        "I agree with you."
+      ],
+      "answer": 2
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte ton premier appel avec Sarah : ce qu'elle veut, son budget et son délai, et ce que tu as promis.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "When do you need it by?",
+      "question_fr": "Que demande {name} ?",
+      "choices_fr": [
+        "La date limite",
+        "Le prix",
+        "Le nom de l'entreprise"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's tight, but it's doable.",
+      "question_fr": "Que veut dire {name} ?",
+      "choices_fr": [
+        "C'est impossible.",
+        "C'est trop cher.",
+        "C'est serré, mais faisable."
+      ],
+      "answer": 2
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Sarah's budget is around three thousand dollars.",
+      "statement_fr": "Le budget de Sarah est d'environ trois mille dollars.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "{name} says {he|she} will send a quote on Monday.",
+      "statement_fr": "{name} dit qu'{il|elle} enverra un devis lundi.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Let me make sure I got that right."
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "What's your budget for this project?"
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "What's your main goal for the website?",
+      "gap": "goal",
+      "choices_en": [
+        "gold",
+        "goal",
+        "go"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "intonation",
+      "heard": "You're coming.",
+      "other": "You're coming?"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Demande son budget à la cliente.",
+      "accepted_en": [
+        "What's your budget for this project?",
+        "What's your budget?",
+        "What is your budget?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Demande pour quand elle en a besoin.",
+      "accepted_en": [
+        "When do you need it by?",
+        "When do you need it?",
+        "What's your deadline?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Let's make sure we're on the same page.",
+      "text_fr": "Assurons-nous d'être d'accord."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Reformule : « I need a store, and I have three thousand dollars. »",
+      "accepted_en": [
+        "So you need an online store, and your budget is three thousand dollars, right?",
+        "Let me make sure I got that right. You need a store, and your budget is three thousand dollars.",
+        "If I understand correctly, you need a store, and your budget is three thousand dollars.",
+        "So you need a store, and you have three thousand dollars, right?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu promets un devis pour vendredi.",
+      "accepted_en": [
+        "I'll send you a quote by Friday.",
+        "I'll send you the quote by Friday.",
+        "I'll send the quote by Friday.",
+        "You'll get the quote by Friday."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Thanks for taking the time to talk.",
+      "text_fr": "Merci de prendre le temps de me parler."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu demandes une prolongation du délai.",
+      "accepted_en": [
+        "Can we get an extension on the deadline?",
+        "Could we get an extension?",
+        "Can we have an extension on the deadline?",
+        "Is it possible to get an extension?"
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "quote",
+          "fr": "devis"
+        },
+        {
+          "en": "deadline",
+          "fr": "date limite"
+        },
+        {
+          "en": "goal",
+          "fr": "objectif"
+        },
+        {
+          "en": "outline",
+          "fr": "plan, résumé"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "un devis",
+      "choices_en": [
+        "an invoice",
+        "a quote",
+        "a receipt"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "demand",
+      "choices_fr": [
+        "exiger",
+        "demander",
+        "dénoncer"
+      ],
+      "answer": 0,
+      "explain_fr": "Demand veut dire « exiger ». Pour « demander », dis ask."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "la date limite",
+      "choices_en": [
+        "the dead line",
+        "the deadline",
+        "the limit date"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "weekly",
+          "fr": "chaque semaine"
+        },
+        {
+          "en": "monthly",
+          "fr": "chaque mois"
+        },
+        {
+          "en": "basic",
+          "fr": "de base"
+        },
+        {
+          "en": "tight",
+          "fr": "serré"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "agenda",
+      "choices_fr": [
+        "carnet de rendez-vous",
+        "calendrier",
+        "ordre du jour d'une réunion"
+      ],
+      "answer": 2,
+      "explain_fr": "Agenda veut dire « ordre du jour ». Pour « agenda », dis calendar."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "un appel hebdomadaire",
+      "choices_en": [
+        "a weekly call",
+        "a weeks call",
+        "a week call"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Donc vous avez besoin d'une boutique en ligne, c'est ça ?",
+      "answer_en": "So you need an online store, right?"
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Si je comprends bien, votre budget est de trois mille dollars.",
+      "answer_en": "If I understand correctly, your budget is three thousand dollars."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "Let me make sure I got that right.",
+      "gap": "sure",
+      "choices_en": [
+        "short",
+        "sure",
+        "sorry"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "We need to discuss about the budget.",
+      "choices_en": [
+        "We need to discuss of the budget.",
+        "We need to discuss on the budget.",
+        "We need to discuss the budget."
+      ],
+      "answer": 2,
+      "explain_fr": "Discuss n'a pas de préposition derrière."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "Do you have any informations?",
+      "choices_en": [
+        "Do you have any informations please?",
+        "Do you have any information?",
+        "Do you have any an information?"
+      ],
+      "answer": 1,
+      "explain_fr": "Information ne prend jamais de s."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I wait your answer.",
+      "choices_en": [
+        "I'm waiting for your answer.",
+        "I'm waiting your answer.",
+        "I'm wait for your answer."
+      ],
+      "answer": 0,
+      "explain_fr": "Wait est suivi de for."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je vous envoie le devis d'ici vendredi.",
+      "choices_en": [
+        "I'll send you the quote until Friday.",
+        "I'll send you the quote by Friday.",
+        "I'll send you the quote to Friday."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "The price is depending of the project.",
+      "choices_en": [
+        "The price depends of the project.",
+        "The price is depend on the project.",
+        "The price depends on the project."
+      ],
+      "answer": 2,
+      "explain_fr": "On dit depend on, et le verbe est au présent simple."
+    }
+  ],
+  "culture_fr": "Aux États-Unis, un premier appel client commence presque toujours par un peu de conversation avant de parler d'argent. On remercie (Thanks for taking the time) et on reste direct mais poli. Les prix se donnent en dollars, et la taxe de vente s'ajoute souvent à la fin. Petit piège : elle change d'un État à l'autre.",
+  "tip_ids": [
+    "tip-precise-specify-103",
+    "tip-actual-current-107",
+    "tip-client-tone-178",
+    "tip-get-back-261",
+    "tip-keep-posted-262"
+  ],
+  "mission_ids": [
+    "mission-client-call-63"
+  ]
+}

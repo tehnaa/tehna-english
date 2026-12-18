@@ -1,0 +1,1741 @@
+{
+  "number": 36,
+  "level": "B1",
+  "title_fr": "Donner des conseils",
+  "title_en": "Advice",
+  "can_do_fr": "Je sais conseiller et suggérer : You should, Why don't you, If I were you",
+  "vocab": [
+    "cough",
+    "knee",
+    "stretch",
+    "recovery",
+    "stress",
+    "mood",
+    "nurse",
+    "physical",
+    "weather",
+    "rain",
+    "storm",
+    "climb",
+    "mountain",
+    "explore",
+    "prepare",
+    "remind",
+    "encourage",
+    "solve",
+    "coffee",
+    "comfortable",
+    "pocket",
+    "reserve",
+    "gentle",
+    "strengthen",
+    "frequent",
+    "lack",
+    "fail",
+    "examination",
+    "blood",
+    "studio",
+    "translate",
+    "record",
+    "paragraph",
+    "touch",
+    "face",
+    "journey",
+    "forest",
+    "camp",
+    "river",
+    "farm"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Mike",
+        "persona_id": "mike",
+        "voice": "am_echo"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Mike",
+        "en": "You're limping, {name}. What happened?",
+        "fr": "Tu boites, {name}. Qu'est-ce qui s'est passé ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "It's my knee. It started hurting after I climbed a mountain upstate on Sunday.",
+        "fr": "C'est mon genou. Il a commencé à me faire mal après que j'ai escaladé une montagne dans le nord de l'État dimanche."
+      },
+      {
+        "speaker": "Mike",
+        "en": "Does it hurt all the time?",
+        "fr": "Il te fait mal tout le temps ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Only on the stairs. And honestly, I'm under a lot of stress too. I have exams next week, and a client wants a new homepage by Friday. What should I do?",
+        "fr": "Seulement dans les escaliers. Et franchement, je suis aussi très {stressé|stressée}. J'ai des examens la semaine prochaine, et un client veut une nouvelle page d'accueil pour vendredi. Qu'est-ce que je devrais faire ?"
+      },
+      {
+        "speaker": "Mike",
+        "en": "Okay, one thing at a time. You should rest your knee for a few days, and you should see a nurse at the university clinic.",
+        "fr": "Bon, une chose à la fois. Tu devrais ménager ton genou quelques jours, et tu devrais voir une infirmière à la clinique de l'université."
+      },
+      {
+        "speaker": "{name}",
+        "en": "A nurse? Can't I just keep training?",
+        "fr": "Une infirmière ? Je ne peux pas simplement continuer à m'entraîner ?"
+      },
+      {
+        "speaker": "Mike",
+        "en": "If I were you, I'd stop running for a week. Why don't you swim instead? It's gentle on the knees, and it helps with stress.",
+        "fr": "À ta place, j'arrêterais de courir pendant une semaine. Pourquoi tu ne nagerais pas à la place ? C'est doux pour les genoux, et ça aide contre le stress."
+      },
+      {
+        "speaker": "{name}",
+        "en": "That's a good idea, but I'm so busy. I work until two in the morning, and I drink coffee all night.",
+        "fr": "C'est une bonne idée, mais je suis tellement {occupé|occupée}. Je travaille jusqu'à deux heures du matin et je bois du café toute la nuit."
+      },
+      {
+        "speaker": "Mike",
+        "en": "Well, there's your problem! You shouldn't drink coffee that late. Why don't you make a schedule and stop working at ten?",
+        "fr": "Eh bien, voilà ton problème ! Tu ne devrais pas boire de café si tard. Pourquoi tu ne ferais pas un planning pour arrêter de travailler à vingt-deux heures ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "You're right. I'm exhausted, and my mood is awful.",
+        "fr": "Tu as raison. Je suis {épuisé|épuisée} et mon humeur est exécrable."
+      },
+      {
+        "speaker": "Mike",
+        "en": "Get some sleep, stretch every morning, and do a few exercises to strengthen the knee. Your recovery will be much faster.",
+        "fr": "Dors un peu, étire-toi chaque matin et fais quelques exercices pour renforcer le genou. Ta récupération sera beaucoup plus rapide."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Thanks for the advice, Coach. I'll try that.",
+        "fr": "Merci pour le conseil, Coach. Je vais essayer."
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It started hurting after I climbed a mountain.",
+      "question_fr": "Que raconte {name} ?",
+      "choices_fr": [
+        "{Il|Elle} a perdu sa montre en montagne.",
+        "Son genou lui fait mal depuis une randonnée.",
+        "{Il|Elle} a gagné un match dimanche."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name}'s knee hurts on the stairs.",
+      "statement_fr": "Le genou de {name} lui fait mal dans les escaliers.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "You should see a nurse at the university clinic.",
+      "question_fr": "Que conseille Mike ?",
+      "choices_fr": [
+        "Aller voir une infirmière",
+        "Acheter de nouvelles chaussures",
+        "Arrêter les études"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Mike tells {name} to keep running every day.",
+      "statement_fr": "Mike dit à {name} de continuer à courir tous les jours.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Why don't you swim instead?",
+      "question_fr": "Que propose Mike ?",
+      "choices_fr": [
+        "De courir plus vite",
+        "De rester au lit",
+        "De nager à la place"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} drinks coffee late at night.",
+      "statement_fr": "{name} boit du café tard le soir.",
+      "answer": true
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "Mike says {name} is limping.",
+      "statement_fr": "Mike dit que {name} boite.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} hurt {his|her} knee playing basketball.",
+      "statement_fr": "{name} s'est fait mal au genou en jouant au basket.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What should I do?",
+      "question_fr": "Que demande {name} ?",
+      "choices_fr": [
+        "Ce qu'{il|elle} devrait faire",
+        "Où se trouve la clinique",
+        "Combien coûte une infirmière"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} has exams next week.",
+      "statement_fr": "{name} a des examens la semaine prochaine.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Mike says {name} should rest {his|her} knee for a few days.",
+      "statement_fr": "Mike dit que {name} devrait ménager son genou quelques jours.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's gentle on the knees, and it helps with stress.",
+      "question_fr": "Que dit Mike de la natation ?",
+      "choices_fr": [
+        "C'est dur pour les genoux.",
+        "C'est trop cher.",
+        "C'est doux pour les genoux et ça aide contre le stress."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} goes to bed early.",
+      "statement_fr": "{name} se couche tôt.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "You shouldn't drink coffee that late.",
+      "question_fr": "Que dit Mike ?",
+      "choices_fr": [
+        "Il faut boire plus de café.",
+        "Il ne faut pas boire de café si tard.",
+        "Le café est gratuit ici."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Mike thinks {name} should stretch every morning.",
+      "statement_fr": "Mike pense que {name} devrait s'étirer tous les matins.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Thanks for the advice, Coach. I'll try that.",
+      "question_fr": "Que répond {name} ?",
+      "choices_fr": [
+        "{Il|Elle} refuse les conseils.",
+        "{Il|Elle} va essayer les conseils.",
+        "{Il|Elle} change de sport."
+      ],
+      "answer": 1
+    }
+  ],
+  "chunks": [
+    {
+      "en": "What should I do?",
+      "fr": "Qu'est-ce que je devrais faire ?",
+      "note_fr": "Should sert à demander un conseil. Après should, le verbe reste à la forme simple : what should I do."
+    },
+    {
+      "en": "Do you have any advice?",
+      "fr": "Tu as un conseil à me donner ?",
+      "note_fr": "Advice ne prend jamais de s. On dit any advice, ou a piece of advice."
+    },
+    {
+      "en": "You should see a nurse.",
+      "fr": "Tu devrais voir une infirmière.",
+      "note_fr": "Après should, pas de to : you should see, jamais you should to see."
+    },
+    {
+      "en": "You shouldn't drink so much coffee.",
+      "fr": "Tu ne devrais pas boire autant de café.",
+      "note_fr": "Shouldn't veut dire should not. Pour dire « moins de café », tu peux aussi dire drink less coffee."
+    },
+    {
+      "en": "Why don't you try swimming instead?",
+      "fr": "Pourquoi tu n'essaies pas la natation à la place ?",
+      "note_fr": "Why don't you + verbe est une suggestion amicale, pas un reproche."
+    },
+    {
+      "en": "If I were you, I'd take a break.",
+      "fr": "À ta place, je ferais une pause.",
+      "note_fr": "On dit if I were you, même avec I. I'd veut dire I would."
+    },
+    {
+      "en": "Have you thought about making a schedule?",
+      "fr": "Tu as pensé à faire un planning ?",
+      "note_fr": "Have you thought about + verbe en -ing propose une idée sans l'imposer."
+    },
+    {
+      "en": "It might be a good idea to rest.",
+      "fr": "Ce serait peut-être bien de se reposer.",
+      "note_fr": "Might adoucit encore le conseil. C'est pratique avec quelqu'un que tu connais peu."
+    },
+    {
+      "en": "That's a good idea. I'll try that.",
+      "fr": "Bonne idée. Je vais essayer.",
+      "note_fr": "Pour accepter un conseil sans t'engager : I'll try that, « je vais essayer »."
+    },
+    {
+      "en": "Thanks for the tip!",
+      "fr": "Merci pour le conseil !",
+      "note_fr": "Tip veut dire « petit conseil pratique »."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "What should I do?",
+      "text_fr": "Qu'est-ce que je devrais faire ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Do you have any advice?",
+      "choices_fr": [
+        "Tu as un conseil à me donner ?",
+        "Tu as un avis sur la publicité ?",
+        "Tu as un rendez-vous à la clinique ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande un conseil à ton coach.",
+      "accepted_en": [
+        "Do you have any advice?",
+        "What should I do?",
+        "Do you have any tips?",
+        "What would you do?",
+        "Any advice?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu devrais voir une infirmière.",
+      "choices_en": [
+        "You should to see a nurse.",
+        "You should seeing a nurse.",
+        "You should see a nurse."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "You should see a nurse.",
+      "text_fr": "Tu devrais voir une infirmière."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "You shouldn't drink so much coffee.",
+      "choices_fr": [
+        "Tu ne devrais pas boire autant de café.",
+        "Tu devrais boire plus de café.",
+        "Tu ne peux pas boire de café."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Conseille à un ami de ne pas boire autant de café.",
+      "accepted_en": [
+        "You shouldn't drink so much coffee.",
+        "You shouldn't drink so much coffee at night.",
+        "You should drink less coffee.",
+        "You shouldn't drink that much coffee."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Why don't you try swimming instead?",
+      "choices_fr": [
+        "Pourquoi tu ne sais pas nager ?",
+        "Pourquoi tu n'essaies pas le hockey ?",
+        "Pourquoi tu n'essaies pas la natation à la place ?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Suggère à un ami d'essayer la natation.",
+      "accepted_en": [
+        "Why don't you try swimming?",
+        "Why don't you try swimming instead?",
+        "Why don't you go swimming?",
+        "Why don't you swim instead?",
+        "You could try swimming."
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "advice",
+          "fr": "un conseil, des conseils"
+        },
+        {
+          "en": "a nurse",
+          "fr": "une infirmière"
+        },
+        {
+          "en": "a knee",
+          "fr": "un genou"
+        },
+        {
+          "en": "instead",
+          "fr": "à la place"
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "If I were you, I'd take a break.",
+      "text_fr": "À ta place, je ferais une pause."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "À ta place, je ferais une pause.",
+      "choices_en": [
+        "If I was you, I will take a break.",
+        "If I were you, I'd take a break.",
+        "If I were you, I will to take a break."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis à un ami ce que tu ferais à sa place : prendre une pause.",
+      "accepted_en": [
+        "If I were you, I'd take a break.",
+        "If I were you, I would take a break.",
+        "If I were you, I'd take a rest.",
+        "If I were you, I'd rest for a bit."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Have you thought about making a schedule?",
+      "choices_fr": [
+        "Tu as fait un planning hier ?",
+        "Tu as pensé à faire un planning ?",
+        "Tu as perdu ton planning ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Suggère doucement à un ami de faire un planning.",
+      "accepted_en": [
+        "Have you thought about making a schedule?",
+        "Have you thought about making a plan?",
+        "Why don't you make a schedule?",
+        "Have you thought about using a schedule?"
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "It might be a good idea to rest.",
+      "text_fr": "Ce serait peut-être bien de se reposer."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It might be a good idea to rest.",
+      "choices_fr": [
+        "Il faut absolument se reposer.",
+        "Je ne veux pas me reposer.",
+        "Ce serait peut-être bien de se reposer."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Accepte le conseil de ton coach.",
+      "accepted_en": [
+        "That's a good idea. I'll try that.",
+        "Good idea. I'll try that.",
+        "That's a good idea. I'll try it.",
+        "Thanks, I'll try that."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Merci pour le conseil !",
+      "choices_en": [
+        "Thanks for the tip!",
+        "Thanks for the tipping!",
+        "Thanks by the tip!"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Remercie ton coach pour son conseil.",
+      "accepted_en": [
+        "Thanks for the tip!",
+        "Thanks for the advice!",
+        "Thank you for the advice!",
+        "Thanks for the tip, Coach!",
+        "Thanks, that's a great tip."
+      ]
+    }
+  ],
+  "pattern": {
+    "title_fr": "Conseiller : You should... / Why don't you...? / If I were you, I'd...",
+    "explain_fr": "Pour conseiller, tu as trois outils : You should + verbe (« tu devrais »), Why don't you + verbe ? (« pourquoi tu ne... pas ? ») et If I were you, I'd + verbe (« à ta place, je... »). Le verbe reste à sa forme simple, sans to : You should rest, jamais You should to rest.",
+    "examples": [
+      {
+        "en": "You should talk to your teacher.",
+        "fr": "Tu devrais parler à ton prof."
+      },
+      {
+        "en": "You shouldn't skip breakfast.",
+        "fr": "Tu ne devrais pas sauter le petit-déjeuner."
+      },
+      {
+        "en": "Why don't you take a break?",
+        "fr": "Pourquoi tu ne ferais pas une pause ?"
+      },
+      {
+        "en": "Why don't you go for a hike in the mountains?",
+        "fr": "Pourquoi tu n'irais pas faire une randonnée en montagne ?"
+      },
+      {
+        "en": "If I were you, I'd get more sleep.",
+        "fr": "À ta place, je dormirais plus."
+      },
+      {
+        "en": "If I were you, I wouldn't worry about it.",
+        "fr": "À ta place, je ne m'en ferais pas."
+      },
+      {
+        "en": "You could also try a yoga class at a studio near you.",
+        "fr": "Tu pourrais aussi essayer un cours de yoga dans un studio près de chez toi."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Tu devrais parler à ton prof.",
+      "answer_en": "You should talk to your teacher."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "You should rest your knee for a few days.",
+      "gap": "should",
+      "choices_en": [
+        "should",
+        "could",
+        "would"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Conseille à un ami de voir un médecin.",
+      "accepted_en": [
+        "You should see a doctor.",
+        "You should go see a doctor.",
+        "You should talk to a doctor.",
+        "You should see a nurse."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Pourquoi tu ne ferais pas une pause ?",
+      "choices_en": [
+        "Why you don't take a break?",
+        "Why don't you take a break?",
+        "Why don't you to take a break?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "You should to rest.",
+      "choices_en": [
+        "You should resting.",
+        "You should rested.",
+        "You should rest."
+      ],
+      "answer": 2,
+      "explain_fr": "Après should, le verbe reste à la forme simple, sans to : you should rest."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "À ta place, je dormirais plus.",
+      "answer_en": "If I were you, I'd get more sleep."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Why don't you try swimming?",
+      "gap": "swimming",
+      "choices_en": [
+        "swimming",
+        "swinging",
+        "winning"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Conseille à un ami stressé de faire une pause.",
+      "accepted_en": [
+        "Why don't you take a break?",
+        "You should take a break.",
+        "If I were you, I'd take a break.",
+        "Why don't you take a break and relax?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "À ta place, je ne m'en ferais pas.",
+      "choices_en": [
+        "If I were you, I wouldn't worry about it.",
+        "If I was you, I won't worry about it.",
+        "If I were you, I don't worry about it."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "If I was you, I will go.",
+      "choices_en": [
+        "If I were you, I'd go.",
+        "If I were you, I will go.",
+        "If I was you, I would went."
+      ],
+      "answer": 0,
+      "explain_fr": "Après if I, on dit were. Pour la suite, on utilise would (I'd), pas will."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Tu ne devrais pas boire autant de café.",
+      "answer_en": "You shouldn't drink so much coffee."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "You should stretch every morning.",
+      "gap": "stretch",
+      "choices_en": [
+        "strict",
+        "stretch",
+        "strength"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis ce que tu ferais à sa place : dormir plus.",
+      "accepted_en": [
+        "If I were you, I'd get more sleep.",
+        "If I were you, I would get more sleep.",
+        "If I were you, I'd sleep more.",
+        "If I were you, I'd try to sleep more."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Pourquoi tu n'irais pas faire une randonnée en montagne ?",
+      "choices_en": [
+        "Why don't you to go for a hike in the mountains?",
+        "Why don't you go for a hike in the mountains?",
+        "Why you don't go for a hike in the mountains?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "You should make a break.",
+      "choices_en": [
+        "You should do a break.",
+        "You should put a break.",
+        "You should take a break."
+      ],
+      "answer": 2,
+      "explain_fr": "« Faire une pause » se dit take a break. Make a break n'existe pas."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Tu pourrais aussi essayer un cours de yoga.",
+      "answer_en": "You could also try a yoga class."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Conseille à un ami de se préparer pour son examen.",
+      "accepted_en": [
+        "You should prepare for the exam.",
+        "You should prepare for your exam.",
+        "Why don't you prepare for the exam?",
+        "If I were you, I'd prepare for the exam."
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Frequent breaks will help with stress.",
+      "gap": "Frequent",
+      "choices_en": [
+        "Frequent",
+        "Frequency",
+        "Fluent"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu devrais te reposer.",
+      "choices_en": [
+        "You should get some rests.",
+        "You should get some rest.",
+        "You should getting some rest."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Let me give you an advice.",
+      "choices_en": [
+        "Let me give you some advice.",
+        "Let me give you some advices.",
+        "Let me give you an advices."
+      ],
+      "answer": 0,
+      "explain_fr": "Advice ne prend ni a ni s. On dit some advice ou a piece of advice."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Pourquoi tu ne demandes pas de l'aide ?",
+      "answer_en": "Why don't you ask for some help?"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Conseille à un ami de porter un manteau chaud.",
+      "accepted_en": [
+        "You should wear a warm coat.",
+        "You should wear a comfortable, warm coat.",
+        "Why don't you wear a warm coat?",
+        "If I were you, I'd wear a warm coat."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ne traduis pas chaque mot dans ta tête.",
+      "choices_en": [
+        "Don't translating every word in your head.",
+        "Not translate every word in your head.",
+        "Don't translate every word in your head."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Tu devrais enregistrer ta voix et la réécouter.",
+      "answer_en": "You should record your voice and listen again."
+    }
+  ],
+  "sound": {
+    "contrast_id": "schwa",
+    "tip_fr": "Dans une phrase, les petits mots sont presque avalés. Should se dit « shəd » (le o disparaît), to devient « tə » et a devient « ə », un petit « euh » très court. You should talk to a nurse sonne comme « you shəd talk tə ə nurse ». Garde bien clairs les mots importants (talk, nurse) et dis les petits mots vite, sans appuyer.",
+    "words": [
+      "advice",
+      "about",
+      "again",
+      "today",
+      "tonight",
+      "suggest",
+      "doctor",
+      "tomorrow"
+    ],
+    "sentences": [
+      "You should talk to a doctor.",
+      "Why don't you take a break?",
+      "If I were you, I'd ask for some advice.",
+      "It might be a good idea to rest."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "You should have called.",
+      "natural": "You shoulda called.",
+      "tip_fr": "Should have se dit « shoulda »."
+    },
+    {
+      "careful": "Why don't you take a break?",
+      "natural": "Why dontcha take a break?",
+      "tip_fr": "Don't you se colle en « dontcha »."
+    },
+    {
+      "careful": "You'd better rest.",
+      "natural": "Ya better rest.",
+      "tip_fr": "You'd better perd son d : on entend « ya better »."
+    },
+    {
+      "careful": "You've got to see a doctor.",
+      "natural": "Ya gotta see a doctor.",
+      "tip_fr": "You've got to devient « ya gotta »."
+    },
+    {
+      "careful": "Let me know how it goes.",
+      "natural": "Lemme know how it goes.",
+      "tip_fr": "Let me se colle en « lemme »."
+    },
+    {
+      "careful": "What are you going to do?",
+      "natural": "Whatcha gonna do?",
+      "tip_fr": "What are you se colle en « whatcha » et going to devient « gonna »."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Un ami a mal à la tête depuis deux jours. Conseille-lui de voir un médecin.",
+      "accepted_en": [
+        "You should see a doctor.",
+        "You should go see a doctor.",
+        "You should talk to a doctor.",
+        "You should see a nurse."
+      ]
+    },
+    {
+      "prompt_fr": "Une amie dort très mal. Dis-lui de boire moins de café.",
+      "accepted_en": [
+        "You shouldn't drink so much coffee.",
+        "You should drink less coffee.",
+        "Why don't you drink less coffee?",
+        "If I were you, I'd drink less coffee."
+      ]
+    },
+    {
+      "prompt_fr": "Quelqu'un est stressé par un examen. Propose-lui de faire une pause.",
+      "accepted_en": [
+        "Why don't you take a break?",
+        "You should take a break.",
+        "Why don't you go for a walk?",
+        "If I were you, I'd take a break."
+      ]
+    },
+    {
+      "prompt_fr": "Un ami a mal au genou. Dis-lui ce que tu ferais à sa place : arrêter de courir quelques jours.",
+      "accepted_en": [
+        "If I were you, I'd stop running for a few days.",
+        "If I were you, I would stop running for a week.",
+        "If I were you, I'd stop running.",
+        "If I were you, I'd rest my knee."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux demander un conseil à ton coach.",
+      "accepted_en": [
+        "Do you have any advice?",
+        "What should I do?",
+        "Do you have any tips?",
+        "What would you do?",
+        "Any advice?"
+      ]
+    },
+    {
+      "prompt_fr": "Un ami hésite à acheter des bottes d'hiver. Conseille-lui des bottes chaudes et confortables.",
+      "accepted_en": [
+        "You should buy warm, comfortable boots.",
+        "You should get warm, comfortable boots.",
+        "If I were you, I'd get warm boots.",
+        "Why don't you get warm and comfortable boots?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux suggérer à un ami d'escalader une montagne ce week-end, dans le nord de l'État.",
+      "accepted_en": [
+        "Why don't you climb a mountain this weekend?",
+        "Why don't we climb a mountain this weekend?",
+        "You should climb a mountain this weekend.",
+        "How about climbing a mountain this weekend?"
+      ]
+    },
+    {
+      "prompt_fr": "Quelqu'un te donne un conseil utile. Remercie-le.",
+      "accepted_en": [
+        "Thanks for the tip!",
+        "Thanks for the advice!",
+        "That's a good idea. I'll try that.",
+        "Thanks, that's a great tip."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux dire gentiment à un ami de ne pas sauter le petit-déjeuner.",
+      "accepted_en": [
+        "You shouldn't skip breakfast.",
+        "I wouldn't skip breakfast, if I were you.",
+        "If I were you, I wouldn't skip breakfast.",
+        "Why don't you eat breakfast?"
+      ]
+    },
+    {
+      "prompt_fr": "Une amie veut améliorer son anglais. Conseille-lui d'écrire un petit paragraphe chaque jour.",
+      "accepted_en": [
+        "You should write a short paragraph every day.",
+        "Why don't you write a paragraph every day?",
+        "If I were you, I'd write one paragraph a day.",
+        "Have you thought about writing a paragraph every day?"
+      ]
+    },
+    {
+      "prompt_fr": "Quelqu'un te donne un conseil, mais tu veux y réfléchir.",
+      "accepted_en": [
+        "I'll think about it.",
+        "Thanks, I'll think about it.",
+        "That's a good idea. I'll think about it.",
+        "Let me think about it."
+      ]
+    },
+    {
+      "prompt_fr": "Tu proposes très poliment à quelqu'un de se reposer.",
+      "accepted_en": [
+        "It might be a good idea to rest.",
+        "It might be a good idea to take a rest.",
+        "It might be a good idea to get some rest.",
+        "It might be good to rest."
+      ]
+    }
+  ],
+  "dictation": [
+    "You should see a nurse about that cough.",
+    "Why don't you try swimming instead?",
+    "If I were you, I'd get more sleep.",
+    "You shouldn't drink so much coffee at night.",
+    "It might be a good idea to stretch every morning.",
+    "Do you have any advice for me?",
+    "That's a good idea. I'll try that.",
+    "I climbed a mountain, and now my knee hurts.",
+    "Thanks for the tip, Coach!",
+    "Stress can affect your mood and your sleep.",
+    "You should record yourself and listen again.",
+    "Why don't you ask for help before the examination?"
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}, it's Jess. I'm a mess. I have a big examination on Monday, I can't sleep, and I have a bad cough. I'm so scared I'll fail. I drink coffee all day just to stay awake. What should I do? Give me some advice, please!",
+      "text_fr": "Salut {name}, c'est Jess. Je suis dans un état pas possible. J'ai un gros examen lundi, je n'arrive pas à dormir et j'ai une mauvaise toux. J'ai trop peur de rater. Je bois du café toute la journée juste pour rester éveillée. Qu'est-ce que je devrais faire ? Donne-moi des conseils, s'il te plaît !",
+      "expected_keywords": [
+        "should",
+        "why",
+        "if",
+        "sleep",
+        "rest",
+        "doctor",
+        "coffee",
+        "try"
+      ]
+    },
+    {
+      "persona_id": "priya",
+      "text_en": "Hi {name}, Priya. My little cousin is coming from India next month. She wants to improve her English before she starts college here. She can write a good paragraph, but when she speaks, she translates everything in her head, and it's slow. You've been learning English too, so what would you advise her? Any tips?",
+      "text_fr": "Salut {name}, c'est Priya. Ma petite cousine arrive d'Inde le mois prochain. Elle veut améliorer son anglais avant de commencer ses études ici. Elle sait écrire un bon paragraphe, mais quand elle parle, elle traduit tout dans sa tête, et c'est lent. Toi aussi, tu apprends l'anglais, alors que lui conseillerais-tu ? Des astuces ?",
+      "expected_keywords": [
+        "should",
+        "why",
+        "practice",
+        "speak",
+        "listen",
+        "watch",
+        "read",
+        "talk"
+      ]
+    },
+    {
+      "persona_id": "mike",
+      "text_en": "Hey {name}, Coach Mike. How's the knee? I want you back on the field soon, but I don't want you to hurry. Remind yourself to stretch every morning, and don't skip your rest days. What's your plan for this week? And what's your advice for the other players?",
+      "text_fr": "Salut {name}, c'est Coach Mike. Comment va le genou ? Je veux te revoir sur le terrain bientôt, mais je ne veux pas que tu te précipites. Rappelle-toi de t'étirer chaque matin, et ne saute pas tes jours de repos. Quel est ton plan pour cette semaine ? Et quel conseil donnerais-tu aux autres joueurs ?",
+      "expected_keywords": [
+        "rest",
+        "swim",
+        "stretch",
+        "plan",
+        "knee",
+        "sleep",
+        "water",
+        "warm"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "article",
+    "text_en": "Surviving your first semester in New York: tips from students. First, check the weather every morning. A storm can arrive fast, and freezing rain makes the sidewalks slippery. Wear comfortable boots with a good grip, and keep a spare pair of gloves in your pocket. Try not to touch your face with cold hands. Second, take care of your body. Stretch before you go out, and do some physical exercise, even at home. If you catch a cough, see a nurse at the university clinic before it gets worse. If you feel dizzy, a nurse can also check your blood pressure. Third, take care of your mood. A lack of sunlight can make you feel low in winter, so take frequent breaks, stay in touch with your family, and join a class at a yoga studio or a gym. Finally, get out of the city. Take the train upstate on a sunny day and explore, or plan a short journey for the weekend. You can climb a mountain, reserve a cabin near a forest or a river, go camping in the summer, or visit a farm in the fall for apple picking. Don't forget your studies! Prepare for each examination early, and remind yourself that you are not alone. Your teachers will encourage you to ask questions, and talking about a problem is often the best way to solve it.",
+    "text_fr": "Survivre à ton premier semestre à New York : les conseils d'étudiants. D'abord, vérifie la météo chaque matin. Une tempête peut arriver vite, et la pluie verglaçante rend les trottoirs glissants. Mets des bottes confortables avec une bonne adhérence, et garde une paire de gants de rechange dans ta poche. Essaie de ne pas te toucher le visage avec des mains froides. Ensuite, prends soin de ton corps. Étire-toi avant de sortir, et fais de l'exercice physique, même à la maison. Si tu attrapes une toux, va voir une infirmière à la clinique de l'université avant que ça empire. Si tu as des vertiges, une infirmière peut aussi vérifier ta tension. Puis, prends soin de ton humeur. Le manque de lumière peut te donner le cafard en hiver, alors fais des pauses fréquentes, reste en contact avec ta famille et inscris-toi à un cours dans un studio de yoga ou une salle de sport. Enfin, sors de la ville. Prends le train vers le nord de l'État par une journée ensoleillée et pars explorer, ou prévois un petit voyage pour le week-end. Tu peux escalader une montagne, réserver un chalet près d'une forêt ou d'une rivière, faire du camping en été, ou visiter une ferme à l'automne pour cueillir des pommes. N'oublie pas tes études ! Prépare chaque examen à l'avance, et rappelle-toi que tu n'es pas {seul|seule}. Tes profs t'encourageront à poser des questions, et parler d'un problème est souvent le meilleur moyen de le résoudre.",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Que faut-il vérifier chaque matin ?",
+        "choices_en": [
+          "The subway map",
+          "The weather",
+          "The news"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "A lack of sunlight can make you feel low.",
+        "statement_fr": "Le manque de soleil peut te donner le cafard.",
+        "answer": true
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Que faire si tu as de la toux ?",
+        "choices_en": [
+          "Stay home for a month",
+          "Drink more coffee",
+          "See a nurse at the university clinic"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The article says to go camping in the winter.",
+        "statement_fr": "L'article conseille de faire du camping en hiver.",
+        "answer": false
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "Talking about a problem is often the best way to solve it.",
+        "question_fr": "Que conseille l'article ?",
+        "choices_fr": [
+          "En parler aide souvent à régler le problème.",
+          "Ignorer les problèmes",
+          "Attendre que ça passe"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "You should keep a spare pair of gloves in your pocket.",
+        "statement_fr": "Tu devrais garder une paire de gants de rechange dans ta poche.",
+        "answer": true
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Conseille à un ami de vérifier la météo chaque matin.",
+        "accepted_en": [
+          "You should check the weather every morning.",
+          "Why don't you check the weather every morning?",
+          "If I were you, I'd check the weather every morning.",
+          "You should check the weather each morning."
+        ]
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "Prepare for each examination early.",
+        "text_fr": "Prépare chaque examen à l'avance."
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "jess",
+    "scenario_en": "You are Jess, a funny and talkative student in New York. You are stressed about a big examination on Monday. You can't sleep, you have a bad cough, you drink too much coffee, and you can't focus. You call {name} for advice. React to each piece of advice: accept good ideas, explain why one is hard (I can't, I have no time), and ask follow-up questions. Make sure {name} gives at least three different pieces of advice. Speak naturally and keep your turns short.",
+    "tutor_goal_en": "Help {name} practice giving advice. Describe your problems one at a time and ask What should I do? {name} should use You should..., Why don't you...? and If I were you, I'd.... Push back gently once, so {he|she} has to suggest another idea. Correct {him|her} gently, one thing at a time.",
+    "learner_goal_fr": "Jess est stressée avant un examen. Tu la conseilles avec You should..., Why don't you...? et If I were you, I'd... : le sommeil, le café, la toux et le stress.",
+    "success_criteria": [
+      "{name} used You should to give advice",
+      "{name} used Why don't you to make a suggestion",
+      "{name} used If I were you, I'd to give advice",
+      "{name} gave at least three different pieces of advice",
+      "{name} gave another idea when Jess said an idea was hard"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "{name}! I'm so stressed. I have a big examination on Monday, and I can't sleep. What should I do?",
+        "tutor_fr": "{name} ! Je suis tellement stressée. J'ai un gros examen lundi et je n'arrive pas à dormir. Qu'est-ce que je devrais faire ?",
+        "learner_en": "You should go to bed earlier, and you should stop studying at night.",
+        "learner_fr": "Tu devrais te coucher plus tôt, et tu devrais arrêter de réviser la nuit.",
+        "accepted_en": [
+          "You should go to bed earlier, and you should stop studying at night.",
+          "You should go to bed earlier.",
+          "You should stop studying late at night.",
+          "You should sleep more and stop studying at night.",
+          "You should go to bed earlier and relax."
+        ]
+      },
+      {
+        "tutor_en": "I know, I know. But I drink coffee all day to stay awake.",
+        "tutor_fr": "Je sais, je sais. Mais je bois du café toute la journée pour rester éveillée.",
+        "learner_en": "You shouldn't drink so much coffee. Why don't you drink water or tea?",
+        "learner_fr": "Tu ne devrais pas boire autant de café. Pourquoi tu ne boirais pas de l'eau ou du thé ?",
+        "accepted_en": [
+          "You shouldn't drink so much coffee. Why don't you drink water or tea?",
+          "You shouldn't drink so much coffee. Why don't you try tea?",
+          "Why don't you drink water or tea?",
+          "You should drink less coffee. Why don't you try tea?",
+          "You shouldn't drink so much coffee."
+        ]
+      },
+      {
+        "tutor_en": "Tea... okay, maybe. And I have this cough that won't go away.",
+        "tutor_fr": "Du thé... d'accord, peut-être. Et j'ai cette toux qui ne part pas.",
+        "learner_en": "If I were you, I'd see a nurse at the university clinic.",
+        "learner_fr": "À ta place, j'irais voir une infirmière à la clinique de l'université.",
+        "accepted_en": [
+          "If I were you, I'd see a nurse at the university clinic.",
+          "If I were you, I'd see a nurse.",
+          "If I were you, I'd go to the clinic.",
+          "If I were you, I would see a doctor.",
+          "You should see a nurse. If I were you, I'd go today."
+        ]
+      },
+      {
+        "tutor_en": "Good idea. But I have no time to study AND rest!",
+        "tutor_fr": "Bonne idée. Mais je n'ai pas le temps de réviser ET de me reposer !",
+        "learner_en": "Why don't you make a schedule? You could study for one hour, then take a break.",
+        "learner_fr": "Pourquoi tu ne ferais pas un planning ? Tu pourrais réviser une heure, puis faire une pause.",
+        "accepted_en": [
+          "Why don't you make a schedule? You could study for one hour, then take a break.",
+          "Why don't you make a schedule?",
+          "You should make a schedule. Study for one hour, then take a break.",
+          "Why don't you study for one hour, then take a break?",
+          "Have you thought about making a schedule?"
+        ]
+      },
+      {
+        "tutor_en": "A schedule... I never stick to my schedules, though. And I'm so nervous that I forget everything.",
+        "tutor_fr": "Un planning... mais je ne respecte jamais mes plannings. Et je suis tellement nerveuse que j'oublie tout.",
+        "learner_en": "Have you thought about going for a walk before the exam? It helps with stress.",
+        "learner_fr": "Tu as pensé à aller marcher avant l'examen ? Ça aide contre le stress.",
+        "accepted_en": [
+          "Have you thought about going for a walk before the exam? It helps with stress.",
+          "Why don't you go for a walk before the exam?",
+          "You should go for a walk. It helps with stress.",
+          "If I were you, I'd go for a walk before the exam.",
+          "Have you thought about going for a walk?"
+        ]
+      },
+      {
+        "tutor_en": "A walk in Central Park would be nice, actually. Do you want to come?",
+        "tutor_fr": "Une balade à Central Park, ce serait sympa, en fait. Tu veux venir ?",
+        "learner_en": "Sure! It's a good idea. Let me know when you're ready.",
+        "learner_fr": "Bien sûr ! C'est une bonne idée. Dis-moi quand tu es prête.",
+        "accepted_en": [
+          "Sure! It's a good idea. Let me know when you're ready.",
+          "Sure! Good idea.",
+          "Of course! Let's go tomorrow.",
+          "Sure! Let me know when you're ready.",
+          "Good idea! I'd love to."
+        ]
+      },
+      {
+        "tutor_en": "Thanks, {name}. You give really good advice!",
+        "tutor_fr": "Merci, {name}. Tu donnes vraiment de bons conseils !",
+        "learner_en": "No problem. Good luck on Monday!",
+        "learner_fr": "Pas de souci. Bonne chance lundi !",
+        "accepted_en": [
+          "No problem. Good luck on Monday!",
+          "You're welcome. Good luck on Monday!",
+          "No problem! Good luck!",
+          "Anytime. Good luck on Monday!",
+          "My pleasure. Good luck!"
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "{name}! I'm so stressed. I have a big examination on Monday, and I can't sleep. What should I do?",
+        "tutor_fr": "{name} ! Je suis tellement stressée. J'ai un gros examen lundi et je n'arrive pas à dormir. Qu'est-ce que je devrais faire ?",
+        "hint_fr": "Conseille-lui de se coucher plus tôt avec You should.",
+        "accepted_en": [
+          "You should go to bed earlier, and you should stop studying at night.",
+          "You should go to bed earlier.",
+          "You should stop studying late at night.",
+          "You should sleep more and stop studying at night.",
+          "You should go to bed earlier and relax."
+        ]
+      },
+      {
+        "tutor_en": "I know, I know. But I drink coffee all day to stay awake.",
+        "tutor_fr": "Je sais, je sais. Mais je bois du café toute la journée pour rester éveillée.",
+        "hint_fr": "Dis-lui de boire moins de café avec You shouldn't, puis suggère de l'eau ou du thé avec Why don't you.",
+        "accepted_en": [
+          "You shouldn't drink so much coffee. Why don't you drink water or tea?",
+          "You shouldn't drink so much coffee. Why don't you try tea?",
+          "Why don't you drink water or tea?",
+          "You should drink less coffee. Why don't you try tea?",
+          "You shouldn't drink so much coffee."
+        ]
+      },
+      {
+        "tutor_en": "Tea... okay, maybe. And I have this cough that won't go away.",
+        "tutor_fr": "Du thé... d'accord, peut-être. Et j'ai cette toux qui ne part pas.",
+        "hint_fr": "Pour sa toux, dis ce que tu ferais à sa place avec If I were you, I'd.",
+        "accepted_en": [
+          "If I were you, I'd see a nurse at the university clinic.",
+          "If I were you, I'd see a nurse.",
+          "If I were you, I'd go to the clinic.",
+          "If I were you, I would see a doctor.",
+          "You should see a nurse. If I were you, I'd go today."
+        ]
+      },
+      {
+        "tutor_en": "Good idea. But I have no time to study AND rest!",
+        "tutor_fr": "Bonne idée. Mais je n'ai pas le temps de réviser ET de me reposer !",
+        "hint_fr": "Suggère-lui de faire un planning avec Why don't you, et propose une pause.",
+        "accepted_en": [
+          "Why don't you make a schedule? You could study for one hour, then take a break.",
+          "Why don't you make a schedule?",
+          "You should make a schedule. Study for one hour, then take a break.",
+          "Why don't you study for one hour, then take a break?",
+          "Have you thought about making a schedule?"
+        ]
+      },
+      {
+        "tutor_en": "A schedule... I never stick to my schedules, though. And I'm so nervous that I forget everything.",
+        "tutor_fr": "Un planning... mais je ne respecte jamais mes plannings. Et je suis tellement nerveuse que j'oublie tout.",
+        "hint_fr": "Propose d'aller marcher avant l'examen avec Have you thought about.",
+        "accepted_en": [
+          "Have you thought about going for a walk before the exam? It helps with stress.",
+          "Why don't you go for a walk before the exam?",
+          "You should go for a walk. It helps with stress.",
+          "If I were you, I'd go for a walk before the exam.",
+          "Have you thought about going for a walk?"
+        ]
+      },
+      {
+        "tutor_en": "A walk in Central Park would be nice, actually. Do you want to come?",
+        "tutor_fr": "Une balade à Central Park, ce serait sympa, en fait. Tu veux venir ?",
+        "hint_fr": "Accepte de venir avec elle.",
+        "accepted_en": [
+          "Sure! It's a good idea. Let me know when you're ready.",
+          "Sure! Good idea.",
+          "Of course! Let's go tomorrow.",
+          "Sure! Let me know when you're ready.",
+          "Good idea! I'd love to."
+        ]
+      },
+      {
+        "tutor_en": "Thanks, {name}. You give really good advice!",
+        "tutor_fr": "Merci, {name}. Tu donnes vraiment de bons conseils !",
+        "hint_fr": "Souhaite-lui bonne chance pour lundi.",
+        "accepted_en": [
+          "No problem. Good luck on Monday!",
+          "You're welcome. Good luck on Monday!",
+          "No problem! Good luck!",
+          "Anytime. Good luck on Monday!",
+          "My pleasure. Good luck!"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "You should to rest.",
+      "right": "You should rest.",
+      "explain_fr": "Après should, le verbe reste à la forme simple. On ne met pas to."
+    },
+    {
+      "wrong": "Let me give you an advice.",
+      "right": "Let me give you some advice.",
+      "explain_fr": "Advice ne prend ni a ni s. On dit some advice ou a piece of advice."
+    },
+    {
+      "wrong": "If I was you, I will go.",
+      "right": "If I were you, I'd go.",
+      "explain_fr": "Après if I, on dit were. Pour la suite, on utilise would (I'd), pas will."
+    },
+    {
+      "wrong": "Why you don't take a break?",
+      "right": "Why don't you take a break?",
+      "explain_fr": "Dans la question, don't passe avant you."
+    },
+    {
+      "wrong": "You should make a break.",
+      "right": "You should take a break.",
+      "explain_fr": "« Faire une pause » se dit take a break. Make a break n'existe pas."
+    },
+    {
+      "wrong": "You should do more sport.",
+      "right": "You should exercise more.",
+      "explain_fr": "« Faire du sport » ne se traduit pas par do sport. Dis exercise, work out ou play a sport."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "You should to rest.",
+      "choices_en": [
+        "You should resting.",
+        "You should rest.",
+        "You should rested."
+      ],
+      "answer": 1,
+      "explain_fr": "Après should, le verbe reste à la forme simple. On ne met pas to."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "injury",
+      "choices_fr": [
+        "une blessure",
+        "une injure (insulte)",
+        "une injection"
+      ],
+      "answer": 0,
+      "explain_fr": "Injury veut dire « blessure » : a knee injury. Pour « injure », dis insult."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Pourquoi tu ne ferais pas une pause ?",
+      "choices_en": [
+        "Why you don't take a break?",
+        "Why don't you to take a break?",
+        "Why don't you take a break?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Let me give you an advice.",
+      "choices_en": [
+        "Let me give you some advices.",
+        "Let me give you some advice.",
+        "Let me give you an advices."
+      ],
+      "answer": 1,
+      "explain_fr": "Advice ne prend ni a ni s."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "physician",
+      "choices_fr": [
+        "un physicien",
+        "un pharmacien",
+        "un médecin"
+      ],
+      "answer": 2,
+      "explain_fr": "Physician veut dire « médecin ». Pour « physicien », dis physicist."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "À ta place, j'irais voir un médecin.",
+      "choices_en": [
+        "If I were you, I'd see a doctor.",
+        "If I was you, I will see a doctor.",
+        "If I were you, I will see a doctor."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "You should make a break.",
+      "choices_en": [
+        "You should take a break.",
+        "You should do a break.",
+        "You should put a break."
+      ],
+      "answer": 0,
+      "explain_fr": "« Faire une pause » se dit take a break."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "gentle",
+      "choices_fr": [
+        "gentil",
+        "généreux",
+        "doux, délicat"
+      ],
+      "answer": 2,
+      "explain_fr": "Gentle veut dire « doux, délicat ». Pour « gentil », dis kind ou nice."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu devrais faire plus de sport.",
+      "choices_en": [
+        "You should do more sport.",
+        "You should exercise more.",
+        "You should make more sport."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "If I was you, I will go.",
+      "choices_en": [
+        "If I were you, I will go.",
+        "If I was you, I would went.",
+        "If I were you, I'd go."
+      ],
+      "answer": 2,
+      "explain_fr": "Après if I, on dit were. Pour la suite, on utilise would (I'd)."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu ne devrais pas boire de café le soir.",
+      "choices_en": [
+        "You shouldn't drink coffee at night.",
+        "You shouldn't to drink coffee at night.",
+        "You not should drink coffee at night."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "false_friend",
+      "word_en": "habit",
+      "choices_fr": [
+        "un vêtement",
+        "une habitude",
+        "une maladie"
+      ],
+      "answer": 1,
+      "explain_fr": "Habit veut dire « habitude » : a bad habit. Pour « habit », dis clothes."
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte comment tu as aidé Jess : ses problèmes avant l'examen et les conseils que tu lui as donnés.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "What should I do?",
+      "question_fr": "Que demande {name} ?",
+      "choices_fr": [
+        "Où {il|elle} doit aller",
+        "Ce qu'{il|elle} a fait hier",
+        "Ce qu'{il|elle} devrait faire"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "If I were you, I'd stop running for a week.",
+      "question_fr": "Que conseille Mike ?",
+      "choices_fr": [
+        "Courir plus longtemps",
+        "Arrêter de courir pendant une semaine",
+        "Changer de chaussures"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Mike thinks {name} should keep training as usual.",
+      "statement_fr": "Mike pense que {name} devrait continuer à s'entraîner comme d'habitude.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Mike says swimming is gentle on the knees.",
+      "statement_fr": "Mike dit que la natation est douce pour les genoux.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Why don't you try swimming instead?"
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "You shouldn't drink coffee that late."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "You should see a nurse about that cough.",
+      "gap": "nurse",
+      "choices_en": [
+        "nurse",
+        "purse",
+        "nerve"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "schwa",
+      "heard": "around",
+      "other": "round"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Conseille à un ami de voir un médecin pour sa toux.",
+      "accepted_en": [
+        "You should see a doctor about that cough.",
+        "You should see a doctor.",
+        "You should see a nurse about that cough.",
+        "You should go see a doctor."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Suggère à un ami d'essayer la natation.",
+      "accepted_en": [
+        "Why don't you try swimming?",
+        "Why don't you try swimming instead?",
+        "Why don't you go swimming?",
+        "Have you thought about swimming?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "If I were you, I'd take a break.",
+      "text_fr": "À ta place, je ferais une pause."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Un ami dort mal. Dis-lui de boire moins de café.",
+      "accepted_en": [
+        "You shouldn't drink so much coffee.",
+        "You should drink less coffee.",
+        "Why don't you drink less coffee?",
+        "If I were you, I'd drink less coffee."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu veux demander un conseil à ton coach.",
+      "accepted_en": [
+        "Do you have any advice?",
+        "What should I do?",
+        "Do you have any tips?",
+        "What would you do?",
+        "Any advice?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "It might be a good idea to rest.",
+      "text_fr": "Ce serait peut-être bien de se reposer."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Quelqu'un te donne un bon conseil. Remercie-le.",
+      "accepted_en": [
+        "Thanks for the tip!",
+        "Thanks for the advice!",
+        "Thank you for the advice!",
+        "Thanks for the tip, Coach!",
+        "Thanks, that's a great tip."
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "advice",
+          "fr": "un conseil"
+        },
+        {
+          "en": "a nurse",
+          "fr": "une infirmière"
+        },
+        {
+          "en": "a knee",
+          "fr": "un genou"
+        },
+        {
+          "en": "a cough",
+          "fr": "une toux"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "la météo",
+      "choices_en": [
+        "the weather",
+        "the water",
+        "the wheat"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "injury",
+      "choices_fr": [
+        "une injure (insulte)",
+        "une blessure",
+        "une injection"
+      ],
+      "answer": 1,
+      "explain_fr": "Injury veut dire « blessure » : a knee injury. Pour « injure », dis insult."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "s'étirer",
+      "choices_en": [
+        "to strike",
+        "to stress",
+        "to stretch"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "a mountain",
+          "fr": "une montagne"
+        },
+        {
+          "en": "a forest",
+          "fr": "une forêt"
+        },
+        {
+          "en": "a river",
+          "fr": "une rivière"
+        },
+        {
+          "en": "a farm",
+          "fr": "une ferme"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "gentle",
+      "choices_fr": [
+        "doux, délicat",
+        "gentil",
+        "généreux"
+      ],
+      "answer": 0,
+      "explain_fr": "Gentle veut dire « doux, délicat ». Pour « gentil », dis kind ou nice."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "l'humeur",
+      "choices_en": [
+        "the moon",
+        "the mood",
+        "the mouth"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Tu devrais voir une infirmière.",
+      "answer_en": "You should see a nurse."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "À ta place, je dormirais plus.",
+      "answer_en": "If I were you, I'd get more sleep."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "Why don't you take a break?",
+      "gap": "Why",
+      "choices_en": [
+        "Why",
+        "What",
+        "Who"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "You should to rest.",
+      "choices_en": [
+        "You should rest.",
+        "You should resting.",
+        "You should rested."
+      ],
+      "answer": 0,
+      "explain_fr": "Après should, le verbe reste à la forme simple, sans to."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "Why you don't take a break?",
+      "choices_en": [
+        "Why do you don't take a break?",
+        "Why not you take a break?",
+        "Why don't you take a break?"
+      ],
+      "answer": 2,
+      "explain_fr": "Dans la question, don't passe avant you."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "If I was you, I will go.",
+      "choices_en": [
+        "If I were you, I will go.",
+        "If I were you, I'd go.",
+        "If I was you, I would went."
+      ],
+      "answer": 1,
+      "explain_fr": "Après if I, on dit were. Pour la suite, on utilise would (I'd)."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu ne devrais pas sauter le petit-déjeuner.",
+      "choices_en": [
+        "You not should skip breakfast.",
+        "You shouldn't to skip breakfast.",
+        "You shouldn't skip breakfast."
+      ],
+      "answer": 2
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Laisse-moi te donner un conseil.",
+      "choices_en": [
+        "Let me give you some advice.",
+        "Let me give you an advice.",
+        "Let me give you some advices."
+      ],
+      "answer": 0
+    }
+  ],
+  "culture_fr": "Aux États-Unis, on donne un conseil avec tact, surtout à quelqu'un qu'on connaît peu. On préfère Why don't you...? ou It might be a good idea to... à You must..., qui sonne comme un ordre. Pour un petit souci de santé, beaucoup d'Américains vont dans une urgent care, une clinique sans rendez-vous, plutôt qu'aux urgences. Et à New York, upstate désigne tout le nord de l'État : montagnes, forêts et fermes, à quelques heures de train.",
+  "tip_ids": [
+    "tip-uncountable-plural-8",
+    "tip-want-that-24",
+    "tip-suggest-me-102"
+  ],
+  "mission_ids": []
+}

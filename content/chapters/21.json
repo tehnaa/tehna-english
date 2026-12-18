@@ -1,0 +1,1741 @@
+{
+  "number": 21,
+  "level": "A2",
+  "title_fr": "La santé",
+  "title_en": "Health",
+  "can_do_fr": "Je sais aller à la clinique et à la pharmacie à New York",
+  "vocab": [
+    "drug",
+    "illness",
+    "sick",
+    "surgery",
+    "pressure",
+    "arm",
+    "weigh",
+    "measure",
+    "tight",
+    "excuse",
+    "unlikely",
+    "potentially",
+    "whenever",
+    "salt",
+    "vegetable",
+    "effort",
+    "human",
+    "ease",
+    "knife",
+    "hi",
+    "sir",
+    "firmly",
+    "solid",
+    "fantastic",
+    "plain",
+    "contain",
+    "magazine",
+    "panel",
+    "blame",
+    "die",
+    "peace",
+    "memory",
+    "various",
+    "crucial",
+    "preparation",
+    "surprisingly",
+    "seed",
+    "taxi",
+    "police",
+    "relate"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Nurse Sarah",
+        "persona_id": "sarah",
+        "voice": "af_sarah"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Nurse Sarah",
+        "en": "Hi, {sir|ma'am}. How can I help you?",
+        "fr": "Bonjour, {monsieur|madame}. Comment puis-je vous aider ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Hi. I have a sore throat, and I feel sick.",
+        "fr": "Bonjour. J'ai mal à la gorge, et je me sens malade."
+      },
+      {
+        "speaker": "Nurse Sarah",
+        "en": "I'm sorry to hear that. Do you have your student insurance card?",
+        "fr": "Désolée de l'apprendre. Vous avez votre carte d'assurance étudiante ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Yes, here it is. I'm a student.",
+        "fr": "Oui, la voici. Je suis {étudiant|étudiante}."
+      },
+      {
+        "speaker": "Nurse Sarah",
+        "en": "Thanks. I'll weigh you and measure your blood pressure.",
+        "fr": "Merci. Je vais vous peser et mesurer votre tension."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Okay. Is it serious?",
+        "fr": "D'accord. C'est grave ?"
+      },
+      {
+        "speaker": "Nurse Sarah",
+        "en": "It's unlikely. You have a fever, but it's probably a bad cold.",
+        "fr": "C'est peu probable. Vous avez de la fièvre, mais c'est sans doute un gros rhume."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Can the doctor give me a note for school?",
+        "fr": "Le médecin peut me donner un mot pour l'école ?"
+      },
+      {
+        "speaker": "Nurse Sarah",
+        "en": "Yes. The doctor can also give you a prescription for the pharmacy.",
+        "fr": "Oui. Le médecin peut aussi vous donner une ordonnance pour la pharmacie."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Great. Should I take anything for the fever?",
+        "fr": "Super. Je dois prendre quelque chose contre la fièvre ?"
+      },
+      {
+        "speaker": "Nurse Sarah",
+        "en": "Take a pain reliever, drink lots of water, and rest.",
+        "fr": "Prenez un antidouleur, buvez beaucoup d'eau et reposez-vous."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Thank you so much. I really appreciate it.",
+        "fr": "Merci beaucoup. Je vous remercie vraiment."
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I have a sore throat, and I feel sick.",
+      "question_fr": "Que dit {name} ?",
+      "choices_fr": [
+        "J'ai mal à la gorge, et je me sens malade.",
+        "J'ai mal à la tête, et j'ai chaud.",
+        "J'ai mal au dos, et je suis {fatigué|fatiguée}."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} is a tourist.",
+      "statement_fr": "{name} est là en touriste.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'll weigh you and measure your blood pressure.",
+      "question_fr": "Que fait l'infirmière ?",
+      "choices_fr": [
+        "Elle donne un médicament.",
+        "Elle prend le poids et la tension.",
+        "Elle regarde la gorge."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The nurse says it is probably a bad cold.",
+      "statement_fr": "L'infirmière dit que c'est sans doute un gros rhume.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's unlikely.",
+      "question_fr": "Que veut dire l'infirmière ?",
+      "choices_fr": [
+        "C'est très grave.",
+        "C'est déjà fini.",
+        "C'est peu probable."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The doctor can give {name} a note for school.",
+      "statement_fr": "Le médecin peut donner un mot pour l'école à {name}.",
+      "answer": true
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} has a sore throat.",
+      "statement_fr": "{name} a mal à la gorge.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Do you have your student insurance card?",
+      "question_fr": "Que demande l'infirmière ?",
+      "choices_fr": [
+        "Vous avez votre carte d'assurance étudiante ?",
+        "Vous avez votre passeport ?",
+        "Vous avez votre carte de crédit ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} shows {his|her} insurance card.",
+      "statement_fr": "{name} montre sa carte d'assurance.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Is it serious?",
+      "question_fr": "Que demande {name} ?",
+      "choices_fr": [
+        "C'est grave ?",
+        "C'est cher ?",
+        "C'est long ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The nurse says {name} has a fever.",
+      "statement_fr": "L'infirmière dit que {name} a de la fièvre.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The nurse says it is very serious.",
+      "statement_fr": "L'infirmière dit que c'est très grave.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "The doctor can also give you a prescription for the pharmacy.",
+      "question_fr": "Que dit l'infirmière ?",
+      "choices_fr": [
+        "Le médecin peut vous donner un rendez-vous demain.",
+        "Le médecin peut aussi vous donner une ordonnance.",
+        "Le médecin peut vous envoyer à l'hôpital."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} wants a note for {his|her} boss.",
+      "statement_fr": "{name} veut un mot pour son patron.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Take a pain reliever, drink lots of water, and rest.",
+      "question_fr": "Que conseille l'infirmière ?",
+      "choices_fr": [
+        "Prendre un antidouleur, boire beaucoup et se reposer",
+        "Faire du sport et manger beaucoup",
+        "Rester debout et prendre une douche froide"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} thanks the nurse at the end.",
+      "statement_fr": "À la fin, {name} remercie l'infirmière.",
+      "answer": true
+    }
+  ],
+  "chunks": [
+    {
+      "en": "Excuse me, is there a walk-in clinic near here?",
+      "fr": "Excusez-moi, il y a une clinique sans rendez-vous près d'ici ?",
+      "note_fr": "Walk-in veut dire « sans rendez-vous ». Excuse me est la façon polie d'interpeller quelqu'un. Pour un homme, ajoute sir (Excuse me, sir), pour une femme, ma'am."
+    },
+    {
+      "en": "I have a sore throat.",
+      "fr": "J'ai mal à la gorge.",
+      "note_fr": "Sore veut dire « douloureux » : a sore throat, a sore back."
+    },
+    {
+      "en": "I have a fever.",
+      "fr": "J'ai de la fièvre.",
+      "note_fr": "Avec fever, cough ou headache, il faut toujours a : I have a fever."
+    },
+    {
+      "en": "I feel sick.",
+      "fr": "Je me sens malade.",
+      "note_fr": "Pour dire « je ne me sens pas bien », tu peux aussi dire I don't feel well."
+    },
+    {
+      "en": "My arm hurts.",
+      "fr": "Mon bras me fait mal.",
+      "note_fr": "Ça marche pour tout le corps : My head hurts, my back hurts."
+    },
+    {
+      "en": "I've had it for two days.",
+      "fr": "Je l'ai depuis deux jours.",
+      "note_fr": "Pour une durée, on dit for : for two days. Since sert pour une date : since Monday."
+    },
+    {
+      "en": "Do you have anything for a cough?",
+      "fr": "Vous avez quelque chose contre la toux ?",
+      "note_fr": "Cough se prononce « coff ». Un sirop contre la toux : cough syrup."
+    },
+    {
+      "en": "How often should I take it?",
+      "fr": "Combien de fois par jour je dois le prendre ?",
+      "note_fr": "Twice a day : deux fois par jour. Three times a day : trois fois par jour."
+    },
+    {
+      "en": "Does it contain aspirin?",
+      "fr": "Ça contient de l'aspirine ?",
+      "note_fr": "Contain veut dire « contenir ». Pratique pour vérifier une allergie."
+    },
+    {
+      "en": "Can I get a note for school?",
+      "fr": "Je peux avoir un mot pour l'école ?",
+      "note_fr": "Un mot du médecin pour justifier une absence s'appelle a note."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "Excuse me, is there a walk-in clinic near here?",
+      "text_fr": "Excusez-moi, il y a une clinique sans rendez-vous près d'ici ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I have a sore throat.",
+      "choices_fr": [
+        "J'ai mal à la gorge.",
+        "J'ai mal à la tête.",
+        "J'ai mal au ventre."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu as mal à la gorge.",
+      "accepted_en": [
+        "I have a sore throat.",
+        "I've got a sore throat.",
+        "My throat hurts."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai de la fièvre.",
+      "choices_en": [
+        "I have fever.",
+        "I have a fever.",
+        "I am fever."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I have a fever.",
+      "text_fr": "J'ai de la fièvre."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I feel sick.",
+      "choices_fr": [
+        "Je me sens {seul|seule}.",
+        "Je me sens bien.",
+        "Je me sens malade."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu te sens malade.",
+      "accepted_en": [
+        "I feel sick.",
+        "I don't feel well.",
+        "I feel bad.",
+        "I'm sick."
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "fever",
+          "fr": "fièvre"
+        },
+        {
+          "en": "cough",
+          "fr": "toux"
+        },
+        {
+          "en": "headache",
+          "fr": "mal de tête"
+        },
+        {
+          "en": "sore throat",
+          "fr": "mal de gorge"
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "My arm hurts.",
+      "text_fr": "Mon bras me fait mal."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Mon bras me fait mal.",
+      "choices_en": [
+        "My arm hurts.",
+        "My arm has pain.",
+        "I hurt at the arm."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que ta tête te fait mal.",
+      "accepted_en": [
+        "My head hurts.",
+        "I have a headache.",
+        "I've got a headache."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I've had it for two days.",
+      "choices_fr": [
+        "Je l'ai eu hier.",
+        "Je l'ai depuis deux jours.",
+        "Je l'aurai dans deux jours."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que ça dure depuis deux jours.",
+      "accepted_en": [
+        "I've had it for two days.",
+        "I've had it for two days now.",
+        "I have had it for two days."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Vous avez quelque chose contre la toux ?",
+      "choices_en": [
+        "Do you have anything for a cough?",
+        "Do you have something against cough?",
+        "Do you have anything to cough?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande quelque chose contre la toux.",
+      "accepted_en": [
+        "Do you have anything for a cough?",
+        "Do you have something for a cough?",
+        "Do you have any cough syrup?"
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "How often should I take it?",
+      "choices_fr": [
+        "Où est-ce que je dois le prendre ?",
+        "Combien ça coûte ?",
+        "Combien de fois par jour je dois le prendre ?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande combien de fois par jour tu dois le prendre.",
+      "accepted_en": [
+        "How often should I take it?",
+        "How often do I take it?",
+        "How many times a day should I take it?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ça contient de l'aspirine ?",
+      "choices_en": [
+        "Do it contains aspirin?",
+        "Does it contain aspirin?",
+        "It contain aspirin?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Can I get a note for school?",
+      "text_fr": "Je peux avoir un mot pour l'école ?"
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Does it contain aspirin?",
+          "fr": "Ça contient de l'aspirine ?"
+        },
+        {
+          "en": "I feel sick.",
+          "fr": "Je me sens malade."
+        },
+        {
+          "en": "I've had it for two days.",
+          "fr": "Je l'ai depuis deux jours."
+        },
+        {
+          "en": "Can I get a note for school?",
+          "fr": "Je peux avoir un mot pour l'école ?"
+        }
+      ]
+    }
+  ],
+  "pattern": {
+    "title_fr": "Dire ce qui ne va pas, depuis quand, et conseiller",
+    "explain_fr": "Pour dire ce qui ne va pas, dis I have a fever ou My arm hurts. Pour la durée, dis I've had it for two days, et pour un conseil, dis You should rest.",
+    "examples": [
+      {
+        "en": "I have a sore throat.",
+        "fr": "J'ai mal à la gorge."
+      },
+      {
+        "en": "My arm hurts.",
+        "fr": "Mon bras me fait mal."
+      },
+      {
+        "en": "My chest feels tight.",
+        "fr": "J'ai la poitrine serrée."
+      },
+      {
+        "en": "I've had a cough for three days.",
+        "fr": "Je tousse depuis trois jours."
+      },
+      {
+        "en": "I've been sick since Monday.",
+        "fr": "Je suis malade depuis lundi."
+      },
+      {
+        "en": "You should rest and drink water.",
+        "fr": "Tu devrais te reposer et boire de l'eau."
+      },
+      {
+        "en": "You shouldn't work today.",
+        "fr": "Tu ne devrais pas travailler aujourd'hui."
+      },
+      {
+        "en": "Whenever I have a cold, I drink tea.",
+        "fr": "Chaque fois que j'ai un rhume, je bois du thé."
+      },
+      {
+        "en": "I'm sick, so I'm staying home.",
+        "fr": "Je suis malade, donc je reste à la maison."
+      },
+      {
+        "en": "I feel fantastic now, but I'm still tired.",
+        "fr": "Je me sens super bien maintenant, mais je suis encore {fatigué|fatiguée}."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "J'ai mal à la gorge.",
+      "answer_en": "I have a sore throat."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I have a headache.",
+      "gap": "have",
+      "choices_en": [
+        "have",
+        "am",
+        "has"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu as de la fièvre.",
+      "accepted_en": [
+        "I have a fever.",
+        "I've got a fever.",
+        "I have a temperature."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Mon bras me fait mal.",
+      "choices_en": [
+        "I have hurt at the arm.",
+        "My arm hurts.",
+        "My arm has pain."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I have fever.",
+      "choices_en": [
+        "I have the fever.",
+        "I am fever.",
+        "I have a fever."
+      ],
+      "answer": 2,
+      "explain_fr": "Avec fever, il faut a : I have a fever."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Mon bras me fait mal.",
+      "answer_en": "My arm hurts."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I've had a cough for three days.",
+      "gap": "for",
+      "choices_en": [
+        "for",
+        "since",
+        "from"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je tousse depuis trois jours.",
+      "accepted_en": [
+        "I've had a cough for three days.",
+        "I've been coughing for three days.",
+        "I have had a cough for three days."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis malade depuis lundi.",
+      "choices_en": [
+        "I'm sick since Monday.",
+        "I've been sick since Monday.",
+        "I've been sick for Monday."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm sick since Monday.",
+      "choices_en": [
+        "I've been sick since Monday.",
+        "I was sick since Monday.",
+        "I sick since Monday."
+      ],
+      "answer": 0,
+      "explain_fr": "Avec since, on utilise have been : I've been sick since Monday."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Tu devrais te reposer.",
+      "answer_en": "You should rest."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "You should drink a lot of water.",
+      "gap": "should",
+      "choices_en": [
+        "can",
+        "should",
+        "would"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis à un ami de boire de l'eau.",
+      "accepted_en": [
+        "You should drink water.",
+        "You should drink some water.",
+        "You should drink a lot of water."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu ne devrais pas travailler.",
+      "choices_en": [
+        "You shouldn't work.",
+        "You don't should work.",
+        "You should not to work."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "You should to rest.",
+      "choices_en": [
+        "You should rest.",
+        "You should resting.",
+        "You should rests."
+      ],
+      "answer": 0,
+      "explain_fr": "Après should, le verbe reste seul, sans to : You should rest."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Ma poitrine est serrée.",
+      "answer_en": "My chest feels tight."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "It's a cold, so I'll stay home.",
+      "gap": "so",
+      "choices_en": [
+        "but",
+        "because",
+        "so"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je suis malade, donc je reste à la maison.",
+      "accepted_en": [
+        "I'm sick, so I'm staying home.",
+        "I'm sick, so I'll stay home.",
+        "I'm sick, so I'm going to stay home."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai pris un médicament, mais j'ai encore mal.",
+      "choices_en": [
+        "I took some medicine, but it still hurts.",
+        "I took some medicine, so it still hurts.",
+        "I take some medicine, but it still hurt."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I feel fantastic, so I'm still tired.",
+      "choices_en": [
+        "I feel fantastic, because I'm still tired.",
+        "I feel fantastic, but I'm still tired.",
+        "I feel fantastic, or I'm still tired."
+      ],
+      "answer": 1,
+      "explain_fr": "But oppose deux idées. Super, mais encore {fatigué|fatiguée}."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Chaque fois que j'ai un rhume, je bois du thé.",
+      "answer_en": "Whenever I have a cold, I drink tea."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande combien de fois par jour tu dois le prendre.",
+      "accepted_en": [
+        "How often should I take it?",
+        "How many times a day should I take it?",
+        "How often do I take it?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ça contient de l'aspirine ?",
+      "choices_en": [
+        "Do it contains aspirin?",
+        "It contain aspirin?",
+        "Does it contain aspirin?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Does it contain aspirin?",
+      "gap": "Does",
+      "choices_en": [
+        "Do",
+        "Does",
+        "Is"
+      ]
+    }
+  ],
+  "sound": {
+    "contrast_id": "th-t",
+    "tip_fr": "Beaucoup de francophones disent t à la place du th : throat devient « troat » et three devient tree. Pose le bout de la langue contre le bord des dents du haut et souffle, sans la faire claquer. Dans teeth, le premier son est un vrai t (un coup de langue), et le dernier est un th (de l'air).",
+    "words": [
+      "throat",
+      "three",
+      "thank",
+      "thirty",
+      "health",
+      "teeth",
+      "both",
+      "think"
+    ],
+    "sentences": [
+      "My throat hurts, and the wait is thirty minutes.",
+      "Take it three times a day, thank you.",
+      "Both of my arms hurt.",
+      "I brush my teeth twice a day.",
+      "Good health starts with sleep."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "Do you have a fever?",
+      "natural": "D'ya have a fever?",
+      "tip_fr": "Do you se réduit à « d'ya »."
+    },
+    {
+      "careful": "How long have you had it?",
+      "natural": "How long've ya had it?",
+      "tip_fr": "Have you se réduit à « 've ya », très léger."
+    },
+    {
+      "careful": "I've got a sore throat.",
+      "natural": "I've gotta sore throat.",
+      "tip_fr": "Got a se colle en « gotta »."
+    },
+    {
+      "careful": "I'm going to lie down.",
+      "natural": "I'm gonna lie down.",
+      "tip_fr": "Going to devient « gonna »."
+    },
+    {
+      "careful": "Do you want to sit down?",
+      "natural": "Wanna sit down?",
+      "tip_fr": "Do you want to devient « wanna »."
+    },
+    {
+      "careful": "What kind of medicine is it?",
+      "natural": "Whaddakinda medicine is it?",
+      "tip_fr": "What kind of se colle en « whaddakinda »."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Tu cherches une clinique sans rendez-vous. Tu demandes à quelqu'un dans la rue.",
+      "accepted_en": [
+        "Excuse me, is there a walk-in clinic near here?",
+        "Is there a walk-in clinic near here?",
+        "Where is the nearest walk-in clinic?",
+        "Excuse me, where is the nearest walk-in clinic?",
+        "Excuse me, sir, is there a walk-in clinic near here?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu as mal à la gorge. Dis-le à l'infirmière.",
+      "accepted_en": [
+        "I have a sore throat.",
+        "I've got a sore throat.",
+        "My throat hurts.",
+        "My throat is sore."
+      ]
+    },
+    {
+      "prompt_fr": "Tu as de la fièvre. Dis-le à l'infirmière.",
+      "accepted_en": [
+        "I have a fever.",
+        "I've got a fever.",
+        "I have a temperature."
+      ]
+    },
+    {
+      "prompt_fr": "Tu as mal à la tête.",
+      "accepted_en": [
+        "I have a headache.",
+        "My head hurts.",
+        "I've got a headache."
+      ]
+    },
+    {
+      "prompt_fr": "Le médecin demande : « How long have you had it? » Ça fait deux jours.",
+      "accepted_en": [
+        "I've had it for two days.",
+        "For two days.",
+        "I've had it for two days now.",
+        "About two days."
+      ]
+    },
+    {
+      "prompt_fr": "Le médecin demande : « Do you have any allergies? » Tu n'en as pas.",
+      "accepted_en": [
+        "No, I don't.",
+        "No allergies.",
+        "No, I don't have any allergies.",
+        "No, I'm not allergic to anything."
+      ]
+    },
+    {
+      "prompt_fr": "À la pharmacie, tu cherches quelque chose contre la toux.",
+      "accepted_en": [
+        "Do you have anything for a cough?",
+        "Do you have something for a cough?",
+        "Do you have any cough syrup?",
+        "I need something for a cough."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir combien de fois par jour prendre le médicament.",
+      "accepted_en": [
+        "How often should I take it?",
+        "How many times a day should I take it?",
+        "How often do I take it?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir si le médicament contient de l'aspirine.",
+      "accepted_en": [
+        "Does it contain aspirin?",
+        "Does this contain aspirin?",
+        "Is there aspirin in it?",
+        "Does it have aspirin?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu demandes un mot pour l'école.",
+      "accepted_en": [
+        "Can I get a note for school?",
+        "Could I get a note for school?",
+        "Can the doctor give me a note for school?",
+        "Can I have a note for school?"
+      ]
+    },
+    {
+      "prompt_fr": "Le pharmacien dit : « Take one pill after meals. » Tu n'as pas compris. Demande de répéter.",
+      "accepted_en": [
+        "Sorry, can you repeat that, please?",
+        "Could you repeat that, please?",
+        "Can you say that again?",
+        "Sorry, what?",
+        "Can you repeat, please?"
+      ]
+    },
+    {
+      "prompt_fr": "Le pharmacien dit : « Feel better soon! » Tu réponds.",
+      "accepted_en": [
+        "Thank you!",
+        "Thanks!",
+        "Thank you very much!",
+        "Thanks a lot!",
+        "Thanks! Have a nice day!"
+      ]
+    }
+  ],
+  "dictation": [
+    "Excuse me, is there a walk-in clinic near here?",
+    "I have a sore throat and a fever.",
+    "My arm hurts a lot.",
+    "I've had a cough for three days.",
+    "Does it contain aspirin?",
+    "How often should I take it?",
+    "You should drink a lot of water.",
+    "I can't eat solid food today.",
+    "Press firmly on the cut.",
+    "Can I get a note for school?",
+    "The doctor will see you in ten minutes.",
+    "Feel better soon!"
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "sarah",
+      "text_en": "Hello {name}, this is Sarah from the walk-in clinic. Good news: the results of your blood panel are fine. Your fever is not related to anything serious, and it's surprisingly just a bad cold. Rest and drink water. Do you feel better today? Please call me back.",
+      "text_fr": "Bonjour {name}, ici Sarah, de la clinique sans rendez-vous. Bonne nouvelle : les résultats de votre bilan sanguin sont bons. Votre fièvre n'a rien de grave, et c'est étonnamment juste un gros rhume. Reposez-vous et buvez de l'eau. Vous vous sentez mieux aujourd'hui ? Rappelez-moi, s'il vous plaît.",
+      "expected_keywords": [
+        "better",
+        "yes",
+        "no",
+        "fine",
+        "good",
+        "still",
+        "sick",
+        "tired"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}, it's Jess! I heard you're sick. Poor you! Whenever I have the flu, I make soup. Last winter I thought I was going to die, haha! I can bring you some soup tonight. Do you need anything from the drugstore?",
+      "text_fr": "Salut {name}, c'est Jess ! J'ai appris que tu étais malade. Pauvre de toi ! Chaque fois que j'ai la grippe, je fais de la soupe. L'hiver dernier, j'ai cru que j'allais mourir, haha ! Je peux t'apporter de la soupe ce soir. Tu as besoin de quelque chose au drugstore ?",
+      "expected_keywords": [
+        "please",
+        "yes",
+        "no",
+        "thanks",
+        "medicine",
+        "tissues",
+        "soup",
+        "need"
+      ]
+    },
+    {
+      "persona_id": "mike",
+      "text_en": "Hi {name}, Coach Mike here. I heard you're sick, so no training this week. Sleep is crucial, and a little effort is enough when you come back. Don't push too hard! When do you think you can come back? Tell me!",
+      "text_fr": "Salut {name}, ici Coach Mike. J'ai appris que tu étais malade, donc pas d'entraînement cette semaine. Le sommeil est essentiel, et un petit effort suffit à ton retour. Ne te force pas trop ! Tu penses revenir quand ? Dis-moi !",
+      "expected_keywords": [
+        "week",
+        "next",
+        "Monday",
+        "days",
+        "tomorrow",
+        "soon",
+        "weeks",
+        "back"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "article",
+    "text_en": "Sick in New York? Here is what to do. For a cold, a sore throat or a mild fever, go to a pharmacy or a walk-in clinic. The pharmacist can answer your questions, and the shelves have various medicines, including some natural preparations. Some drugs need a prescription from a doctor. In the waiting room, there are often old magazines, so bring a book. For a broken arm, a deep cut from a knife, or surgery, go to the hospital emergency room. For a small cut, press firmly on it with a clean cloth. If a person can't breathe, call 911 for the police, firefighters, or an ambulance. Don't take a taxi in an emergency. Illness is never fun, but some home care helps. Drink water, eat plain food like rice and vegetables, and gargle with warm salt water to ease a sore throat. Avoid solid food if swallowing hurts. Rest is crucial. Every human gets sick sometimes, so don't blame yourself. For peace of mind, keep your student health insurance card in your wallet.",
+    "text_fr": "Malade à New York ? Voici quoi faire. Pour un rhume, un mal de gorge ou une fièvre légère, va à la pharmacie ou dans une clinique sans rendez-vous. Le pharmacien peut répondre à tes questions, et les étagères proposent divers médicaments, dont des préparations naturelles. Certains médicaments demandent une ordonnance du médecin. Dans la salle d'attente, il y a souvent de vieux magazines, alors apporte un livre. Pour un bras cassé, une coupure profonde avec un couteau ou une opération, va aux urgences de l'hôpital. Pour une petite coupure, appuie fermement dessus avec un linge propre. Si quelqu'un n'arrive plus à respirer, appelle le 911 pour la police, les pompiers ou une ambulance. Ne prends pas de taxi en cas d'urgence. Être malade n'est jamais drôle, mais quelques soins à la maison aident. Bois de l'eau, mange des aliments simples comme du riz et des légumes, et fais des gargarismes avec de l'eau salée tiède pour soulager un mal de gorge. Évite les aliments solides si avaler fait mal. Le repos est essentiel. Tout être humain tombe malade de temps en temps, alors ne te culpabilise pas. Pour avoir l'esprit tranquille, garde ta carte d'assurance santé étudiante dans ton portefeuille.",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Où aller pour un simple rhume ?",
+        "choices_en": [
+          "The emergency room",
+          "A pharmacy or a walk-in clinic",
+          "A police station"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "There are often old magazines in the waiting room.",
+        "statement_fr": "Il y a souvent de vieux magazines dans la salle d'attente.",
+        "answer": true
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "Call 911 for the police, firefighters, or an ambulance.",
+        "question_fr": "Que faire quand quelqu'un ne peut plus respirer ?",
+        "choices_fr": [
+          "Appeler le 911",
+          "Prendre un taxi",
+          "Aller à la pharmacie"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "You should take a taxi in an emergency.",
+        "statement_fr": "Tu devrais prendre un taxi en cas d'urgence.",
+        "answer": false
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Que faire pour calmer un mal de gorge ?",
+        "choices_en": [
+          "Gargle with warm salt water",
+          "Eat only solid food",
+          "Drink cold coffee"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "A broken arm is a case for the hospital.",
+        "statement_fr": "Un bras cassé relève de l'hôpital.",
+        "answer": true
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Demande s'il y a une clinique sans rendez-vous près d'ici.",
+        "accepted_en": [
+          "Is there a walk-in clinic near here?",
+          "Excuse me, is there a walk-in clinic near here?",
+          "Is there a walk-in clinic around here?"
+        ]
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "Don't blame yourself.",
+        "text_fr": "Ne te culpabilise pas."
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "priya",
+    "scenario_en": "You are a friendly pharmacist at a drugstore in New York. {name}, a student who is spending a year in New York, has a sore throat and a cough. Ask how long {he|she} has had it, if {he|she} has a fever, and if {he|she} has allergies (nuts, seeds). Recommend a cough syrup: it can potentially make you sleepy, and it does not contain aspirin. Explain: one spoon, three times a day, with food. Suggest an alarm on {his|her} phone, because memory is tricky when you are sick. The syrup costs twelve dollars. Speak clearly, in short sentences.",
+    "tutor_goal_en": "Help {name} explain a health problem at the pharmacy in English: {his|her} symptoms, how long {he|she} has had them, and questions about how to take the medicine. Be kind and patient.",
+    "learner_goal_fr": "Tu vas à la pharmacie : tu dis que tu as mal à la gorge et que tu tousses, depuis quand, puis tu demandes combien de fois prendre le sirop et s'il contient de l'aspirine.",
+    "success_criteria": [
+      "{name} said {he|she} has a sore throat or a cough",
+      "{name} said how long {he|she} has had it",
+      "{name} asked how often to take the medicine",
+      "{name} asked whether the medicine contains something (like aspirin)"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hi there! How can I help you?",
+        "tutor_fr": "Bonjour ! Je peux vous aider ?",
+        "learner_en": "Hi. I have a sore throat and a cough.",
+        "learner_fr": "Bonjour. J'ai mal à la gorge et je tousse.",
+        "accepted_en": [
+          "Hi. I have a sore throat and a cough.",
+          "I have a sore throat and a cough.",
+          "Hi. I have a sore throat.",
+          "I have a cough and a sore throat.",
+          "Hi! My throat hurts, and I have a cough."
+        ]
+      },
+      {
+        "tutor_en": "I'm sorry to hear that. How long have you had it?",
+        "tutor_fr": "Désolée de l'apprendre. Vous l'avez depuis combien de temps ?",
+        "learner_en": "I've had it for three days.",
+        "learner_fr": "Je l'ai depuis trois jours.",
+        "accepted_en": [
+          "I've had it for three days.",
+          "For three days.",
+          "I've had it for three days now.",
+          "I have had it for three days.",
+          "About three days."
+        ]
+      },
+      {
+        "tutor_en": "Do you have a fever? And any allergies to nuts or seeds?",
+        "tutor_fr": "Vous avez de la fièvre ? Et des allergies aux noix ou aux graines ?",
+        "learner_en": "A little fever. No allergies.",
+        "learner_fr": "Un peu de fièvre. Pas d'allergies.",
+        "accepted_en": [
+          "A little fever. No allergies.",
+          "I have a little fever. No allergies.",
+          "A bit of fever. No allergies.",
+          "Yes, a little fever. No, I don't have allergies.",
+          "No allergies, but I have a little fever."
+        ]
+      },
+      {
+        "tutor_en": "Okay. This cough syrup can help. It can potentially make you sleepy.",
+        "tutor_fr": "D'accord. Ce sirop contre la toux peut aider. Il peut éventuellement vous rendre {somnolent|somnolente}.",
+        "learner_en": "How often should I take it?",
+        "learner_fr": "Combien de fois par jour je dois le prendre ?",
+        "accepted_en": [
+          "How often should I take it?",
+          "How many times a day should I take it?",
+          "How often do I take it?",
+          "Okay. How often should I take it?",
+          "Thanks. How often should I take it?"
+        ]
+      },
+      {
+        "tutor_en": "One spoon, three times a day, with food. Set an alarm on your phone, because memory is tricky when you're sick.",
+        "tutor_fr": "Une cuillère, trois fois par jour, avec de la nourriture. Mettez une alarme sur votre téléphone, car la mémoire joue des tours quand on est malade.",
+        "learner_en": "Does it contain aspirin?",
+        "learner_fr": "Ça contient de l'aspirine ?",
+        "accepted_en": [
+          "Does it contain aspirin?",
+          "Okay. Does it contain aspirin?",
+          "Does it have aspirin?",
+          "Is there aspirin in it?",
+          "Does this contain aspirin?"
+        ]
+      },
+      {
+        "tutor_en": "No, it doesn't contain aspirin. Anything else?",
+        "tutor_fr": "Non, il ne contient pas d'aspirine. Autre chose ?",
+        "learner_en": "No, that's all. How much is it?",
+        "learner_fr": "Non, c'est tout. Ça coûte combien ?",
+        "accepted_en": [
+          "No, that's all. How much is it?",
+          "That's all. How much is it?",
+          "No, that's it. How much is it?",
+          "How much is it?",
+          "No, thanks. How much is it?"
+        ]
+      },
+      {
+        "tutor_en": "It's twelve dollars. Feel better soon!",
+        "tutor_fr": "Ça fait douze dollars. Bon rétablissement !",
+        "learner_en": "Thank you! Have a nice day!",
+        "learner_fr": "Merci ! Bonne journée !",
+        "accepted_en": [
+          "Thank you! Have a nice day!",
+          "Thank you!",
+          "Thanks a lot!",
+          "Thanks! You too!",
+          "Thank you very much!"
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hi there! How can I help you?",
+        "tutor_fr": "Bonjour ! Je peux vous aider ?",
+        "hint_fr": "Dis que tu as mal à la gorge et que tu tousses.",
+        "accepted_en": [
+          "Hi. I have a sore throat and a cough.",
+          "I have a sore throat and a cough.",
+          "Hi. I have a sore throat.",
+          "I have a cough and a sore throat.",
+          "Hi! My throat hurts, and I have a cough."
+        ]
+      },
+      {
+        "tutor_en": "I'm sorry to hear that. How long have you had it?",
+        "tutor_fr": "Désolée de l'apprendre. Vous l'avez depuis combien de temps ?",
+        "hint_fr": "Dis que ça fait trois jours.",
+        "accepted_en": [
+          "I've had it for three days.",
+          "For three days.",
+          "I've had it for three days now.",
+          "I have had it for three days.",
+          "About three days."
+        ]
+      },
+      {
+        "tutor_en": "Do you have a fever? And any allergies to nuts or seeds?",
+        "tutor_fr": "Vous avez de la fièvre ? Et des allergies aux noix ou aux graines ?",
+        "hint_fr": "Dis que tu as un peu de fièvre et pas d'allergies.",
+        "accepted_en": [
+          "A little fever. No allergies.",
+          "I have a little fever. No allergies.",
+          "A bit of fever. No allergies.",
+          "Yes, a little fever. No, I don't have allergies.",
+          "No allergies, but I have a little fever."
+        ]
+      },
+      {
+        "tutor_en": "Okay. This cough syrup can help. It can potentially make you sleepy.",
+        "tutor_fr": "D'accord. Ce sirop contre la toux peut aider. Il peut éventuellement vous rendre {somnolent|somnolente}.",
+        "hint_fr": "Demande combien de fois par jour tu dois le prendre.",
+        "accepted_en": [
+          "How often should I take it?",
+          "How many times a day should I take it?",
+          "How often do I take it?",
+          "Okay. How often should I take it?",
+          "Thanks. How often should I take it?"
+        ]
+      },
+      {
+        "tutor_en": "One spoon, three times a day, with food. Set an alarm on your phone, because memory is tricky when you're sick.",
+        "tutor_fr": "Une cuillère, trois fois par jour, avec de la nourriture. Mettez une alarme sur votre téléphone, car la mémoire joue des tours quand on est malade.",
+        "hint_fr": "Demande si le sirop contient de l'aspirine.",
+        "accepted_en": [
+          "Does it contain aspirin?",
+          "Okay. Does it contain aspirin?",
+          "Does it have aspirin?",
+          "Is there aspirin in it?",
+          "Does this contain aspirin?"
+        ]
+      },
+      {
+        "tutor_en": "No, it doesn't contain aspirin. Anything else?",
+        "tutor_fr": "Non, il ne contient pas d'aspirine. Autre chose ?",
+        "hint_fr": "Dis que c'est tout et demande le prix.",
+        "accepted_en": [
+          "No, that's all. How much is it?",
+          "That's all. How much is it?",
+          "No, that's it. How much is it?",
+          "How much is it?",
+          "No, thanks. How much is it?"
+        ]
+      },
+      {
+        "tutor_en": "It's twelve dollars. Feel better soon!",
+        "tutor_fr": "Ça fait douze dollars. Bon rétablissement !",
+        "hint_fr": "Remercie la pharmacienne.",
+        "accepted_en": [
+          "Thank you! Have a nice day!",
+          "Thank you!",
+          "Thanks a lot!",
+          "Thanks! You too!",
+          "Thank you very much!"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "I have a sore throat since two days.",
+      "right": "I've had a sore throat for two days.",
+      "explain_fr": "« Depuis deux jours » se dit for two days, avec I've had. Since sert pour un moment précis : since Monday."
+    },
+    {
+      "wrong": "I have a pain at the arm.",
+      "right": "My arm hurts.",
+      "explain_fr": "En anglais, on dit simplement My arm hurts. Pas besoin de pain at the arm."
+    },
+    {
+      "wrong": "I'm cold. I have a runny nose.",
+      "right": "I have a cold. I have a runny nose.",
+      "explain_fr": "I'm cold veut dire « j'ai froid ». Pour « j'ai un rhume », dis I have a cold."
+    },
+    {
+      "wrong": "I have fever.",
+      "right": "I have a fever.",
+      "explain_fr": "Fever demande a : I have a fever, I have a cough, I have a headache."
+    },
+    {
+      "wrong": "I need a medicine.",
+      "right": "I need some medicine.",
+      "explain_fr": "Medicine ne se compte pas. On dit some medicine, ou a pill pour un comprimé."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I have a sore throat since two days.",
+      "choices_en": [
+        "I've had a sore throat for two days.",
+        "I have a sore throat for two days.",
+        "I had a sore throat since two days."
+      ],
+      "answer": 0,
+      "explain_fr": "« Depuis deux jours » se dit for two days, avec I've had."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "drug",
+      "choices_fr": [
+        "un médicament ou une drogue",
+        "seulement une drogue",
+        "un sirop"
+      ],
+      "answer": 0,
+      "explain_fr": "Drug veut dire « médicament » à la pharmacie, et « drogue » dans la rue. Prescription drugs : médicaments sur ordonnance."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai mal à la tête.",
+      "choices_en": [
+        "I have a head pain.",
+        "I have headache.",
+        "I have a headache."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm cold. I have a runny nose.",
+      "choices_en": [
+        "I have a cold. I have a runny nose.",
+        "I'm a cold. I have a runny nose.",
+        "I have cold. I have a runny nose."
+      ],
+      "answer": 0,
+      "explain_fr": "I'm cold veut dire « j'ai froid ». Pour un rhume, dis I have a cold."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "prescription",
+      "choices_fr": [
+        "une ordonnance",
+        "une description",
+        "une interdiction"
+      ],
+      "answer": 0,
+      "explain_fr": "Prescription veut dire « ordonnance ». Pour « description », on dit description."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Mon bras me fait mal.",
+      "choices_en": [
+        "I have a pain at the arm.",
+        "My arm hurts.",
+        "I have hurt at the arm."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I have fever.",
+      "choices_en": [
+        "I have the fever.",
+        "I have a fever.",
+        "I am fever."
+      ],
+      "answer": 1,
+      "explain_fr": "Avec fever, il faut a."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "pain",
+      "choices_fr": [
+        "de la peur",
+        "une douleur",
+        "du pain"
+      ],
+      "answer": 1,
+      "explain_fr": "Pain veut dire « douleur ». Pour le pain, on dit bread."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je le prends deux fois par jour.",
+      "choices_en": [
+        "I take it twice a day.",
+        "I take it two times by day.",
+        "I take it two times for day."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I need a medicine.",
+      "choices_en": [
+        "I need some medicine.",
+        "I need a medicines.",
+        "I need some medicines of."
+      ],
+      "answer": 0,
+      "explain_fr": "Medicine ne se compte pas : some medicine."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je tousse depuis trois jours.",
+      "choices_en": [
+        "I cough since three days.",
+        "I'm coughing since three days.",
+        "I've been coughing for three days."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu devrais te reposer.",
+      "choices_en": [
+        "You should rest.",
+        "You should to rest.",
+        "You must resting."
+      ],
+      "answer": 0
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte ta visite à la clinique : ce que tu avais, ce que le médecin a dit et ce que tu as acheté à la pharmacie.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ],
+    "sentences": [
+      "I felt sick, so I went to a walk-in clinic.",
+      "I had a sore throat and a fever.",
+      "The nurse measured my temperature and my blood pressure.",
+      "The doctor said it was a bad cold, but nothing serious.",
+      "I bought some cough syrup at the pharmacy, and now I feel better."
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "I have a sore throat.",
+      "question_fr": "Que dit-on ?",
+      "choices_fr": [
+        "J'ai mal à la gorge.",
+        "J'ai mal aux dents.",
+        "J'ai mal au ventre."
+      ],
+      "answer": 0
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Is there a walk-in clinic near here?",
+      "question_fr": "Que demande-t-on ?",
+      "choices_fr": [
+        "Il y a une pharmacie ouverte ce soir ?",
+        "Il y a une clinique sans rendez-vous près d'ici ?",
+        "Il y a un hôpital dans cette ville ?"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "A pharmacist can answer your questions.",
+      "statement_fr": "Un pharmacien peut répondre à tes questions.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "You should drive when you have a high fever.",
+      "statement_fr": "Tu devrais conduire quand tu as beaucoup de fièvre.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "How often should I take it?"
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "I've had a cough for three days."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "Take it three times a day.",
+      "gap": "three",
+      "choices_en": [
+        "three",
+        "tree",
+        "free"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "th-t",
+      "heard": "three",
+      "other": "tree"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis que tu as de la fièvre.",
+      "accepted_en": [
+        "I have a fever.",
+        "I've got a fever.",
+        "I have a temperature."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis que ton bras te fait mal.",
+      "accepted_en": [
+        "My arm hurts.",
+        "My arm is sore.",
+        "I have a sore arm."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "I've had it for two days.",
+      "text_fr": "Je l'ai depuis deux jours."
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Does it contain aspirin?",
+      "text_fr": "Ça contient de l'aspirine ?"
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu cherches une clinique sans rendez-vous.",
+      "accepted_en": [
+        "Is there a walk-in clinic near here?",
+        "Excuse me, is there a walk-in clinic near here?",
+        "Where is the nearest walk-in clinic?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu veux savoir combien de fois par jour prendre le médicament.",
+      "accepted_en": [
+        "How often should I take it?",
+        "How many times a day should I take it?",
+        "How often do I take it?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu demandes un mot pour l'école.",
+      "accepted_en": [
+        "Can I get a note for school?",
+        "Could I get a note for school?",
+        "Can the doctor give me a note for school?"
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "fever",
+          "fr": "fièvre"
+        },
+        {
+          "en": "cough",
+          "fr": "toux"
+        },
+        {
+          "en": "headache",
+          "fr": "mal de tête"
+        },
+        {
+          "en": "throat",
+          "fr": "gorge"
+        },
+        {
+          "en": "medicine",
+          "fr": "médicament"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "une ordonnance",
+      "choices_en": [
+        "a description",
+        "a prescription",
+        "a subscription"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "drug",
+      "choices_fr": [
+        "un médicament ou une drogue",
+        "seulement une drogue",
+        "un sirop"
+      ],
+      "answer": 0,
+      "explain_fr": "Drug veut dire « médicament » à la pharmacie, et « drogue » dans la rue."
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "pain",
+      "choices_fr": [
+        "de la peur",
+        "une douleur",
+        "du pain"
+      ],
+      "answer": 1,
+      "explain_fr": "Pain veut dire « douleur ». Pour le pain, on dit bread."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "le bras",
+      "choices_en": [
+        "the army",
+        "the art",
+        "the arm"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "la fièvre",
+      "choices_en": [
+        "the fiber",
+        "the fever",
+        "the favor"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "un rhume",
+      "choices_en": [
+        "a cold",
+        "a cool",
+        "a coat"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "J'ai mal à la gorge.",
+      "answer_en": "I have a sore throat."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Mon bras me fait mal.",
+      "answer_en": "My arm hurts."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "I've had a cough for three days.",
+      "gap": "for",
+      "choices_en": [
+        "since",
+        "for",
+        "from"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I have fever.",
+      "choices_en": [
+        "I have the fever.",
+        "I am fever.",
+        "I have a fever."
+      ],
+      "answer": 2,
+      "explain_fr": "Avec fever, il faut a : I have a fever."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "You should to rest.",
+      "choices_en": [
+        "You should rest.",
+        "You should resting.",
+        "You should rests."
+      ],
+      "answer": 0,
+      "explain_fr": "Après should, le verbe reste seul : You should rest."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis malade depuis lundi.",
+      "choices_en": [
+        "I'm sick since Monday.",
+        "I've been sick since Monday.",
+        "I've been sick for Monday."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis malade, donc je reste à la maison.",
+      "choices_en": [
+        "I'm sick, but I'm staying home.",
+        "I'm sick, because I'm staying home.",
+        "I'm sick, so I'm staying home."
+      ],
+      "answer": 2
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Chaque fois que j'ai un rhume, je bois du thé.",
+      "choices_en": [
+        "Whenever I have cold, I drink tea.",
+        "Whenever I have a cold, I drink tea.",
+        "Whenever I am a cold, I drink tea."
+      ],
+      "answer": 1
+    }
+  ],
+  "culture_fr": "Aux États-Unis, la santé coûte cher : demande à ton école ce que couvre ton assurance santé étudiante, et garde ta carte dans ton portefeuille. Pour un rhume ou une petite blessure, va dans une clinique sans rendez-vous (walk-in clinic ou urgent care) : les urgences de l'hôpital coûtent beaucoup plus cher. En cas d'urgence grave, appelle le 911. À New York, tu trouveras un drugstore à presque chaque coin de rue : une pharmacie qui vend aussi des produits du quotidien, et le pharmacien te conseille gratuitement.",
+  "tip_ids": [
+    "tip-ng-sound-138",
+    "tip-pharmacy-travel-194"
+  ],
+  "mission_ids": [
+    "mission-pharmacy-51"
+  ]
+}

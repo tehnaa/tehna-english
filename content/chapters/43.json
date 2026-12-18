@@ -1,0 +1,1775 @@
+{
+  "number": 43,
+  "level": "B1",
+  "title_fr": "La vie aux États-Unis",
+  "title_en": "American life",
+  "can_do_fr": "Je sais comprendre et expliquer la vie américaine : pourboire, taxes, small talk, sport et 4 Juillet",
+  "vocab": [
+    "daily",
+    "tourist",
+    "federal",
+    "band",
+    "perform",
+    "truck",
+    "apartment",
+    "pack",
+    "load",
+    "kitchen",
+    "chair",
+    "desk",
+    "kiss",
+    "proud",
+    "passion",
+    "talent",
+    "injury",
+    "teenager",
+    "adult",
+    "wooden",
+    "counter",
+    "bowl",
+    "pour",
+    "warm",
+    "shift",
+    "royal",
+    "eastern",
+    "politician",
+    "appreciate",
+    "upset",
+    "widely",
+    "mainly",
+    "regularly",
+    "grammar",
+    "sentence",
+    "tiny",
+    "cry",
+    "shake",
+    "blow",
+    "sight",
+    "wake",
+    "dare",
+    "attend",
+    "tip",
+    "tax",
+    "friendly"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Jess",
+        "persona_id": "jess",
+        "voice": "af_heart"
+      },
+      {
+        "name": "Priya",
+        "persona_id": "priya",
+        "voice": "af_bella"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Jess",
+        "en": "Okay, {name}, your first Fourth of July is tomorrow. Today we start the New York way: a coffee from the deli.",
+        "fr": "Bon, {name}, ton premier 4 Juillet, c'est demain. Aujourd'hui, on commence à la new-yorkaise : un café du deli."
+      },
+      {
+        "speaker": "{name}",
+        "en": "There's a deli on every corner. Is it really that popular?",
+        "fr": "Il y a un deli à chaque coin de rue. C'est vraiment si populaire que ça ?"
+      },
+      {
+        "speaker": "Priya",
+        "en": "Are you kidding? It's part of our daily life. I'll get a large light and sweet, which means lots of milk and lots of sugar.",
+        "fr": "Tu rigoles ? Ça fait partie de notre quotidien. Je prends un grand light and sweet, c'est-à-dire beaucoup de lait et beaucoup de sucre."
+      },
+      {
+        "speaker": "Jess",
+        "en": "Careful, {name}. A regular coffee here already has milk and sugar. Just say black if you want nothing in it.",
+        "fr": "Attention, {name}. Un « regular » ici, c'est déjà du lait et du sucre. Dis juste « black » si tu ne veux rien dedans."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Good to know! Another thing: yesterday my sandwich was eight dollars on the menu, but I paid almost nine. What's that about?",
+        "fr": "Bon à savoir ! Autre chose : hier, mon sandwich était à huit dollars sur le menu, mais j'ai payé presque neuf. C'est quoi, cette histoire ?"
+      },
+      {
+        "speaker": "Priya",
+        "en": "That's sales tax. Prices don't include it, so you pay a bit more at the register. I'm from Chicago, and it's even higher there.",
+        "fr": "C'est la taxe de vente. Les prix ne la comprennent pas, donc tu paies un peu plus à la caisse. Moi, je viens de Chicago, et là-bas elle est encore plus élevée."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Something else surprised me. At a restaurant, the waiter said How are you? and walked away before I could answer!",
+        "fr": "Il y a autre chose qui m'a {surpris|surprise}. Au restaurant, le serveur m'a dit How are you? et il est parti avant que je réponde !"
+      },
+      {
+        "speaker": "Priya",
+        "en": "Ha! That's very American. How are you? just means hello. Nobody expects a real answer.",
+        "fr": "Ha ! C'est très américain. How are you? veut juste dire bonjour. Personne n'attend une vraie réponse."
+      },
+      {
+        "speaker": "Jess",
+        "en": "It's true. We're famously friendly. The only thing we argue about is sports, and Priya cheers for Chicago.",
+        "fr": "C'est vrai. On est réputés pour être sympas. La seule chose pour laquelle on se dispute, c'est le sport, et Priya supporte Chicago."
+      },
+      {
+        "speaker": "Priya",
+        "en": "Hey! Don't you dare say anything bad about Chicago. We have great fans, too.",
+        "fr": "Hé ! N'ose même pas dire du mal de Chicago. On a aussi de super fans."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Then I'd love to see a baseball game this summer. But first, what should I wear tomorrow for the Fourth?",
+        "fr": "Alors j'aimerais bien voir un match de baseball cet été. Mais d'abord, qu'est-ce que je mets demain pour le 4 Juillet ?"
+      },
+      {
+        "speaker": "Jess",
+        "en": "Red, white, and blue, of course. Then we'll watch the fireworks by the East River. Bring water, though. It's going to be ninety degrees.",
+        "fr": "Du bleu, du blanc et du rouge, évidemment. Ensuite, on ira voir les feux d'artifice au bord de l'East River. Prends de l'eau, quand même. Il va faire trente-deux degrés."
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'll get a large light and sweet.",
+      "question_fr": "Que prend Priya ?",
+      "choices_fr": [
+        "Deux grands cafés noirs",
+        "Un grand café avec beaucoup de lait et de sucre",
+        "Un grand thé sans sucre"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The Fourth of July is tomorrow.",
+      "statement_fr": "Le 4 Juillet, c'est demain.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Just say black if you want nothing in it.",
+      "question_fr": "Que conseille Jess à {name} ?",
+      "choices_fr": [
+        "Prendre un thé à la place",
+        "Commander un light and sweet",
+        "Dire « black » pour un café sans rien dedans"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya says sales tax is lower in Chicago.",
+      "statement_fr": "Priya dit que la taxe est moins élevée à Chicago.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "At a restaurant, the waiter said How are you? and walked away before I could answer!",
+      "question_fr": "Pourquoi {name} est-{il|elle} {surpris|surprise} ?",
+      "choices_fr": [
+        "Le serveur n'a pas attendu sa réponse.",
+        "Le serveur l'a {insulté|insultée}.",
+        "Le serveur ne lui a pas apporté son plat."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya cheers for New York.",
+      "statement_fr": "Priya supporte New York.",
+      "answer": false
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "There's a deli on every corner.",
+      "statement_fr": "Il y a un deli à chaque coin de rue.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya wants a small black coffee.",
+      "statement_fr": "Priya veut un petit café noir.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "A regular coffee in New York already has milk and sugar.",
+      "statement_fr": "Un « regular » à New York contient déjà du lait et du sucre.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} paid more than the price on the menu.",
+      "statement_fr": "{name} a payé plus que le prix du menu.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya is from New York.",
+      "statement_fr": "Priya vient de New York.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The waiter waited for {name}'s answer.",
+      "statement_fr": "Le serveur a attendu la réponse de {name}.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess says Americans are famously friendly.",
+      "statement_fr": "Jess dit que les Américains sont réputés pour être sympas.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Don't you dare say anything bad about Chicago.",
+      "question_fr": "Que dit Priya ?",
+      "choices_fr": [
+        "Dis du mal de Chicago si tu veux.",
+        "Tu peux critiquer les fans de Chicago.",
+        "N'ose pas dire du mal de Chicago."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What should I wear tomorrow for the Fourth?",
+      "question_fr": "Que demande {name} ?",
+      "choices_fr": [
+        "Quoi porter demain",
+        "Où voir les feux d'artifice",
+        "À quelle heure commence la fête"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "They will watch the fireworks by the East River.",
+      "statement_fr": "Ils iront voir les feux d'artifice au bord de l'East River.",
+      "answer": true
+    }
+  ],
+  "chunks": [
+    {
+      "en": "What's that about?",
+      "fr": "C'est quoi, cette histoire ?",
+      "note_fr": "Tu peux le dire quand une habitude locale te surprend. Pour être plus précis : What's the deal with sales tax?"
+    },
+    {
+      "en": "I'll get a large light and sweet.",
+      "fr": "Je prends un grand light and sweet.",
+      "note_fr": "Dans un deli new-yorkais, light and sweet veut dire beaucoup de lait et beaucoup de sucre. Un regular a déjà du lait et du sucre. Pour un café sans rien, dis black."
+    },
+    {
+      "en": "It's part of our daily life.",
+      "fr": "Ça fait partie de notre quotidien.",
+      "note_fr": "Daily veut dire « de tous les jours ». Tu peux l'utiliser pour n'importe quelle habitude : It's part of my daily routine."
+    },
+    {
+      "en": "We tip about twenty percent.",
+      "fr": "On laisse environ vingt pour cent de pourboire.",
+      "note_fr": "Au restaurant, le pourboire n'est pas compris dans l'addition. On laisse en général 15 à 20 %, et c'est une grosse partie du salaire des serveurs."
+    },
+    {
+      "en": "You're all good.",
+      "fr": "Pas de souci.",
+      "note_fr": "On l'entend juste après un sorry. Tu peux aussi répondre No worries ou Don't worry about it."
+    },
+    {
+      "en": "Who are you cheering for?",
+      "fr": "Tu supportes qui ?",
+      "note_fr": "Aux États-Unis, on dit cheer for une équipe. Tu entendras aussi root for."
+    },
+    {
+      "en": "Is tax included?",
+      "fr": "La taxe est comprise ?",
+      "note_fr": "Le prix affiché ne contient presque jamais la sales tax. À New York, elle ajoute environ 9 % à la caisse."
+    },
+    {
+      "en": "Good, thanks. How about you?",
+      "fr": "Bien, merci. Et toi ?",
+      "note_fr": "La réponse normale à How are you?. Ce n'est pas une vraie question : on ne raconte pas sa journée au caissier."
+    },
+    {
+      "en": "It's ninety degrees out.",
+      "fr": "Il fait trente-deux degrés dehors.",
+      "note_fr": "Les Américains comptent en Fahrenheit. 90 °F, c'est environ 32 °C : il fait très chaud. Et 32 °F, c'est 0 °C."
+    },
+    {
+      "en": "Happy Fourth of July!",
+      "fr": "Joyeux 4 Juillet !",
+      "note_fr": "On le dit le 4 juillet, jour de l'Indépendance. Fin novembre, pour Thanksgiving, on dit Happy Thanksgiving!"
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "What's that about?",
+      "text_fr": "C'est quoi, cette histoire ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'll get a large light and sweet.",
+      "choices_fr": [
+        "Je prends un grand café noir.",
+        "Je prends un grand café avec beaucoup de lait et de sucre.",
+        "Je voudrais un double expresso."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je prends un grand light and sweet.",
+      "accepted_en": [
+        "I'll get a large light and sweet.",
+        "I'll have a large light and sweet.",
+        "Can I get a large light and sweet?",
+        "A large light and sweet, please."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ça fait partie de notre quotidien.",
+      "choices_en": [
+        "It makes part of our daily life.",
+        "It's a part from our daily life.",
+        "It's part of our daily life."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "It's part of our daily life.",
+      "text_fr": "Ça fait partie de notre quotidien."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "We tip about twenty percent.",
+      "choices_fr": [
+        "On ne laisse jamais de pourboire.",
+        "On laisse environ vingt pour cent de pourboire.",
+        "On laisse deux dollars de pourboire."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : on laisse environ vingt pour cent de pourboire.",
+      "accepted_en": [
+        "We tip about twenty percent.",
+        "We usually tip about twenty percent.",
+        "We tip around twenty percent.",
+        "We tip about 20 percent."
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "You're all good.",
+          "fr": "Pas de souci."
+        },
+        {
+          "en": "Who are you cheering for?",
+          "fr": "Tu supportes qui ?"
+        },
+        {
+          "en": "Is tax included?",
+          "fr": "La taxe est comprise ?"
+        },
+        {
+          "en": "What's that about?",
+          "fr": "C'est quoi, cette histoire ?"
+        }
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu supportes qui ?",
+      "choices_en": [
+        "Who are you cheering for?",
+        "Who are you waiting for?",
+        "Who are you playing against?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Who are you cheering for?",
+      "text_fr": "Tu supportes qui ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Is tax included?",
+      "choices_fr": [
+        "La taxe est comprise ?",
+        "Le pourboire est compris ?",
+        "Le café est compris ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande si la taxe est comprise.",
+      "accepted_en": [
+        "Is tax included?",
+        "Is the tax included?",
+        "Does that include tax?",
+        "Is that with tax?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Bien, merci. Et toi ?",
+      "choices_en": [
+        "Well, thank you. And to you?",
+        "Good, thanks. And you is?",
+        "Good, thanks. How about you?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Quelqu'un te dit How are you? Réponds poliment et retourne la question.",
+      "accepted_en": [
+        "Good, thanks. How about you?",
+        "Good, thanks. And you?",
+        "I'm good, thanks. How are you?",
+        "Pretty good, thanks. You?",
+        "Great, thanks. How about you?"
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "It's ninety degrees out.",
+      "text_fr": "Il fait trente-deux degrés dehors."
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "It's ninety degrees out.",
+          "fr": "Il fait trente-deux degrés dehors."
+        },
+        {
+          "en": "Good, thanks. How about you?",
+          "fr": "Bien, merci. Et toi ?"
+        },
+        {
+          "en": "We tip about twenty percent.",
+          "fr": "On laisse environ vingt pour cent de pourboire."
+        },
+        {
+          "en": "Happy Fourth of July!",
+          "fr": "Joyeux 4 Juillet !"
+        }
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Happy Fourth of July!",
+      "choices_fr": [
+        "Bon voyage aux États-Unis !",
+        "Joyeux 4 Juillet !",
+        "Bienvenue aux États-Unis !"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Souhaite un joyeux 4 Juillet.",
+      "accepted_en": [
+        "Happy Fourth of July!",
+        "Happy Fourth of July.",
+        "Happy Fourth, everyone!",
+        "Happy Independence Day!"
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "You're all good.",
+      "question_fr": "Que veut dire cette réponse ?",
+      "choices_fr": [
+        "Tu es très bon.",
+        "Pas de souci, ce n'est rien.",
+        "Tout va bien aller."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis à quelqu'un qui s'excuse : pas de souci.",
+      "accepted_en": [
+        "You're all good.",
+        "You're good.",
+        "No worries.",
+        "It's okay.",
+        "Don't worry about it.",
+        "It's all good."
+      ]
+    }
+  ],
+  "pattern": {
+    "title_fr": "Parler des habitudes d'un pays : tend to, it's common to, you're supposed to",
+    "explain_fr": "Pour expliquer une habitude locale, reste au présent simple et ajoute tend to (« avoir tendance à »), it's common to (« il est courant de ») ou you're supposed to (« on est censé »). Pour dire « la plupart des gens », dis most people, sans of.",
+    "examples": [
+      {
+        "en": "New Yorkers tend to walk very fast.",
+        "fr": "Les New-Yorkais ont tendance à marcher très vite."
+      },
+      {
+        "en": "It's common to hear two languages in one sentence.",
+        "fr": "Il est courant d'entendre deux langues dans la même phrase."
+      },
+      {
+        "en": "You're supposed to wear red, white, and blue on the Fourth of July.",
+        "fr": "On est censé porter du bleu, du blanc et du rouge pour le 4 Juillet."
+      },
+      {
+        "en": "You're supposed to tip the waiter.",
+        "fr": "On est censé laisser un pourboire au serveur."
+      },
+      {
+        "en": "Most people in Manhattan don't own a car.",
+        "fr": "La plupart des gens à Manhattan n'ont pas de voiture."
+      },
+      {
+        "en": "It's common to greet a friend with a hug, not a kiss on each cheek.",
+        "fr": "Il est courant de saluer un ami en le serrant dans ses bras, pas par une bise sur chaque joue."
+      },
+      {
+        "en": "Basketball is played on outdoor courts all over the city.",
+        "fr": "On joue au basket sur des terrains en plein air dans toute la ville."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Les New-Yorkais ont tendance à marcher vite.",
+      "answer_en": "New Yorkers tend to walk fast."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "New Yorkers tend to walk very fast.",
+      "gap": "tend",
+      "choices_en": [
+        "tend",
+        "tends",
+        "tending"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : il est courant de laisser vingt pour cent de pourboire.",
+      "accepted_en": [
+        "It's common to tip twenty percent.",
+        "It's common to leave a twenty percent tip.",
+        "It is common to tip twenty percent.",
+        "It's common to tip 20 percent."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "La plupart des gens ici boivent du café le matin.",
+      "choices_en": [
+        "Most of people here drink coffee in the morning.",
+        "The most people here drink coffee in the morning.",
+        "Most people here drink coffee in the morning."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Most of people in New York take the subway.",
+      "choices_en": [
+        "Most of peoples in New York take the subway.",
+        "Most people in New York take the subway.",
+        "The most of people in New York take the subway."
+      ],
+      "answer": 1,
+      "explain_fr": "Pour dire « la plupart des gens », on dit most people, sans of."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "On est censé laisser un pourboire au serveur.",
+      "answer_en": "You're supposed to tip the waiter."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "You're supposed to wear red, white, and blue on the Fourth of July.",
+      "gap": "supposed",
+      "choices_en": [
+        "suppose",
+        "supposing",
+        "supposed"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : on est censé porter du bleu, du blanc et du rouge.",
+      "accepted_en": [
+        "You're supposed to wear red, white, and blue.",
+        "You are supposed to wear red, white, and blue.",
+        "We're supposed to wear red, white, and blue.",
+        "People are supposed to wear red, white, and blue."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Il est courant d'entendre deux langues dans la même phrase.",
+      "choices_en": [
+        "It's common to hear two languages in the same sentence.",
+        "It's common hearing two languages in the same sentence.",
+        "It's common for hear two languages in the same sentence."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "It's common hearing Spanish and English together.",
+      "choices_en": [
+        "It's common for hearing Spanish and English together.",
+        "It's common that hearing Spanish and English together.",
+        "It's common to hear Spanish and English together."
+      ],
+      "answer": 2,
+      "explain_fr": "Après it's common, on met to + verbe : it's common to hear."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Les gens ont tendance à marcher vite à Manhattan.",
+      "answer_en": "People tend to walk fast in Manhattan."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "It's common to hear two languages in one sentence.",
+      "gap": "to",
+      "choices_en": [
+        "to",
+        "for",
+        "that"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : les Américains ont tendance à être très sympas.",
+      "accepted_en": [
+        "Americans tend to be very friendly.",
+        "Americans tend to be really friendly.",
+        "Americans tend to be friendly.",
+        "Americans tend to be super friendly."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "À New York, on joue au basket sur des terrains en plein air.",
+      "choices_en": [
+        "In New York, basketball plays on outdoor courts.",
+        "In New York, basketball is played on outdoor courts.",
+        "In New York, basketball is playing on outdoor courts."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Beaucoup de gens font un barbecue le 4 juillet.",
+      "answer_en": "Many people have a barbecue on July 4th."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "You suppose to say thank you.",
+      "choices_en": [
+        "You are suppose to say thank you.",
+        "You're supposing to say thank you.",
+        "You're supposed to say thank you."
+      ],
+      "answer": 2,
+      "explain_fr": "Be supposed to s'écrit avec le verbe be et supposed avec -ed : you're supposed to."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : on est censé arriver à l'heure.",
+      "accepted_en": [
+        "You're supposed to arrive on time.",
+        "You are supposed to arrive on time.",
+        "We're supposed to arrive on time.",
+        "You're supposed to be on time.",
+        "People are supposed to arrive on time."
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Most people in Manhattan don't own a car.",
+      "gap": "Most",
+      "choices_en": [
+        "Most of",
+        "Most",
+        "The most"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Les Américains sont réputés pour être sympas.",
+      "choices_en": [
+        "Americans are famous for being friendly.",
+        "Americans are famous to be friendly.",
+        "Americans are famous of being friendly."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Il est courant de payer ses amis en pizza.",
+      "answer_en": "It's common to pay your friends in pizza."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "People tends to say sorry too much.",
+      "choices_en": [
+        "People tend to say sorry too much.",
+        "People tending to say sorry too much.",
+        "People are tend to say sorry too much."
+      ],
+      "answer": 0,
+      "explain_fr": "People est pluriel : on dit people tend, sans -s. Et pas de are devant tend."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : à New York, beaucoup de panneaux sont en anglais et en espagnol.",
+      "accepted_en": [
+        "Many signs in New York are in English and Spanish.",
+        "In New York, many signs are in English and Spanish.",
+        "In New York, a lot of signs are in English and Spanish.",
+        "Many signs in New York are in two languages."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "On est censé parler doucement dans le métro.",
+      "choices_en": [
+        "You suppose to keep your voice down on the subway.",
+        "You're suppose to keep your voice down on the subway.",
+        "You're supposed to keep your voice down on the subway."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : les Américains ont tendance à laisser de gros pourboires.",
+      "accepted_en": [
+        "Americans tend to leave big tips.",
+        "Americans tend to tip a lot.",
+        "Americans tend to give big tips.",
+        "Americans tend to tip well."
+      ]
+    }
+  ],
+  "sound": {
+    "contrast_id": "flap-t",
+    "tip_fr": "Entre deux voyelles, le t anglais devient un petit d très rapide : water se dit presque « wadder », city « siddy » et Saturday « Saderday ». Au début d'un mot ou sur une syllabe accentuée (tip, tea), le t reste net. C'est le t qu'on entend partout aux États-Unis.",
+    "words": [
+      "water",
+      "better",
+      "city",
+      "party",
+      "Saturday",
+      "little",
+      "waiting",
+      "pretty"
+    ],
+    "sentences": [
+      "Saturday's a better day for the party.",
+      "It's pretty hot in the city, so I need some water.",
+      "I'm waiting at the deli for a little while.",
+      "Get a bottle of water before the fireworks."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "Do you want to grab a coffee?",
+      "natural": "Wanna grab a coffee?",
+      "tip_fr": "Do you want to se réduit en « wanna ». C'est la façon la plus courante d'inviter quelqu'un."
+    },
+    {
+      "careful": "What are you going to get?",
+      "natural": "Whatcha gonna get?",
+      "tip_fr": "What are you se colle en « whatcha » et going to devient « gonna »."
+    },
+    {
+      "careful": "I'm sorry about that.",
+      "natural": "Sorry 'bout that.",
+      "tip_fr": "About perd son premier son : on entend « bout »."
+    },
+    {
+      "careful": "I'm from Manhattan.",
+      "natural": "I'm from Manha'an.",
+      "tip_fr": "Beaucoup de New-Yorkais avalent le t de Manhattan : on entend « Man-HA-'n », avec une petite coupure à la place du t."
+    },
+    {
+      "careful": "Don't you dare say that.",
+      "natural": "Doncha dare say that.",
+      "tip_fr": "Don't you se colle en « doncha »."
+    },
+    {
+      "careful": "It's a lot of fun.",
+      "natural": "It's a lotta fun.",
+      "tip_fr": "A lot of devient « a lotta »."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Dans un deli, tu veux un grand café avec beaucoup de lait et de sucre. Que dis-tu ?",
+      "accepted_en": [
+        "A large light and sweet, please.",
+        "Can I get a large light and sweet, please?",
+        "I'll have a large light and sweet, please.",
+        "I'll get a large light and sweet.",
+        "Can I have a large light and sweet?"
+      ]
+    },
+    {
+      "prompt_fr": "Un ami français te demande ce que veut dire light and sweet. Explique-lui.",
+      "accepted_en": [
+        "It's a coffee with lots of milk and lots of sugar.",
+        "It means lots of milk and lots of sugar.",
+        "It's coffee with a lot of milk and sugar.",
+        "Lots of milk and sugar in your coffee."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux un café sans rien dedans. Que précises-tu ?",
+      "accepted_en": [
+        "Black, please.",
+        "Just black, please.",
+        "I'll have it black.",
+        "A black coffee, please.",
+        "Black is fine."
+      ]
+    },
+    {
+      "prompt_fr": "Tu as bousculé quelqu'un dans le métro. Que dis-tu ?",
+      "accepted_en": [
+        "Sorry!",
+        "Oh, sorry!",
+        "I'm so sorry.",
+        "Sorry about that!",
+        "Sorry, my bad!"
+      ]
+    },
+    {
+      "prompt_fr": "Quelqu'un s'excuse alors que ce n'est pas vraiment sa faute. Tu réponds comment ?",
+      "accepted_en": [
+        "You're all good.",
+        "No worries.",
+        "Don't worry about it.",
+        "It's fine.",
+        "It's all good."
+      ]
+    },
+    {
+      "prompt_fr": "Au restaurant, l'addition arrive. Demande si le pourboire est compris.",
+      "accepted_en": [
+        "Is the tip included?",
+        "Is tip included?",
+        "Does this include the tip?",
+        "Is the tip included in the check?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu es avec un ami pendant un match. Demande-lui quelle équipe il supporte.",
+      "accepted_en": [
+        "Who are you cheering for?",
+        "Who do you cheer for?",
+        "Which team do you cheer for?",
+        "Who's your team?",
+        "Who are you rooting for?"
+      ]
+    },
+    {
+      "prompt_fr": "À la caisse, tu paies plus que le prix affiché. Demande ce qui se passe.",
+      "accepted_en": [
+        "What's that about?",
+        "What's going on?",
+        "What's the deal with the price?",
+        "Is that the sales tax?",
+        "Why is it more expensive?"
+      ]
+    },
+    {
+      "prompt_fr": "Un voisin t'aide à monter tes courses au quatrième étage. Remercie-le chaleureusement.",
+      "accepted_en": [
+        "Thanks so much, I really appreciate it!",
+        "Thank you, I really appreciate your help.",
+        "Thanks a lot! I appreciate it.",
+        "I really appreciate it. Thank you!",
+        "Thanks, I appreciate it!"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux dire qu'une habitude est typiquement américaine.",
+      "accepted_en": [
+        "It's an American thing.",
+        "It's so American.",
+        "That's a very American thing.",
+        "That's typically American.",
+        "It's very American."
+      ]
+    },
+    {
+      "prompt_fr": "Un ami français demande s'il fait toujours chaud à New York. Explique que ça dépend de la saison.",
+      "accepted_en": [
+        "It depends on the season.",
+        "It depends when you come.",
+        "No, it depends on the season.",
+        "Not always. It depends on the season.",
+        "It depends on the time of year."
+      ]
+    },
+    {
+      "prompt_fr": "Explique à un ami que les Américains ont tendance à laisser de gros pourboires.",
+      "accepted_en": [
+        "Americans tend to leave big tips.",
+        "Americans tend to tip a lot.",
+        "Americans tend to tip well.",
+        "Americans tip a lot.",
+        "Americans tend to give big tips."
+      ]
+    }
+  ],
+  "dictation": [
+    "I'll get a large light and sweet and a bagel.",
+    "The corner deli is part of the daily life of most New Yorkers.",
+    "Americans tend to tip about twenty percent at restaurants.",
+    "In New York, many signs are in English and Spanish.",
+    "Last year it poured on the Fourth of July, and our picnic got soaked.",
+    "New Yorkers often leave old chairs, desks, and kitchen tables on the sidewalk.",
+    "Thousands of tourists watch the fireworks by the river.",
+    "A band will perform in Central Park at nine.",
+    "My grandfather still has his old wooden baseball bat.",
+    "The star player has a bad injury, so the fans are upset.",
+    "New York and Boston are both in the eastern United States, but they feel very different.",
+    "Blow on your coffee first. It's very hot!"
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "jess",
+      "text_en": "Hi {name}, it's Jess! Tomorrow morning, my cousin needs help with her apartment. She's giving her old furniture to a charity, so we have to pack some boxes, load a truck, and carry a desk, a couch, and a kitchen table down three flights of stairs. Can you come at nine? I'll buy you a bagel and an iced coffee. Tell me if you can help!",
+      "text_fr": "Salut {name}, c'est Jess ! Demain matin, ma cousine a besoin d'aide pour son appartement. Elle donne ses vieux meubles à une association, alors on doit faire quelques cartons, charger un camion et descendre un bureau, un canapé et une table de cuisine par trois étages d'escalier. Tu peux venir à neuf heures ? Je t'offre un bagel et un café glacé. Dis-moi si tu peux nous aider !",
+      "expected_keywords": [
+        "help",
+        "come",
+        "yes",
+        "sure",
+        "nine",
+        "there",
+        "happy",
+        "course"
+      ]
+    },
+    {
+      "persona_id": "priya",
+      "text_en": "Hey {name}, it's Priya! I'm at a sports bar, and Chicago is losing again. They have a lot of talent, but tonight nothing works. Everybody here is wearing a New York jersey, and I'm wearing my Chicago jersey. I'm proud of it! Who are you cheering for tonight? Be honest. I won't cry!",
+      "text_fr": "Salut {name}, c'est Priya ! Je suis dans un bar de sport, et Chicago perd encore. Ils ont beaucoup de talent, mais ce soir rien ne marche. Tout le monde ici porte un maillot de New York, et moi je porte mon maillot de Chicago. J'en suis fière ! Tu supportes qui ce soir ? Sois honnête. Je ne vais pas pleurer !",
+      "expected_keywords": [
+        "cheering",
+        "New York",
+        "Chicago",
+        "team",
+        "game",
+        "sorry",
+        "win",
+        "baseball"
+      ]
+    },
+    {
+      "persona_id": "marc",
+      "text_en": "Hi {name}, it's Marc from the café. I wake up at five for the morning shift, and even at that hour, every customer at my counter asks me How are you? Yesterday, one of them asked me if French people skip the small talk. What surprised you the most about life in the United States? Tell me, I'm curious.",
+      "text_fr": "Salut {name}, c'est Marc du café. Je me lève à cinq heures pour le service du matin, et même à cette heure-là, chaque client à mon comptoir me demande How are you? Hier, l'un d'eux m'a demandé si les Français sautent les politesses. Qu'est-ce qui t'a le plus {surpris|surprise} dans la vie aux États-Unis ? Dis-moi, je suis curieux.",
+      "expected_keywords": [
+        "surprised",
+        "tip",
+        "friendly",
+        "coffee",
+        "sports",
+        "tax",
+        "how are you",
+        "weather"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "article",
+    "text_en": "Welcome to New York: a short guide for your year in the city. Start with coffee. There is a deli on almost every corner, and many people go there regularly. In winter, a warm bowl of soup from the deli is almost a survival tool. A regular coffee already has milk and sugar, and a light and sweet has lots of both. Many students work the morning shift at the counter to pay for school. Money comes next. Prices don't include sales tax, so you pay about nine percent more at the register. In restaurants, it's common to tip fifteen to twenty percent. Small talk is everywhere: people say How are you? as a simple hello. Even politicians start their speeches with it! You will also hear many languages. English is the main language, but Spanish is widely spoken, mainly in neighborhoods like Washington Heights and parts of the Bronx. Don't worry about perfect grammar: half a sentence in English and half in Spanish is totally normal. Friends often greet each other with a hug, not a kiss on each cheek, and in business, people usually shake hands. Then there are sports. Baseball, basketball, and American football are a passion for many families. Teenagers play on outdoor courts, adults play in summer leagues, and some fans cry when their team loses. Apartments are often tiny, so people live outside: in parks, on stoops, and on rooftops. Fun fact: Queens is named after a royal, a queen of England. Finally, remember July 4th. It is Independence Day, a federal holiday. Bands perform in the parks, tourists fill the streets, and food trucks are everywhere. At night, the fireworks over the river are quite a sight!",
+    "text_fr": "Bienvenue à New York : un petit guide pour ton année dans la ville. Commence par le café. Il y a un deli presque à chaque coin de rue, et beaucoup de gens y vont régulièrement. En hiver, un bol de soupe chaude du deli est presque un outil de survie. Un regular contient déjà du lait et du sucre, et un light and sweet en a beaucoup des deux. Beaucoup d'étudiants font le service du matin au comptoir pour payer leurs études. Vient ensuite l'argent. Les prix ne comprennent pas la taxe de vente, donc tu paies environ neuf pour cent de plus à la caisse. Au restaurant, il est courant de laisser quinze à vingt pour cent de pourboire. Le small talk est partout : les gens disent How are you? pour dire simplement bonjour. Même les politiciens commencent leurs discours comme ça ! Tu entendras aussi beaucoup de langues. L'anglais est la langue principale, mais l'espagnol est très parlé, surtout dans des quartiers comme Washington Heights et une partie du Bronx. Ne t'inquiète pas pour la grammaire parfaite : une moitié de phrase en anglais et l'autre en espagnol, c'est tout à fait normal. Les amis se saluent souvent en se serrant dans les bras, pas avec une bise sur chaque joue, et en affaires, on se serre généralement la main. Il y a ensuite le sport. Le baseball, le basket et le football américain sont une passion pour beaucoup de familles. Les ados jouent sur des terrains en plein air, les adultes dans des ligues d'été, et certains fans pleurent quand leur équipe perd. Les appartements sont souvent minuscules, alors les gens vivent dehors : dans les parcs, sur les perrons et sur les toits. Petite anecdote : le Queens porte le nom d'une reine d'Angleterre. Enfin, retiens le 4 juillet. C'est la fête de l'Indépendance, un jour férié fédéral. Des groupes jouent dans les parcs, les touristes remplissent les rues et les food trucks sont partout. Le soir, les feux d'artifice au-dessus du fleuve, c'est un sacré spectacle !",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Que contient un « regular coffee » à New York ?",
+        "choices_en": [
+          "Lots of milk and lots of sugar",
+          "Milk and sugar",
+          "Nothing, it's black"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "It's common to tip in restaurants.",
+        "statement_fr": "Il est courant de laisser un pourboire au restaurant.",
+        "answer": true
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "Half a sentence in English and half in Spanish is totally normal.",
+        "question_fr": "Que dit le texte du mélange des langues ?",
+        "choices_fr": [
+          "C'est interdit au travail.",
+          "C'est tout à fait normal.",
+          "C'est impoli."
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "In New York, friends always greet each other with a kiss on each cheek.",
+        "statement_fr": "À New York, les amis se saluent toujours par une bise sur chaque joue.",
+        "answer": false
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Qui fait du sport, d'après le texte ?",
+        "choices_en": [
+          "Teenagers on outdoor courts and adults in summer leagues",
+          "Only professional players",
+          "Only people from Chicago"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "July 4th is Independence Day, a federal holiday.",
+        "statement_fr": "Le 4 juillet, c'est la fête de l'Indépendance, un jour férié fédéral.",
+        "answer": true
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Dis : l'espagnol est très parlé à New York.",
+        "accepted_en": [
+          "Spanish is widely spoken in New York.",
+          "Spanish is widely spoken in New York!",
+          "Spanish is spoken a lot in New York.",
+          "A lot of people speak Spanish in New York.",
+          "Many people speak Spanish in New York."
+        ]
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "In restaurants, it's common to tip fifteen to twenty percent.",
+        "text_fr": "Au restaurant, il est courant de laisser quinze à vingt pour cent de pourboire."
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "jess",
+    "scenario_en": "You are Jess, a friendly student in New York. It is the day before the Fourth of July, and you are waiting in line at a deli with {name}, who is spending a year in New York and arrived a few months ago. You are curious about {his|her} first impressions of the United States. Speak naturally at a normal pace, and rephrase if {name} does not understand. You love baseball and you cheer for New York, while your friend Priya cheers for Chicago. Mention that tomorrow is the Fourth of July and that there is a block party on your street, and invite {name} to come and watch the fireworks.",
+    "tutor_goal_en": "Help {name} talk about American culture. Let {him|her} say what surprised {him|her} (tipping, sales tax, small talk, sports, coffee), ask you a question about an American custom or about sports, and accept your invitation for the Fourth of July. Correct {him|her} gently, one thing at a time.",
+    "learner_goal_fr": "Tu discutes avec Jess dans un deli : tu dis ce qui t'a {surpris|surprise} aux États-Unis, tu poses une question sur une habitude locale ou sur le sport et tu acceptes son invitation pour le 4 Juillet.",
+    "success_criteria": [
+      "{name} said what surprised {him|her} about life in the United States",
+      "{name} talked about tipping, sales tax, or the coffee",
+      "{name} asked a question about an American custom or about sports",
+      "{name} accepted the invitation for the Fourth of July"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hi {name}! Ready for your first Fourth of July? So, after a few months here, what surprised you the most?",
+        "tutor_fr": "Salut {name} ! {Prêt|Prête} pour ton premier 4 Juillet ? Alors, après quelques mois ici, qu'est-ce qui t'a le plus {surpris|surprise} ?",
+        "learner_en": "The tips! People tip twenty percent, even at a café.",
+        "learner_fr": "Les pourboires ! Les gens laissent vingt pour cent, même au café.",
+        "accepted_en": [
+          "The tips! People tip twenty percent, even at a café.",
+          "The tips! People tip twenty percent.",
+          "People tip twenty percent everywhere.",
+          "Americans tend to tip a lot.",
+          "The tipping. People tip twenty percent, even at a café."
+        ]
+      },
+      {
+        "tutor_en": "Ha, that is so true! What about the coffee? Have you tried a light and sweet?",
+        "tutor_fr": "Ha, c'est tellement vrai ! Et le café ? Tu as essayé un light and sweet ?",
+        "learner_en": "Yes, I tried one yesterday. It was way too sweet for me!",
+        "learner_fr": "Oui, j'en ai goûté un hier. C'était beaucoup trop sucré pour moi !",
+        "accepted_en": [
+          "Yes, I tried one yesterday. It was way too sweet for me!",
+          "Yes, I tried one yesterday. It was too sweet!",
+          "I tried one yesterday. It was too sweet for me.",
+          "Yes! It was too sweet for me.",
+          "Yes, but it was way too sweet."
+        ]
+      },
+      {
+        "tutor_en": "Next time, just ask for a black coffee. So, do you follow baseball?",
+        "tutor_fr": "La prochaine fois, demande un café noir. Alors, tu suis le baseball ?",
+        "learner_en": "Not yet. Who are you cheering for?",
+        "learner_fr": "Pas encore. Tu supportes qui, toi ?",
+        "accepted_en": [
+          "Not yet. Who are you cheering for?",
+          "Not yet. Who do you cheer for?",
+          "Not really. Who are you cheering for?",
+          "No, not yet. Which team do you cheer for?",
+          "Not yet. Who's your team?"
+        ]
+      },
+      {
+        "tutor_en": "New York, of course! Priya cheers for Chicago, but we forgive her.",
+        "tutor_fr": "New York, évidemment ! Priya supporte Chicago, mais on lui pardonne.",
+        "learner_en": "Ha ha! Can we watch a game together this summer?",
+        "learner_fr": "Ha ha ! On pourrait regarder un match ensemble cet été ?",
+        "accepted_en": [
+          "Ha ha! Can we watch a game together this summer?",
+          "Can we watch a game together this summer?",
+          "Can we watch a game together in the summer?",
+          "Ha ha! Let's watch a game together this summer.",
+          "We should watch a game together this summer!"
+        ]
+      },
+      {
+        "tutor_en": "Definitely! Now, tomorrow is the Fourth, and there's a block party on my street. Do you know what that is?",
+        "tutor_fr": "Bien sûr ! Alors, demain c'est le 4 Juillet, et il y a une block party dans ma rue. Tu sais ce que c'est ?",
+        "learner_en": "No. What's the deal with block parties?",
+        "learner_fr": "Non. C'est quoi, cette histoire de block party ?",
+        "accepted_en": [
+          "No. What's the deal with block parties?",
+          "No. What's that about?",
+          "No, what's a block party?",
+          "No, I don't. What's the deal with it?",
+          "No. What is a block party?"
+        ]
+      },
+      {
+        "tutor_en": "The whole street closes to cars, and the neighbors bring food, music, and chairs. Then we watch the fireworks. Do you want to come with us tomorrow?",
+        "tutor_fr": "Toute la rue est fermée aux voitures, et les voisins apportent à manger, de la musique et des chaises. Ensuite, on regarde les feux d'artifice. Tu veux venir avec nous demain ?",
+        "learner_en": "Yes, I'd love to. What should I wear?",
+        "learner_fr": "Oui, avec plaisir. Qu'est-ce que je mets ?",
+        "accepted_en": [
+          "Yes, I'd love to. What should I wear?",
+          "Yes, I'd love to! What should I wear?",
+          "Sure, I'd love to. What should I wear?",
+          "Yes, definitely. What should I wear?",
+          "I'd love to. What do people wear?"
+        ]
+      },
+      {
+        "tutor_en": "Red, white, and blue, of course! And bring water, it's going to be hot. See you at six on my street?",
+        "tutor_fr": "Du bleu, du blanc et du rouge, évidemment ! Et prends de l'eau, il va faire chaud. On se retrouve à six heures dans ma rue ?",
+        "learner_en": "Perfect. See you tomorrow, and happy Fourth of July!",
+        "learner_fr": "Parfait. À demain, et joyeux 4 Juillet !",
+        "accepted_en": [
+          "Perfect. See you tomorrow, and happy Fourth of July!",
+          "Perfect. See you tomorrow!",
+          "Sounds good. See you tomorrow, and happy Fourth of July!",
+          "See you at six! Happy Fourth of July!",
+          "Great. See you tomorrow!"
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hi {name}! Ready for your first Fourth of July? So, after a few months here, what surprised you the most?",
+        "tutor_fr": "Salut {name} ! {Prêt|Prête} pour ton premier 4 Juillet ? Alors, après quelques mois ici, qu'est-ce qui t'a le plus {surpris|surprise} ?",
+        "hint_fr": "Dis ce qui t'a {surpris|surprise} : les gens laissent vingt pour cent de pourboire, même au café.",
+        "accepted_en": [
+          "The tips! People tip twenty percent, even at a café.",
+          "The tips! People tip twenty percent.",
+          "People tip twenty percent everywhere.",
+          "Americans tend to tip a lot.",
+          "The tipping. People tip twenty percent, even at a café."
+        ]
+      },
+      {
+        "tutor_en": "Ha, that is so true! What about the coffee? Have you tried a light and sweet?",
+        "tutor_fr": "Ha, c'est tellement vrai ! Et le café ? Tu as essayé un light and sweet ?",
+        "hint_fr": "Dis que tu en as essayé un hier et que c'était trop sucré.",
+        "accepted_en": [
+          "Yes, I tried one yesterday. It was way too sweet for me!",
+          "Yes, I tried one yesterday. It was too sweet!",
+          "I tried one yesterday. It was too sweet for me.",
+          "Yes! It was too sweet for me.",
+          "Yes, but it was way too sweet."
+        ]
+      },
+      {
+        "tutor_en": "Next time, just ask for a black coffee. So, do you follow baseball?",
+        "tutor_fr": "La prochaine fois, demande un café noir. Alors, tu suis le baseball ?",
+        "hint_fr": "Dis que pas encore, puis demande pour qui elle supporte.",
+        "accepted_en": [
+          "Not yet. Who are you cheering for?",
+          "Not yet. Who do you cheer for?",
+          "Not really. Who are you cheering for?",
+          "No, not yet. Which team do you cheer for?",
+          "Not yet. Who's your team?"
+        ]
+      },
+      {
+        "tutor_en": "New York, of course! Priya cheers for Chicago, but we forgive her.",
+        "tutor_fr": "New York, évidemment ! Priya supporte Chicago, mais on lui pardonne.",
+        "hint_fr": "Propose de regarder un match ensemble cet été.",
+        "accepted_en": [
+          "Ha ha! Can we watch a game together this summer?",
+          "Can we watch a game together this summer?",
+          "Can we watch a game together in the summer?",
+          "Ha ha! Let's watch a game together this summer.",
+          "We should watch a game together this summer!"
+        ]
+      },
+      {
+        "tutor_en": "Definitely! Now, tomorrow is the Fourth, and there's a block party on my street. Do you know what that is?",
+        "tutor_fr": "Bien sûr ! Alors, demain c'est le 4 Juillet, et il y a une block party dans ma rue. Tu sais ce que c'est ?",
+        "hint_fr": "Dis que non et demande de quoi il s'agit.",
+        "accepted_en": [
+          "No. What's the deal with block parties?",
+          "No. What's that about?",
+          "No, what's a block party?",
+          "No, I don't. What's the deal with it?",
+          "No. What is a block party?"
+        ]
+      },
+      {
+        "tutor_en": "The whole street closes to cars, and the neighbors bring food, music, and chairs. Then we watch the fireworks. Do you want to come with us tomorrow?",
+        "tutor_fr": "Toute la rue est fermée aux voitures, et les voisins apportent à manger, de la musique et des chaises. Ensuite, on regarde les feux d'artifice. Tu veux venir avec nous demain ?",
+        "hint_fr": "Accepte l'invitation et demande ce que tu dois porter.",
+        "accepted_en": [
+          "Yes, I'd love to. What should I wear?",
+          "Yes, I'd love to! What should I wear?",
+          "Sure, I'd love to. What should I wear?",
+          "Yes, definitely. What should I wear?",
+          "I'd love to. What do people wear?"
+        ]
+      },
+      {
+        "tutor_en": "Red, white, and blue, of course! And bring water, it's going to be hot. See you at six on my street?",
+        "tutor_fr": "Du bleu, du blanc et du rouge, évidemment ! Et prends de l'eau, il va faire chaud. On se retrouve à six heures dans ma rue ?",
+        "hint_fr": "Confirme, dis à demain et souhaite un joyeux 4 Juillet.",
+        "accepted_en": [
+          "Perfect. See you tomorrow, and happy Fourth of July!",
+          "Perfect. See you tomorrow!",
+          "Sounds good. See you tomorrow, and happy Fourth of July!",
+          "See you at six! Happy Fourth of July!",
+          "Great. See you tomorrow!"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "I'm in New York since two months.",
+      "right": "I've been in New York for two months.",
+      "explain_fr": "En français, « je suis ici depuis deux mois » reste au présent. En anglais, pour une durée qui continue jusqu'à maintenant, on dit have been + for (for two months). Since sert pour un point de départ : since September."
+    },
+    {
+      "wrong": "Most of people in New York take the subway.",
+      "right": "Most people in New York take the subway.",
+      "explain_fr": "Pour dire « la plupart des gens », on dit most people, sans of. Most of s'emploie seulement devant the, my ou them : most of the people, most of them."
+    },
+    {
+      "wrong": "She speaks fluently French.",
+      "right": "She speaks French fluently.",
+      "explain_fr": "En anglais, on ne glisse pas l'adverbe entre le verbe et son complément. On dit speak French fluently, comme on dit eat pizza quickly."
+    },
+    {
+      "wrong": "I take a coffee at the deli every morning.",
+      "right": "I get a coffee at the deli every morning.",
+      "explain_fr": "Pour dire que tu bois un café, on dit have ou get a coffee. Take a coffee s'entend surtout quand on commande (I'll take a coffee) ou pour dire comment on le prend (I take it black)."
+    },
+    {
+      "wrong": "I love the baseball and the hot dogs.",
+      "right": "I love baseball and hot dogs.",
+      "explain_fr": "Devant un sport, un plat ou une idée en général, pas de the. En français, on dit « le baseball », en anglais baseball tout court : I love baseball, I like music."
+    },
+    {
+      "wrong": "Give me a coffee.",
+      "right": "Can I get a coffee, please?",
+      "explain_fr": "Give me est un ordre : aux États-Unis, ça sonne très sec. Pour commander, dis Can I get... ? ou I'll have..., avec please."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm in New York since two months.",
+      "choices_en": [
+        "I'm being in New York for two months.",
+        "I was in New York since two months.",
+        "I've been in New York for two months."
+      ],
+      "answer": 2,
+      "explain_fr": "Pour une durée qui continue jusqu'à maintenant, on utilise have been + for : I've been in New York for two months."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis à New York depuis septembre.",
+      "choices_en": [
+        "I'm in New York since September.",
+        "I've been in New York since September.",
+        "I'm in New York from September."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Most of people in New York take the subway.",
+      "choices_en": [
+        "Most of peoples in New York take the subway.",
+        "The most people in New York take the subway.",
+        "Most people in New York take the subway."
+      ],
+      "answer": 2,
+      "explain_fr": "On dit most people, sans of."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "She speaks fluently French.",
+      "choices_en": [
+        "She speaks French fluently.",
+        "She speaks fluently the French.",
+        "She is speaking fluently French."
+      ],
+      "answer": 0,
+      "explain_fr": "L'adverbe se met après le complément : speak French fluently."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Elle parle couramment anglais.",
+      "choices_en": [
+        "She speaks fluently English.",
+        "She speaks fluently the English.",
+        "She speaks English fluently."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I take a coffee at the deli every morning.",
+      "choices_en": [
+        "I get a coffee at the deli every morning.",
+        "I make a coffee at the deli every morning.",
+        "I do a coffee at the deli every morning."
+      ],
+      "answer": 0,
+      "explain_fr": "Pour une habitude, on dit have ou get a coffee. Make et do ne vont pas avec un café acheté."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I love the baseball and the hot dogs.",
+      "choices_en": [
+        "I love the baseball and hot dogs.",
+        "I love baseball and hot dogs.",
+        "I love baseball and the hot dogs."
+      ],
+      "answer": 1,
+      "explain_fr": "Pas de the devant un sport ou un plat en général."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Le baseball est très populaire ici.",
+      "choices_en": [
+        "The baseball is very popular here.",
+        "Baseball are very popular here.",
+        "Baseball is very popular here."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Give me a coffee.",
+      "choices_en": [
+        "Give me one coffee now.",
+        "Can I get a coffee, please?",
+        "I want a coffee."
+      ],
+      "answer": 1,
+      "explain_fr": "Give me et I want sont trop secs pour commander. Dis Can I get... ? ou I'll have..., avec please."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je voudrais un café, s'il vous plaît.",
+      "choices_en": [
+        "Can I get a coffee, please?",
+        "Give me a coffee, please.",
+        "I want a coffee, please."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "false_friend",
+      "word_en": "rude",
+      "choices_fr": [
+        "impoli",
+        "rude, dur (un hiver rude)",
+        "rugueux, râpeux"
+      ],
+      "answer": 0,
+      "explain_fr": "Rude veut dire « impoli ». Pour un hiver rude, dis harsh : a harsh winter."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "attend",
+      "choices_fr": [
+        "attendre",
+        "s'occuper de",
+        "assister à, aller à"
+      ],
+      "answer": 2,
+      "explain_fr": "Attend veut dire « assister à » : attend a game. Pour « attendre », dis wait for."
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte à un ami qui n'est jamais venu aux États-Unis ce qui t'a {surpris|surprise} : le café, les pourboires, la taxe, le sport et le 4 Juillet.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'll get a large light and sweet.",
+      "question_fr": "Que commande-t-on ?",
+      "choices_fr": [
+        "Un grand café noir",
+        "Un grand café avec beaucoup de lait et de sucre",
+        "Deux petits cafés"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "There are delis only in Manhattan.",
+      "statement_fr": "Il n'y a des delis qu'à Manhattan.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Americans tend to tip a lot.",
+      "statement_fr": "Les Américains ont tendance à laisser de gros pourboires.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Is tax included?",
+      "choices_fr": [
+        "Le pourboire est compris ?",
+        "La taxe est comprise ?",
+        "Le café est compris ?"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Who are you cheering for?"
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "It's part of our daily life."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "Coffee is part of my daily routine.",
+      "gap": "daily",
+      "choices_en": [
+        "daily",
+        "dairy",
+        "early"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "flap-t",
+      "heard": "city",
+      "other": "silly"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : je prends un grand light and sweet.",
+      "accepted_en": [
+        "I'll get a large light and sweet.",
+        "I'll have a large light and sweet.",
+        "Can I get a large light and sweet?",
+        "A large light and sweet, please."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Demande à un ami quelle équipe il supporte.",
+      "accepted_en": [
+        "Who are you cheering for?",
+        "Who do you cheer for?",
+        "Which team do you cheer for?",
+        "Who's your team?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Americans tend to tip a lot.",
+      "text_fr": "Les Américains ont tendance à laisser de gros pourboires."
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Good, thanks. How about you?",
+      "text_fr": "Bien, merci. Et toi ?"
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu as bousculé quelqu'un dans le métro. Que dis-tu ?",
+      "accepted_en": [
+        "Sorry!",
+        "Oh, sorry!",
+        "I'm so sorry.",
+        "Sorry about that!",
+        "Sorry, my bad!"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Quelqu'un s'excuse pour un rien. Que lui réponds-tu ?",
+      "accepted_en": [
+        "You're all good.",
+        "No worries.",
+        "Don't worry about it.",
+        "It's fine."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Un ami te demande ce que c'est, la sales tax. Explique en une phrase.",
+      "accepted_en": [
+        "It's a tax you pay at the register.",
+        "Prices don't include it, so you pay a bit more at the register.",
+        "It's a tax that isn't in the price.",
+        "You pay about nine percent more at the register."
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "tourist",
+          "fr": "touriste"
+        },
+        {
+          "en": "truck",
+          "fr": "camion"
+        },
+        {
+          "en": "apartment",
+          "fr": "appartement"
+        },
+        {
+          "en": "band",
+          "fr": "groupe de musique"
+        },
+        {
+          "en": "kitchen",
+          "fr": "cuisine"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "fier",
+      "choices_en": [
+        "angry",
+        "tired",
+        "proud"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "rude",
+      "choices_fr": [
+        "rude, dur (un hiver rude)",
+        "impoli",
+        "rugueux, râpeux"
+      ],
+      "answer": 1,
+      "explain_fr": "Rude veut dire « impoli ». Pour un hiver rude, dis harsh : a harsh winter."
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "attend",
+      "choices_fr": [
+        "attendre",
+        "s'occuper de",
+        "assister à, aller à"
+      ],
+      "answer": 2,
+      "explain_fr": "Attend veut dire « assister à » : attend a game. Pour « attendre », dis wait for."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "une blessure",
+      "choices_en": [
+        "an injury",
+        "an inquiry",
+        "an industry"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "pack",
+          "fr": "emballer"
+        },
+        {
+          "en": "load",
+          "fr": "charger"
+        },
+        {
+          "en": "pour",
+          "fr": "verser"
+        },
+        {
+          "en": "blow",
+          "fr": "souffler"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "quotidien",
+      "choices_en": [
+        "dairy",
+        "early",
+        "daily"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "actually",
+      "choices_fr": [
+        "en fait",
+        "actuellement",
+        "activement"
+      ],
+      "answer": 0,
+      "explain_fr": "Actually veut dire « en fait ». Pour « actuellement », dis currently."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "On est censé laisser un pourboire au serveur.",
+      "answer_en": "You're supposed to tip the waiter."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "La plupart des gens parlent anglais ici.",
+      "answer_en": "Most people here speak English."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "You're supposed to wear red, white, and blue.",
+      "gap": "supposed",
+      "choices_en": [
+        "suppose",
+        "supposed",
+        "supposing"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "Most of people in New York take the subway.",
+      "choices_en": [
+        "Most of peoples in New York take the subway.",
+        "The most people in New York take the subway.",
+        "Most people in New York take the subway."
+      ],
+      "answer": 2,
+      "explain_fr": "On dit most people, sans of."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "She speaks fluently French.",
+      "choices_en": [
+        "She speaks fluently the French.",
+        "She speaks French fluently.",
+        "She is speaking fluently French."
+      ],
+      "answer": 1,
+      "explain_fr": "L'adverbe se met après le complément : speak French fluently."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I love the baseball and the hot dogs.",
+      "choices_en": [
+        "I love baseball and hot dogs.",
+        "I love the baseball and hot dogs.",
+        "I love baseball and the hot dogs."
+      ],
+      "answer": 0,
+      "explain_fr": "Pas de the devant un sport ou un plat en général."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis à New York depuis deux mois.",
+      "choices_en": [
+        "I've been in New York for two months.",
+        "I'm in New York since two months.",
+        "I'm in New York from two months."
+      ],
+      "answer": 0
+    }
+  ],
+  "culture_fr": "Aux États-Unis, le prix affiché ne contient pas la taxe de vente : à New York, compte environ 9 % de plus à la caisse. Au restaurant, le pourboire n'est pas compris, et on laisse en général 15 à 20 %. How are you? veut juste dire bonjour : réponds Good, thanks! et c'est tout. Les températures sont en Fahrenheit (90 °F, c'est environ 32 °C). Le 4 juillet, jour de l'Indépendance, on fête ça avec des barbecues et des feux d'artifice, et fin novembre, Thanksgiving réunit les familles autour d'une dinde.",
+  "tip_ids": [
+    "tip-used-to-ing-98",
+    "tip-thanksgiving-174",
+    "tip-phone-area-175",
+    "tip-dates-format-180"
+  ],
+  "mission_ids": [
+    "mission-event-network-62"
+  ]
+}

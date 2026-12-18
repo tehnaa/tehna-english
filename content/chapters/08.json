@@ -1,0 +1,1704 @@
+{
+  "number": 8,
+  "level": "A1",
+  "title_fr": "Ma journée",
+  "title_en": "My day",
+  "can_do_fr": "Je sais décrire ma journée",
+  "vocab": [
+    "usually",
+    "always",
+    "often",
+    "sometimes",
+    "never",
+    "morning",
+    "afternoon",
+    "evening",
+    "night",
+    "early",
+    "start",
+    "watch",
+    "series",
+    "sleep",
+    "bed",
+    "he",
+    "she",
+    "they",
+    "this",
+    "need",
+    "finish",
+    "play",
+    "movie",
+    "book",
+    "read",
+    "tomorrow",
+    "every",
+    "well",
+    "spend",
+    "rest",
+    "walk",
+    "take",
+    "eat",
+    "dinner",
+    "before",
+    "hour",
+    "team",
+    "together"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Jess",
+        "persona_id": "jess",
+        "voice": "af_heart"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Jess",
+        "en": "Hey {name}! Tell me about your day.",
+        "fr": "Salut {name} ! Raconte-moi ta journée."
+      },
+      {
+        "speaker": "{name}",
+        "en": "I usually wake up at eight.",
+        "fr": "En général, je me réveille à huit heures."
+      },
+      {
+        "speaker": "Jess",
+        "en": "Eight? I always wake up at six!",
+        "fr": "Huit heures ? Moi, je me réveille toujours à six heures !"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Wow! I study in the morning. I work in the afternoon.",
+        "fr": "Waouh ! J'étudie le matin. Je travaille l'après-midi."
+      },
+      {
+        "speaker": "Jess",
+        "en": "And in the evening?",
+        "fr": "Et le soir ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "I often watch a series. I never go to bed late.",
+        "fr": "Je regarde souvent une série. Je ne me couche jamais tard."
+      },
+      {
+        "speaker": "Jess",
+        "en": "Priya is like me. She wakes up early, and she studies at the library.",
+        "fr": "Priya est comme moi. Elle se réveille tôt et elle étudie à la bibliothèque."
+      },
+      {
+        "speaker": "{name}",
+        "en": "And Marc?",
+        "fr": "Et Marc ?"
+      },
+      {
+        "speaker": "Jess",
+        "en": "He starts work at six! He never sleeps.",
+        "fr": "Il commence à travailler à six heures ! Il ne dort jamais."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Ha! He needs a lot of coffee.",
+        "fr": "Ha ! Il lui faut beaucoup de café."
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I usually wake up at eight.",
+      "question_fr": "En général, {name} se réveille à quelle heure ?",
+      "choices_fr": [
+        "À six heures",
+        "À huit heures",
+        "À neuf heures"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess always wakes up at six.",
+      "statement_fr": "Jess se réveille toujours à six heures.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I work in the afternoon.",
+      "question_fr": "{name} travaille quand ?",
+      "choices_fr": [
+        "Le matin",
+        "Le soir",
+        "L'après-midi"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} works in the morning.",
+      "statement_fr": "{name} travaille le matin.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I often watch a series.",
+      "question_fr": "Que fait souvent {name} le soir ?",
+      "choices_fr": [
+        "{Il|Elle} regarde une série.",
+        "{Il|Elle} fait du sport.",
+        "{Il|Elle} lit un livre."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Marc starts work at six.",
+      "statement_fr": "Marc commence à travailler à six heures.",
+      "answer": true
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess wakes up at eight.",
+      "statement_fr": "Jess se réveille à huit heures.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} studies in the morning.",
+      "statement_fr": "{name} étudie le matin.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "And in the evening?",
+      "question_fr": "Que demande Jess ?",
+      "choices_fr": [
+        "Et la nuit ?",
+        "Et le soir ?",
+        "Et le matin ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} often watches a series.",
+      "statement_fr": "{name} regarde souvent une série.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} goes to bed late.",
+      "statement_fr": "{name} se couche tard.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya wakes up late.",
+      "statement_fr": "Priya se réveille tard.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "She wakes up early, and she studies at the library.",
+      "question_fr": "Que dit Jess de Priya ?",
+      "choices_fr": [
+        "Elle se réveille tard et elle travaille au café.",
+        "Elle dort à la bibliothèque.",
+        "Elle se réveille tôt et elle étudie à la bibliothèque."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Marc starts work at nine.",
+      "statement_fr": "Marc commence à travailler à neuf heures.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} says: Marc needs a lot of coffee.",
+      "statement_fr": "{name} dit : Marc a besoin de beaucoup de café.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Eight? I always wake up at six!",
+      "question_fr": "Que dit Jess ?",
+      "choices_fr": [
+        "Elle se réveille toujours à six heures.",
+        "Elle ne se réveille jamais à six heures.",
+        "Elle se réveille souvent à huit heures."
+      ],
+      "answer": 0
+    }
+  ],
+  "chunks": [
+    {
+      "en": "I usually wake up at eight.",
+      "fr": "En général, je me réveille à huit heures.",
+      "note_fr": "Wake up veut dire « se réveiller ». Pour l'heure, on dit at : at eight."
+    },
+    {
+      "en": "I work in the afternoon.",
+      "fr": "Je travaille l'après-midi.",
+      "note_fr": "On dit in the morning, in the afternoon, in the evening. Mais pour la nuit : at night."
+    },
+    {
+      "en": "I study in the morning.",
+      "fr": "J'étudie le matin."
+    },
+    {
+      "en": "I always have coffee.",
+      "fr": "Je prends toujours un café.",
+      "note_fr": "Always se met juste avant le verbe. Have coffee, c'est « prendre un café »."
+    },
+    {
+      "en": "I often watch a series.",
+      "fr": "Je regarde souvent une série.",
+      "note_fr": "Often, usually et sometimes se placent aussi juste avant le verbe."
+    },
+    {
+      "en": "I never go to bed late.",
+      "fr": "Je ne me couche jamais tard.",
+      "note_fr": "Never veut déjà dire « ne… jamais » : pas besoin de not en plus. Et on dit go to bed, sans the."
+    },
+    {
+      "en": "Sometimes I sleep in.",
+      "fr": "Parfois, je fais la grasse matinée.",
+      "note_fr": "Sleep in veut dire « dormir plus longtemps que d'habitude »."
+    },
+    {
+      "en": "She works at night.",
+      "fr": "Elle travaille la nuit.",
+      "note_fr": "Avec he, she ou une seule personne comme Priya, le verbe prend un -s : she works."
+    },
+    {
+      "en": "He starts at six.",
+      "fr": "Il commence à six heures."
+    },
+    {
+      "en": "What time do you wake up?",
+      "fr": "Tu te réveilles à quelle heure ?",
+      "note_fr": "Avec you, la question prend do : What time do you… ?"
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "I usually wake up at eight.",
+      "text_fr": "En général, je me réveille à huit heures."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I work in the afternoon.",
+      "choices_fr": [
+        "Je travaille la nuit.",
+        "Je travaille le matin.",
+        "Je travaille l'après-midi."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je me réveille à huit heures.",
+      "accepted_en": [
+        "I wake up at eight.",
+        "I usually wake up at eight.",
+        "I wake up at eight o'clock."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je prends toujours un café.",
+      "choices_en": [
+        "I always have coffee.",
+        "I have always coffee.",
+        "Always I coffee."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "always",
+          "fr": "toujours"
+        },
+        {
+          "en": "often",
+          "fr": "souvent"
+        },
+        {
+          "en": "sometimes",
+          "fr": "parfois"
+        },
+        {
+          "en": "never",
+          "fr": "jamais"
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I work in the afternoon.",
+      "text_fr": "Je travaille l'après-midi."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I never go to bed late.",
+      "question_fr": "Que dit cette personne ?",
+      "choices_fr": [
+        "Elle se couche toujours tard.",
+        "Elle se couche parfois tard.",
+        "Elle ne se couche jamais tard."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'étudie le matin.",
+      "accepted_en": [
+        "I study in the morning.",
+        "I usually study in the morning."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Elle travaille la nuit.",
+      "choices_en": [
+        "She works at night.",
+        "She work at night.",
+        "She works in night."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "She works at night.",
+      "text_fr": "Elle travaille la nuit."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je regarde souvent une série.",
+      "accepted_en": [
+        "I often watch a series.",
+        "I often watch series."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "He starts at six.",
+      "question_fr": "À quelle heure il commence ?",
+      "choices_fr": [
+        "À dix heures",
+        "À six heures",
+        "À seize heures"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "morning",
+          "fr": "le matin"
+        },
+        {
+          "en": "afternoon",
+          "fr": "l'après-midi"
+        },
+        {
+          "en": "evening",
+          "fr": "le soir"
+        },
+        {
+          "en": "night",
+          "fr": "la nuit"
+        }
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : elle travaille l'après-midi.",
+      "accepted_en": [
+        "She works in the afternoon.",
+        "She works in the afternoons."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu te réveilles à quelle heure ?",
+      "choices_en": [
+        "What time wake you up?",
+        "What time you wake up?",
+        "What time do you wake up?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Sometimes I sleep in.",
+      "text_fr": "Parfois, je fais la grasse matinée."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : il commence à six heures.",
+      "accepted_en": [
+        "He starts at six.",
+        "He starts work at six.",
+        "He begins at six."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I always have coffee.",
+      "choices_fr": [
+        "Je prends toujours un café.",
+        "Je ne prends jamais de café.",
+        "Je prends parfois un café."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande à Jess à quelle heure elle se réveille.",
+      "accepted_en": [
+        "What time do you wake up?",
+        "What time do you get up?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Parfois, je fais la grasse matinée.",
+      "choices_en": [
+        "Sometimes I sleep inside.",
+        "Sometimes I sleep in.",
+        "Sometimes I'm in sleep."
+      ],
+      "answer": 1
+    }
+  ],
+  "pattern": {
+    "title_fr": "Ma journée : always, never… et le -s de she",
+    "explain_fr": "Les petits mots always, usually, often, sometimes et never se placent juste avant le verbe : I always wake up early. Avec he, she ou le prénom d'une seule personne, le verbe prend un -s : she works, he plays, Priya studies.",
+    "examples": [
+      {
+        "en": "I usually wake up at eight.",
+        "fr": "En général, je me réveille à huit heures."
+      },
+      {
+        "en": "I always have coffee.",
+        "fr": "Je prends toujours un café."
+      },
+      {
+        "en": "I often watch a series.",
+        "fr": "Je regarde souvent une série."
+      },
+      {
+        "en": "I never go to bed late.",
+        "fr": "Je ne me couche jamais tard."
+      },
+      {
+        "en": "She works in the afternoon.",
+        "fr": "Elle travaille l'après-midi."
+      },
+      {
+        "en": "He plays hockey on the weekend.",
+        "fr": "Il joue au hockey le week-end."
+      },
+      {
+        "en": "Priya studies at the library.",
+        "fr": "Priya étudie à la bibliothèque."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "En général, je me réveille à huit heures.",
+      "answer_en": "I usually wake up at eight."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I always have coffee.",
+      "gap": "always",
+      "choices_en": [
+        "always",
+        "never",
+        "sometimes"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je travaille l'après-midi.",
+      "accepted_en": [
+        "I work in the afternoon.",
+        "I usually work in the afternoon."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je regarde souvent une série.",
+      "choices_en": [
+        "I watch often a series.",
+        "Often I am watching a series.",
+        "I often watch a series."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "She work at night.",
+      "choices_en": [
+        "She working at night.",
+        "She works at night.",
+        "She are work at night."
+      ],
+      "answer": 1,
+      "explain_fr": "Avec she, he ou it, le verbe prend un -s : she works."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je ne me couche jamais tard.",
+      "accepted_en": [
+        "I never go to bed late.",
+        "I never go to sleep late."
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Elle travaille la nuit.",
+      "answer_en": "She works at night."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "He plays hockey on the weekend.",
+      "gap": "plays",
+      "choices_en": [
+        "play",
+        "plays",
+        "playing"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Il commence à six heures.",
+      "choices_en": [
+        "He start at six.",
+        "He starting at six.",
+        "He starts at six."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I don't never sleep late.",
+      "choices_en": [
+        "I don't never sleeps late.",
+        "I never sleep late.",
+        "I never don't sleep late."
+      ],
+      "answer": 1,
+      "explain_fr": "Never veut déjà dire « ne… jamais ». Pas besoin de don't en plus."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : elle étudie à la bibliothèque.",
+      "accepted_en": [
+        "She studies at the library.",
+        "She studies in the library."
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Elles étudient ensemble.",
+      "answer_en": "They study together."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Elle regarde un film.",
+      "choices_en": [
+        "She watchs a movie.",
+        "She watch a movie.",
+        "She watches a movie."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I usually wake up at eight.",
+      "gap": "usually",
+      "choices_en": [
+        "usually",
+        "always",
+        "never"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je dors toujours bien.",
+      "accepted_en": [
+        "I always sleep well.",
+        "I always sleep very well."
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je prends toujours un café.",
+      "answer_en": "I always have coffee."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : il joue au hockey le week-end.",
+      "accepted_en": [
+        "He plays hockey on the weekend.",
+        "He plays hockey on weekends."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je prends toujours un café le matin.",
+      "choices_en": [
+        "I always have a coffee in the morning.",
+        "I have always a coffee in the morning.",
+        "I always have a coffee at morning."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "She have a dog.",
+      "choices_en": [
+        "She haves a dog.",
+        "She has a dog.",
+        "She having a dog."
+      ],
+      "answer": 1,
+      "explain_fr": "Have devient has avec she et he : she has."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Elle se réveille tôt.",
+      "answer_en": "She wakes up early."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "She studies at the library.",
+      "gap": "studies",
+      "choices_en": [
+        "study",
+        "studies",
+        "studys"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : parfois, je regarde un film le soir.",
+      "accepted_en": [
+        "Sometimes I watch a movie in the evening.",
+        "I sometimes watch a movie in the evening."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Il ne dort jamais.",
+      "choices_en": [
+        "He never sleeps.",
+        "He sleeps never.",
+        "He no sleeps."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Raconte : tu te réveilles à huit heures et tu travailles l'après-midi.",
+      "accepted_en": [
+        "I wake up at eight. I work in the afternoon.",
+        "I usually wake up at eight and work in the afternoon.",
+        "I wake up at eight and I work in the afternoon."
+      ]
+    }
+  ],
+  "sound": {
+    "contrast_id": "s-endings",
+    "tip_fr": "En français, le « s » final reste muet. En anglais, il se dit ! Après k, t ou p, il sonne « s » : works, starts, sleeps. Après un son doux, il sonne « z » : plays, studies, needs. Après ch ou sh, il ajoute une petite syllabe « iz » : watches. Et ne mets pas de voyelle en plus : works se dit « ouerks », pas « ouerkeuss ».",
+    "words": [
+      "works",
+      "plays",
+      "watches",
+      "starts",
+      "studies",
+      "wakes",
+      "needs"
+    ],
+    "sentences": [
+      "She works in the afternoon.",
+      "He plays hockey on the weekend.",
+      "She watches a series at night.",
+      "Priya wakes up early, and she studies."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "What time do you start?",
+      "natural": "What time d'ya start?",
+      "tip_fr": "Do you se réduit à « d'ya ». Écoute bien le début de la question."
+    },
+    {
+      "careful": "I have to get up early.",
+      "natural": "I hafta geddup early.",
+      "tip_fr": "Have to sonne « hafta », et get up se colle en « geddup »."
+    },
+    {
+      "careful": "I want to sleep in.",
+      "natural": "I wanna sleep in.",
+      "tip_fr": "Want to devient « wanna ». Tout le monde dit ça."
+    },
+    {
+      "careful": "I go to bed at eleven.",
+      "natural": "I go ta bed at eleven.",
+      "tip_fr": "Le petit mot to est faible : on entend « ta »."
+    },
+    {
+      "careful": "I have a lot of work.",
+      "natural": "I have a lotta work.",
+      "tip_fr": "A lot of se colle en « a lotta »."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Jess demande : « What time do you wake up? » Tu te réveilles à huit heures.",
+      "accepted_en": [
+        "I usually wake up at eight.",
+        "I wake up at eight.",
+        "At eight.",
+        "I wake up at eight o'clock."
+      ]
+    },
+    {
+      "prompt_fr": "Jess demande : « What do you do in the morning? » Tu étudies.",
+      "accepted_en": [
+        "I study in the morning.",
+        "I study.",
+        "I usually study in the morning.",
+        "I study English."
+      ]
+    },
+    {
+      "prompt_fr": "Jess demande : « And in the afternoon? » Tu travailles.",
+      "accepted_en": [
+        "I work in the afternoon.",
+        "I work.",
+        "I usually work in the afternoon.",
+        "I work from home."
+      ]
+    },
+    {
+      "prompt_fr": "Jess demande : « And in the evening? » Tu regardes souvent une série.",
+      "accepted_en": [
+        "I often watch a series.",
+        "I watch a series.",
+        "I sometimes watch a series.",
+        "I often watch series."
+      ]
+    },
+    {
+      "prompt_fr": "Jess demande : « Do you go to bed late? » Tu ne te couches jamais tard.",
+      "accepted_en": [
+        "No, I never go to bed late.",
+        "I never go to bed late.",
+        "No. I never go to bed late."
+      ]
+    },
+    {
+      "prompt_fr": "Jess demande : « How do you go to class? » Tu y vas à pied.",
+      "accepted_en": [
+        "I walk to class.",
+        "I walk.",
+        "I usually walk to class.",
+        "I usually walk."
+      ]
+    },
+    {
+      "prompt_fr": "Jess demande : « What about Priya? » Tu dis qu'elle étudie à la bibliothèque.",
+      "accepted_en": [
+        "She studies at the library.",
+        "Priya studies at the library.",
+        "She studies in the library."
+      ]
+    },
+    {
+      "prompt_fr": "Jess demande : « What about Marc? » Tu dis qu'il commence à six heures.",
+      "accepted_en": [
+        "He starts at six.",
+        "Marc starts at six.",
+        "He starts work at six.",
+        "Marc starts work at six."
+      ]
+    },
+    {
+      "prompt_fr": "Jess demande : « What do you do on the weekend? » Tu dors tard.",
+      "accepted_en": [
+        "I sleep in.",
+        "I sleep in on the weekend.",
+        "I sleep late.",
+        "I sleep late on the weekend."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux demander à Jess à quelle heure elle se réveille.",
+      "accepted_en": [
+        "What time do you wake up?",
+        "What time do you get up?",
+        "And you? What time do you wake up?"
+      ]
+    },
+    {
+      "prompt_fr": "Jess dit : « I always wake up at six! » Tu es {surpris|surprise}.",
+      "accepted_en": [
+        "Six? Wow!",
+        "Really? At six?",
+        "Wow! At six?",
+        "At six? Really?",
+        "Six? That's early!"
+      ]
+    },
+    {
+      "prompt_fr": "Jess demande : « Do you work at night? » Tu dis que parfois, oui.",
+      "accepted_en": [
+        "Sometimes.",
+        "Yes, sometimes.",
+        "Sometimes I work at night.",
+        "Yes. I sometimes work at night."
+      ]
+    }
+  ],
+  "dictation": [
+    "I usually wake up at eight.",
+    "I work in the afternoon.",
+    "I study in the morning.",
+    "I always have coffee.",
+    "She works at night.",
+    "He plays hockey on the weekend.",
+    "I often watch a series.",
+    "I never go to bed late.",
+    "What time do you wake up?",
+    "She wakes up early, and she studies.",
+    "Sometimes I sleep in on the weekend.",
+    "He starts work at six and finishes at two."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "jess",
+      "text_en": "Hi {name}, it's Jess! I always wake up at six. It's early! What time do you wake up? Tell me about your morning!",
+      "text_fr": "Salut {name}, c'est Jess ! Je me réveille toujours à six heures. C'est tôt ! Et toi, tu te réveilles à quelle heure ? Raconte-moi ta matinée !",
+      "expected_keywords": [
+        "wake",
+        "six",
+        "seven",
+        "eight",
+        "nine",
+        "morning",
+        "early",
+        "alarm"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}, Jess here! In the morning, I go to class. In the afternoon, I work at the café. Do you work in the afternoon too? Tell me about your afternoon!",
+      "text_fr": "Salut {name}, c'est Jess ! Le matin, je vais en cours. L'après-midi, je travaille au café. Toi aussi, tu travailles l'après-midi ? Raconte-moi ton après-midi !",
+      "expected_keywords": [
+        "work",
+        "working",
+        "study",
+        "afternoon",
+        "lunch",
+        "yes",
+        "no",
+        "home"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hi {name}, it's Jess again! In the evening, I often watch a series with my sister. Do you watch series too? How often? Tell me!",
+      "text_fr": "Salut {name}, c'est encore Jess ! Le soir, je regarde souvent une série avec ma sœur. Toi aussi, tu regardes des séries ? Souvent ? Dis-moi !",
+      "expected_keywords": [
+        "watch",
+        "series",
+        "yes",
+        "no",
+        "often",
+        "sometimes",
+        "every",
+        "never"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "story",
+    "text_en": "This is Marc. He is a barista in Brooklyn. He always wakes up at five. He takes the bus, and he starts work at six. He drinks three coffees before eight! He works eight hours. In the afternoon, he plays hockey with his team. In the evening, he often eats pizza for dinner and watches a movie. Sometimes he reads a book. He never sleeps in.",
+    "text_fr": "Voici Marc. Il est barista à Brooklyn. Il se réveille toujours à cinq heures. Il prend le bus, et il commence à travailler à six heures. Il boit trois cafés avant huit heures ! Il travaille huit heures. L'après-midi, il joue au hockey avec son équipe. Le soir, il mange souvent une pizza pour le dîner et il regarde un film. Parfois, il lit un livre. Il ne fait jamais la grasse matinée.",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "À quelle heure Marc se réveille-t-il ?",
+        "choices_en": [
+          "At six",
+          "At five",
+          "At ten"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Marc sleeps in every day.",
+        "statement_fr": "Marc fait la grasse matinée tous les jours.",
+        "answer": false
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Que fait Marc l'après-midi ?",
+        "choices_en": [
+          "He plays hockey.",
+          "He works at night.",
+          "He reads a book."
+        ],
+        "answer": 0
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Marc often watches a movie in the evening.",
+        "statement_fr": "Marc regarde souvent un film le soir.",
+        "answer": true
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "He drinks three coffees before eight!",
+        "question_fr": "Que fait Marc avant huit heures ?",
+        "choices_fr": [
+          "Il boit un seul café.",
+          "Il boit trois thés.",
+          "Il boit trois cafés."
+        ],
+        "answer": 2
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Dis ce que Marc fait à six heures.",
+        "accepted_en": [
+          "He starts work.",
+          "Marc starts work.",
+          "He starts work at six.",
+          "He starts at six.",
+          "Marc starts work at six."
+        ]
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Marc takes the bus.",
+        "statement_fr": "Marc prend le bus.",
+        "answer": true
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "He always wakes up at five.",
+        "text_fr": "Il se réveille toujours à cinq heures."
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "jess",
+    "scenario_en": "You are Jess, a funny student in New York and {name}'s friend. You are curious about {his|her} day. Speak slowly in short sentences. You always wake up at six. Ask what time {he|she} wakes up and what {he|she} does in the morning, the afternoon and the evening.",
+    "tutor_goal_en": "Help {name} describe {his|her} day with usually, always, often, sometimes and never. Ask short questions. Also ask about Marc so {name} uses the s with he. Be patient and funny.",
+    "learner_goal_fr": "Tu racontes ta journée à Jess : ton heure de réveil, ce que tu fais le matin, l'après-midi et le soir. Tu utilises usually, often ou never, et tu dis ce que Marc fait avec he works.",
+    "success_criteria": [
+      "{name} said what time {he|she} wakes up",
+      "{name} said what {he|she} does in the morning or the afternoon",
+      "{name} used a frequency word like usually, often or never",
+      "{name} said what Marc does using he works with an s"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hey {name}! What time do you wake up?",
+        "tutor_fr": "Salut {name} ! Tu te réveilles à quelle heure ?",
+        "learner_en": "I usually wake up at eight.",
+        "learner_fr": "En général, je me réveille à huit heures.",
+        "accepted_en": [
+          "I usually wake up at eight.",
+          "I wake up at eight.",
+          "At eight.",
+          "I wake up at eight o'clock."
+        ]
+      },
+      {
+        "tutor_en": "Eight? I wake up at six! What do you do in the morning?",
+        "tutor_fr": "Huit heures ? Moi, je me réveille à six heures ! Tu fais quoi le matin ?",
+        "learner_en": "I study in the morning.",
+        "learner_fr": "J'étudie le matin.",
+        "accepted_en": [
+          "I study in the morning.",
+          "I study.",
+          "I usually study in the morning.",
+          "I study English in the morning."
+        ]
+      },
+      {
+        "tutor_en": "Cool. And in the afternoon?",
+        "tutor_fr": "Cool. Et l'après-midi ?",
+        "learner_en": "I work in the afternoon.",
+        "learner_fr": "Je travaille l'après-midi.",
+        "accepted_en": [
+          "I work in the afternoon.",
+          "I work.",
+          "I usually work in the afternoon.",
+          "I work from home."
+        ]
+      },
+      {
+        "tutor_en": "Nice! And what do you do in the evening?",
+        "tutor_fr": "Sympa ! Et le soir, tu fais quoi ?",
+        "learner_en": "I often watch a series.",
+        "learner_fr": "Je regarde souvent une série.",
+        "accepted_en": [
+          "I often watch a series.",
+          "I watch a series.",
+          "I sometimes watch a series.",
+          "I usually watch a series.",
+          "I often watch series."
+        ]
+      },
+      {
+        "tutor_en": "Ha! Me too. Do you go to bed late?",
+        "tutor_fr": "Ha ! Moi aussi. Tu te couches tard ?",
+        "learner_en": "No, I never go to bed late.",
+        "learner_fr": "Non, je ne me couche jamais tard.",
+        "accepted_en": [
+          "No, I never go to bed late.",
+          "I never go to bed late.",
+          "No. I never go to bed late.",
+          "No, never."
+        ]
+      },
+      {
+        "tutor_en": "Good! What about Marc? What does he do?",
+        "tutor_fr": "Bien ! Et Marc ? Il fait quoi, lui ?",
+        "learner_en": "He works at the café.",
+        "learner_fr": "Il travaille au café.",
+        "accepted_en": [
+          "He works at the café.",
+          "He works at a café.",
+          "Marc works at the café.",
+          "He works in the café.",
+          "He works at the coffee shop."
+        ]
+      },
+      {
+        "tutor_en": "Yes! He starts at six. I need a coffee. See you tomorrow!",
+        "tutor_fr": "Oui ! Il commence à six heures. Il me faut un café. À demain !",
+        "learner_en": "See you tomorrow! Bye!",
+        "learner_fr": "À demain ! Salut !",
+        "accepted_en": [
+          "See you tomorrow! Bye!",
+          "See you tomorrow!",
+          "Bye!",
+          "See you!",
+          "See you tomorrow, Jess!"
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hey {name}! What time do you wake up?",
+        "tutor_fr": "Salut {name} ! Tu te réveilles à quelle heure ?",
+        "hint_fr": "Dis que tu te réveilles à huit heures, en général.",
+        "accepted_en": [
+          "I usually wake up at eight.",
+          "I wake up at eight.",
+          "At eight.",
+          "I wake up at eight o'clock."
+        ]
+      },
+      {
+        "tutor_en": "Eight? I wake up at six! What do you do in the morning?",
+        "tutor_fr": "Huit heures ? Moi, je me réveille à six heures ! Tu fais quoi le matin ?",
+        "hint_fr": "Dis que tu étudies le matin.",
+        "accepted_en": [
+          "I study in the morning.",
+          "I study.",
+          "I usually study in the morning.",
+          "I study English in the morning."
+        ]
+      },
+      {
+        "tutor_en": "Cool. And in the afternoon?",
+        "tutor_fr": "Cool. Et l'après-midi ?",
+        "hint_fr": "Dis que tu travailles l'après-midi.",
+        "accepted_en": [
+          "I work in the afternoon.",
+          "I work.",
+          "I usually work in the afternoon.",
+          "I work from home."
+        ]
+      },
+      {
+        "tutor_en": "Nice! And what do you do in the evening?",
+        "tutor_fr": "Sympa ! Et le soir, tu fais quoi ?",
+        "hint_fr": "Dis que tu regardes souvent une série.",
+        "accepted_en": [
+          "I often watch a series.",
+          "I watch a series.",
+          "I sometimes watch a series.",
+          "I usually watch a series.",
+          "I often watch series."
+        ]
+      },
+      {
+        "tutor_en": "Ha! Me too. Do you go to bed late?",
+        "tutor_fr": "Ha ! Moi aussi. Tu te couches tard ?",
+        "hint_fr": "Dis que tu ne te couches jamais tard.",
+        "accepted_en": [
+          "No, I never go to bed late.",
+          "I never go to bed late.",
+          "No. I never go to bed late.",
+          "No, never."
+        ]
+      },
+      {
+        "tutor_en": "Good! What about Marc? What does he do?",
+        "tutor_fr": "Bien ! Et Marc ? Il fait quoi, lui ?",
+        "hint_fr": "Dis qu'il travaille au café. Attention au -s !",
+        "accepted_en": [
+          "He works at the café.",
+          "He works at a café.",
+          "Marc works at the café.",
+          "He works in the café.",
+          "He works at the coffee shop."
+        ]
+      },
+      {
+        "tutor_en": "Yes! He starts at six. I need a coffee. See you tomorrow!",
+        "tutor_fr": "Oui ! Il commence à six heures. Il me faut un café. À demain !",
+        "hint_fr": "Dis à demain à Jess.",
+        "accepted_en": [
+          "See you tomorrow! Bye!",
+          "See you tomorrow!",
+          "Bye!",
+          "See you!",
+          "See you tomorrow, Jess!"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "She work at night.",
+      "right": "She works at night.",
+      "explain_fr": "Avec he, she ou une seule personne, le verbe prend un -s : she works. Ce petit -s est le piège numéro un des francophones."
+    },
+    {
+      "wrong": "I wake up usually at eight.",
+      "right": "I usually wake up at eight.",
+      "explain_fr": "Usually, always, often, sometimes et never se placent juste avant le verbe, pas après."
+    },
+    {
+      "wrong": "I don't never go to bed late.",
+      "right": "I never go to bed late.",
+      "explain_fr": "Never veut déjà dire « ne… jamais ». Avec don't en plus, tu fais une double négation."
+    },
+    {
+      "wrong": "I work at the afternoon.",
+      "right": "I work in the afternoon.",
+      "explain_fr": "On dit in the morning, in the afternoon, in the evening. Seule la nuit prend at : at night."
+    },
+    {
+      "wrong": "I wake up at eight hours.",
+      "right": "I wake up at eight.",
+      "explain_fr": "En français, on dit « huit heures ». En anglais, on dit juste eight, sans le mot hours."
+    },
+    {
+      "wrong": "I go to the bed at eleven.",
+      "right": "I go to bed at eleven.",
+      "explain_fr": "Go to bed est une expression toute faite, sans the."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "She work at night.",
+      "choices_en": [
+        "She works at night.",
+        "She working at night.",
+        "She are work at night."
+      ],
+      "answer": 0,
+      "explain_fr": "Avec she, le verbe prend un -s : she works."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Elle étudie le soir.",
+      "choices_en": [
+        "She study in the evening.",
+        "She studys in the evening.",
+        "She studies in the evening."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I wake up usually at eight.",
+      "choices_en": [
+        "I wake usually up at eight.",
+        "I usually wake up at eight.",
+        "Usually wake I up at eight."
+      ],
+      "answer": 1,
+      "explain_fr": "Usually se met juste avant le verbe : I usually wake up."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je ne me couche jamais tard.",
+      "choices_en": [
+        "I don't never go to bed late.",
+        "I never don't go to bed late.",
+        "I never go to bed late."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I work at the afternoon.",
+      "choices_en": [
+        "I work in the afternoon.",
+        "I work on the afternoon.",
+        "I work to afternoon."
+      ],
+      "answer": 0,
+      "explain_fr": "On dit in the afternoon. Seule la nuit prend at : at night."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je me réveille à huit heures.",
+      "choices_en": [
+        "I wake up at eight hours.",
+        "I wake up at eight.",
+        "I wake up to eight."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I go to the bed at eleven.",
+      "choices_en": [
+        "I go in bed at eleven.",
+        "I go on the bed at eleven.",
+        "I go to bed at eleven."
+      ],
+      "answer": 2,
+      "explain_fr": "Go to bed est une expression toute faite, sans the."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "journey",
+      "choices_fr": [
+        "un voyage",
+        "une journée",
+        "un journal"
+      ],
+      "answer": 0,
+      "explain_fr": "Journey veut dire « voyage ». Une journée se dit day."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I pass my evening at home.",
+      "choices_en": [
+        "I make my evening at home.",
+        "I spend my evening at home.",
+        "I pass my evening in home."
+      ],
+      "answer": 1,
+      "explain_fr": "Passer du temps se dit spend time. Pass, c'est « passer devant » ou « réussir un examen »."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "rest",
+      "choices_fr": [
+        "rester",
+        "se reposer",
+        "courir"
+      ],
+      "answer": 1,
+      "explain_fr": "Rest veut dire « se reposer ». Pour « rester », on dit stay."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "He have a brother.",
+      "choices_en": [
+        "He haves a brother.",
+        "He having a brother.",
+        "He has a brother."
+      ],
+      "answer": 2,
+      "explain_fr": "Have devient has avec he et she : he has."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je reste à la maison le week-end.",
+      "choices_en": [
+        "I rest at home on the weekend.",
+        "I stand at home on the weekend.",
+        "I stay at home on the weekend."
+      ],
+      "answer": 2
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte ta journée à Jess : le matin, l'après-midi et le soir.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ],
+    "sentences": [
+      "I usually wake up at eight.",
+      "I usually wake up at eight. I always have coffee.",
+      "I study in the morning, and I work in the afternoon.",
+      "In the evening, I often watch a series. I never go to bed late.",
+      "I usually wake up at eight. I study in the morning, and I work in the afternoon.",
+      "I usually wake up at eight. I study in the morning, and I work in the afternoon. I never go to bed late."
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "I usually wake up at eight.",
+      "question_fr": "À quelle heure ?",
+      "choices_fr": [
+        "À huit heures",
+        "À sept heures",
+        "À neuf heures"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "I work in the afternoon.",
+      "choices_fr": [
+        "Je travaille le matin.",
+        "Je travaille le soir.",
+        "Je travaille l'après-midi."
+      ],
+      "answer": 2
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Jess always wakes up at six.",
+      "statement_fr": "Jess se réveille toujours à six heures.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Marc starts work at nine.",
+      "statement_fr": "Marc commence à travailler à neuf heures.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "She works at night."
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "I never go to bed late."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "She watches a series.",
+      "gap": "watches",
+      "choices_en": [
+        "watch",
+        "watches",
+        "watchs"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "s-endings",
+      "heard": "works",
+      "other": "work"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : je me réveille à huit heures.",
+      "accepted_en": [
+        "I wake up at eight.",
+        "I usually wake up at eight.",
+        "I wake up at eight o'clock."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : je travaille l'après-midi.",
+      "accepted_en": [
+        "I work in the afternoon.",
+        "I usually work in the afternoon."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "I often watch a series.",
+      "text_fr": "Je regarde souvent une série."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Jess te demande : « What time do you wake up? » Tu te réveilles à huit heures.",
+      "accepted_en": [
+        "I usually wake up at eight.",
+        "I wake up at eight.",
+        "At eight.",
+        "I wake up at eight o'clock."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Jess te demande : « What does Marc do? » Tu dis qu'il travaille au café.",
+      "accepted_en": [
+        "He works at the café.",
+        "He works at a café.",
+        "Marc works at the café.",
+        "He works in the café."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Jess te demande : « Do you go to bed late? » Tu ne te couches jamais tard.",
+      "accepted_en": [
+        "No, I never go to bed late.",
+        "I never go to bed late.",
+        "No. I never go to bed late."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "She works in the afternoon.",
+      "text_fr": "Elle travaille l'après-midi."
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "morning",
+          "fr": "le matin"
+        },
+        {
+          "en": "afternoon",
+          "fr": "l'après-midi"
+        },
+        {
+          "en": "evening",
+          "fr": "le soir"
+        },
+        {
+          "en": "night",
+          "fr": "la nuit"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "always",
+          "fr": "toujours"
+        },
+        {
+          "en": "usually",
+          "fr": "d'habitude"
+        },
+        {
+          "en": "often",
+          "fr": "souvent"
+        },
+        {
+          "en": "sometimes",
+          "fr": "parfois"
+        },
+        {
+          "en": "never",
+          "fr": "jamais"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "souvent",
+      "choices_en": [
+        "sometimes",
+        "often",
+        "never"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "jamais",
+      "choices_en": [
+        "always",
+        "usually",
+        "never"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "rest",
+      "choices_fr": [
+        "se reposer",
+        "rester",
+        "courir"
+      ],
+      "answer": 0,
+      "explain_fr": "Rest veut dire « se reposer ». Pour « rester », on dit stay."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "se réveiller",
+      "choices_en": [
+        "sleep in",
+        "wake up",
+        "go up"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "journey",
+      "choices_fr": [
+        "une journée",
+        "un journal",
+        "un voyage"
+      ],
+      "answer": 2,
+      "explain_fr": "Journey veut dire « voyage ». Une journée se dit day."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Elle travaille la nuit.",
+      "answer_en": "She works at night."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Je me réveille toujours tôt.",
+      "answer_en": "I always wake up early."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "I never go to bed late.",
+      "gap": "never",
+      "choices_en": [
+        "always",
+        "never",
+        "often"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "He play hockey.",
+      "choices_en": [
+        "He plays hockey.",
+        "He playing hockey.",
+        "He do play hockey."
+      ],
+      "answer": 0,
+      "explain_fr": "Avec he, le verbe prend un -s : he plays."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I wake up usually at eight.",
+      "choices_en": [
+        "I wake usually up at eight.",
+        "I usually wake up at eight.",
+        "Usually wake I up at eight."
+      ],
+      "answer": 1,
+      "explain_fr": "Usually se met juste avant le verbe : I usually wake up."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Elle étudie à la bibliothèque.",
+      "choices_en": [
+        "She study at the library.",
+        "She studys at the library.",
+        "She studies at the library."
+      ],
+      "answer": 2
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Il regarde souvent une série.",
+      "answer_en": "He often watches a series."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I don't never sleep late.",
+      "choices_en": [
+        "I never don't sleep late.",
+        "I never sleep late.",
+        "I no never sleep late."
+      ],
+      "answer": 1,
+      "explain_fr": "Never veut déjà dire « ne… jamais » : I never sleep late."
+    }
+  ],
+  "culture_fr": "Aux États-Unis, les repas s'appellent breakfast (le matin), lunch (le midi) et dinner (le soir). Le lunch se mange souvent vite, parfois devant l'ordi, et le dinner arrive tôt, vers 18 ou 19 heures. À New York, beaucoup de cafés ouvrent dès six heures : la ville se lève tôt !",
+  "tip_ids": [
+    "tip-missing-s-third-person-13",
+    "tip-dont-third-15",
+    "tip-at-morning-71",
+    "tip-make-shower-72",
+    "tip-adverb-order-90",
+    "tip-ed-endings-122",
+    "tip-s-endings-123",
+    "tip-on-my-way-241"
+  ],
+  "mission_ids": [
+    "mission-day-aloud-17",
+    "mission-ask-time-43"
+  ]
+}

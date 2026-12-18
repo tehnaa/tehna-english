@@ -1,0 +1,1744 @@
+{
+  "number": 47,
+  "level": "B2",
+  "title_fr": "L'anglais rapide et les accents",
+  "title_en": "Fast speech and accents",
+  "can_do_fr": "Je sais suivre des natifs qui parlent vite et reconnaître quelques accents",
+  "vocab": [
+    "note",
+    "key",
+    "focus",
+    "practice",
+    "pattern",
+    "volume",
+    "guide",
+    "introduction",
+    "context",
+    "useful",
+    "professional",
+    "everyday",
+    "general",
+    "similarly",
+    "necessarily",
+    "approximately",
+    "per",
+    "seventy",
+    "minimum",
+    "perceive",
+    "characterize",
+    "retain",
+    "scan",
+    "revise",
+    "motivation",
+    "determination",
+    "contemporary",
+    "relative",
+    "forecast",
+    "island",
+    "chat",
+    "admire",
+    "briefly",
+    "email",
+    "inspire",
+    "sponsor",
+    "reliable",
+    "current",
+    "coach",
+    "guideline"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      },
+      {
+        "name": "Priya",
+        "persona_id": "priya",
+        "voice": "af_bella"
+      },
+      {
+        "name": "Oliver",
+        "persona_id": "oliver",
+        "voice": "bm_george"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "{name}",
+        "en": "Okay, confession. In class today, I understood about seventy percent.",
+        "fr": "Bon, confession. En cours aujourd'hui, j'ai compris environ soixante-dix pour cent."
+      },
+      {
+        "speaker": "Priya",
+        "en": "That's actually good! The professor talks at, like, a hundred and fifty words per minute.",
+        "fr": "C'est plutôt bien, en fait ! Le prof parle à, genre, cent cinquante mots par minute."
+      },
+      {
+        "speaker": "Oliver",
+        "en": "And that's with a New York accent, mate. You should try understanding me when I'm tired.",
+        "fr": "Et ça, c'est avec un accent new-yorkais, mon pote. Essaie un peu de me comprendre quand je suis fatigué."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Honestly, Oliver, you're the hardest. Yesterday you said you were knackered, and I heard naked.",
+        "fr": "Franchement, Oliver, c'est toi le plus difficile. Hier, tu as dit « knackered » (crevé), et j'ai entendu « naked » (nu)."
+      },
+      {
+        "speaker": "Oliver",
+        "en": "Ha! Knackered means exhausted. I promise I was fully dressed.",
+        "fr": "Ha ! Knackered veut dire épuisé. Je te promets que j'étais habillé."
+      },
+      {
+        "speaker": "Priya",
+        "en": "And wait until you hear my relatives in Chennai. They speak fast, and every syllable gets about the same length.",
+        "fr": "Et attends d'entendre ma famille de Chennai. Ils parlent vite, et chaque syllabe dure à peu près le même temps."
+      },
+      {
+        "speaker": "{name}",
+        "en": "So how do I follow all of that?",
+        "fr": "Alors comment je fais pour suivre tout ça ?"
+      },
+      {
+        "speaker": "Oliver",
+        "en": "Fast is relative, mate, and it doesn't necessarily mean hard. You don't need every word. Listen for the key words, and ignore the filler. Like, you know, basically, all that.",
+        "fr": "Rapide, c'est relatif, mon pote, et ça ne veut pas forcément dire difficile. Tu n'as pas besoin de chaque mot. Écoute les mots-clés et ignore les mots de remplissage. Genre, tu vois, en gros, tout ça."
+      },
+      {
+        "speaker": "Priya",
+        "en": "Right. When someone says, 'It's, like, kind of, you know, amazing,' you only need to catch 'amazing'.",
+        "fr": "Voilà. Quand quelqu'un dit « C'est, genre, un peu, tu vois, génial », tu as juste besoin d'attraper « génial »."
+      },
+      {
+        "speaker": "{name}",
+        "en": "And if I'm completely lost?",
+        "fr": "Et si je suis complètement {perdu|perdue} ?"
+      },
+      {
+        "speaker": "Oliver",
+        "en": "Just say, 'Sorry, you lost me.' Nobody minds. Honestly, we like it when you ask.",
+        "fr": "Dis simplement : « Sorry, you lost me. » Ça ne dérange personne. Franchement, on aime bien quand tu demandes."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Okay, key words first. Sorry, you lost me. See? I'm learning!",
+        "fr": "D'accord, les mots-clés d'abord. Sorry, you lost me. Tu vois ? Je progresse !"
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "In class today, I understood about seventy percent.",
+      "question_fr": "Qu'a compris {name} en cours ?",
+      "choices_fr": [
+        "À peu près soixante-dix pour cent.",
+        "Presque rien.",
+        "Absolument tout."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The professor talks very slowly.",
+      "statement_fr": "Le prof parle très lentement.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Knackered means exhausted.",
+      "question_fr": "Que veut dire knackered ?",
+      "choices_fr": [
+        "Nu.",
+        "Énervé.",
+        "Crevé, épuisé."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya's relatives in Chennai speak slowly.",
+      "statement_fr": "La famille de Priya à Chennai parle lentement.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Listen for the key words, and ignore the filler.",
+      "question_fr": "Quel conseil donne Oliver ?",
+      "choices_fr": [
+        "Écouter les mots importants et ignorer les mots de remplissage.",
+        "Répéter chaque mot à voix haute.",
+        "Lire des sous-titres tout le temps."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Sorry, you lost me.",
+      "question_fr": "Quand peut-on dire ça ?",
+      "choices_fr": [
+        "Quand on a perdu ses clés.",
+        "Quand on ne suit plus l'explication.",
+        "Quand on veut dire au revoir."
+      ],
+      "answer": 1
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} understood everything in class.",
+      "statement_fr": "{name} a tout compris en cours.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya thinks seventy percent is good.",
+      "statement_fr": "Priya trouve que soixante-dix pour cent, c'est bien.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Oliver says the professor has a British accent.",
+      "statement_fr": "Oliver dit que le prof a un accent britannique.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} thought {he|she} heard the word naked.",
+      "statement_fr": "{name} a cru entendre le mot naked.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Oliver says he was fully dressed.",
+      "statement_fr": "Oliver dit qu'il était complètement habillé.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya's relatives in Chennai speak very fast.",
+      "statement_fr": "La famille de Priya à Chennai parle très vite.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Oliver says you need to understand every word.",
+      "statement_fr": "Oliver dit qu'il faut comprendre chaque mot.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya says to catch the word amazing.",
+      "statement_fr": "Priya dit d'attraper le mot amazing.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Nobody minds.",
+      "question_fr": "Que veut dire Oliver ?",
+      "choices_fr": [
+        "Ça ne dérange personne.",
+        "Personne ne répond.",
+        "Personne n'est d'accord."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "We like it when you ask.",
+      "question_fr": "Que pense Oliver ?",
+      "choices_fr": [
+        "Il déteste les questions.",
+        "Il est content quand on lui pose la question.",
+        "Il préfère qu'on ne dise rien."
+      ],
+      "answer": 1
+    }
+  ],
+  "chunks": [
+    {
+      "en": "Sorry, I didn't catch that.",
+      "fr": "Pardon, je n'ai pas saisi.",
+      "note_fr": "Catch veut dire « saisir » ce qu'on entend. C'est la façon polie de demander de répéter."
+    },
+    {
+      "en": "Could you slow down a little?",
+      "fr": "Tu pourrais ralentir un peu ?",
+      "note_fr": "A little adoucit la demande. Avec quelqu'un que tu ne connais pas, dis could you ; entre amis, can you suffit."
+    },
+    {
+      "en": "Sorry, you lost me.",
+      "fr": "Pardon, je ne te suis plus.",
+      "note_fr": "You lost me veut dire « tu m'as {perdu|perdue} » dans l'explication. Personne ne le prend mal."
+    },
+    {
+      "en": "I missed the last part.",
+      "fr": "J'ai raté la dernière partie.",
+      "note_fr": "Pratique quand tu as compris le début mais pas la fin de la phrase."
+    },
+    {
+      "en": "Could you say that another way?",
+      "fr": "Tu pourrais le dire autrement ?",
+      "note_fr": "Another way demande une reformulation avec d'autres mots, souvent plus simples."
+    },
+    {
+      "en": "I get the gist, but not every word.",
+      "fr": "Je comprends l'essentiel, mais pas chaque mot.",
+      "note_fr": "The gist veut dire « l'essentiel ». Ça montre que tu suis, même si tu n'as pas tout saisi."
+    },
+    {
+      "en": "Is that a British expression?",
+      "fr": "C'est une expression britannique ?",
+      "note_fr": "Remplace British par Australian, Irish ou Scottish selon la personne en face de toi. Pour un accent américain, demande plutôt Is that a New York thing? ou Is that a Southern thing?"
+    },
+    {
+      "en": "I'm still getting used to the accent.",
+      "fr": "Je m'habitue encore à l'accent.",
+      "note_fr": "Après get used to ou be used to, on met un nom ou un verbe en -ing. C'est une phrase polie, personne ne s'en vexe."
+    },
+    {
+      "en": "Where are you from originally?",
+      "fr": "Tu viens d'où, à l'origine ?",
+      "note_fr": "Originally veut dire « à l'origine ». À New York, on la pose souvent, parce que beaucoup de gens viennent d'ailleurs."
+    },
+    {
+      "en": "It's kind of hard to explain, you know?",
+      "fr": "C'est un peu difficile à expliquer, tu vois ?",
+      "note_fr": "Kind of et you know sont des mots de remplissage : ils te laissent le temps de chercher la suite."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "Sorry, I didn't catch that.",
+      "text_fr": "Pardon, je n'ai pas saisi."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Could you slow down a little?",
+      "choices_fr": [
+        "Tu pourrais répéter la fin ?",
+        "Tu pourrais ralentir un peu ?",
+        "Tu pourrais parler plus fort ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu n'as pas saisi ce que la personne a dit.",
+      "accepted_en": [
+        "Sorry, I didn't catch that.",
+        "Sorry, I didn't catch that last part.",
+        "I didn't catch that.",
+        "Sorry, I didn't quite catch that."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Pardon, je ne te suis plus.",
+      "choices_en": [
+        "Sorry, you lost me.",
+        "Sorry, you lose me.",
+        "Sorry, I'm lost you."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I get the gist, but not every word.",
+      "text_fr": "Je comprends l'essentiel, mais pas chaque mot."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I missed the last part.",
+      "choices_fr": [
+        "J'ai raté la dernière partie.",
+        "J'ai fini la dernière partie.",
+        "J'ai aimé la dernière partie."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande à quelqu'un de le dire autrement.",
+      "accepted_en": [
+        "Could you say that another way?",
+        "Could you say it another way?",
+        "Can you say that another way?",
+        "Could you say that differently?"
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "catch",
+          "fr": "saisir, comprendre"
+        },
+        {
+          "en": "slow down",
+          "fr": "ralentir"
+        },
+        {
+          "en": "the gist",
+          "fr": "l'essentiel"
+        },
+        {
+          "en": "originally",
+          "fr": "à l'origine"
+        }
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je m'habitue encore à l'accent.",
+      "choices_en": [
+        "I'm still get used to the accent.",
+        "I'm still getting use to the accent.",
+        "I'm still getting used to the accent."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Is that a British expression?",
+      "text_fr": "C'est une expression britannique ?"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande poliment d'où vient la personne, à l'origine.",
+      "accepted_en": [
+        "Where are you from originally?",
+        "Where are you originally from?",
+        "Where are you from, originally?"
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Could you say that another way?",
+      "question_fr": "Que demande cette personne ?",
+      "choices_fr": [
+        "Une répétition plus forte.",
+        "Une traduction en français.",
+        "Une reformulation avec d'autres mots."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu t'habitues encore à l'accent.",
+      "accepted_en": [
+        "I'm still getting used to the accent.",
+        "I'm getting used to the accent.",
+        "I'm still getting used to your accent.",
+        "I'm still getting used to it."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est un peu difficile à expliquer, tu vois ?",
+      "choices_en": [
+        "It's kind hard to explain, you know?",
+        "It's kind of hard to explain, you know?",
+        "It's kind of hard to explain, you know it?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Could you slow down a little?",
+      "text_fr": "Tu pourrais ralentir un peu ?"
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Sorry, you lost me.",
+          "fr": "Pardon, je ne te suis plus."
+        },
+        {
+          "en": "I missed the last part.",
+          "fr": "J'ai raté la fin."
+        },
+        {
+          "en": "I get the gist.",
+          "fr": "Je comprends l'essentiel."
+        },
+        {
+          "en": "Where are you from originally?",
+          "fr": "Tu viens d'où, à l'origine ?"
+        }
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu comprends l'essentiel, mais pas chaque mot.",
+      "accepted_en": [
+        "I get the gist, but not every word.",
+        "I get the gist, but not every single word.",
+        "I understand the main idea, but not every word.",
+        "I get the gist but not every word."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Where are you from originally?",
+      "choices_fr": [
+        "Tu viens d'où, à l'origine ?",
+        "Tu habites où maintenant ?",
+        "Tu pars d'où demain ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "It's kind of hard to explain, you know?",
+      "text_fr": "C'est un peu difficile à expliquer, tu vois ?"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande à ton ami de ralentir un peu.",
+      "accepted_en": [
+        "Could you slow down a little?",
+        "Can you slow down a little?",
+        "Could you slow down a bit?",
+        "Can you slow down a bit?"
+      ]
+    }
+  ],
+  "pattern": {
+    "title_fr": "Les petits mots qui remplissent : like, you know, I mean",
+    "explain_fr": "Les natifs parlent avec des mots de remplissage : like, you know, I mean, kind of, basically, well. Ils ne portent presque aucun sens : repère-les, laisse-les passer et accroche-toi au nom et au verbe qui suivent. Tu peux aussi t'en servir pour gagner du temps quand tu cherches tes mots.",
+    "examples": [
+      {
+        "en": "It's, like, really hard to explain.",
+        "fr": "C'est, genre, vraiment difficile à expliquer."
+      },
+      {
+        "en": "I mean, the food was fine.",
+        "fr": "Enfin, la nourriture était correcte."
+      },
+      {
+        "en": "It's kind of expensive, you know?",
+        "fr": "C'est un peu cher, tu vois ?"
+      },
+      {
+        "en": "So, basically, we got lost.",
+        "fr": "Bref, en gros, on s'est perdus."
+      },
+      {
+        "en": "Well, it's sort of a long story.",
+        "fr": "Eh bien, c'est un peu une longue histoire."
+      },
+      {
+        "en": "It was, um, actually pretty good.",
+        "fr": "C'était, euh, en fait plutôt bien."
+      },
+      {
+        "en": "He's, like, super tired, you know?",
+        "fr": "Il est, genre, super fatigué, tu vois ?"
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "C'est, genre, vraiment difficile.",
+      "answer_en": "It's, like, really hard."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I mean, it was fine.",
+      "gap": "mean",
+      "choices_en": [
+        "mean",
+        "men",
+        "mind"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est un peu compliqué, tu vois ?",
+      "choices_en": [
+        "It's kind complicated, you know?",
+        "It's kind of complicated, you know?",
+        "It's kind of complicated, you know it?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : en gros, on s'est perdus.",
+      "accepted_en": [
+        "So, basically, we got lost.",
+        "Basically, we got lost.",
+        "So basically, we got lost.",
+        "Basically, we got a little lost.",
+        "So, basically, we got a bit lost."
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "It's sort complicated.",
+      "choices_en": [
+        "It's sorting complicated.",
+        "It's sort for complicated.",
+        "It's sort of complicated."
+      ],
+      "answer": 2,
+      "explain_fr": "Sort of va ensemble, comme kind of : it's sort of complicated. Sans of, la phrase est fausse."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Eh bien, c'est un peu une longue histoire.",
+      "answer_en": "Well, it's sort of a long story."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "It's kind of cold in here, you know?",
+      "gap": "kind",
+      "choices_en": [
+        "kid",
+        "kind",
+        "king"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Elle trouve ça génial. Quelle phrase contient des mots de remplissage ?",
+      "choices_en": [
+        "It's, like, kind of, you know, amazing.",
+        "It is amazing.",
+        "Amazing, it is."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : c'est, genre, super compliqué.",
+      "accepted_en": [
+        "It's, like, super complicated.",
+        "It's like super complicated.",
+        "It's, like, really complicated.",
+        "It's like really complicated."
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I mean, is fine.",
+      "choices_en": [
+        "I mean, it's fine.",
+        "I mean, it fine.",
+        "I mean, is it fine."
+      ],
+      "answer": 0,
+      "explain_fr": "Même avec un mot de remplissage, la phrase garde son sujet : it's fine. Ici, il manque le it."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Bref, on a raté le dernier bus.",
+      "answer_en": "So, basically, we missed the last bus."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "He's, like, super tired.",
+      "gap": "like",
+      "choices_en": [
+        "light",
+        "like",
+        "lake"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Euh, en fait, c'était plutôt bien.",
+      "choices_en": [
+        "Um, actually, it were pretty good.",
+        "Um, actually, it was pretty good.",
+        "Um, actually, was pretty good."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : enfin, c'était correct.",
+      "accepted_en": [
+        "I mean, it was fine.",
+        "I mean, it was okay.",
+        "I mean, it was all right.",
+        "I mean, it was alright."
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "You know what I mean it?",
+      "choices_en": [
+        "You know what I'm mean?",
+        "You know what I mean?",
+        "You know what do I mean?"
+      ],
+      "answer": 1,
+      "explain_fr": "La question s'arrête à mean : on ne répète pas it à la fin."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Il est, genre, super fatigué, tu vois ?",
+      "answer_en": "He's, like, super tired, you know?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Well, it's a long story.",
+      "gap": "Well",
+      "choices_en": [
+        "Well",
+        "Wall",
+        "Will"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Bref, ça fait trois heures qu'on attend.",
+      "choices_en": [
+        "So, basically, we wait since three hours.",
+        "So, basically, we're waiting since three hours.",
+        "So, basically, we've been waiting for three hours."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : c'est un peu cher, tu vois ?",
+      "accepted_en": [
+        "It's kind of expensive, you know?",
+        "It's kinda expensive, you know?",
+        "It's sort of expensive, you know?",
+        "It's a bit expensive, you know?"
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "It's kinda of hard.",
+      "choices_en": [
+        "It's kinda to hard.",
+        "It's kinda of the hard.",
+        "It's kinda hard."
+      ],
+      "answer": 2,
+      "explain_fr": "Kinda est déjà la forme courte de kind of : on n'ajoute pas of derrière."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Écoute les mots-clés et ignore les mots de remplissage.",
+      "answer_en": "Listen for the key words and ignore the filler."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "It's, you know, kind of hard.",
+      "gap": "know",
+      "choices_en": [
+        "no",
+        "now",
+        "know"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je veux dire, ce n'est pas grave.",
+      "choices_en": [
+        "I mean, it's not a big deal.",
+        "I mean, it not a big deal.",
+        "I mean, it's not big a deal."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : bref, ça fait une heure qu'on est perdus.",
+      "accepted_en": [
+        "So, basically, we've been lost for an hour.",
+        "Basically, we've been lost for an hour.",
+        "So basically, we've been lost for an hour.",
+        "Basically, we've been lost for an hour now."
+      ]
+    }
+  ],
+  "sound": {
+    "contrast_id": "flap-t",
+    "tip_fr": "Entre deux voyelles, les Américains disent le t comme un d très rapide : water devient « wadder » et better devient « bedder ». Oliver, lui, garde un t net, « wo-ter », comme beaucoup de Britanniques. Les deux versions se comprennent, mais ton oreille doit apprendre à reconnaître les deux.",
+    "words": [
+      "water",
+      "better",
+      "city",
+      "party",
+      "bottle",
+      "little",
+      "meeting"
+    ],
+    "sentences": [
+      "I'd better get a bottle of water.",
+      "It's a pretty little city.",
+      "We have a meeting about the party.",
+      "Get it later."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "I don't know what you mean.",
+      "natural": "I dunno whatcha mean.",
+      "tip_fr": "Don't know devient « dunno » et what you se colle en « whatcha » : deux réductions dans la même phrase."
+    },
+    {
+      "careful": "It must have been hard.",
+      "natural": "It musta been hard.",
+      "tip_fr": "Must have se réduit à « musta », comme should have devient « shoulda » : le have disparaît presque."
+    },
+    {
+      "careful": "What did you say?",
+      "natural": "Whaddja say?",
+      "tip_fr": "What did you se colle en « whaddja » : le d de did et le y de you donnent un son « dj »."
+    },
+    {
+      "careful": "Let me know when you get there.",
+      "natural": "Lemme know when ya get there.",
+      "tip_fr": "Let me devient « lemme » et you devient « ya ». Tu l'entends à la fin de presque toutes les conversations."
+    },
+    {
+      "careful": "Why don't you ask him?",
+      "natural": "Whyncha ask 'im?",
+      "tip_fr": "Why don't you se réduit à « whyncha », et le h de him tombe : on entend « 'im »."
+    },
+    {
+      "careful": "Don't you think so?",
+      "natural": "Doncha think so?",
+      "tip_fr": "Don't you se colle en « doncha » : le t et le y font un son « tch »."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Tu n'as pas compris la dernière phrase de ton ami.",
+      "accepted_en": [
+        "Sorry, I didn't catch that.",
+        "Sorry, could you say that again?",
+        "Sorry, what was that?",
+        "I missed that. Could you repeat it?",
+        "Sorry, I didn't quite catch that."
+      ]
+    },
+    {
+      "prompt_fr": "Ton prof parle trop vite. Demande-lui de ralentir un peu.",
+      "accepted_en": [
+        "Could you slow down a little?",
+        "Can you speak a bit slower?",
+        "Could you slow down a bit, please?",
+        "Could you speak more slowly, please?"
+      ]
+    },
+    {
+      "prompt_fr": "On t'a {perdu|perdue} dans une explication. Dis-le simplement.",
+      "accepted_en": [
+        "Sorry, you lost me.",
+        "Sorry, I'm lost.",
+        "Sorry, I'm not following.",
+        "You lost me there."
+      ]
+    },
+    {
+      "prompt_fr": "Tu as compris l'idée générale, mais pas tous les mots.",
+      "accepted_en": [
+        "I get the gist, but not every word.",
+        "I get the gist, but not every single word.",
+        "I understand the main idea, but not every word.",
+        "I get the general idea, but not every word."
+      ]
+    },
+    {
+      "prompt_fr": "Ton ami britannique dit « I'm knackered ». Demande si c'est une expression britannique.",
+      "accepted_en": [
+        "Is that a British expression?",
+        "Is knackered a British expression?",
+        "Is that a British thing?",
+        "What does knackered mean?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux demander poliment d'où vient quelqu'un, à l'origine.",
+      "accepted_en": [
+        "Where are you from originally?",
+        "Where are you originally from?",
+        "Where are you from, originally?",
+        "Where does your accent come from?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu dis que tu t'habitues encore à l'accent de ton collègue.",
+      "accepted_en": [
+        "I'm still getting used to your accent.",
+        "I'm still getting used to the accent.",
+        "I'm still getting used to how you speak.",
+        "I'm getting used to your accent."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux que ton ami redise sa phrase avec d'autres mots.",
+      "accepted_en": [
+        "Could you say that another way?",
+        "Could you say it another way?",
+        "Can you put it differently?",
+        "Could you rephrase that?"
+      ]
+    },
+    {
+      "prompt_fr": "Ton collègue australien dit « See you this arvo. » Demande ce que veut dire arvo.",
+      "accepted_en": [
+        "What does arvo mean?",
+        "What's arvo?",
+        "Sorry, what's an arvo?",
+        "Sorry, what does arvo mean?"
+      ]
+    },
+    {
+      "prompt_fr": "Au téléphone, tu n'as pas tout compris. Demande qu'on te l'envoie par e-mail.",
+      "accepted_en": [
+        "Could you send me that in an email?",
+        "Could you email me the details?",
+        "Can you send me an email?",
+        "Can you email me that?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu cherches tes mots, mais tu ne veux pas rester {silencieux|silencieuse}. Gagne du temps.",
+      "accepted_en": [
+        "Well, let me think.",
+        "Um, let me think.",
+        "It's kind of hard to say, you know?",
+        "I mean, it's kind of hard to explain.",
+        "Well, you know, it's complicated."
+      ]
+    },
+    {
+      "prompt_fr": "Tu remercies ton ami d'avoir été patient avec toi.",
+      "accepted_en": [
+        "Thanks for being patient.",
+        "Thank you for being patient.",
+        "Thanks for being so patient with me.",
+        "Thanks for slowing down."
+      ]
+    }
+  ],
+  "dictation": [
+    "In class today, I understood about seventy percent.",
+    "The professor talks at approximately a hundred and fifty words per minute.",
+    "Sorry, I didn't catch that last part.",
+    "Could you slow down a little, please?",
+    "Listen for the key words and ignore the filler.",
+    "He said he was knackered, and I heard naked.",
+    "My relatives in Chennai speak fast, but I get the gist.",
+    "I'd better get a bottle of water before the meeting.",
+    "Take a note of every new expression you hear.",
+    "The weather forecast says rain on Saturday.",
+    "Focus on the main idea, and the context will help you.",
+    "Ten minutes of practice a day is the minimum."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "oliver",
+      "text_en": "Hello {name}, Oliver here. Right, I'm going to speak at my normal speed, and you tell me how much you understood. It's a bit chilly, so I'm off to grab a cuppa. Fancy one? Also, I'm absolutely knackered. Ring me back and tell me what I said, yeah?",
+      "text_fr": "Salut {name}, c'est Oliver. Bon, je vais parler à ma vitesse normale, et tu me dis ce que tu as compris. Il fait un peu frisquet, alors je vais chercher un thé. Tu en veux un ? Et je suis complètement crevé. Rappelle-moi et dis-moi ce que j'ai dit, d'accord ?",
+      "expected_keywords": [
+        "tea",
+        "tired",
+        "exhausted",
+        "knackered",
+        "chilly",
+        "speed",
+        "understood",
+        "cuppa"
+      ]
+    },
+    {
+      "persona_id": "priya",
+      "text_en": "Hey {name}, it's Priya. My cousin from Chennai just called, and he talked so fast! I turned the volume up, but it didn't help. I only caught about half. What do you do when someone speaks fast? Tell me your tricks. I really admire how quickly you're learning!",
+      "text_fr": "Salut {name}, c'est Priya. Mon cousin de Chennai vient d'appeler, et il parlait tellement vite ! J'ai monté le volume, mais ça n'a pas aidé. Je n'ai saisi que la moitié. Que fais-tu quand quelqu'un parle vite ? Dis-moi tes astuces. J'admire vraiment la vitesse à laquelle tu progresses !",
+      "expected_keywords": [
+        "listen",
+        "key",
+        "words",
+        "slow",
+        "repeat",
+        "ask",
+        "focus",
+        "ignore"
+      ]
+    },
+    {
+      "persona_id": "mike",
+      "text_en": "Hey {name}, Coach Mike. Here are my guidelines for this week. Start with the introduction of an episode, scan for the key words, and revise your notes at night. Ten minutes a day is the minimum. Your motivation is great, so keep that determination up. Which podcast are you listening to? Email me the name, and let a good episode inspire you!",
+      "text_fr": "Salut {name}, c'est Coach Mike. Voici mes consignes pour cette semaine. Commence par l'introduction d'un épisode, repère les mots-clés et révise tes notes le soir. Dix minutes par jour, c'est le minimum. Ta motivation est super, alors garde cette détermination. Quel podcast écoutes-tu ? Envoie-moi son nom par e-mail, et laisse un bon épisode t'inspirer !",
+      "expected_keywords": [
+        "podcast",
+        "listening",
+        "episode",
+        "minutes",
+        "day",
+        "english",
+        "name",
+        "week"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "article",
+    "text_en": "Four accents to listen for. There is no single British, Irish, Australian or Indian accent, because each country has many. Think of this as a rough guide. British English: in many accents, the T in water is clear, or replaced by a tiny stop in the throat, but it is rarely the quick D you hear in New York. In most of England, the R at the end of a word is silent, so car sounds like 'cah'. Australian English: what characterizes it is the vowel shift, so mate sounds closer to 'mite'. Australians also shorten words: arvo means afternoon, and brekkie means breakfast. Statements often end with a slightly rising voice. Irish English: Ireland is an island with many local accents, but the melody is usually musical, the 'th' in three is often closer to a T, and the 'th' in this is closer to a D. You will hear grand for fine and the craic for fun. Indian English: each syllable gets almost the same length. French works similarly, so this rhythm may feel familiar to you. The T and D are often made with the tongue curled back. Every accent has its own pattern of rhythm and melody, so start with professional speakers such as newsreaders, who are a reliable starting point because they speak clearly. Then move on to everyday conversations. Most native speakers talk at approximately 150 words per minute, so missing a few words is normal. Skip the sponsor message at the start of a podcast, and scan for the key words. In general, you retain more when you listen to the same speaker every day. After a few weeks, you will perceive the accent as much easier. Contemporary slang changes fast, so keep a note of new words.",
+    "text_fr": "Quatre accents à guetter. Il n'existe pas un seul accent britannique, irlandais, australien ou indien, car chaque pays en compte beaucoup. Prends ce texte comme un guide approximatif. Anglais britannique : dans beaucoup d'accents, le T de water est net, ou remplacé par un petit arrêt dans la gorge, mais c'est rarement le D rapide qu'on entend à New York. Dans la plus grande partie de l'Angleterre, le R à la fin d'un mot ne se prononce pas : car sonne comme « cah ». Anglais australien : ce qui le caractérise, c'est le décalage des voyelles, si bien que mate sonne plus proche de « mite ». Les Australiens raccourcissent aussi les mots : arvo veut dire l'après-midi, et brekkie le petit-déjeuner. Les phrases affirmatives se terminent souvent par une voix légèrement montante. Anglais irlandais : l'Irlande est une île avec de nombreux accents locaux, mais la mélodie est en général très musicale, le « th » de three ressemble souvent à un T, et celui de this à un D. Tu entendras grand pour dire « bien » et the craic pour dire « l'ambiance, le plaisir ». Anglais indien : chaque syllabe dure presque le même temps. Le français fonctionne de la même façon, donc ce rythme peut te sembler familier. Le T et le D sont souvent prononcés avec la langue recourbée vers l'arrière. Chaque accent a son propre schéma de rythme et de mélodie : commence donc par des professionnels de la parole, comme les présentateurs de journal, qui sont un point de départ fiable parce qu'ils articulent bien. Passe ensuite aux conversations de tous les jours. La plupart des natifs parlent à environ 150 mots par minute, donc rater quelques mots est normal. Saute le message du commanditaire au début d'un podcast et repère les mots-clés. En général, on retient plus de choses quand on écoute le même locuteur chaque jour. Après quelques semaines, tu trouveras l'accent beaucoup plus facile. L'argot d'aujourd'hui change vite : note donc les nouveaux mots.",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Que dit le texte sur les accents d'un pays ?",
+        "choices_en": [
+          "Each country has only one accent.",
+          "Accents never change.",
+          "Each country has many accents."
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "In Australian English, mate can sound like mite.",
+        "statement_fr": "En anglais australien, mate peut sonner comme mite.",
+        "answer": true
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "Arvo means afternoon.",
+        "question_fr": "Que veut dire arvo ?",
+        "choices_fr": [
+          "Le petit-déjeuner",
+          "L'après-midi",
+          "La station-service"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "In Indian English, the rhythm is very uneven.",
+        "statement_fr": "En anglais indien, le rythme est très irrégulier.",
+        "answer": false
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Quel conseil s'applique à tous les accents ?",
+        "choices_en": [
+          "Scan for the key words.",
+          "Repeat every word aloud.",
+          "Read the subtitles only."
+        ],
+        "answer": 0
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Dis : commence par les présentateurs de journal.",
+        "accepted_en": [
+          "Start with newsreaders.",
+          "Start with professional speakers such as newsreaders.",
+          "Start with professional speakers."
+        ]
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "Think of this as a rough guide.",
+        "text_fr": "Prends ça comme un guide approximatif."
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "In most of England, the R at the end of a word is silent.",
+        "question_fr": "Que se passe-t-il avec le R final dans la plus grande partie de l'Angleterre ?",
+        "choices_fr": [
+          "On ne le prononce pas.",
+          "On le roule fortement.",
+          "On le prononce deux fois."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "oliver",
+    "scenario_en": "You are Oliver, a British exchange student from Leeds, studying in New York. You are chatting with {name} at the student café. You speak at a normal, fairly quick pace and use British words such as knackered, cuppa, mate, lift and queue. If {name} asks you to slow down or explain a word, do it kindly and simply. Do not slow down unless {he|she} asks.",
+    "tutor_goal_en": "Help {name} cope with fast speech and a British accent. {He|She} should ask you to slow down, ask what a British word means, say that {he|she} gets the gist but not every word, ask where you are from, and use at least one filler such as 'kind of' or 'you know'. Correct one thing per turn, gently.",
+    "learner_goal_fr": "Tu discutes avec Oliver, un étudiant britannique qui parle vite. Tu lui demandes de ralentir, tu lui demandes le sens d'un mot, tu dis que tu comprends l'essentiel et tu t'intéresses à son accent.",
+    "success_criteria": [
+      "{name} asked Oliver to slow down or repeat",
+      "{name} asked what a British word means",
+      "{name} said {he|she} gets the gist but not every word",
+      "{name} asked Oliver where he is from",
+      "{name} used a filler such as 'kind of' or 'you know'"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Alright, {name}? I'm absolutely knackered. I've been in the library since eight, and my brain's gone to mush. Fancy a cuppa?",
+        "tutor_fr": "Salut {name} ? Je suis complètement crevé. Je suis à la bibliothèque depuis huit heures et mon cerveau est en bouillie. Une tasse de thé, ça te dit ?",
+        "learner_en": "Sorry, I didn't catch that. Could you slow down a little?",
+        "learner_fr": "Pardon, je n'ai pas saisi. Tu pourrais ralentir un peu ?",
+        "accepted_en": [
+          "Sorry, I didn't catch that. Could you slow down a little?",
+          "Sorry, I didn't catch that.",
+          "Could you slow down a little?",
+          "Sorry, could you slow down a bit?",
+          "I didn't catch that. Can you slow down a little?"
+        ]
+      },
+      {
+        "tutor_en": "Oh, sorry, mate! I talk too fast when I'm tired. I said I'm exhausted, and I'd love a cup of tea. Fancy one?",
+        "tutor_fr": "Oh, pardon, mon pote ! Je parle trop vite quand je suis fatigué. J'ai dit que j'étais épuisé et que je prendrais volontiers un thé. Ça te dit ?",
+        "learner_en": "Yes, thanks. Is knackered a British expression?",
+        "learner_fr": "Oui, merci. Knackered, c'est une expression britannique ?",
+        "accepted_en": [
+          "Yes, thanks. Is knackered a British expression?",
+          "Yes, please. Is knackered a British expression?",
+          "Is knackered a British expression?",
+          "Is that a British expression?",
+          "Yes, thanks. Is that a British expression?"
+        ]
+      },
+      {
+        "tutor_en": "It is! Here in the States, you'd say beat or wiped out. Same language, different words. Funny, isn't it?",
+        "tutor_fr": "Oui ! Ici, aux États-Unis, on dirait beat ou wiped out. Même langue, mots différents. Drôle, non ?",
+        "learner_en": "I love your accent. Where are you from, exactly?",
+        "learner_fr": "J'adore ton accent. Tu viens d'où, exactement ?",
+        "accepted_en": [
+          "I love your accent. Where are you from, exactly?",
+          "I love your accent. Where are you from originally?",
+          "Where are you from originally?",
+          "Where are you from, exactly?",
+          "I like your accent. Where are you from?"
+        ]
+      },
+      {
+        "tutor_en": "Leeds, up north. My granddad's accent is even stronger, you'd need a translator! Anyway, I reckon the seminar's going to be a proper nightmare. Tons of reading, and the prof talks like a racehorse.",
+        "tutor_fr": "De Leeds, dans le nord. L'accent de mon grand-père est encore plus fort, il te faudrait un traducteur ! Bref, je pense que le séminaire va être un vrai cauchemar. Des tonnes de lecture, et le prof parle comme un cheval de course.",
+        "learner_en": "I get the gist, but not every word. Could you say that another way?",
+        "learner_fr": "Je comprends l'essentiel, mais pas chaque mot. Tu pourrais le dire autrement ?",
+        "accepted_en": [
+          "I get the gist, but not every word. Could you say that another way?",
+          "I get the gist, but not every word.",
+          "Could you say that another way?",
+          "I get the gist. Could you say it another way?",
+          "I understand the main idea, but not every word."
+        ]
+      },
+      {
+        "tutor_en": "Briefly, then: the seminar's going to be hard. Lots of reading, and the professor talks very fast.",
+        "tutor_fr": "En bref, alors : le séminaire va être difficile. Beaucoup de lecture, et le prof parle très vite.",
+        "learner_en": "It's kind of hard to follow, you know? I'm still getting used to the accents.",
+        "learner_fr": "C'est un peu difficile à suivre, tu vois ? Je m'habitue encore aux accents.",
+        "accepted_en": [
+          "It's kind of hard to follow, you know? I'm still getting used to the accents.",
+          "It's kind of hard to follow, you know?",
+          "I'm still getting used to the accents.",
+          "It's kinda hard to follow. I'm still getting used to the accents.",
+          "It's sort of hard to follow, you know? I'm still getting used to the accent."
+        ]
+      },
+      {
+        "tutor_en": "Don't worry, it gets easier. Listen for the key words, and ignore the filler. Your current level is already brilliant, honestly.",
+        "tutor_fr": "Ne t'inquiète pas, ça devient plus facile. Écoute les mots-clés et ignore les mots de remplissage. Ton niveau actuel est déjà génial, franchement.",
+        "learner_en": "Thanks, that's useful. What's the British word for elevator?",
+        "learner_fr": "Merci, c'est utile. C'est quoi, le mot britannique pour elevator ?",
+        "accepted_en": [
+          "Thanks, that's useful. What's the British word for elevator?",
+          "Thanks. What's the British word for elevator?",
+          "What's the British word for elevator?",
+          "Thanks, that's useful. How do you say elevator in British English?",
+          "How do you say elevator in British English?"
+        ]
+      },
+      {
+        "tutor_en": "Lift! And a queue is a line. We'll make a Brit of you yet. Right, shall we grab that cuppa and have a proper chat?",
+        "tutor_fr": "Lift ! Et une queue, c'est une file d'attente. On fera de toi un Britannique. Bon, on va prendre ce thé et discuter pour de bon ?",
+        "learner_en": "Yes, let's go. Thanks for being patient, Oliver!",
+        "learner_fr": "Oui, allons-y. Merci d'avoir été patient, Oliver !",
+        "accepted_en": [
+          "Yes, let's go. Thanks for being patient, Oliver!",
+          "Yes, let's go. Thanks for being patient.",
+          "Sure, let's go. Thanks for slowing down!",
+          "Yes, thanks. Thanks for being patient.",
+          "Let's go. Thanks for being patient!"
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Alright, {name}? I'm absolutely knackered. I've been in the library since eight, and my brain's gone to mush. Fancy a cuppa?",
+        "tutor_fr": "Salut {name} ? Je suis complètement crevé. Je suis à la bibliothèque depuis huit heures et mon cerveau est en bouillie. Une tasse de thé, ça te dit ?",
+        "hint_fr": "Tu n'as pas saisi. Demande poliment à Oliver de ralentir un peu.",
+        "accepted_en": [
+          "Sorry, I didn't catch that. Could you slow down a little?",
+          "Sorry, I didn't catch that.",
+          "Could you slow down a little?",
+          "Sorry, could you slow down a bit?",
+          "I didn't catch that. Can you slow down a little?"
+        ]
+      },
+      {
+        "tutor_en": "Oh, sorry, mate! I talk too fast when I'm tired. I said I'm exhausted, and I'd love a cup of tea. Fancy one?",
+        "tutor_fr": "Oh, pardon, mon pote ! Je parle trop vite quand je suis fatigué. J'ai dit que j'étais épuisé et que je prendrais volontiers un thé. Ça te dit ?",
+        "hint_fr": "Demande si knackered est une expression britannique.",
+        "accepted_en": [
+          "Yes, thanks. Is knackered a British expression?",
+          "Yes, please. Is knackered a British expression?",
+          "Is knackered a British expression?",
+          "Is that a British expression?",
+          "Yes, thanks. Is that a British expression?"
+        ]
+      },
+      {
+        "tutor_en": "It is! Here in the States, you'd say beat or wiped out. Same language, different words. Funny, isn't it?",
+        "tutor_fr": "Oui ! Ici, aux États-Unis, on dirait beat ou wiped out. Même langue, mots différents. Drôle, non ?",
+        "hint_fr": "Dis que tu aimes son accent et demande d'où il vient, exactement.",
+        "accepted_en": [
+          "I love your accent. Where are you from, exactly?",
+          "I love your accent. Where are you from originally?",
+          "Where are you from originally?",
+          "Where are you from, exactly?",
+          "I like your accent. Where are you from?"
+        ]
+      },
+      {
+        "tutor_en": "Leeds, up north. My granddad's accent is even stronger, you'd need a translator! Anyway, I reckon the seminar's going to be a proper nightmare. Tons of reading, and the prof talks like a racehorse.",
+        "tutor_fr": "De Leeds, dans le nord. L'accent de mon grand-père est encore plus fort, il te faudrait un traducteur ! Bref, je pense que le séminaire va être un vrai cauchemar. Des tonnes de lecture, et le prof parle comme un cheval de course.",
+        "hint_fr": "Dis que tu comprends l'essentiel mais pas chaque mot, et demande-lui de le dire autrement.",
+        "accepted_en": [
+          "I get the gist, but not every word. Could you say that another way?",
+          "I get the gist, but not every word.",
+          "Could you say that another way?",
+          "I get the gist. Could you say it another way?",
+          "I understand the main idea, but not every word."
+        ]
+      },
+      {
+        "tutor_en": "Briefly, then: the seminar's going to be hard. Lots of reading, and the professor talks very fast.",
+        "tutor_fr": "En bref, alors : le séminaire va être difficile. Beaucoup de lecture, et le prof parle très vite.",
+        "hint_fr": "Dis que c'est un peu difficile à suivre (avec kind of ou you know) et que tu t'habitues encore aux accents.",
+        "accepted_en": [
+          "It's kind of hard to follow, you know? I'm still getting used to the accents.",
+          "It's kind of hard to follow, you know?",
+          "I'm still getting used to the accents.",
+          "It's kinda hard to follow. I'm still getting used to the accents.",
+          "It's sort of hard to follow, you know? I'm still getting used to the accent."
+        ]
+      },
+      {
+        "tutor_en": "Don't worry, it gets easier. Listen for the key words, and ignore the filler. Your current level is already brilliant, honestly.",
+        "tutor_fr": "Ne t'inquiète pas, ça devient plus facile. Écoute les mots-clés et ignore les mots de remplissage. Ton niveau actuel est déjà génial, franchement.",
+        "hint_fr": "Remercie-le du conseil et demande le mot britannique pour elevator.",
+        "accepted_en": [
+          "Thanks, that's useful. What's the British word for elevator?",
+          "Thanks. What's the British word for elevator?",
+          "What's the British word for elevator?",
+          "Thanks, that's useful. How do you say elevator in British English?",
+          "How do you say elevator in British English?"
+        ]
+      },
+      {
+        "tutor_en": "Lift! And a queue is a line. We'll make a Brit of you yet. Right, shall we grab that cuppa and have a proper chat?",
+        "tutor_fr": "Lift ! Et une queue, c'est une file d'attente. On fera de toi un Britannique. Bon, on va prendre ce thé et discuter pour de bon ?",
+        "hint_fr": "Accepte son invitation et remercie-le d'avoir été patient.",
+        "accepted_en": [
+          "Yes, let's go. Thanks for being patient, Oliver!",
+          "Yes, let's go. Thanks for being patient.",
+          "Sure, let's go. Thanks for slowing down!",
+          "Yes, thanks. Thanks for being patient.",
+          "Let's go. Thanks for being patient!"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "You speak too much fast.",
+      "right": "You speak too fast.",
+      "explain_fr": "Too se place directement devant un adjectif ou un adverbe : too fast, too slow. Much s'emploie avec un nom ou un verbe : too much noise."
+    },
+    {
+      "wrong": "I have difficulties to understand you.",
+      "right": "I have trouble understanding you.",
+      "explain_fr": "On dit have trouble ou have difficulty suivi d'un verbe en -ing : I have trouble understanding. Pas de to."
+    },
+    {
+      "wrong": "Repeat me, please.",
+      "right": "Could you repeat that, please?",
+      "explain_fr": "Repeat se construit avec la chose répétée, pas avec la personne : repeat that. Et could you rend la demande plus polie."
+    },
+    {
+      "wrong": "He has a big accent.",
+      "right": "He has a strong accent.",
+      "explain_fr": "Pour un accent très marqué, l'anglais dit strong ou thick. Big parle de taille."
+    },
+    {
+      "wrong": "I'm not used to hear it.",
+      "right": "I'm not used to hearing it.",
+      "explain_fr": "Après be used to, on met un nom ou un verbe en -ing : I'm not used to hearing it. Used to + verbe simple parle d'une habitude passée, c'est autre chose."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "You speak too much fast.",
+      "choices_en": [
+        "You speak too fastly.",
+        "You speak too much of fast.",
+        "You speak too fast."
+      ],
+      "answer": 2,
+      "explain_fr": "Too se place directement devant un adjectif ou un adverbe : too fast. Much s'emploie avec un nom ou un verbe."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai du mal à te comprendre.",
+      "choices_en": [
+        "I have difficulties to understand you.",
+        "I have trouble understanding you.",
+        "I have trouble to understand you."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Repeat me, please.",
+      "choices_en": [
+        "Could you repeat me, please?",
+        "Could you repeat to me, please?",
+        "Could you repeat that, please?"
+      ],
+      "answer": 2,
+      "explain_fr": "Repeat se construit avec la chose répétée : repeat that. On ne répète pas « moi »."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Il a un accent très prononcé.",
+      "choices_en": [
+        "He has a big accent.",
+        "He has a strong accent.",
+        "He has a large accent."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm not used to hear it.",
+      "choices_en": [
+        "I'm not use to hear it.",
+        "I'm not used to heard it.",
+        "I'm not used to hearing it."
+      ],
+      "answer": 2,
+      "explain_fr": "Après be used to, on met un verbe en -ing : I'm not used to hearing it."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "lecture",
+      "choices_fr": [
+        "cours magistral, conférence",
+        "lecture à voix haute",
+        "lecteur"
+      ],
+      "answer": 0,
+      "explain_fr": "Lecture veut dire « cours magistral » ou « conférence ». Pour « une lecture », dis a reading."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "library",
+      "choices_fr": [
+        "librairie, magasin de livres",
+        "livre de bibliothèque",
+        "bibliothèque"
+      ],
+      "answer": 2,
+      "explain_fr": "Library veut dire « bibliothèque ». Pour « librairie », dis bookstore."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je ne suis pas {habitué|habituée} aux accents écossais.",
+      "choices_en": [
+        "I'm not used to Scottish accents.",
+        "I'm not use to Scottish accents.",
+        "I don't used to Scottish accents."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I don't understand nothing.",
+      "choices_en": [
+        "I no understand anything.",
+        "I don't understand anything.",
+        "I don't understand something."
+      ],
+      "answer": 1,
+      "explain_fr": "En anglais, une seule négation par phrase : I don't understand anything, ou I understand nothing."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "actually",
+      "choices_fr": [
+        "en fait",
+        "actuellement",
+        "activement"
+      ],
+      "answer": 0,
+      "explain_fr": "Actually veut dire « en fait ». Pour « actuellement », dis currently."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Pardon, je n'ai pas compris ce mot.",
+      "choices_en": [
+        "Sorry, I didn't understood that word.",
+        "Sorry, I didn't understand that word.",
+        "Sorry, I don't understood that word."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "The accent of Oliver is difficult.",
+      "choices_en": [
+        "Oliver's accent is difficult.",
+        "The Oliver's accent is difficult.",
+        "The accent from Oliver is difficult."
+      ],
+      "answer": 0,
+      "explain_fr": "Pour une personne, on utilise le possessif : Oliver's accent. « L'accent d'Oliver » ne se dit pas the accent of Oliver."
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte à un ami comment tu fais pour suivre quelqu'un qui parle très vite : ce que tu écoutes, ce que tu demandes, et ce que tu fais pour t'habituer à un accent.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Sorry, you lost me.",
+      "question_fr": "Que veut dire cette personne ?",
+      "choices_fr": [
+        "Elle ne suit plus l'explication.",
+        "Elle a perdu quelque chose.",
+        "Elle veut partir."
+      ],
+      "answer": 0
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "I get the gist, but not every word.",
+      "choices_fr": [
+        "Je comprends chaque mot, mais pas l'idée.",
+        "Je ne comprends rien du tout.",
+        "Je comprends l'essentiel, mais pas chaque mot."
+      ],
+      "answer": 2
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Knackered means exhausted.",
+      "statement_fr": "Knackered veut dire épuisé.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "The professor talks very slowly.",
+      "statement_fr": "Le prof parle très lentement.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Could you slow down a little?"
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "I missed the last part."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "I'd better get a bottle of water.",
+      "gap": "better",
+      "choices_en": [
+        "better",
+        "butter",
+        "bitter"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "flap-t",
+      "heard": "meeting",
+      "other": "meaning"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Demande à quelqu'un de ralentir un peu.",
+      "accepted_en": [
+        "Could you slow down a little?",
+        "Can you slow down a little?",
+        "Could you slow down a bit?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis que tu n'as pas saisi ce qu'on vient de dire.",
+      "accepted_en": [
+        "Sorry, I didn't catch that.",
+        "I didn't catch that.",
+        "Sorry, I didn't quite catch that."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "I'm still getting used to the accent.",
+      "text_fr": "Je m'habitue encore à l'accent."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Ton ami britannique utilise un mot que tu ne connais pas. Demande si c'est une expression britannique.",
+      "accepted_en": [
+        "Is that a British expression?",
+        "Is that a British thing?",
+        "Is that British slang?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Quelqu'un t'a {perdu|perdue} dans une explication.",
+      "accepted_en": [
+        "Sorry, you lost me.",
+        "Sorry, I'm lost.",
+        "Sorry, I'm not following."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "It's kind of hard to explain, you know?",
+      "text_fr": "C'est un peu difficile à expliquer, tu vois ?"
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu veux savoir d'où vient quelqu'un, à l'origine.",
+      "accepted_en": [
+        "Where are you from originally?",
+        "Where are you originally from?",
+        "Where are you from, originally?"
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "catch",
+          "fr": "saisir, comprendre"
+        },
+        {
+          "en": "the gist",
+          "fr": "l'essentiel"
+        },
+        {
+          "en": "filler",
+          "fr": "mot de remplissage"
+        },
+        {
+          "en": "key words",
+          "fr": "mots-clés"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "les mots de remplissage",
+      "choices_en": [
+        "the fill words",
+        "the filler words",
+        "the full words"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "lecture",
+      "choices_fr": [
+        "lecture à voix haute",
+        "lecteur",
+        "cours magistral, conférence"
+      ],
+      "answer": 2,
+      "explain_fr": "Lecture veut dire « cours magistral » ou « conférence ». Pour « une lecture », dis a reading."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "ralentir",
+      "choices_en": [
+        "to go slowly down",
+        "to slow down",
+        "to low down"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "lift",
+          "fr": "ascenseur (britannique)"
+        },
+        {
+          "en": "queue",
+          "fr": "file d'attente"
+        },
+        {
+          "en": "flat",
+          "fr": "appartement"
+        },
+        {
+          "en": "arvo",
+          "fr": "après-midi (australien)"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "library",
+      "choices_fr": [
+        "bibliothèque",
+        "librairie, magasin de livres",
+        "livre de bibliothèque"
+      ],
+      "answer": 0,
+      "explain_fr": "Library veut dire « bibliothèque ». Pour « librairie », dis bookstore."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "une prévision météo",
+      "choices_en": [
+        "a weather prevision",
+        "a weather forward",
+        "a weather forecast"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Bref, en gros, on s'est perdus.",
+      "answer_en": "So, basically, we got lost."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "C'est un peu difficile à expliquer, tu vois ?",
+      "answer_en": "It's kind of hard to explain, you know?"
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "Well, it's sort of a long story.",
+      "gap": "sort",
+      "choices_en": [
+        "short",
+        "sort",
+        "sport"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "You speak too much fast.",
+      "choices_en": [
+        "You speak too fastly.",
+        "You speak too much of fast.",
+        "You speak too fast."
+      ],
+      "answer": 2,
+      "explain_fr": "Too se place directement devant un adjectif ou un adverbe : too fast."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I have difficulties to understand you.",
+      "choices_en": [
+        "I have difficulties understanding to you.",
+        "I have trouble understanding you.",
+        "I have trouble understand you."
+      ],
+      "answer": 1,
+      "explain_fr": "On dit have trouble suivi d'un verbe en -ing : I have trouble understanding."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je ne suis pas {habitué|habituée} à cet accent.",
+      "choices_en": [
+        "I'm not use to this accent.",
+        "I'm not used to this accent.",
+        "I don't used to this accent."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I don't understand nothing.",
+      "choices_en": [
+        "I don't understand anything.",
+        "I no understand anything.",
+        "I don't understand something."
+      ],
+      "answer": 0,
+      "explain_fr": "En anglais, une seule négation par phrase : I don't understand anything."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Pardon, je n'ai pas saisi.",
+      "choices_en": [
+        "Sorry, I didn't catch that.",
+        "Sorry, I didn't caught that.",
+        "Sorry, I don't catched that."
+      ],
+      "answer": 0
+    }
+  ],
+  "culture_fr": "Les voix de l'appli sont américaines et britanniques : Oliver a l'accent britannique, tous les autres ont l'accent américain. Il n'y a pas de voix écossaise, irlandaise, australienne ou indienne, donc je ne peux pas te les faire entendre moi-même. Ce chapitre te dit quoi guetter dans chaque accent, et tu les entendras dans de vrais extraits de podcasts quand l'appli en a de prêts. Aux États-Unis aussi, l'accent change d'une région à l'autre : à New York, coffee sonne un peu comme « cawfee », et dans le Sud, les voyelles s'étirent et on dit y'all pour « vous tous ». New York est un bon terrain d'entraînement, parce qu'on y croise des accents du monde entier.",
+  "tip_ids": [
+    "tip-eventually-maybe-110",
+    "tip-weak-forms-144",
+    "tip-accents-uk-145",
+    "tip-stress-timing-146"
+  ],
+  "mission_ids": [
+    "mission-podcast-sum-29"
+  ]
+}

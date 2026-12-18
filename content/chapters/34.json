@@ -1,0 +1,1784 @@
+{
+  "number": 34,
+  "level": "B1",
+  "title_fr": "Négocier",
+  "title_en": "Negotiating",
+  "can_do_fr": "Je sais négocier un prix poliment : dire que c'est un peu cher, proposer un compromis, conclure",
+  "vocab": [
+    "reduce",
+    "exceed",
+    "propose",
+    "initial",
+    "sufficient",
+    "necessary",
+    "valuable",
+    "effectively",
+    "temporary",
+    "multiple",
+    "adjustment",
+    "restriction",
+    "penalty",
+    "grateful",
+    "previously",
+    "currently",
+    "simply",
+    "furthermore",
+    "otherwise",
+    "absolute",
+    "rush",
+    "entry",
+    "base",
+    "double",
+    "management",
+    "draft",
+    "owner",
+    "ensure",
+    "reply",
+    "chance",
+    "shall",
+    "under",
+    "exclude",
+    "convert",
+    "catalog",
+    "dozen",
+    "launch",
+    "remain",
+    "throughout",
+    "possibility"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      },
+      {
+        "name": "Sarah",
+        "persona_id": "sarah",
+        "voice": "af_sarah"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Sarah",
+        "en": "Hi {name}! Thanks for the quote. I went through it carefully, and honestly, it's a bit over my budget.",
+        "fr": "Bonjour {name} ! Merci pour le devis. Je l'ai lu en détail et, honnêtement, il est un peu au-dessus de mon budget."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Thanks for telling me. Our initial quote is thirty-six hundred dollars. What number did you have in mind?",
+        "fr": "Merci de me le dire. Notre devis de départ est de trois mille six cents dollars. Quel chiffre aviez-vous en tête ?"
+      },
+      {
+        "speaker": "Sarah",
+        "en": "Around three thousand. Is there any room for negotiation?",
+        "fr": "Autour de trois mille. Y a-t-il une marge de négociation ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "I understand where you're coming from. Let me propose something. The blog and the gift cards aren't necessary for the launch, so what if we add them after the holidays?",
+        "fr": "Je comprends votre position. Laissez-moi vous proposer quelque chose. Le blog et les cartes-cadeaux ne sont pas indispensables pour le lancement, alors et si on les ajoutait après les fêtes ?"
+      },
+      {
+        "speaker": "Sarah",
+        "en": "Hmm, that could work. How much would the basic store be?",
+        "fr": "Hmm, ça pourrait marcher. Combien coûterait la boutique de base ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Thirty-five hundred, with payments and one month of support.",
+        "fr": "Trois mille cinq cents, avec les paiements et un mois de support."
+      },
+      {
+        "speaker": "Sarah",
+        "en": "That's better, but it's still a little high. Could you do it for three thousand?",
+        "fr": "C'est mieux, mais c'est encore un peu élevé. Pourriez-vous le faire pour trois mille ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "I'm afraid I can't go that low. Our time is valuable, and I don't want to cut corners on quality. The best I can do is thirty-four hundred.",
+        "fr": "Je crains de ne pas pouvoir descendre aussi bas. Notre temps a de la valeur, et je ne veux pas bâcler la qualité. Le mieux que je puisse faire, c'est trois mille quatre cents."
+      },
+      {
+        "speaker": "Sarah",
+        "en": "Okay, I get that. Let's meet in the middle. Shall we say thirty-two hundred?",
+        "fr": "D'accord, je comprends. Coupons la poire en deux. Disons trois mille deux cents ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "If you send me the photos and the product texts, I can do thirty-two hundred.",
+        "fr": "Si vous m'envoyez les photos et les textes des produits, je peux faire trois mille deux cents."
+      },
+      {
+        "speaker": "Sarah",
+        "en": "Deal! I'm grateful you're so flexible. I can pay half upfront, too.",
+        "fr": "Marché conclu ! Merci d'être aussi souple. Je peux aussi payer la moitié d'avance."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Perfect. I'll send you the updated quote today.",
+        "fr": "Parfait. Je vous envoie le devis mis à jour aujourd'hui."
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's a bit over my budget.",
+      "question_fr": "Que veut dire Sarah ?",
+      "choices_fr": [
+        "Le devis correspond exactement à son budget.",
+        "Elle n'a pas encore lu le devis.",
+        "Le devis est un peu trop cher pour elle."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Sarah has about three thousand dollars to spend.",
+      "statement_fr": "Sarah a environ trois mille dollars à dépenser.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Is there any room for negotiation?",
+      "question_fr": "Que demande Sarah ?",
+      "choices_fr": [
+        "Si le site sera prêt à temps",
+        "Si le prix peut bouger",
+        "Si {name} peut venir à Boston"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} wants to add the blog and the gift cards right away.",
+      "statement_fr": "{name} veut ajouter le blog et les cartes-cadeaux tout de suite.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Let's meet in the middle.",
+      "question_fr": "Que propose Sarah ?",
+      "choices_fr": [
+        "Un prix entre les deux",
+        "De tout annuler",
+        "De payer le prix complet"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} and Sarah agree on thirty-five hundred dollars.",
+      "statement_fr": "{name} et Sarah se mettent d'accord sur trois mille cinq cents dollars.",
+      "answer": false
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "The initial quote is thirty-six hundred dollars.",
+      "statement_fr": "Le devis de départ est de trois mille six cents dollars.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Sarah's budget is around four thousand dollars.",
+      "statement_fr": "Le budget de Sarah est d'environ quatre mille dollars.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} says the blog and the gift cards are necessary for the launch.",
+      "statement_fr": "{name} dit que le blog et les cartes-cadeaux sont indispensables pour le lancement.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "How much would the basic store be?",
+      "question_fr": "Que demande Sarah ?",
+      "choices_fr": [
+        "La date de lancement",
+        "Le prix de la boutique de base",
+        "Le nom du blog"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The basic store includes one month of support.",
+      "statement_fr": "La boutique de base comprend un mois de support.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} agrees to do it for three thousand.",
+      "statement_fr": "{name} accepte de le faire pour trois mille.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "The best I can do is thirty-four hundred.",
+      "question_fr": "Que dit {name} ?",
+      "choices_fr": [
+        "C'est son dernier prix : trois mille quatre cents.",
+        "{Il|Elle} peut descendre à trois mille.",
+        "{Il|Elle} veut quatre mille dollars."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Sarah suggests meeting in the middle.",
+      "statement_fr": "Sarah propose de couper la poire en deux.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} asks Sarah to send the photos and the product texts.",
+      "statement_fr": "{name} demande à Sarah d'envoyer les photos et les textes des produits.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I can pay half upfront, too.",
+      "question_fr": "Que propose Sarah ?",
+      "choices_fr": [
+        "Payer tout à la fin",
+        "Payer en espèces",
+        "Payer la moitié d'avance"
+      ],
+      "answer": 2
+    }
+  ],
+  "chunks": [
+    {
+      "en": "That's a bit over my budget.",
+      "fr": "C'est un peu au-dessus de mon budget.",
+      "note_fr": "A bit adoucit la phrase. C'est plus poli que de dire that's too expensive."
+    },
+    {
+      "en": "Is there any room for negotiation?",
+      "fr": "Y a-t-il une marge de négociation ?",
+      "note_fr": "Room veut dire ici « marge ». Tu peux aussi demander : Is the price flexible?"
+    },
+    {
+      "en": "What if we start with the basic version?",
+      "fr": "Et si on commençait par la version de base ?",
+      "note_fr": "What if we propose une solution sans dire non. Après we, le verbe reste au présent : what if we start, jamais what if we will start."
+    },
+    {
+      "en": "Could you do it for three thousand?",
+      "fr": "Pourriez-vous le faire pour trois mille ?",
+      "note_fr": "Do it for + un prix veut dire « le faire pour ce prix ». Could est plus poli que can."
+    },
+    {
+      "en": "I'm afraid I can't go that low.",
+      "fr": "Je crains de ne pas pouvoir descendre aussi bas.",
+      "note_fr": "I'm afraid adoucit un refus. Ça ne veut pas dire que tu as peur."
+    },
+    {
+      "en": "The best I can do is thirty-four hundred.",
+      "fr": "Le mieux que je puisse faire, c'est trois mille quatre cents.",
+      "note_fr": "En anglais américain, 3 400 se dit souvent thirty-four hundred."
+    },
+    {
+      "en": "Let's meet in the middle.",
+      "fr": "Coupons la poire en deux.",
+      "note_fr": "Littéralement « retrouvons-nous au milieu ». C'est la phrase classique pour un compromis sur un prix."
+    },
+    {
+      "en": "I'll throw in a free logo touch-up.",
+      "fr": "J'ajoute une retouche de logo gratuitement.",
+      "note_fr": "Throw in veut dire « ajouter en cadeau ». Un petit extra gratuit aide souvent à conclure."
+    },
+    {
+      "en": "Can we split the payment in two?",
+      "fr": "Peut-on payer en deux fois ?",
+      "note_fr": "Split veut dire « diviser ». Tu peux aussi dire half now, half at launch."
+    },
+    {
+      "en": "Deal! Thanks for being flexible.",
+      "fr": "Marché conclu ! Merci d'avoir été souple.",
+      "note_fr": "Deal! suffit pour conclure à l'oral. Flexible veut dire « souple », qui s'adapte."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "That's a bit over my budget.",
+      "text_fr": "C'est un peu au-dessus de mon budget."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Is there any room for negotiation?",
+      "choices_fr": [
+        "Y a-t-il une chambre libre ?",
+        "Y a-t-il une remise pour les étudiants ?",
+        "Y a-t-il une marge de négociation ?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que c'est un peu au-dessus de ton budget.",
+      "accepted_en": [
+        "That's a bit over my budget.",
+        "It's a bit over my budget.",
+        "That's a little over my budget.",
+        "It's a little over my budget.",
+        "That's a bit more than I planned.",
+        "That's a bit higher than I expected."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Et si on commençait par la version de base ?",
+      "choices_en": [
+        "What if we start with the basic version?",
+        "What if we will start with the basic version?",
+        "What if we starting with the basic version?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "What if we start with the basic version?",
+      "text_fr": "Et si on commençait par la version de base ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Could you do it for three thousand?",
+      "choices_fr": [
+        "Pourriez-vous le faire avant trois heures ?",
+        "Pourriez-vous le faire pour trois mille ?",
+        "Pourriez-vous en commander trois mille ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande si elle peut le faire pour trois mille dollars.",
+      "accepted_en": [
+        "Could you do it for three thousand?",
+        "Could you do it for three thousand dollars?",
+        "Can you do it for three thousand?",
+        "Can you do it for three thousand dollars?",
+        "Could you do it for three grand?"
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "a bit over my budget",
+          "fr": "un peu au-dessus de mon budget"
+        },
+        {
+          "en": "room for negotiation",
+          "fr": "marge de négociation"
+        },
+        {
+          "en": "the basic version",
+          "fr": "la version de base"
+        },
+        {
+          "en": "I'm afraid I can't",
+          "fr": "je crains de ne pas pouvoir"
+        }
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm afraid I can't go that low.",
+      "choices_fr": [
+        "Je crains de ne pas pouvoir descendre aussi bas.",
+        "Je ne peux pas accepter ce prix, il est trop bas.",
+        "Je crains de ne pas pouvoir monter plus haut."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Refuse poliment de baisser autant le prix.",
+      "accepted_en": [
+        "I'm afraid I can't go that low.",
+        "I'm sorry, I can't go that low.",
+        "Sorry, I can't go that low.",
+        "I'm afraid that's too low for me."
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "The best I can do is thirty-four hundred.",
+      "text_fr": "Le mieux que je puisse faire, c'est trois mille quatre cents."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Le mieux que je puisse faire, c'est trois mille quatre cents.",
+      "choices_en": [
+        "The best I can make is thirty-four hundred.",
+        "The best I can do is thirty-four hundred.",
+        "The better I can do is thirty-four hundred."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Let's meet in the middle.",
+      "choices_fr": [
+        "Retrouvons-nous au centre-ville.",
+        "Rencontrons-nous demain midi.",
+        "Coupons la poire en deux."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Propose de couper la poire en deux.",
+      "accepted_en": [
+        "Let's meet in the middle.",
+        "Why don't we meet in the middle?",
+        "How about we meet in the middle?",
+        "Can we meet in the middle?",
+        "Could we meet in the middle?"
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'll throw in a free logo touch-up.",
+      "question_fr": "Que propose {name} ?",
+      "choices_fr": [
+        "Un logo à moitié prix",
+        "Une retouche payante",
+        "Une retouche de logo gratuite en plus"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu ajoutes une retouche de logo gratuitement.",
+      "accepted_en": [
+        "I'll throw in a free logo touch-up.",
+        "I can throw in a free logo touch-up.",
+        "I'll throw in a logo touch-up for free.",
+        "I'll add a free logo touch-up."
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Can we split the payment in two?",
+      "text_fr": "Peut-on payer en deux fois ?"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "On peut payer en deux fois ?",
+      "choices_en": [
+        "Can we split the payment in two?",
+        "Can we cut the payment in two?",
+        "Can we divide payment of two?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "a deal",
+          "fr": "un accord, un marché"
+        },
+        {
+          "en": "upfront",
+          "fr": "d'avance"
+        },
+        {
+          "en": "flexible",
+          "fr": "souple"
+        },
+        {
+          "en": "to split",
+          "fr": "diviser"
+        }
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Conclus : marché conclu, merci d'avoir été souple.",
+      "accepted_en": [
+        "Deal! Thanks for being flexible.",
+        "Deal. Thanks for being flexible.",
+        "We have a deal. Thanks for being flexible.",
+        "It's a deal! Thank you for being flexible."
+      ]
+    }
+  ],
+  "pattern": {
+    "title_fr": "Proposer un compromis : What if we...? et If you..., I can...",
+    "explain_fr": "Pour proposer une solution sans dire non, commence par What if we + verbe (« et si on... ? »). Pour demander un effort en échange d'un prix, dis If you + verbe, I can + verbe : après if, reste au présent, jamais will.",
+    "examples": [
+      {
+        "en": "What if we start with the basic version?",
+        "fr": "Et si on commençait par la version de base ?"
+      },
+      {
+        "en": "What if we add the blog after the holidays?",
+        "fr": "Et si on ajoutait le blog après les fêtes ?"
+      },
+      {
+        "en": "What if I send you a first draft on Friday?",
+        "fr": "Et si je vous envoyais une première version vendredi ?"
+      },
+      {
+        "en": "If you send the photos, I can lower the price.",
+        "fr": "Si vous envoyez les photos, je peux baisser le prix."
+      },
+      {
+        "en": "If you pay half upfront, I can start on Monday.",
+        "fr": "Si vous payez la moitié d'avance, je peux commencer lundi."
+      },
+      {
+        "en": "If we remove the gift cards, we can stay under three thousand.",
+        "fr": "Si on retire les cartes-cadeaux, on peut rester sous trois mille."
+      },
+      {
+        "en": "What if we meet in the middle?",
+        "fr": "Et si on coupait la poire en deux ?"
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Et si on commençait par la boutique de base ?",
+      "answer_en": "What if we start with the basic store?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "What if we start with a smaller version?",
+      "gap": "start",
+      "choices_en": [
+        "starts",
+        "starting",
+        "start"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Propose de commencer par une version plus petite.",
+      "accepted_en": [
+        "What if we start with a smaller version?",
+        "What if we start with a smaller one?",
+        "What if we start small?",
+        "How about we start with a smaller version?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Si vous envoyez les photos, je peux réduire le prix.",
+      "choices_en": [
+        "If you will send the photos, I can reduce the price.",
+        "If you send the photos, I can reduce the price.",
+        "If you sending the photos, I can reduce the price."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "If you will pay half now, I can start Monday.",
+      "choices_en": [
+        "If you paying half now, I can start Monday.",
+        "If you pay half now, I can start Monday.",
+        "If you pay half now, I will can start Monday."
+      ],
+      "answer": 1,
+      "explain_fr": "Après if, on reste au présent : if you pay, jamais if you will pay."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Si vous payez la moitié d'avance, je peux commencer lundi.",
+      "answer_en": "If you pay half upfront, I can start on Monday."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Our initial quote was thirty-six hundred dollars.",
+      "gap": "initial",
+      "choices_en": [
+        "official",
+        "initial",
+        "original"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : si vous envoyez les textes, je peux commencer demain.",
+      "accepted_en": [
+        "If you send the texts, I can start tomorrow.",
+        "If you send me the texts, I can start tomorrow.",
+        "If you send the text, I can start tomorrow.",
+        "If you send me the texts, I can begin tomorrow."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Pourriez-vous réduire un peu le prix ?",
+      "choices_en": [
+        "Could you reduce the price a little?",
+        "Could you to reduce the price a little?",
+        "Could you reducing the price a little?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "It's too much expensive for me.",
+      "choices_en": [
+        "It's very too expensive for me.",
+        "It's too many expensive for me.",
+        "It's too expensive for me."
+      ],
+      "answer": 2,
+      "explain_fr": "Too se place juste devant l'adjectif : too expensive. On n'ajoute pas much."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Le mieux que je puisse faire, c'est trois mille quatre cents.",
+      "answer_en": "The best I can do is thirty-four hundred."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Shall we say thirty-two hundred?",
+      "gap": "Shall",
+      "choices_en": [
+        "Shall",
+        "Should",
+        "Shell"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Propose trois mille deux cents, au milieu.",
+      "accepted_en": [
+        "Let's meet in the middle.",
+        "Shall we say thirty-two hundred?",
+        "Let's say thirty-two hundred.",
+        "Why don't we meet in the middle?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Et si je vous envoyais un brouillon vendredi ?",
+      "choices_en": [
+        "What if I send you a draft on Friday?",
+        "What if I will send you a draft on Friday?",
+        "What if I sending you a draft on Friday?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "How about to start with the basic version?",
+      "choices_en": [
+        "How about start with the basic version?",
+        "How about starting with the basic version?",
+        "How about we starting with the basic version?"
+      ],
+      "answer": 1,
+      "explain_fr": "Après How about, on met le verbe en -ing (starting) ou une phrase complète : How about we start."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Si on retire le blog, on peut rester sous trois mille.",
+      "answer_en": "If we remove the blog, we can stay under three thousand."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que le prix restera le même.",
+      "accepted_en": [
+        "The price will remain the same.",
+        "The price will stay the same.",
+        "The price won't change.",
+        "The price is going to remain the same."
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "A basic site is sufficient for now.",
+      "gap": "sufficient",
+      "choices_en": [
+        "sufficient",
+        "efficient",
+        "significant"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je ne peux pas aller plus bas.",
+      "choices_en": [
+        "I can't go more low.",
+        "I don't can go lower.",
+        "I can't go any lower."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Can you make me a discount?",
+      "choices_en": [
+        "Can you give me a discount?",
+        "Can you take me a discount?",
+        "Can you put me a discount?"
+      ],
+      "answer": 0,
+      "explain_fr": "En anglais, on give a discount. « Faire une remise » ne se dit pas make a discount."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande s'il y a une chance d'avoir une remise.",
+      "accepted_en": [
+        "Is there any chance of a discount?",
+        "Is there a chance of a discount?",
+        "Is there any chance I could get a discount?",
+        "Is there any chance you could give me a discount?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Il y a une pénalité si vous payez en retard.",
+      "choices_en": [
+        "There's a penalty if you will pay late.",
+        "There's a penalty if you pay late.",
+        "There's a penalty if you paying late."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Laissez-moi vous proposer une autre solution.",
+      "answer_en": "Let me propose a different solution."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "What if we will meet in the middle?",
+      "choices_en": [
+        "What if we meeting in the middle?",
+        "What if we to meet in the middle?",
+        "What if we meet in the middle?"
+      ],
+      "answer": 2,
+      "explain_fr": "Après what if, on reste au présent : what if we meet. Pas de will."
+    }
+  ],
+  "sound": {
+    "contrast_id": "s-endings",
+    "tip_fr": "En français, le s final reste muet. En anglais, il se dit, et il change le sens : price (un prix), prices (des prix). Il sonne comme un s après un son sec (quotes, payments), comme un z après un son doux (deals, options) et comme « iz » après s, ch ou ge (prices, pages, changes). Souffle-le net, sans ajouter de voyelle, sauf pour le « iz ».",
+    "words": [
+      "prices",
+      "quotes",
+      "deals",
+      "options",
+      "payments",
+      "pages",
+      "changes",
+      "extras"
+    ],
+    "sentences": [
+      "Prices start at three thousand dollars.",
+      "The quote includes three options and two extras.",
+      "Both payments arrive on time.",
+      "She changes her mind about the pages."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "Let me think about it.",
+      "natural": "Lemme think about it.",
+      "tip_fr": "Let me se colle en « lemme »."
+    },
+    {
+      "careful": "That's kind of expensive.",
+      "natural": "That's kinda expensive.",
+      "tip_fr": "Kind of se dit « kinda ». Ça adoucit la remarque sur le prix."
+    },
+    {
+      "careful": "Do you want to meet in the middle?",
+      "natural": "Wanna meet in the middle?",
+      "tip_fr": "Do you want to se réduit à « wanna »."
+    },
+    {
+      "careful": "I'm going to have to say no.",
+      "natural": "I'm gonna hafta say no.",
+      "tip_fr": "Going to devient « gonna » et have to devient « hafta »."
+    },
+    {
+      "careful": "Could you do it for less?",
+      "natural": "Couldja do it for less?",
+      "tip_fr": "Could you se colle en « couldja »."
+    },
+    {
+      "careful": "That's a bit over my budget.",
+      "natural": "That's a biddover my budget.",
+      "tip_fr": "Le t de bit sonne comme un d léger, et over se colle derrière : « biddover »."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Tu reçois un devis un peu trop élevé. Dis-le poliment.",
+      "accepted_en": [
+        "That's a bit over my budget.",
+        "It's a bit over my budget.",
+        "That's a little over my budget.",
+        "It's a little over my budget.",
+        "That's a bit more than I planned.",
+        "That's a bit higher than I expected."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir si le prix peut bouger.",
+      "accepted_en": [
+        "Is there any room for negotiation?",
+        "Is there any room to negotiate?",
+        "Is the price negotiable?",
+        "Is there any flexibility on the price?"
+      ]
+    },
+    {
+      "prompt_fr": "Le prix est de trois mille six cents. Demande si on peut faire trois mille.",
+      "accepted_en": [
+        "Could you do it for three thousand?",
+        "Could you do three thousand?",
+        "Can you do it for three thousand?",
+        "Would three thousand work?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu vends le site. Le client trouve ton prix trop haut : propose de commencer par une version plus simple.",
+      "accepted_en": [
+        "What if we start with a simpler version?",
+        "What if we start with the basic version?",
+        "What if we start with a smaller version?",
+        "How about we start with a simpler version?"
+      ]
+    },
+    {
+      "prompt_fr": "Le client veut un prix beaucoup trop bas. Refuse poliment.",
+      "accepted_en": [
+        "I'm afraid I can't go that low.",
+        "I'm sorry, I can't go that low.",
+        "Sorry, I can't go that low.",
+        "I'm afraid that's too low for me."
+      ]
+    },
+    {
+      "prompt_fr": "Donne ton dernier prix : trois mille quatre cents.",
+      "accepted_en": [
+        "The best I can do is thirty-four hundred.",
+        "The best I can do is thirty-four hundred dollars.",
+        "My best price is thirty-four hundred.",
+        "The lowest I can go is thirty-four hundred.",
+        "Thirty-four hundred is my absolute maximum."
+      ]
+    },
+    {
+      "prompt_fr": "Le client veut trois mille, toi trois mille quatre cents. Propose le milieu.",
+      "accepted_en": [
+        "Let's meet in the middle.",
+        "Shall we say thirty-two hundred?",
+        "Let's say thirty-two hundred.",
+        "Why don't we meet in the middle?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux payer en deux fois.",
+      "accepted_en": [
+        "Can we split the payment in two?",
+        "Could we split the payment in two?",
+        "Can I pay in two parts?",
+        "Can I pay half now and half later?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux ajouter une page gratuite pour aider à conclure.",
+      "accepted_en": [
+        "I'll throw in an extra page for free.",
+        "I can throw in an extra page for free.",
+        "I'll throw in an extra page.",
+        "I'll add an extra page for free."
+      ]
+    },
+    {
+      "prompt_fr": "Pose une condition : si elle envoie les textes avant vendredi, tu gardes ce prix.",
+      "accepted_en": [
+        "If you send the texts by Friday, I can keep that price.",
+        "If you send me the texts by Friday, I can keep that price.",
+        "If you send the texts before Friday, I can keep that price.",
+        "If you send the texts by Friday, I can do that price."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux acheter un vélo d'occasion affiché à 400 dollars. Propose 350 (commence par Would you take...?).",
+      "accepted_en": [
+        "Would you take three hundred and fifty?",
+        "Would you take three-fifty?",
+        "Would you take three hundred fifty?",
+        "Would you take three hundred and fifty dollars?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu conclus l'accord et tu remercies pour la souplesse.",
+      "accepted_en": [
+        "Deal! Thanks for being flexible.",
+        "Deal. Thanks for being flexible.",
+        "We have a deal. Thanks for being flexible.",
+        "It's a deal! Thank you for being flexible."
+      ]
+    }
+  ],
+  "dictation": [
+    "That's a bit over my budget, I'm afraid.",
+    "Is there any room for negotiation?",
+    "What if we start with the basic version?",
+    "I understand where you're coming from.",
+    "Our initial quote was thirty-six hundred dollars.",
+    "I simply can't go that low, but I can add a few extras.",
+    "The blog isn't necessary for the launch.",
+    "If you send the photos, I can reduce the price.",
+    "Thirty-four hundred is my absolute maximum.",
+    "I'm a small business owner, so every dollar counts.",
+    "Please reply before Friday, otherwise the price will change.",
+    "Thanks for being so flexible!"
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "sarah",
+      "text_en": "Hi {name}, it's Sarah. I went over my numbers again. I really like your work, but I have some budget restrictions this year, and anything above three thousand would exceed what I can spend. Is there any possibility of a smaller package? A basic store is sufficient for the holidays. Let me know what you think.",
+      "text_fr": "Bonjour {name}, c'est Sarah. J'ai refait mes calculs. J'aime vraiment votre travail, mais j'ai des contraintes de budget cette année, et tout ce qui dépasse trois mille dollars dépasserait ce que je peux dépenser. Y a-t-il une possibilité d'avoir un forfait plus petit ? Une boutique de base suffit pour les fêtes. Dites-moi ce que vous en pensez.",
+      "expected_keywords": [
+        "basic",
+        "package",
+        "if",
+        "option",
+        "smaller",
+        "yes",
+        "price",
+        "possible"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}, it's Jess. I need a favor. I found a used bike online, and the guy wants four hundred dollars. It's a bit over my budget, but I love this bike. How do I ask for a better price without being rude? Give me a sentence I can use!",
+      "text_fr": "Salut {name}, c'est Jess. J'ai besoin d'un service. J'ai trouvé un vélo d'occasion en ligne, et le vendeur veut quatre cents dollars. C'est un peu au-dessus de mon budget, mais j'adore ce vélo. Comment je demande un meilleur prix sans être impolie ? Donne-moi une phrase que je peux utiliser !",
+      "expected_keywords": [
+        "take",
+        "could",
+        "budget",
+        "would",
+        "price",
+        "lower",
+        "offer",
+        "discount"
+      ]
+    },
+    {
+      "persona_id": "sarah",
+      "text_en": "Hi {name}, Sarah again. Good news: I can pay thirty-two hundred, but only if we split the payment in two. Is that okay with you? And is there any chance I could see the first draft by Friday? I'm currently planning my holiday launch, so the timing matters.",
+      "text_fr": "Bonjour {name}, c'est encore Sarah. Bonne nouvelle : je peux payer trois mille deux cents, mais seulement si on divise le paiement en deux. Ça vous va ? Et serait-il possible de voir la première version d'ici vendredi ? Je prépare actuellement mon lancement des fêtes, donc le calendrier compte.",
+      "expected_keywords": [
+        "works",
+        "draft",
+        "deal",
+        "yes",
+        "Friday",
+        "sure",
+        "payment",
+        "fine"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "email",
+    "text_en": "Hi Sarah, thank you for the call today. As previously discussed, here is the updated offer. Our initial quote was 3,600 dollars. The new price is 3,200 dollars for the entry package. It includes a base store with a catalog of about a dozen products, secure payments, project management and one month of support. The price excludes the product photos and texts. If you send them to me by next Friday, I can keep the price at 3,200 dollars. Otherwise, I will need to make an adjustment. You can pay in two parts, or in multiple smaller payments if you prefer. A late payment has a small penalty of five percent, but the price will remain the same throughout the project. The blog and the gift cards are not necessary for the launch, so we can add them in January. Furthermore, if you reply before December 15, I can offer a temporary discount on that second phase. To ensure a smooth launch, I will send you a first draft within two weeks. A rush job would double the cost, so I would like to avoid that. A good store should convert visitors into customers, and I will work effectively to make that happen. Please reply by Friday so I can start on Monday. Best, {name}, Bluebird Studio",
+    "text_fr": "Bonjour Sarah, merci pour l'appel d'aujourd'hui. Comme nous en avons parlé, voici l'offre mise à jour. Notre devis de départ était de 3 600 dollars. Le nouveau prix est de 3 200 dollars pour le forfait d'entrée. Il comprend une boutique de base avec un catalogue d'environ douze produits, des paiements sécurisés, la gestion de projet et un mois de support. Le prix ne comprend pas les photos ni les textes des produits. Si vous me les envoyez d'ici vendredi prochain, je peux garder le prix à 3 200 dollars. Sinon, je devrai faire un ajustement. Vous pouvez payer en deux fois, ou en plusieurs petits paiements si vous préférez. Un paiement en retard entraîne une petite pénalité de cinq pour cent, mais le prix restera le même pendant tout le projet. Le blog et les cartes-cadeaux ne sont pas indispensables pour le lancement, nous pouvons donc les ajouter en janvier. De plus, si vous répondez avant le 15 décembre, je peux offrir une réduction temporaire sur cette deuxième phase. Pour garantir un lancement sans accroc, je vous enverrai une première version d'ici deux semaines. Un travail en urgence doublerait le coût, alors je voudrais l'éviter. Une bonne boutique doit transformer les visiteurs en clients, et je travaillerai efficacement pour y arriver. Merci de répondre d'ici vendredi pour que je puisse commencer lundi. Cordialement, {name}, Bluebird Studio",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Quel est le nouveau prix ?",
+        "choices_en": [
+          "3,600 dollars",
+          "3,200 dollars",
+          "3,000 dollars"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The price includes the product photos.",
+        "statement_fr": "Le prix comprend les photos des produits.",
+        "answer": false
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Que doit envoyer Sarah d'ici vendredi ?",
+        "choices_en": [
+          "The photos and the texts",
+          "The logo and the contract",
+          "The first payment only"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The blog and the gift cards are part of the first launch.",
+        "statement_fr": "Le blog et les cartes-cadeaux font partie du premier lancement.",
+        "answer": false
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "A rush job would double the cost.",
+        "question_fr": "Pourquoi {name} veut-{il|elle} éviter le travail en urgence ?",
+        "choices_fr": [
+          "Ça prendrait trop de temps.",
+          "Sarah refuserait de payer.",
+          "Ça doublerait le coût."
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "{name} will send a first draft within two weeks.",
+        "statement_fr": "{name} enverra une première version d'ici deux semaines.",
+        "answer": true
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Dis : je peux garder ce prix si vous m'envoyez les photos.",
+        "accepted_en": [
+          "I can keep this price if you send me the photos.",
+          "If you send me the photos, I can keep this price.",
+          "I can keep the price if you send me the photos.",
+          "If you send the photos, I can keep the price."
+        ]
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "Please reply by Friday so I can start on Monday.",
+        "text_fr": "Merci de répondre d'ici vendredi pour que je puisse commencer lundi."
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "sarah",
+    "scenario_en": "You are Sarah, an American who makes handmade candles in Boston. {name} works at Bluebird Studio, a small web agency in Brooklyn, and sent you a quote of thirty-six hundred dollars for an online store. Your real budget is three thousand dollars, and you could stretch to thirty-two hundred if {name} is flexible, but never to the full price. You like the studio's work and you want to say yes, but you need a lower price. Be friendly and polite. Say the quote is a bit over your budget, ask if there is room for negotiation, and react to {his|her} proposals. Accept a compromise around thirty-two hundred only after {name} has offered something in return, like starting with a basic version or asking you to send the photos yourself. Speak at a normal pace and rephrase if {name} doesn't understand.",
+    "tutor_goal_en": "Help {name} practice negotiating a price politely. Push back gently: say the quote is a bit over your budget, ask for room for negotiation, and counter-offer. {name} should explain {his|her} limits, propose a compromise with What if we...? or If you..., I can..., and close the deal. Correct {him|her} gently, one thing at a time.",
+    "learner_goal_fr": "Tu négocies le devis avec Sarah : tu comprends qu'il dépasse son budget, tu proposes un compromis (What if we...?), tu refuses poliment de descendre trop bas, puis tu conclus le marché.",
+    "success_criteria": [
+      "{name} acknowledged that the quote was over Sarah's budget",
+      "{name} proposed a compromise with What if we or If you",
+      "{name} politely refused a price that was too low",
+      "{name} gave a final price or a final offer",
+      "{name} agreed on a deal and confirmed the next step"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hi {name}! Thanks for the quote. I went through it, and honestly, it's a bit over my budget.",
+        "tutor_fr": "Bonjour {name} ! Merci pour le devis. Je l'ai lu en détail et, honnêtement, il est un peu au-dessus de mon budget.",
+        "learner_en": "Thanks for telling me. What number did you have in mind?",
+        "learner_fr": "Merci de me le dire. Quel chiffre aviez-vous en tête ?",
+        "accepted_en": [
+          "Thanks for telling me. What number did you have in mind?",
+          "Thanks for being open. What number did you have in mind?",
+          "I understand. What's your budget?",
+          "Thanks for telling me. What's your budget?",
+          "What number did you have in mind?"
+        ]
+      },
+      {
+        "tutor_en": "Around three thousand. Is there any room for negotiation?",
+        "tutor_fr": "Autour de trois mille. Y a-t-il une marge de négociation ?",
+        "learner_en": "I understand where you're coming from. What if we start with the basic store?",
+        "learner_fr": "Je comprends votre position. Et si on commençait par la boutique de base ?",
+        "accepted_en": [
+          "I understand where you're coming from. What if we start with the basic store?",
+          "I understand. What if we start with the basic version?",
+          "What if we start with the basic store and add the rest later?",
+          "I understand where you're coming from. What if we start with a smaller version?",
+          "What if we start with the basic version?"
+        ]
+      },
+      {
+        "tutor_en": "Hmm, that could work. How much would that be?",
+        "tutor_fr": "Hmm, ça pourrait marcher. Combien ça coûterait ?",
+        "learner_en": "It would be thirty-five hundred, with payments and one month of support.",
+        "learner_fr": "Ce serait trois mille cinq cents, avec les paiements et un mois de support.",
+        "accepted_en": [
+          "It would be thirty-five hundred, with payments and one month of support.",
+          "Thirty-five hundred, with payments and one month of support.",
+          "It would be thirty-five hundred dollars.",
+          "Thirty-five hundred, including payments and support.",
+          "Thirty-five hundred."
+        ]
+      },
+      {
+        "tutor_en": "That's better, but it's still a little high. Could you do it for three thousand?",
+        "tutor_fr": "C'est mieux, mais c'est encore un peu élevé. Pourriez-vous le faire pour trois mille ?",
+        "learner_en": "I'm afraid I can't go that low. The best I can do is thirty-four hundred.",
+        "learner_fr": "Je crains de ne pas pouvoir descendre aussi bas. Le mieux que je puisse faire, c'est trois mille quatre cents.",
+        "accepted_en": [
+          "I'm afraid I can't go that low. The best I can do is thirty-four hundred.",
+          "I'm sorry, I can't go that low. The best I can do is thirty-four hundred.",
+          "Sorry, I can't go that low. The best I can do is thirty-four hundred.",
+          "I can't go that low, but I can do thirty-four hundred.",
+          "The best I can do is thirty-four hundred."
+        ]
+      },
+      {
+        "tutor_en": "Okay, I get that. Let's meet in the middle. Shall we say thirty-two hundred?",
+        "tutor_fr": "D'accord, je comprends. Coupons la poire en deux. Disons trois mille deux cents ?",
+        "learner_en": "If you send me the photos and the product texts, I can do thirty-two hundred.",
+        "learner_fr": "Si vous m'envoyez les photos et les textes des produits, je peux faire trois mille deux cents.",
+        "accepted_en": [
+          "If you send me the photos and the product texts, I can do thirty-two hundred.",
+          "If you send me the photos and the texts, I can do thirty-two hundred.",
+          "If you send the photos and the texts, I can do that.",
+          "I can do thirty-two hundred if you send me the photos and the texts.",
+          "Deal, if you send me the photos and the texts."
+        ]
+      },
+      {
+        "tutor_en": "Sure, I can send everything by Friday. Can we split the payment in two?",
+        "tutor_fr": "Bien sûr, je peux tout envoyer d'ici vendredi. On peut diviser le paiement en deux ?",
+        "learner_en": "Yes, half now and half at launch. Does that work for you?",
+        "learner_fr": "Oui, la moitié maintenant et la moitié au lancement. Ça vous convient ?",
+        "accepted_en": [
+          "Yes, half now and half at launch. Does that work for you?",
+          "Yes, half now and half at launch.",
+          "Sure, half now and half at launch. Does that work?",
+          "Yes, we can split it in two. Half now, half at launch.",
+          "Of course. Half now and half at launch."
+        ]
+      },
+      {
+        "tutor_en": "That works for me. We have a deal!",
+        "tutor_fr": "Ça me va. Marché conclu !",
+        "learner_en": "Deal! Thanks for being flexible. I'll send you the updated quote today.",
+        "learner_fr": "Marché conclu ! Merci d'avoir été souple. Je vous envoie le devis mis à jour aujourd'hui.",
+        "accepted_en": [
+          "Deal! Thanks for being flexible. I'll send you the updated quote today.",
+          "Deal! Thanks for being flexible.",
+          "We have a deal. I'll send you the updated quote today.",
+          "Great, deal! I'll send the updated quote today.",
+          "Deal! I'll send you the new quote today."
+        ]
+      },
+      {
+        "tutor_en": "Great. I'm looking forward to seeing the first draft!",
+        "tutor_fr": "Super. J'ai hâte de voir la première version !",
+        "learner_en": "You'll get the first draft in two weeks. Talk soon!",
+        "learner_fr": "Vous aurez la première version dans deux semaines. À bientôt !",
+        "accepted_en": [
+          "You'll get the first draft in two weeks. Talk soon!",
+          "I'll send you the first draft in two weeks. Talk soon!",
+          "You'll have the first draft in two weeks.",
+          "The first draft will be ready in two weeks. Talk soon!",
+          "Two weeks. Talk soon!"
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hi {name}! Thanks for the quote. I went through it, and honestly, it's a bit over my budget.",
+        "tutor_fr": "Bonjour {name} ! Merci pour le devis. Je l'ai lu en détail et, honnêtement, il est un peu au-dessus de mon budget.",
+        "hint_fr": "Remercie-la d'être franche, puis demande quel chiffre elle avait en tête.",
+        "accepted_en": [
+          "Thanks for telling me. What number did you have in mind?",
+          "Thanks for being open. What number did you have in mind?",
+          "I understand. What's your budget?",
+          "Thanks for telling me. What's your budget?",
+          "What number did you have in mind?"
+        ]
+      },
+      {
+        "tutor_en": "Around three thousand. Is there any room for negotiation?",
+        "tutor_fr": "Autour de trois mille. Y a-t-il une marge de négociation ?",
+        "hint_fr": "Dis que tu comprends, puis propose de commencer par la boutique de base avec What if we.",
+        "accepted_en": [
+          "I understand where you're coming from. What if we start with the basic store?",
+          "I understand. What if we start with the basic version?",
+          "What if we start with the basic store and add the rest later?",
+          "I understand where you're coming from. What if we start with a smaller version?",
+          "What if we start with the basic version?"
+        ]
+      },
+      {
+        "tutor_en": "Hmm, that could work. How much would that be?",
+        "tutor_fr": "Hmm, ça pourrait marcher. Combien ça coûterait ?",
+        "hint_fr": "Donne le prix : trois mille cinq cents, avec les paiements et un mois de support.",
+        "accepted_en": [
+          "It would be thirty-five hundred, with payments and one month of support.",
+          "Thirty-five hundred, with payments and one month of support.",
+          "It would be thirty-five hundred dollars.",
+          "Thirty-five hundred, including payments and support.",
+          "Thirty-five hundred."
+        ]
+      },
+      {
+        "tutor_en": "That's better, but it's still a little high. Could you do it for three thousand?",
+        "tutor_fr": "C'est mieux, mais c'est encore un peu élevé. Pourriez-vous le faire pour trois mille ?",
+        "hint_fr": "Refuse poliment de descendre à trois mille et donne ton dernier prix : trois mille quatre cents.",
+        "accepted_en": [
+          "I'm afraid I can't go that low. The best I can do is thirty-four hundred.",
+          "I'm sorry, I can't go that low. The best I can do is thirty-four hundred.",
+          "Sorry, I can't go that low. The best I can do is thirty-four hundred.",
+          "I can't go that low, but I can do thirty-four hundred.",
+          "The best I can do is thirty-four hundred."
+        ]
+      },
+      {
+        "tutor_en": "Okay, I get that. Let's meet in the middle. Shall we say thirty-two hundred?",
+        "tutor_fr": "D'accord, je comprends. Coupons la poire en deux. Disons trois mille deux cents ?",
+        "hint_fr": "Accepte avec une condition : si elle envoie les photos et les textes, tu fais trois mille deux cents.",
+        "accepted_en": [
+          "If you send me the photos and the product texts, I can do thirty-two hundred.",
+          "If you send me the photos and the texts, I can do thirty-two hundred.",
+          "If you send the photos and the texts, I can do that.",
+          "I can do thirty-two hundred if you send me the photos and the texts.",
+          "Deal, if you send me the photos and the texts."
+        ]
+      },
+      {
+        "tutor_en": "Sure, I can send everything by Friday. Can we split the payment in two?",
+        "tutor_fr": "Bien sûr, je peux tout envoyer d'ici vendredi. On peut diviser le paiement en deux ?",
+        "hint_fr": "Accepte de diviser en deux : la moitié maintenant, la moitié au lancement.",
+        "accepted_en": [
+          "Yes, half now and half at launch. Does that work for you?",
+          "Yes, half now and half at launch.",
+          "Sure, half now and half at launch. Does that work?",
+          "Yes, we can split it in two. Half now, half at launch.",
+          "Of course. Half now and half at launch."
+        ]
+      },
+      {
+        "tutor_en": "That works for me. We have a deal!",
+        "tutor_fr": "Ça me va. Marché conclu !",
+        "hint_fr": "Conclus (Deal !), remercie-la d'être souple et promets le devis mis à jour aujourd'hui.",
+        "accepted_en": [
+          "Deal! Thanks for being flexible. I'll send you the updated quote today.",
+          "Deal! Thanks for being flexible.",
+          "We have a deal. I'll send you the updated quote today.",
+          "Great, deal! I'll send the updated quote today.",
+          "Deal! I'll send you the new quote today."
+        ]
+      },
+      {
+        "tutor_en": "Great. I'm looking forward to seeing the first draft!",
+        "tutor_fr": "Super. J'ai hâte de voir la première version !",
+        "hint_fr": "Promets la première version dans deux semaines et dis à bientôt.",
+        "accepted_en": [
+          "You'll get the first draft in two weeks. Talk soon!",
+          "I'll send you the first draft in two weeks. Talk soon!",
+          "You'll have the first draft in two weeks.",
+          "The first draft will be ready in two weeks. Talk soon!",
+          "Two weeks. Talk soon!"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "Can you make me a discount?",
+      "right": "Can you give me a discount?",
+      "explain_fr": "« Faire une remise » ne se traduit pas par make. On dit give me a discount, ou I'd like a discount."
+    },
+    {
+      "wrong": "It's too much expensive for me.",
+      "right": "It's too expensive for me.",
+      "explain_fr": "Too se place juste devant l'adjectif : too expensive. On n'ajoute pas much entre les deux."
+    },
+    {
+      "wrong": "If you will send the photos, I can lower the price.",
+      "right": "If you send the photos, I can lower the price.",
+      "explain_fr": "Après if, on reste au présent : if you send, jamais if you will send."
+    },
+    {
+      "wrong": "It costs more that I thought.",
+      "right": "It costs more than I thought.",
+      "explain_fr": "Pour comparer, on dit than, jamais that."
+    },
+    {
+      "wrong": "The price is three thousand dollars HT.",
+      "right": "The price is three thousand dollars before tax.",
+      "explain_fr": "HT n'existe pas en anglais. Dis before tax, ou plus tax (« taxes en plus »)."
+    },
+    {
+      "wrong": "Eventually, I could offer you a discount.",
+      "right": "Maybe I could offer you a discount.",
+      "explain_fr": "Eventually veut dire « finalement », pas « éventuellement ». Pour « éventuellement », dis maybe ou possibly."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Can you make me a discount?",
+      "choices_en": [
+        "Can you do to me a discount?",
+        "Can you give me a discount?",
+        "Can you take me a discount?"
+      ],
+      "answer": 1,
+      "explain_fr": "On dit give a discount. Make a discount n'existe pas."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "eventually",
+      "choices_fr": [
+        "finalement",
+        "éventuellement",
+        "évidemment"
+      ],
+      "answer": 0,
+      "explain_fr": "Eventually veut dire « finalement ». Pour « éventuellement », dis maybe ou possibly."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est trop cher pour moi.",
+      "choices_en": [
+        "It's too much expensive for me.",
+        "It's very too expensive for me.",
+        "It's too expensive for me."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "If you will send the photos, I can lower the price.",
+      "choices_en": [
+        "If you sending the photos, I can lower the price.",
+        "If you are send the photos, I can lower the price.",
+        "If you send the photos, I can lower the price."
+      ],
+      "answer": 2,
+      "explain_fr": "Après if, on reste au présent : if you send."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "chance",
+      "choices_fr": [
+        "la chance (bonne fortune)",
+        "une occasion, une possibilité",
+        "un risque"
+      ],
+      "answer": 1,
+      "explain_fr": "Chance veut dire « occasion, possibilité » : Is there any chance of a discount? La chance (bonne fortune) se dit luck."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ça coûte plus que prévu.",
+      "choices_en": [
+        "It costs more than I planned.",
+        "It costs more that I planned.",
+        "It costs more as I planned."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "The price is three thousand dollars HT.",
+      "choices_en": [
+        "The price is three thousand dollars without tax HT.",
+        "The price is three thousand dollars off tax.",
+        "The price is three thousand dollars before tax."
+      ],
+      "answer": 2,
+      "explain_fr": "HT n'existe pas en anglais. Dis before tax, ou plus tax."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "assist",
+      "choices_fr": [
+        "assister à un événement",
+        "aider",
+        "assurer"
+      ],
+      "answer": 1,
+      "explain_fr": "Assist veut dire « aider ». Pour « assister à une réunion », dis attend a meeting."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Peut-être que je peux baisser un peu le prix.",
+      "choices_en": [
+        "Maybe I can lower the price a little.",
+        "Eventually I can lower the price a little.",
+        "Maybe I can to lower the price a little."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "It costs more that I thought.",
+      "choices_en": [
+        "It costs more as I thought.",
+        "It costs more than I thought.",
+        "It costs more of I thought."
+      ],
+      "answer": 1,
+      "explain_fr": "Pour comparer, on dit than, pas that."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "figure",
+      "choices_fr": [
+        "un visage",
+        "un dessin",
+        "un chiffre, un montant"
+      ],
+      "answer": 2,
+      "explain_fr": "Figure veut dire « chiffre, montant » : the final figure is 3,200 dollars. Pour « visage », dis face."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je peux commencer lundi si vous payez la moitié d'avance.",
+      "choices_en": [
+        "I can start Monday if you pay half upfront.",
+        "I can start Monday if you will pay half upfront.",
+        "I can start Monday if you paying half upfront."
+      ],
+      "answer": 0
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte la négociation avec Sarah : son budget, ce que tu as proposé et le prix final.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "That's a bit over my budget.",
+      "question_fr": "Que dit Sarah ?",
+      "choices_fr": [
+        "C'est exactement mon budget.",
+        "C'est un peu trop cher pour moi.",
+        "Je n'ai pas de budget."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "The best I can do is thirty-four hundred.",
+      "question_fr": "Que dit {name} ?",
+      "choices_fr": [
+        "C'est son meilleur prix : trois mille quatre cents.",
+        "{Il|Elle} accepte trois mille.",
+        "{Il|Elle} annule le projet."
+      ],
+      "answer": 0
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Sarah has about three thousand dollars to spend.",
+      "statement_fr": "Sarah a environ trois mille dollars à dépenser.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "{name} agrees to do it for three thousand.",
+      "statement_fr": "{name} accepte de le faire pour trois mille.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "What if we start with the basic version?"
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Let's meet in the middle."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "Is there any room for negotiation?",
+      "gap": "room",
+      "choices_en": [
+        "room",
+        "rule",
+        "roof"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "s-endings",
+      "heard": "quote",
+      "other": "quotes"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis que c'est un peu au-dessus de ton budget.",
+      "accepted_en": [
+        "That's a bit over my budget.",
+        "It's a bit over my budget.",
+        "That's a little over my budget.",
+        "It's a little over my budget.",
+        "That's a bit more than I planned.",
+        "That's a bit higher than I expected."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Propose de commencer par la version de base.",
+      "accepted_en": [
+        "What if we start with the basic version?",
+        "What if we start with the basic store?",
+        "What if we start with a basic version?",
+        "How about we start with the basic version?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "I'm afraid I can't go that low.",
+      "text_fr": "Je crains de ne pas pouvoir descendre aussi bas."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Le client demande trois mille. Ton dernier prix est trois mille quatre cents.",
+      "accepted_en": [
+        "The best I can do is thirty-four hundred.",
+        "The best I can do is thirty-four hundred dollars.",
+        "My best price is thirty-four hundred.",
+        "The lowest I can go is thirty-four hundred.",
+        "Thirty-four hundred is my absolute maximum."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu veux payer en deux fois.",
+      "accepted_en": [
+        "Can we split the payment in two?",
+        "Could we split the payment in two?",
+        "Can I pay in two parts?",
+        "Can I pay half now and half later?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Let's meet in the middle.",
+      "text_fr": "Coupons la poire en deux."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu conclus l'accord et tu remercies pour la souplesse.",
+      "accepted_en": [
+        "Deal! Thanks for being flexible.",
+        "Deal. Thanks for being flexible.",
+        "We have a deal. Thanks for being flexible.",
+        "It's a deal! Thank you for being flexible."
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "a quote",
+          "fr": "un devis"
+        },
+        {
+          "en": "a discount",
+          "fr": "une remise"
+        },
+        {
+          "en": "upfront",
+          "fr": "d'avance"
+        },
+        {
+          "en": "a deal",
+          "fr": "un accord"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "une remise",
+      "choices_en": [
+        "a receipt",
+        "a deposit",
+        "a discount"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "eventually",
+      "choices_fr": [
+        "éventuellement",
+        "évidemment",
+        "finalement"
+      ],
+      "answer": 2,
+      "explain_fr": "Eventually veut dire « finalement ». Pour « éventuellement », dis maybe ou possibly."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "un acompte",
+      "choices_en": [
+        "a deposit",
+        "an account",
+        "a discount"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "to exceed",
+          "fr": "dépasser"
+        },
+        {
+          "en": "to reduce",
+          "fr": "réduire"
+        },
+        {
+          "en": "to ensure",
+          "fr": "garantir"
+        },
+        {
+          "en": "to reply",
+          "fr": "répondre"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "chance",
+      "choices_fr": [
+        "la chance (bonne fortune)",
+        "une occasion, une possibilité",
+        "un risque"
+      ],
+      "answer": 1,
+      "explain_fr": "Chance veut dire « occasion, possibilité ». La chance (bonne fortune) se dit luck."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "le lancement",
+      "choices_en": [
+        "the launch",
+        "the lunch",
+        "the lounge"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Et si on commençait par la version de base ?",
+      "answer_en": "What if we start with the basic version?"
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Si vous envoyez les photos, je peux baisser le prix.",
+      "answer_en": "If you send the photos, I can lower the price."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "Could you do it for three thousand?",
+      "gap": "for",
+      "choices_en": [
+        "for",
+        "to",
+        "at"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "If you will pay now, I can start Monday.",
+      "choices_en": [
+        "If you paying now, I can start Monday.",
+        "If you pay now, I can start Monday.",
+        "If you pay now, I can to start Monday."
+      ],
+      "answer": 1,
+      "explain_fr": "Après if, on reste au présent : if you pay."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "Can you make me a discount?",
+      "choices_en": [
+        "Can you put me a discount?",
+        "Can you do me discount?",
+        "Can you give me a discount?"
+      ],
+      "answer": 2,
+      "explain_fr": "On dit give a discount. Make a discount n'existe pas."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "It's too much expensive.",
+      "choices_en": [
+        "It's too expensive.",
+        "It's very too expensive.",
+        "It's too many expensive."
+      ],
+      "answer": 0,
+      "explain_fr": "Too se place juste devant l'adjectif : too expensive."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Et si on divisait le paiement en deux ?",
+      "choices_en": [
+        "What if we will split the payment in two?",
+        "What if we split the payment in two?",
+        "What if we splitting the payment in two?"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je ne peux pas aller plus bas.",
+      "choices_en": [
+        "I can't go more low.",
+        "I don't can go lower.",
+        "I can't go any lower."
+      ],
+      "answer": 2
+    }
+  ],
+  "culture_fr": "Aux États-Unis, on marchande rarement en magasin. Pour un service (un site web, des travaux), discuter le prix est normal, à condition de rester poli : a bit, I'm afraid et what if adoucissent la discussion. Les montants se disent souvent en centaines : thirty-four hundred pour 3 400 $. Et les prix s'affichent presque toujours sans la taxe de vente, qui s'ajoute à la caisse.",
+  "tip_ids": [
+    "tip-precise-specify-103",
+    "tip-take-decision-105",
+    "tip-its-a-deal-264",
+    "tip-ballpark-265"
+  ],
+  "mission_ids": []
+}

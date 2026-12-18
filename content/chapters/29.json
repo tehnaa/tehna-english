@@ -1,0 +1,1746 @@
+{
+  "number": 29,
+  "level": "A2",
+  "title_fr": "Sortir",
+  "title_en": "Going out",
+  "can_do_fr": "Je sais inviter, accepter et refuser",
+  "vocab": [
+    "concert",
+    "protest",
+    "pub",
+    "event",
+    "joke",
+    "ski",
+    "tournament",
+    "ceremony",
+    "contest",
+    "decline",
+    "suppose",
+    "actor",
+    "musical",
+    "folk",
+    "ear",
+    "tap",
+    "owe",
+    "payment",
+    "purchase",
+    "convince",
+    "avoid",
+    "possibly",
+    "nevertheless",
+    "despite",
+    "immediately",
+    "conversation",
+    "desire",
+    "director",
+    "athlete",
+    "point",
+    "finger",
+    "section",
+    "hire",
+    "exchange",
+    "specifically",
+    "therefore",
+    "assure",
+    "photo",
+    "major",
+    "alive"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Jess",
+        "persona_id": "jess",
+        "voice": "af_heart"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      },
+      {
+        "name": "Oliver",
+        "persona_id": "oliver",
+        "voice": "bm_george"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Jess",
+        "en": "Hey {name}! Wanna grab a drink after class?",
+        "fr": "Salut {name} ! Ça te dit d'aller boire un verre après les cours ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "I'm down! Where do you wanna go?",
+        "fr": "Je suis {partant|partante} ! Tu veux aller où ?"
+      },
+      {
+        "speaker": "Jess",
+        "en": "There's a new pub on Bedford Avenue. They have live music tonight.",
+        "fr": "Il y a un nouveau pub sur Bedford Avenue. Ils ont de la musique live ce soir."
+      },
+      {
+        "speaker": "Oliver",
+        "en": "Sorry, guys, I can't make it. I have an exam tomorrow.",
+        "fr": "Désolé, les gars, je ne peux pas venir. J'ai un examen demain."
+      },
+      {
+        "speaker": "Jess",
+        "en": "Aw, that's too bad! Maybe next time?",
+        "fr": "Oh, dommage ! Peut-être la prochaine fois ?"
+      },
+      {
+        "speaker": "Oliver",
+        "en": "Definitely! Have fun, and send me a photo.",
+        "fr": "Sans faute ! Amusez-vous bien, et envoyez-moi une photo."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Will do! What time should we meet?",
+        "fr": "Promis ! On se retrouve à quelle heure ?"
+      },
+      {
+        "speaker": "Jess",
+        "en": "How about eight o'clock? Is that OK for you?",
+        "fr": "Et si on disait huit heures ? Ça te va ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Eight is perfect. Sounds good!",
+        "fr": "Huit heures, c'est parfait. Ça marche !"
+      },
+      {
+        "speaker": "Jess",
+        "en": "Great! The first round is on me.",
+        "fr": "Super ! La première tournée, c'est pour moi."
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Wanna grab a drink after class?",
+      "question_fr": "Que demande Jess ?",
+      "choices_fr": [
+        "Tu veux prendre un verre après les cours ?",
+        "Tu veux manger après les cours ?",
+        "Tu veux étudier après les cours ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm down!",
+      "question_fr": "Que répond {name} ?",
+      "choices_fr": [
+        "Je suis {fatigué|fatiguée} !",
+        "Je suis {partant|partante} !",
+        "Je suis en retard !"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Oliver can come to the pub.",
+      "statement_fr": "Oliver peut venir au pub.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I have an exam tomorrow.",
+      "question_fr": "Pourquoi Oliver refuse-t-il ?",
+      "choices_fr": [
+        "Il a un rendez-vous demain.",
+        "Il a un cours demain.",
+        "Il a un examen demain."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess and {name} will meet at eight.",
+      "statement_fr": "Jess et {name} vont se retrouver à huit heures.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Maybe next time?",
+      "question_fr": "Que propose Jess à Oliver ?",
+      "choices_fr": [
+        "Peut-être demain ?",
+        "Peut-être la prochaine fois ?",
+        "Peut-être jamais ?"
+      ],
+      "answer": 1
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess invites {name} for a drink.",
+      "statement_fr": "Jess invite {name} à prendre un verre.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} says no to the invitation.",
+      "statement_fr": "{name} refuse l'invitation.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The new pub is on Bedford Avenue.",
+      "statement_fr": "Le nouveau pub est sur Bedford Avenue.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "There is live music at the pub tonight.",
+      "statement_fr": "Il y a de la musique live au pub ce soir.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Oliver is free tonight.",
+      "statement_fr": "Oliver est libre ce soir.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Oliver wants a photo.",
+      "statement_fr": "Oliver veut une photo.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "They decide to meet at nine.",
+      "statement_fr": "Ils décident de se retrouver à neuf heures.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess says the first round is on {name}.",
+      "statement_fr": "Jess dit que la première tournée est pour {name}.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I can't make it.",
+      "question_fr": "Que dit Oliver ?",
+      "choices_fr": [
+        "Je n'ai pas envie.",
+        "Je ne peux pas venir.",
+        "Je ne sais pas où c'est."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "The first round is on me.",
+      "question_fr": "Que dit Jess à la fin ?",
+      "choices_fr": [
+        "La première tournée est trop chère.",
+        "La première tournée est à toi.",
+        "Je paie la première tournée."
+      ],
+      "answer": 2
+    }
+  ],
+  "chunks": [
+    {
+      "en": "Wanna grab a drink?",
+      "fr": "Ça te dit d'aller boire un verre ?",
+      "note_fr": "Wanna veut dire want to. C'est la façon la plus courante d'inviter à l'oral. Grab a drink veut dire « prendre un verre » sans se prendre la tête."
+    },
+    {
+      "en": "I'm down!",
+      "fr": "Je suis {partant|partante} !",
+      "note_fr": "C'est une façon cool d'accepter. Tu peux aussi dire I'm in! ou Count me in!"
+    },
+    {
+      "en": "Sounds good!",
+      "fr": "Ça marche !",
+      "note_fr": "La réponse parfaite à un plan. Elle marche pour presque tout : une heure, un lieu, une idée."
+    },
+    {
+      "en": "How about eight o'clock?",
+      "fr": "Et si on disait huit heures ?",
+      "note_fr": "How about + une heure ou une idée sert à proposer. How about Friday? How about pizza?"
+    },
+    {
+      "en": "I can't make it.",
+      "fr": "Je ne peux pas venir.",
+      "note_fr": "Make it veut dire « réussir à venir ». C'est poli, et tu n'as pas besoin de donner une raison."
+    },
+    {
+      "en": "Maybe next time.",
+      "fr": "Peut-être la prochaine fois.",
+      "note_fr": "Pas de the devant next time. Après un refus, ça montre que tu n'es pas fâché."
+    },
+    {
+      "en": "I'm not really in the mood.",
+      "fr": "Je n'ai pas trop envie.",
+      "note_fr": "In the mood veut dire « avoir envie ». Avec not really, ça reste doux."
+    },
+    {
+      "en": "It's on me.",
+      "fr": "C'est pour moi.",
+      "note_fr": "On me veut dire « c'est moi qui paie ». On entend aussi My treat!"
+    },
+    {
+      "en": "Let's split the check.",
+      "fr": "On partage l'addition.",
+      "note_fr": "Aux États-Unis, l'addition se dit the check. Tu peux aussi demander au serveur : Can we split it? C'est très courant."
+    },
+    {
+      "en": "Thanks for inviting me!",
+      "fr": "Merci de m'avoir {invité|invitée} !",
+      "note_fr": "Après thanks for, le verbe prend -ing : thanks for inviting, thanks for coming."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "Wanna grab a drink?",
+      "text_fr": "Ça te dit d'aller boire un verre ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm down!",
+      "choices_fr": [
+        "Je suis {partant|partante} !",
+        "Je suis {fatigué|fatiguée} !",
+        "Je suis en retard !"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Invite quelqu'un à prendre un verre.",
+      "accepted_en": [
+        "Wanna grab a drink?",
+        "Do you wanna grab a drink?",
+        "Want to grab a drink?",
+        "Do you want to grab a drink?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ça marche !",
+      "choices_en": [
+        "Sounds bad!",
+        "Sounds good!",
+        "Sounds lost!"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I'm down!",
+      "text_fr": "Je suis {partant|partante} !"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "How about eight o'clock?",
+      "choices_fr": [
+        "On se voit à huit jours ?",
+        "Et si on disait huit heures ?",
+        "Il est huit heures et demie ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu es {partant|partante}.",
+      "accepted_en": [
+        "I'm down!",
+        "I'm in!",
+        "Sounds good!",
+        "I'm down."
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I can't make it.",
+      "text_fr": "Je ne peux pas venir."
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Wanna grab a drink?",
+          "fr": "Ça te dit d'aller boire un verre ?"
+        },
+        {
+          "en": "I'm down!",
+          "fr": "Je suis {partant|partante} !"
+        },
+        {
+          "en": "Sounds good!",
+          "fr": "Ça marche !"
+        },
+        {
+          "en": "I can't make it.",
+          "fr": "Je ne peux pas venir."
+        }
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Maybe next time.",
+      "choices_fr": [
+        "Peut-être demain.",
+        "Peut-être jamais.",
+        "Peut-être la prochaine fois."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je ne peux pas venir.",
+      "choices_en": [
+        "I don't can come.",
+        "I can't make it.",
+        "I no can make."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Refuse poliment une invitation.",
+      "accepted_en": [
+        "Sorry, I can't make it.",
+        "Sorry, I can't.",
+        "I'd love to, but I can't.",
+        "Maybe next time."
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Maybe next time.",
+      "text_fr": "Peut-être la prochaine fois."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm not really in the mood.",
+      "choices_fr": [
+        "Je n'ai pas trop envie.",
+        "Je ne suis pas à l'heure.",
+        "Je ne suis pas à la maison."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu n'as pas trop envie.",
+      "accepted_en": [
+        "I'm not really in the mood.",
+        "I'm not in the mood.",
+        "I'm not really in the mood tonight."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est pour moi (je paie).",
+      "choices_en": [
+        "It's of me.",
+        "It's for me.",
+        "It's on me."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Let's split the check.",
+      "text_fr": "On partage l'addition."
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "It's on me.",
+          "fr": "C'est pour moi."
+        },
+        {
+          "en": "Let's split the check.",
+          "fr": "On partage l'addition."
+        },
+        {
+          "en": "Maybe next time.",
+          "fr": "Peut-être la prochaine fois."
+        },
+        {
+          "en": "Thanks for inviting me!",
+          "fr": "Merci de m'avoir {invité|invitée} !"
+        }
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Remercie pour l'invitation.",
+      "accepted_en": [
+        "Thanks for inviting me!",
+        "Thank you for inviting me!",
+        "Thanks for the invitation!"
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Thanks for inviting me!",
+      "choices_fr": [
+        "Merci d'être venu !",
+        "Merci de m'avoir {invité|invitée} !",
+        "Merci pour le cadeau !"
+      ],
+      "answer": 1
+    }
+  ],
+  "pattern": {
+    "title_fr": "Inviter, accepter, refuser",
+    "explain_fr": "Pour inviter, dis Wanna + verbe ? ou Let's + verbe. Pour accepter, dis I'm down ou Sounds good ; pour refuser, dis Sorry, I can't, puis la raison avec but ou because (I'd love to, but I have an exam).",
+    "examples": [
+      {
+        "en": "Wanna grab a drink?",
+        "fr": "Ça te dit d'aller boire un verre ?"
+      },
+      {
+        "en": "Let's go to the concert.",
+        "fr": "Allons au concert."
+      },
+      {
+        "en": "How about Friday night?",
+        "fr": "Et si on disait vendredi soir ?"
+      },
+      {
+        "en": "I'm down!",
+        "fr": "Je suis {partant|partante} !"
+      },
+      {
+        "en": "Sorry, I can't make it.",
+        "fr": "{Désolé|Désolée}, je ne peux pas venir."
+      },
+      {
+        "en": "I'd love to, but I have an exam.",
+        "fr": "J'aimerais bien, mais j'ai un examen."
+      },
+      {
+        "en": "I can't, because I'm busy.",
+        "fr": "Je ne peux pas, parce que je suis {occupé|occupée}."
+      },
+      {
+        "en": "Maybe next time.",
+        "fr": "Peut-être la prochaine fois."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Ça te dit d'aller boire un verre ?",
+      "answer_en": "Wanna grab a drink?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Let's go to the concert.",
+      "gap": "go",
+      "choices_en": [
+        "go",
+        "going",
+        "went"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : ça te dit d'aller au théâtre ?",
+      "accepted_en": [
+        "Wanna go to the theater?",
+        "Do you wanna go to the theater?",
+        "Do you want to go to the theater?",
+        "Want to go to the theater?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis {partant|partante} !",
+      "choices_en": [
+        "I'm up!",
+        "I'm down!",
+        "I'm done!"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I can't to come tonight.",
+      "choices_en": [
+        "I can't come tonight.",
+        "I can't coming tonight.",
+        "I don't can come tonight."
+      ],
+      "answer": 0,
+      "explain_fr": "Après can't, le verbe est tout simple, sans to."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "{Désolé|Désolée}, je ne peux pas venir.",
+      "answer_en": "Sorry, I can't make it."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Sorry, I can't make it.",
+      "gap": "can't",
+      "choices_en": [
+        "can",
+        "can't",
+        "cannot"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu es {partant|partante} pour le concert.",
+      "accepted_en": [
+        "I'm down for the concert.",
+        "I'm down!",
+        "I'm in for the concert.",
+        "Sounds good, I'm down for the concert."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Et si on allait skier samedi ?",
+      "choices_en": [
+        "How about ski on Saturday?",
+        "How about to ski on Saturday?",
+        "How about skiing on Saturday?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I would love, but I have an exam.",
+      "choices_en": [
+        "I'd love, but I have an exam.",
+        "I'd love to, but I have an exam.",
+        "I love to, but I have an exam."
+      ],
+      "answer": 1,
+      "explain_fr": "I'd love to se termine toujours par to. Le verbe est sous-entendu : I'd love to, but..."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Peut-être la prochaine fois.",
+      "answer_en": "Maybe next time."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'aimerais bien, mais je suis {occupé|occupée}.",
+      "accepted_en": [
+        "I'd love to, but I'm busy.",
+        "I'd love to, but I'm really busy.",
+        "I'd love to, but I'm busy tonight."
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I'd love to, but I'm tired.",
+      "gap": "but",
+      "choices_en": [
+        "but",
+        "because",
+        "so"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "On se retrouve à huit heures ?",
+      "choices_en": [
+        "How is eight o'clock?",
+        "How about at eight o'clock?",
+        "How about eight o'clock?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je n'ai pas trop envie de sortir ce soir.",
+      "accepted_en": [
+        "I'm not really in the mood.",
+        "I'm not really in the mood to go out tonight.",
+        "I'm not in the mood tonight.",
+        "I'm not really in the mood tonight."
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I don't can come tomorrow.",
+      "choices_en": [
+        "I no can come tomorrow.",
+        "I can't come tomorrow.",
+        "I can't to come tomorrow."
+      ],
+      "answer": 1,
+      "explain_fr": "Pour dire « je ne peux pas », on dit I can't. On n'ajoute pas do."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je te dois dix dollars.",
+      "answer_en": "I owe you ten dollars."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est moi qui invite.",
+      "choices_en": [
+        "It's in me.",
+        "It's for me.",
+        "It's on me."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : on partage l'addition ?",
+      "accepted_en": [
+        "Let's split the check.",
+        "Should we split the check?",
+        "Can we split the check?",
+        "Wanna split the check?"
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "There's a folk concert tonight.",
+      "gap": "concert",
+      "choices_en": [
+        "concert",
+        "contest",
+        "concern"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suppose que oui.",
+      "choices_en": [
+        "I support so.",
+        "I suppose so.",
+        "I suppress so."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : {désolé|désolée}, je dois décliner l'invitation.",
+      "accepted_en": [
+        "Sorry, I have to decline.",
+        "I have to decline.",
+        "I'm sorry, but I have to decline.",
+        "I have to decline the invitation."
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Il y a un tournoi de basket samedi.",
+      "answer_en": "There's a basketball tournament on Saturday."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je ne suis pas libre ce soir.",
+      "choices_en": [
+        "I don't free tonight.",
+        "I'm not free this evening night.",
+        "I'm not free tonight."
+      ],
+      "answer": 2
+    }
+  ],
+  "sound": {
+    "contrast_id": "can-cant",
+    "tip_fr": "À l'oral, can est très court et faible : « kn ». Can't est long et fort, avec une vraie voyelle et un t à la fin. Pour ne pas te tromper, écoute la voyelle : courte, c'est « je peux » ; longue, c'est « je ne peux pas ». Et si la phrase est négative, la voyelle est plus nette.",
+    "words": [
+      "can",
+      "can't",
+      "I can come",
+      "I can't come",
+      "we can go",
+      "we can't go"
+    ],
+    "sentences": [
+      "I can come, but I can't stay late.",
+      "Sorry, I can't make it tonight.",
+      "Yes, I can come on Friday.",
+      "We can't go, but you can!"
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "Do you want to grab a drink?",
+      "natural": "Wanna grab a drink?",
+      "tip_fr": "On saute souvent Do you, et want to devient « wanna ». C'est la forme à retenir pour inviter."
+    },
+    {
+      "careful": "What are you doing tonight?",
+      "natural": "Whatcha doin' tonight?",
+      "tip_fr": "What are you se colle en « whatcha », et le g de doing tombe : « doin' »."
+    },
+    {
+      "careful": "Let me know.",
+      "natural": "Lemme know.",
+      "tip_fr": "Let me devient « lemme ». C'est ce que tu dis pour finir une invitation."
+    },
+    {
+      "careful": "See you later.",
+      "natural": "See ya later.",
+      "tip_fr": "You devient « ya », très léger. Tu peux aussi dire juste « Later! »."
+    },
+    {
+      "careful": "Sure, I can come.",
+      "natural": "Sure, I kn come.",
+      "tip_fr": "Can, quand c'est « je peux », est presque muet : « kn ». Can't, lui, reste long et clair."
+    },
+    {
+      "careful": "I've got to go.",
+      "natural": "I gotta go.",
+      "tip_fr": "I've got to devient « I gotta ». Pratique pour quitter une soirée."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Jess te demande : « Wanna grab a drink? » Tu es {partant|partante}.",
+      "accepted_en": [
+        "I'm down!",
+        "Sure, I'm down!",
+        "Sounds good!",
+        "Yes, I'd love to!",
+        "I'm down. Where?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux inviter Jess à prendre un verre.",
+      "accepted_en": [
+        "Wanna grab a drink?",
+        "Do you wanna grab a drink?",
+        "Want to grab a drink?",
+        "Do you want to grab a drink?",
+        "Wanna grab a drink, Jess?"
+      ]
+    },
+    {
+      "prompt_fr": "Oliver t'invite au cinéma, mais tu ne peux pas. Refuse poliment.",
+      "accepted_en": [
+        "Sorry, I can't make it.",
+        "Sorry, I can't.",
+        "I'd love to, but I can't.",
+        "Sorry, I can't make it. Maybe next time?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu refuses et tu dis peut-être la prochaine fois.",
+      "accepted_en": [
+        "Maybe next time.",
+        "Maybe next time!",
+        "Maybe next time?",
+        "Maybe another time."
+      ]
+    },
+    {
+      "prompt_fr": "Tu proposes de se retrouver à huit heures.",
+      "accepted_en": [
+        "How about eight o'clock?",
+        "How about eight?",
+        "Let's meet at eight.",
+        "Let's meet at eight o'clock."
+      ]
+    },
+    {
+      "prompt_fr": "Tu demandes à quelle heure vous vous retrouvez.",
+      "accepted_en": [
+        "What time should we meet?",
+        "What time are we meeting?",
+        "What time do we meet?",
+        "When should we meet?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu n'as pas trop envie de sortir. Dis-le.",
+      "accepted_en": [
+        "I'm not really in the mood.",
+        "I'm not in the mood.",
+        "I'm not really in the mood to go out.",
+        "I have no desire to go out tonight."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux payer la tournée.",
+      "accepted_en": [
+        "It's on me.",
+        "It's on me!",
+        "This round is on me.",
+        "The first round is on me."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux partager l'addition.",
+      "accepted_en": [
+        "Let's split the check.",
+        "Can we split the check?",
+        "Let's split it.",
+        "Should we split the check?"
+      ]
+    },
+    {
+      "prompt_fr": "Jess te demande quelle musique tu aimes. Tu dis que tu aimes tout, mais surtout le folk.",
+      "accepted_en": [
+        "I like all kinds of music, but folk specifically.",
+        "I like everything, but folk specifically.",
+        "I like all music, but especially folk.",
+        "I like folk music the most."
+      ]
+    },
+    {
+      "prompt_fr": "La musique était très forte hier soir. Tu dis que tes oreilles te font mal.",
+      "accepted_en": [
+        "The music was so loud, my ears hurt!",
+        "It was so loud, my ears hurt!",
+        "My ears hurt. The music was so loud!",
+        "My ears hurt!"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux échanger ton numéro avec une nouvelle amie.",
+      "accepted_en": [
+        "Let's exchange numbers.",
+        "Can we exchange numbers?",
+        "Wanna exchange numbers?",
+        "Can I get your number?"
+      ]
+    }
+  ],
+  "dictation": [
+    "Wanna grab a drink after class?",
+    "There's a folk concert at the pub tonight.",
+    "Sorry, I can't make it. I have a major exam.",
+    "Let's avoid downtown. There's a protest tonight.",
+    "The ceremony starts at six, so let's meet at five.",
+    "I owe you ten dollars for the tickets.",
+    "Fingers crossed! I hope the weather is nice.",
+    "I'm tired. Nevertheless, I'll come for one drink.",
+    "He's an actor, and he's in a musical downtown.",
+    "We had a great conversation at the pub.",
+    "There's no point in staying home on Friday night.",
+    "Despite the rain, the concert was great."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "jess",
+      "text_en": "Hi {name}, it's Jess! There's a small basketball tournament on Saturday, and the athletes are all students from our school. Wanna come with us? We can get a pizza after the game. What kind, specifically? Tell me what you like!",
+      "text_fr": "Salut {name}, c'est Jess ! Il y a un petit tournoi de basket samedi, et les joueurs sont tous des étudiants de notre école. Ça te dit de venir avec nous ? On peut manger une pizza après le match. Laquelle, précisément ? Dis-moi ce que tu aimes !",
+      "expected_keywords": [
+        "pizza",
+        "pepperoni",
+        "cheese",
+        "mushrooms",
+        "vegetarian",
+        "margherita",
+        "like",
+        "love"
+      ]
+    },
+    {
+      "persona_id": "priya",
+      "text_en": "Hey {name}, Priya here! There's a folk concert in the park on Sunday. I could possibly get two tickets, but I need to make the purchase immediately. Each ticket is twenty dollars, and I'll send you the payment details. Can you come? Let me know!",
+      "text_fr": "Salut {name}, c'est Priya ! Il y a un concert folk dans le parc dimanche. Je pourrais peut-être avoir deux billets, mais je dois les acheter tout de suite. Chaque billet coûte vingt dollars, et je t'enverrai les infos pour le paiement. Tu peux venir ? Dis-moi !",
+      "expected_keywords": [
+        "can",
+        "yes",
+        "no",
+        "sure",
+        "come",
+        "sorry",
+        "concert",
+        "busy"
+      ]
+    },
+    {
+      "persona_id": "oliver",
+      "text_en": "Hi {name}, Oliver here. Sorry about last night. I wanted to come, but I had to study. My cousin hired a band for his birthday on Friday. Do you wanna come? Or do you want to see a movie at the theater? The director is famous, and the actors are great. Tell me what you think!",
+      "text_fr": "Salut {name}, c'est Oliver. Désolé pour hier soir. Je voulais venir, mais j'ai dû réviser. Mon cousin a engagé un groupe pour son anniversaire vendredi. Tu veux venir ? Ou tu préfères voir un film au cinéma ? Le réalisateur est célèbre, et les acteurs sont super. Dis-moi ce que tu en penses !",
+      "expected_keywords": [
+        "Friday",
+        "band",
+        "film",
+        "movie",
+        "party",
+        "birthday",
+        "prefer",
+        "come"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "announcement",
+    "text_en": "Friday Night at The Corner Pub! Our monthly open mic event is back. Come at eight o'clock for live music, jokes and poetry. Folk, rock, rap: all styles are welcome! Want to play? Sign up at the bar before seven. There's a small contest, and the winner gets a free dinner for two. Entry is free. Tap to pay at the bar (cash is OK too). Our back section fills up fast, so come early. Please avoid taking photos during the show. Friday nights are alive in Brooklyn, so bring your friends!",
+    "text_fr": "Vendredi soir au Corner Pub ! Notre soirée micro ouvert du mois est de retour. Venez à huit heures pour de la musique live, des blagues et de la poésie. Folk, rock, rap : tous les styles sont les bienvenus ! Envie de jouer ? Inscrivez-vous au bar avant sept heures. Il y a un petit concours, et le gagnant remporte un dîner pour deux. L'entrée est gratuite. Payez par carte sans contact au bar (le liquide est accepté aussi). Le fond de la salle se remplit vite, alors venez tôt. Merci d'éviter les photos pendant le spectacle. Les vendredis soir, Brooklyn est plein de vie : venez avec vos amis !",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "À quelle heure commence la soirée ?",
+        "choices_en": [
+          "At seven o'clock.",
+          "At nine o'clock.",
+          "At eight o'clock."
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Entry is free.",
+        "statement_fr": "L'entrée est gratuite.",
+        "answer": true
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "You can only play folk music.",
+        "statement_fr": "On peut seulement jouer du folk.",
+        "answer": false
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "Sign up at the bar before seven.",
+        "question_fr": "Que faut-il faire avant sept heures pour jouer ?",
+        "choices_fr": [
+          "Réserver une table.",
+          "S'inscrire au bar.",
+          "Payer l'entrée."
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The winner of the contest gets a free dinner for two.",
+        "statement_fr": "Le gagnant du concours gagne un dîner gratuit pour deux.",
+        "answer": true
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "Our back section fills up fast.",
+        "question_fr": "Que dit l'annonce sur le fond de la salle ?",
+        "choices_fr": [
+          "Le fond de la salle se remplit vite.",
+          "Le bar ferme tôt.",
+          "La salle est souvent vide."
+        ],
+        "answer": 0
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "You can take photos during the show.",
+        "statement_fr": "On peut prendre des photos pendant le spectacle.",
+        "answer": false
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Dis : ça te dit d'y aller vendredi ?",
+        "accepted_en": [
+          "Wanna go on Friday?",
+          "Wanna go Friday?",
+          "Do you wanna go on Friday?",
+          "Want to go on Friday?",
+          "Do you want to go on Friday?"
+        ]
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "jess",
+    "scenario_en": "You are Jess, a funny student in New York. You invite {name} to a folk concert on Saturday night. Use casual spoken English, like wanna and sounds good. Speak slowly in short sentences. After the concert there is a party at a pub, but {name} has an exam on Monday, so {he|she} may want to leave early.",
+    "tutor_goal_en": "Help {name} accept an invitation (I'm down, sounds good), ask about the time, politely decline one part with a reason (I can't stay late because...), and thank you. Be patient and kind.",
+    "learner_goal_fr": "Jess t'invite à un concert folk samedi. Accepte, demande l'heure, refuse poliment de rester tard (tu as un examen lundi), puis remercie-la.",
+    "success_criteria": [
+      "{name} accepted the invitation with I'm down or Sounds good",
+      "{name} asked about the time or the place",
+      "{name} politely declined something and gave a reason",
+      "{name} thanked Jess for inviting {him|her}"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hey {name}! There's a folk concert on Saturday. Wanna come?",
+        "tutor_fr": "Salut {name} ! Il y a un concert folk samedi. Ça te dit de venir ?",
+        "learner_en": "I'm down! What time?",
+        "learner_fr": "Je suis {partant|partante} ! À quelle heure ?",
+        "accepted_en": [
+          "I'm down! What time?",
+          "I'm down! What time is it?",
+          "Sure, I'm down! What time?",
+          "Sounds good! What time?",
+          "I'm down. What time?"
+        ]
+      },
+      {
+        "tutor_en": "It starts at eight. How about we meet at seven thirty?",
+        "tutor_fr": "Ça commence à huit heures. Et si on se retrouvait à sept heures et demie ?",
+        "learner_en": "Sounds good! Where should we meet?",
+        "learner_fr": "Ça marche ! On se retrouve où ?",
+        "accepted_en": [
+          "Sounds good! Where should we meet?",
+          "Sounds good! Where do we meet?",
+          "Sounds good! Where?",
+          "OK, sounds good! Where should we meet?",
+          "Sounds good. Where should we meet?"
+        ]
+      },
+      {
+        "tutor_en": "Let's meet at the subway station. Our seats are in section B. My friend Marc wants to come too. Is that OK?",
+        "tutor_fr": "On se retrouve à la station de métro. Nos places sont dans la section B. Mon ami Marc veut venir aussi. Ça te va ?",
+        "learner_en": "Sure, no problem! The more, the merrier.",
+        "learner_fr": "Bien sûr, aucun problème ! Plus on est de fous, plus on rit.",
+        "accepted_en": [
+          "Sure, no problem! The more, the merrier.",
+          "Sure, no problem!",
+          "Of course! The more, the merrier.",
+          "Sure, that's fine!",
+          "No problem! Let's all go together."
+        ]
+      },
+      {
+        "tutor_en": "Great! After the concert, there's a party at a pub. Wanna stay?",
+        "tutor_fr": "Super ! Après le concert, il y a une fête dans un pub. Tu veux rester ?",
+        "learner_en": "I can't stay late. I have an exam on Monday.",
+        "learner_fr": "Je ne peux pas rester tard. J'ai un examen lundi.",
+        "accepted_en": [
+          "I can't stay late. I have an exam on Monday.",
+          "Sorry, I can't stay late. I have an exam on Monday.",
+          "I can't stay late because I have an exam on Monday.",
+          "I can't stay late. I have an exam.",
+          "Sorry, I can't stay late. I have an exam."
+        ]
+      },
+      {
+        "tutor_en": "Oh, that's too bad! How about just one drink?",
+        "tutor_fr": "Oh, dommage ! Et juste un verre ?",
+        "learner_en": "OK, one drink sounds good!",
+        "learner_fr": "OK, un verre, ça marche !",
+        "accepted_en": [
+          "OK, one drink sounds good!",
+          "OK, one drink sounds good.",
+          "OK, just one drink. I'm down!",
+          "Sure, one drink sounds good!",
+          "OK, one drink. I'm down!"
+        ]
+      },
+      {
+        "tutor_en": "Perfect! The tickets are twenty dollars. I paid already, so you owe me.",
+        "tutor_fr": "Parfait ! Les billets coûtent vingt dollars. J'ai déjà payé, donc tu me dois de l'argent.",
+        "learner_en": "No problem! Thanks for inviting me!",
+        "learner_fr": "Pas de souci ! Merci de m'avoir {invité|invitée} !",
+        "accepted_en": [
+          "No problem! Thanks for inviting me!",
+          "No problem! Thank you for inviting me!",
+          "Sure! Thanks for inviting me!",
+          "Thanks for inviting me!",
+          "No problem. Thanks for inviting me!"
+        ]
+      },
+      {
+        "tutor_en": "Deal! The first drink is on me. See you on Saturday!",
+        "tutor_fr": "Marché conclu ! Le premier verre est pour moi. À samedi !",
+        "learner_en": "See you on Saturday!",
+        "learner_fr": "À samedi !",
+        "accepted_en": [
+          "See you on Saturday!",
+          "See you Saturday!",
+          "See you then!",
+          "See you on Saturday, Jess!",
+          "See you!"
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hey {name}! There's a folk concert on Saturday. Wanna come?",
+        "tutor_fr": "Salut {name} ! Il y a un concert folk samedi. Ça te dit de venir ?",
+        "hint_fr": "Accepte et demande à quelle heure.",
+        "accepted_en": [
+          "I'm down! What time?",
+          "I'm down! What time is it?",
+          "Sure, I'm down! What time?",
+          "Sounds good! What time?",
+          "I'm down. What time?"
+        ]
+      },
+      {
+        "tutor_en": "It starts at eight. How about we meet at seven thirty?",
+        "tutor_fr": "Ça commence à huit heures. Et si on se retrouvait à sept heures et demie ?",
+        "hint_fr": "Dis que ça marche et demande où vous vous retrouvez.",
+        "accepted_en": [
+          "Sounds good! Where should we meet?",
+          "Sounds good! Where do we meet?",
+          "Sounds good! Where?",
+          "OK, sounds good! Where should we meet?",
+          "Sounds good. Where should we meet?"
+        ]
+      },
+      {
+        "tutor_en": "Let's meet at the subway station. Our seats are in section B. My friend Marc wants to come too. Is that OK?",
+        "tutor_fr": "On se retrouve à la station de métro. Nos places sont dans la section B. Mon ami Marc veut venir aussi. Ça te va ?",
+        "hint_fr": "Dis que ce n'est pas un problème.",
+        "accepted_en": [
+          "Sure, no problem! The more, the merrier.",
+          "Sure, no problem!",
+          "Of course! The more, the merrier.",
+          "Sure, that's fine!",
+          "No problem! Let's all go together."
+        ]
+      },
+      {
+        "tutor_en": "Great! After the concert, there's a party at a pub. Wanna stay?",
+        "tutor_fr": "Super ! Après le concert, il y a une fête dans un pub. Tu veux rester ?",
+        "hint_fr": "Dis que tu ne peux pas rester tard : examen lundi.",
+        "accepted_en": [
+          "I can't stay late. I have an exam on Monday.",
+          "Sorry, I can't stay late. I have an exam on Monday.",
+          "I can't stay late because I have an exam on Monday.",
+          "I can't stay late. I have an exam.",
+          "Sorry, I can't stay late. I have an exam."
+        ]
+      },
+      {
+        "tutor_en": "Oh, that's too bad! How about just one drink?",
+        "tutor_fr": "Oh, dommage ! Et juste un verre ?",
+        "hint_fr": "Accepte pour un seul verre.",
+        "accepted_en": [
+          "OK, one drink sounds good!",
+          "OK, one drink sounds good.",
+          "OK, just one drink. I'm down!",
+          "Sure, one drink sounds good!",
+          "OK, one drink. I'm down!"
+        ]
+      },
+      {
+        "tutor_en": "Perfect! The tickets are twenty dollars. I paid already, so you owe me.",
+        "tutor_fr": "Parfait ! Les billets coûtent vingt dollars. J'ai déjà payé, donc tu me dois de l'argent.",
+        "hint_fr": "Dis que ce n'est pas un problème et remercie Jess.",
+        "accepted_en": [
+          "No problem! Thanks for inviting me!",
+          "No problem! Thank you for inviting me!",
+          "Sure! Thanks for inviting me!",
+          "Thanks for inviting me!",
+          "No problem. Thanks for inviting me!"
+        ]
+      },
+      {
+        "tutor_en": "Deal! The first drink is on me. See you on Saturday!",
+        "tutor_fr": "Marché conclu ! Le premier verre est pour moi. À samedi !",
+        "hint_fr": "Dis à samedi à Jess.",
+        "accepted_en": [
+          "See you on Saturday!",
+          "See you Saturday!",
+          "See you then!",
+          "See you on Saturday, Jess!",
+          "See you!"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "I can't to come tonight.",
+      "right": "I can't come tonight.",
+      "explain_fr": "Après can et can't, le verbe est tout simple, sans to. C'est comme pouvoir en français : « je ne peux pas venir »."
+    },
+    {
+      "wrong": "Do you want come with us?",
+      "right": "Do you want to come with us?",
+      "explain_fr": "Après want, il faut to : want to come. À l'oral, ça devient wanna : Wanna come with us?"
+    },
+    {
+      "wrong": "I invite you.",
+      "right": "It's on me.",
+      "explain_fr": "En français, « je t'invite » veut aussi dire « c'est moi qui paie ». En anglais, I invite you parle d'un événement. Pour payer, dis It's on me ou My treat."
+    },
+    {
+      "wrong": "Maybe the next time.",
+      "right": "Maybe next time.",
+      "explain_fr": "Pas de the devant next time, comme devant last week. Maybe next time, c'est tout."
+    },
+    {
+      "wrong": "Let's take a drink.",
+      "right": "Let's grab a drink.",
+      "explain_fr": "Take a drink veut dire « boire une gorgée ». Pour « prendre un verre » entre amis, dis grab a drink ou have a drink."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I can't to come tonight.",
+      "choices_en": [
+        "I can't come tonight.",
+        "I can't coming tonight.",
+        "I don't can come tonight."
+      ],
+      "answer": 0,
+      "explain_fr": "Après can't, le verbe est tout simple, sans to."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu veux venir ?",
+      "choices_en": [
+        "Do you want come?",
+        "Do you want to come?",
+        "Do you want coming?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je t'invite (c'est moi qui paie).",
+      "choices_en": [
+        "It's on me.",
+        "I invite you.",
+        "I'm inviting your."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "false_friend",
+      "word_en": "attend",
+      "choices_fr": [
+        "attendre",
+        "assister à",
+        "attirer"
+      ],
+      "answer": 1,
+      "explain_fr": "Attend veut dire « assister à » : attend a concert. Pour « attendre », on dit wait."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Maybe the next time.",
+      "choices_en": [
+        "Maybe in next time.",
+        "Maybe next time.",
+        "Maybe at the next time."
+      ],
+      "answer": 1,
+      "explain_fr": "Pas de the devant next time."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Allons prendre un verre.",
+      "choices_en": [
+        "Let's take a drink.",
+        "Let's grab a drink.",
+        "Let's catch a drink."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Do you want come to the concert?",
+      "choices_en": [
+        "Do you want to come to the concert?",
+        "Do you wanting come to the concert?",
+        "Do you want coming to the concert?"
+      ],
+      "answer": 0,
+      "explain_fr": "Après want, on met to : want to come."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je ne peux pas venir.",
+      "choices_en": [
+        "I don't can come.",
+        "I can't to come.",
+        "I can't come."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "false_friend",
+      "word_en": "actually",
+      "choices_fr": [
+        "actuellement",
+        "en fait",
+        "activement"
+      ],
+      "answer": 1,
+      "explain_fr": "Actually veut dire « en fait ». Actuellement se dit currently."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I am agree, let's go.",
+      "choices_en": [
+        "I agree, let's go.",
+        "I am agreed, let's go.",
+        "I do agree me, let's go."
+      ],
+      "answer": 0,
+      "explain_fr": "Agree est un verbe : pas de am devant."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "{Désolé|Désolée}, je suis {pris|prise} ce soir.",
+      "choices_en": [
+        "Sorry, I'm taken tonight.",
+        "Sorry, I'm busy tonight.",
+        "Sorry, I'm caught tonight."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Wanna to come with us?",
+      "choices_en": [
+        "Wanna coming with us?",
+        "Wanna come with us?",
+        "Want to come with us to?"
+      ],
+      "answer": 1,
+      "explain_fr": "Wanna veut déjà dire want to : on n'ajoute pas to."
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Invite un ami à une soirée, puis imagine qu'il refuse poliment. Dis ce que tu réponds.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ],
+    "sentences": [
+      "Wanna grab a drink after class?",
+      "I'm down! What time should we meet?",
+      "Sorry, I can't make it. I have an exam tomorrow.",
+      "Oliver can't come, but he said maybe next time.",
+      "Jess invited me to a pub, and I said yes. We're meeting at eight.",
+      "Jess invited me to a concert. I said yes, but I can't stay late, so we decided to have just one drink."
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "I can't make it.",
+      "question_fr": "Que dit-on ?",
+      "choices_fr": [
+        "Je ne sais pas.",
+        "Je ne peux pas venir.",
+        "Je n'ai pas faim."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Wanna grab a drink after class?",
+      "choices_fr": [
+        "Tu veux étudier après les cours ?",
+        "Tu as cours après le verre ?",
+        "Tu veux prendre un verre après les cours ?"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Oliver has an exam tomorrow.",
+      "statement_fr": "Oliver a un examen demain.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Jess and {name} meet at nine.",
+      "statement_fr": "Jess et {name} se retrouvent à neuf heures.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Sounds good!"
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Maybe next time."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "I'm down for the concert.",
+      "gap": "down",
+      "choices_en": [
+        "down",
+        "done",
+        "dawn"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "can-cant",
+      "heard": "I can go.",
+      "other": "I can't go."
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : je suis {partant|partante} !",
+      "accepted_en": [
+        "I'm down!",
+        "I'm in!",
+        "Sounds good!",
+        "I'm down."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Invite quelqu'un à prendre un verre.",
+      "accepted_en": [
+        "Wanna grab a drink?",
+        "Do you wanna grab a drink?",
+        "Want to grab a drink?",
+        "Do you want to grab a drink?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Sorry, I can't make it.",
+      "text_fr": "{Désolé|Désolée}, je ne peux pas venir."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Jess te demande : « Wanna come to the concert? » Tu ne peux pas.",
+      "accepted_en": [
+        "Sorry, I can't make it.",
+        "Sorry, I can't.",
+        "I'd love to, but I can't.",
+        "Sorry, I can't. Maybe next time?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Jess te dit : « Let's meet at eight. » Tu es d'accord.",
+      "accepted_en": [
+        "Sounds good!",
+        "Sounds good, see you then!",
+        "OK, see you at eight!",
+        "Perfect!"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "It's on me.",
+      "text_fr": "C'est pour moi."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Oliver te dit : « Maybe next time? » Tu réponds oui.",
+      "accepted_en": [
+        "Definitely!",
+        "Yes, definitely!",
+        "Sure, next time!",
+        "Sounds good, next time!"
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "concert",
+          "fr": "concert"
+        },
+        {
+          "en": "theater",
+          "fr": "cinéma, théâtre"
+        },
+        {
+          "en": "pub",
+          "fr": "bar"
+        },
+        {
+          "en": "event",
+          "fr": "événement"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "convaincre",
+      "choices_en": [
+        "convict",
+        "convince",
+        "convey"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "malgré",
+      "choices_en": [
+        "because",
+        "during",
+        "despite"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "attend",
+      "choices_fr": [
+        "attendre",
+        "assister à",
+        "attirer"
+      ],
+      "answer": 1,
+      "explain_fr": "Attend veut dire « assister à » : attend a concert. Pour « attendre », on dit wait."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "par conséquent",
+      "choices_en": [
+        "therefore",
+        "there",
+        "therapy"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "assurer, garantir",
+      "choices_en": [
+        "assume",
+        "assist",
+        "assure"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "joke",
+          "fr": "blague"
+        },
+        {
+          "en": "contest",
+          "fr": "concours"
+        },
+        {
+          "en": "ski",
+          "fr": "skier"
+        },
+        {
+          "en": "tournament",
+          "fr": "tournoi"
+        },
+        {
+          "en": "ceremony",
+          "fr": "cérémonie"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "actually",
+      "choices_fr": [
+        "actuellement",
+        "en fait",
+        "activement"
+      ],
+      "answer": 1,
+      "explain_fr": "Actually veut dire « en fait ». Actuellement se dit currently."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Ça te dit d'aller au concert ?",
+      "answer_en": "Wanna go to the concert?"
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "I can't make it tonight.",
+      "gap": "can't",
+      "choices_en": [
+        "can",
+        "can't",
+        "cannot"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I can't to come tonight.",
+      "choices_en": [
+        "I can't come tonight.",
+        "I can't coming tonight.",
+        "I don't can come tonight."
+      ],
+      "answer": 0,
+      "explain_fr": "Après can't, le verbe est tout simple, sans to."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "Maybe the next time.",
+      "choices_en": [
+        "Maybe in next time.",
+        "Maybe next time.",
+        "Maybe at the next time."
+      ],
+      "answer": 1,
+      "explain_fr": "Pas de the devant next time."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Allons prendre un verre.",
+      "choices_en": [
+        "Let's take a drink.",
+        "Let's grab a drink.",
+        "Let's catch a drink."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "{Désolé|Désolée}, je ne peux pas venir.",
+      "answer_en": "Sorry, I can't make it."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'aimerais bien, mais je suis {occupé|occupée}.",
+      "choices_en": [
+        "I'd love, but I'm busy.",
+        "I love to, but I'm busy.",
+        "I'd love to, but I'm busy."
+      ],
+      "answer": 2
+    }
+  ],
+  "culture_fr": "À New York, on sort souvent pour le « happy hour » : un verre entre amis ou collègues après le travail, vers 17 h, quand les boissons sont moins chères. Attention : aux États-Unis, l'âge légal pour boire de l'alcool est de 21 ans. Pas de panique, un soda fait très bien l'affaire ! Les bars de New York peuvent rester ouverts jusqu'à 4 h du matin. Et quand on partage l'addition, on laisse un pourboire de 18 à 20 %.",
+  "tip_ids": [
+    "tip-assist-attend-35",
+    "tip-bar-tipping-167",
+    "tip-sports-team-169",
+    "tip-drinking-age-173",
+    "tip-catch-later-257"
+  ],
+  "mission_ids": [
+    "mission-outing-57"
+  ]
+}

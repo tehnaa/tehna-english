@@ -1,0 +1,1636 @@
+{
+  "number": 3,
+  "level": "A0",
+  "title_fr": "S'il te plaît et merci",
+  "title_en": "Please and thanks",
+  "can_do_fr": "Je sais être poli et répondre simplement",
+  "vocab": [
+    "thank",
+    "sure",
+    "yes",
+    "no",
+    "worry",
+    "else",
+    "anything",
+    "nothing",
+    "think",
+    "lot",
+    "go",
+    "tea",
+    "or",
+    "all",
+    "much",
+    "so",
+    "bus",
+    "late",
+    "problem",
+    "want"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Marc",
+        "persona_id": "marc",
+        "voice": "am_michael"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "{name}",
+        "en": "Excuse me. Coffee, please.",
+        "fr": "Excusez-moi. Un café, s'il vous plaît."
+      },
+      {
+        "speaker": "Marc",
+        "en": "Sure! Milk?",
+        "fr": "Bien sûr ! Du lait ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Yes, please.",
+        "fr": "Oui, volontiers."
+      },
+      {
+        "speaker": "Marc",
+        "en": "Here you go. Anything else?",
+        "fr": "Voilà. Autre chose ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "No, thanks. Thanks a lot!",
+        "fr": "Non, merci. Merci beaucoup !"
+      },
+      {
+        "speaker": "Marc",
+        "en": "You're welcome!",
+        "fr": "De rien !"
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Excuse me. Coffee, please.",
+      "question_fr": "Que dit {name} ?",
+      "choices_fr": [
+        "Excusez-moi. Un café, s'il vous plaît.",
+        "Merci. Un thé, s'il vous plaît.",
+        "Bonjour. Un café, merci."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Marc asks about milk.",
+      "statement_fr": "Marc parle de lait.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Here you go.",
+      "question_fr": "Que dit Marc ?",
+      "choices_fr": [
+        "Au revoir.",
+        "Voilà.",
+        "Attends."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} says no to milk.",
+      "statement_fr": "{name} dit non au lait.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Anything else?",
+      "question_fr": "Que demande Marc ?",
+      "choices_fr": [
+        "Un autre café ?",
+        "Tu as de l'argent ?",
+        "Autre chose ?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Marc says, You're welcome.",
+      "statement_fr": "Marc dit : De rien.",
+      "answer": true
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} says, Excuse me.",
+      "statement_fr": "{name} dit : Excusez-moi.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Marc says, Sure!",
+      "statement_fr": "Marc dit : Bien sûr !",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Yes, please.",
+      "question_fr": "Que dit {name} pour le lait ?",
+      "choices_fr": [
+        "Oui, volontiers.",
+        "Non, merci.",
+        "Pardon ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} wants tea.",
+      "statement_fr": "{name} veut du thé.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Marc says, Here you go.",
+      "statement_fr": "Marc dit : Voilà.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "No, thanks. Thanks a lot!",
+      "question_fr": "Que dit {name} à la fin ?",
+      "choices_fr": [
+        "Oui, volontiers. Merci !",
+        "Pardon ? Merci beaucoup !",
+        "Non, merci. Merci beaucoup !"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} says no to the coffee.",
+      "statement_fr": "{name} dit non au café.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} says thanks.",
+      "statement_fr": "{name} dit merci.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "You're welcome!",
+      "question_fr": "Que dit Marc à la fin ?",
+      "choices_fr": [
+        "Bienvenue !",
+        "De rien !",
+        "Au revoir !"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Marc says, Excuse me.",
+      "statement_fr": "Marc dit : Excusez-moi.",
+      "answer": false
+    }
+  ],
+  "chunks": [
+    {
+      "en": "Yes, please.",
+      "fr": "Oui, volontiers.",
+      "note_fr": "À la lettre : oui, s'il te plaît. Tu le dis quand on te propose quelque chose et que tu acceptes."
+    },
+    {
+      "en": "No, thanks.",
+      "fr": "Non, merci.",
+      "note_fr": "Un No tout seul est un peu sec. Ajoute thanks et tout le monde sourit."
+    },
+    {
+      "en": "Thank you.",
+      "fr": "Merci.",
+      "note_fr": "La version complète. Attention au th : la langue passe entre les dents."
+    },
+    {
+      "en": "Thanks a lot!",
+      "fr": "Merci beaucoup !",
+      "note_fr": "Thanks est la version courte et détendue. Parfaite dans un café."
+    },
+    {
+      "en": "You're welcome.",
+      "fr": "De rien.",
+      "note_fr": "Seul, Welcome! veut dire « bienvenue ». Pour répondre à un merci, il faut You're."
+    },
+    {
+      "en": "No worries.",
+      "fr": "Pas de souci.",
+      "note_fr": "Très courant aux États-Unis, après un merci comme après un sorry."
+    },
+    {
+      "en": "Excuse me.",
+      "fr": "Excusez-moi.",
+      "note_fr": "Pour attirer l'attention ou passer dans la foule. Pour dire « désolé », c'est Sorry."
+    },
+    {
+      "en": "Sure!",
+      "fr": "Bien sûr !",
+      "note_fr": "Pour dire oui de façon amicale. Court, simple, efficace."
+    },
+    {
+      "en": "Here you go.",
+      "fr": "Voilà.",
+      "note_fr": "On le dit en te tendant quelque chose, comme ton café."
+    },
+    {
+      "en": "Anything else?",
+      "fr": "Autre chose ?",
+      "note_fr": "La question de fin de commande. Si tu as tout, réponds No, thanks."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Yes, please.",
+      "choices_fr": [
+        "Non, merci.",
+        "Oui, volontiers.",
+        "De rien."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Yes, please.",
+      "text_fr": "Oui, volontiers."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Non, merci.",
+      "choices_en": [
+        "No, please.",
+        "Yes, thanks.",
+        "No, thanks."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Marc te demande Coffee? Tu en veux. Réponds poliment.",
+      "accepted_en": [
+        "Yes, please.",
+        "Yes, please!",
+        "Sure!",
+        "Yes, thanks.",
+        "Sure, thanks."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Thanks a lot!",
+      "choices_fr": [
+        "Merci beaucoup !",
+        "De rien !",
+        "Pas de souci !"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : non, merci.",
+      "accepted_en": [
+        "No, thanks.",
+        "No, thank you.",
+        "No thanks."
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Thanks a lot!",
+      "text_fr": "Merci beaucoup !"
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Yes, please.",
+          "fr": "Oui, volontiers."
+        },
+        {
+          "en": "No, thanks.",
+          "fr": "Non, merci."
+        },
+        {
+          "en": "Thank you.",
+          "fr": "Merci."
+        },
+        {
+          "en": "You're welcome.",
+          "fr": "De rien."
+        }
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "You're welcome.",
+      "choices_fr": [
+        "Bienvenue.",
+        "De rien.",
+        "Pardon."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Quelqu'un te dit Thank you. Réponds : de rien.",
+      "accepted_en": [
+        "You're welcome.",
+        "You're welcome!",
+        "No worries.",
+        "No problem."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Pas de souci.",
+      "choices_en": [
+        "No worries.",
+        "No, thanks.",
+        "No sorry."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "No worries.",
+      "text_fr": "Pas de souci."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Excuse me.",
+      "choices_fr": [
+        "Au revoir.",
+        "Merci.",
+        "Excusez-moi."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Tu veux attirer l'attention du barista. Dis : excusez-moi.",
+      "accepted_en": [
+        "Excuse me.",
+        "Excuse me!"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Bien sûr !",
+      "choices_en": [
+        "Sorry!",
+        "Sure!",
+        "Thanks!"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Here you go.",
+      "choices_fr": [
+        "Voilà.",
+        "Écoute.",
+        "Attends."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Here you go.",
+      "text_fr": "Voilà."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Anything else?",
+      "choices_fr": [
+        "Un café, s'il vous plaît ?",
+        "Autre chose ?",
+        "Tu veux de l'aide ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Marc te demande Anything else? Tu as tout. Réponds poliment.",
+      "accepted_en": [
+        "No, thanks.",
+        "No, thank you.",
+        "No thanks.",
+        "That's all, thanks.",
+        "Nothing else, thanks."
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "No worries.",
+          "fr": "Pas de souci."
+        },
+        {
+          "en": "Excuse me.",
+          "fr": "Excusez-moi."
+        },
+        {
+          "en": "Sure!",
+          "fr": "Bien sûr !"
+        },
+        {
+          "en": "Here you go.",
+          "fr": "Voilà."
+        },
+        {
+          "en": "Anything else?",
+          "fr": "Autre chose ?"
+        }
+      ]
+    }
+  ],
+  "pattern": {
+    "title_fr": "Les petites réponses polies",
+    "explain_fr": "Quand on te propose quelque chose, réponds Yes, please (oui) ou No, thanks (non). Pour demander, mets please après ce que tu veux : Coffee, please.",
+    "examples": [
+      {
+        "en": "Coffee? Yes, please.",
+        "fr": "Un café ? Oui, volontiers."
+      },
+      {
+        "en": "Milk? No, thanks.",
+        "fr": "Du lait ? Non, merci."
+      },
+      {
+        "en": "Sugar? Sure, thanks.",
+        "fr": "Du sucre ? Oui, merci."
+      },
+      {
+        "en": "Coffee, please.",
+        "fr": "Un café, s'il vous plaît."
+      },
+      {
+        "en": "Anything else? No, thanks.",
+        "fr": "Autre chose ? Non, merci."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "say_it",
+      "prompt_fr": "Marc te demande Tea? Tu en veux.",
+      "accepted_en": [
+        "Yes, please.",
+        "Yes, please!",
+        "Sure!",
+        "Yes, thanks.",
+        "Sure, thanks."
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Yes, please.",
+      "gap": "please",
+      "choices_en": [
+        "thanks",
+        "sorry",
+        "please"
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Un café, s'il vous plaît.",
+      "answer_en": "Coffee, please."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Du lait ? Non, merci.",
+      "choices_en": [
+        "Milk? No, thanks.",
+        "Milk? No, welcome.",
+        "Milk? Yes, hello."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Yes.",
+      "choices_en": [
+        "Yes, welcome.",
+        "Yes, please.",
+        "Yes, hello."
+      ],
+      "answer": 1,
+      "explain_fr": "Un Yes tout seul est un peu sec. Quand on te propose quelque chose, ajoute please."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Marc te demande Milk? Tu n'en veux pas.",
+      "accepted_en": [
+        "No, thanks.",
+        "No, thank you.",
+        "No thanks."
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Non, merci.",
+      "answer_en": "No, thanks."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "No, thanks.",
+      "gap": "thanks",
+      "choices_en": [
+        "thanks",
+        "please",
+        "sure"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Du sucre ? Oui, volontiers.",
+      "choices_en": [
+        "Sugar? No, thanks.",
+        "Sugar? Yes, welcome.",
+        "Sugar? Yes, please."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "No worry.",
+      "choices_en": [
+        "No worries.",
+        "No worrys.",
+        "No worried."
+      ],
+      "answer": 0,
+      "explain_fr": "On dit toujours worries, avec un s : No worries."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Du lait ? Oui, volontiers.",
+      "answer_en": "Milk? Yes, please."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Un thé, s'il vous plaît.",
+      "answer_en": "Tea, please."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Thanks a lot!",
+      "gap": "Thanks",
+      "choices_en": [
+        "Sorry",
+        "Please",
+        "Thanks"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Un café, s'il vous plaît.",
+      "choices_en": [
+        "Coffee, sure.",
+        "Coffee, please.",
+        "Coffee, welcome."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Commande un café, poliment.",
+      "accepted_en": [
+        "Coffee, please.",
+        "A coffee, please.",
+        "Coffee, please!",
+        "Can I have a coffee, please?",
+        "One coffee, please."
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Oui, volontiers.",
+      "answer_en": "Yes, please."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "No, please.",
+      "choices_en": [
+        "No, thanks.",
+        "No, hello.",
+        "No, welcome."
+      ],
+      "answer": 0,
+      "explain_fr": "Pour refuser poliment une offre, on dit thanks, pas please."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "You're welcome.",
+      "gap": "welcome",
+      "choices_en": [
+        "worries",
+        "welcome",
+        "sorry"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Quelqu'un te dit Thanks a lot! Réponds.",
+      "accepted_en": [
+        "You're welcome.",
+        "You're welcome!",
+        "No worries.",
+        "No problem."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Merci beaucoup !",
+      "choices_en": [
+        "Thanks you lot!",
+        "A lot thanks!",
+        "Thanks a lot!"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Pas de souci.",
+      "answer_en": "No worries."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Sure, thanks.",
+      "gap": "Sure",
+      "choices_en": [
+        "Sorry",
+        "Sure",
+        "Soon"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Quelqu'un te dit Sorry! Dis que ce n'est pas grave.",
+      "accepted_en": [
+        "No worries.",
+        "No worries!",
+        "No problem.",
+        "It's okay."
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Thank you a lot!",
+      "choices_en": [
+        "Thank a lot you!",
+        "Thanks lot!",
+        "Thanks a lot!"
+      ],
+      "answer": 2,
+      "explain_fr": "On dit Thanks a lot ou Thank you very much. Les deux mélangés sonnent bizarre."
+    }
+  ],
+  "sound": {
+    "contrast_id": "th-s",
+    "tip_fr": "Pour le th de thanks, place le bout de ta langue entre tes dents et souffle doucement. Pas de s ! Avec un s, think (penser) devient sink (couler).",
+    "words": [
+      "thanks",
+      "thank",
+      "think",
+      "anything",
+      "nothing"
+    ],
+    "sentences": [
+      "Thanks a lot!",
+      "Thank you, thank you!",
+      "Nothing else, thanks.",
+      "I think so, thanks."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "Excuse me.",
+      "natural": "'Scuse me.",
+      "tip_fr": "Le début disparaît presque : « skiouz-mi ». Tu l'entendras tout le temps."
+    },
+    {
+      "careful": "Here you go.",
+      "natural": "Here ya go.",
+      "tip_fr": "You devient ya : « hir-ya-go »."
+    },
+    {
+      "careful": "Thanks a lot!",
+      "natural": "Thanksa lot!",
+      "tip_fr": "Thanks et a se collent : « thank-sa-lot »."
+    },
+    {
+      "careful": "Anything else?",
+      "natural": "Anythin' else?",
+      "tip_fr": "Le -ing final devient « in » : « éni-thin-els »."
+    },
+    {
+      "careful": "You're welcome.",
+      "natural": "Y'welcome.",
+      "tip_fr": "You're se réduit à presque rien : « ye-welcome »."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Marc te demande Coffee? Tu en veux.",
+      "accepted_en": [
+        "Yes, please.",
+        "Yes, please!",
+        "Sure!",
+        "Yes, thanks.",
+        "Sure, thanks."
+      ]
+    },
+    {
+      "prompt_fr": "Marc te demande Milk? Tu n'en veux pas.",
+      "accepted_en": [
+        "No, thanks.",
+        "No, thank you.",
+        "No thanks."
+      ]
+    },
+    {
+      "prompt_fr": "Marc te tend ton café : Here you go. Que dis-tu ?",
+      "accepted_en": [
+        "Thanks!",
+        "Thank you!",
+        "Thanks a lot!",
+        "Thank you.",
+        "Thanks a lot."
+      ]
+    },
+    {
+      "prompt_fr": "Quelqu'un te dit Thanks a lot! Que réponds-tu ?",
+      "accepted_en": [
+        "You're welcome.",
+        "You're welcome!",
+        "No worries.",
+        "No problem."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux attirer l'attention du barista.",
+      "accepted_en": [
+        "Excuse me.",
+        "Excuse me!"
+      ]
+    },
+    {
+      "prompt_fr": "Marc te demande Anything else? Tu as tout.",
+      "accepted_en": [
+        "No, thanks.",
+        "No, thank you.",
+        "No thanks.",
+        "That's all, thanks.",
+        "Nothing else, thanks."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux un café. Commande poliment.",
+      "accepted_en": [
+        "Coffee, please.",
+        "A coffee, please.",
+        "Coffee, please!",
+        "Can I have a coffee, please?",
+        "One coffee, please."
+      ]
+    },
+    {
+      "prompt_fr": "Quelqu'un te dit Sorry! parce qu'il t'a {bousculé|bousculée}. Dis que ce n'est pas grave.",
+      "accepted_en": [
+        "No worries.",
+        "No worries!",
+        "No problem.",
+        "It's okay."
+      ]
+    },
+    {
+      "prompt_fr": "Marc te demande Sugar? Tu en veux bien.",
+      "accepted_en": [
+        "Yes, please.",
+        "Sure, thanks.",
+        "Sure!",
+        "Yes, thanks.",
+        "Yes, please!"
+      ]
+    },
+    {
+      "prompt_fr": "Jess t'a {aidé|aidée}. Remercie-la chaleureusement.",
+      "accepted_en": [
+        "Thanks a lot!",
+        "Thank you so much!",
+        "Thank you very much!",
+        "Thanks so much!"
+      ]
+    },
+    {
+      "prompt_fr": "Tu passes dans une foule, devant quelqu'un. Que dis-tu ?",
+      "accepted_en": [
+        "Excuse me.",
+        "Excuse me!",
+        "Sorry!"
+      ]
+    },
+    {
+      "prompt_fr": "Marc te dit Thank you! en te rendant la monnaie. Que réponds-tu ?",
+      "accepted_en": [
+        "You're welcome.",
+        "Thank you!",
+        "Thanks!",
+        "No worries.",
+        "You too."
+      ]
+    }
+  ],
+  "dictation": [
+    "Yes, please.",
+    "No, thanks.",
+    "Thank you.",
+    "Thanks a lot!",
+    "You're welcome.",
+    "No worries.",
+    "Excuse me.",
+    "Coffee, please.",
+    "Here you go.",
+    "Anything else?",
+    "Coffee and milk, please.",
+    "Thanks for the coffee!"
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}! It's Jess. I'm at the café. Coffee for you?",
+      "text_fr": "Salut {name} ! C'est Jess. Je suis au café. Un café pour toi ?",
+      "expected_keywords": [
+        "yes",
+        "please",
+        "no",
+        "thanks",
+        "thank",
+        "coffee",
+        "tea",
+        "sure"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "{name}, I'm late! Sorry, sorry, sorry! The bus is slow.",
+      "text_fr": "{name}, je suis en retard ! Désolée, désolée, désolée ! Le bus est lent.",
+      "expected_keywords": [
+        "worries",
+        "worry",
+        "problem",
+        "okay",
+        "fine",
+        "late",
+        "wait"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hi {name}! It's Jess. Thanks a lot for your help!",
+      "text_fr": "Salut {name} ! C'est Jess. Merci beaucoup pour ton aide !",
+      "expected_keywords": [
+        "welcome",
+        "worries",
+        "pleasure",
+        "problem",
+        "anytime",
+        "help",
+        "thanks"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "message",
+    "text_en": "Jess: Hi {name}! I'm at the café.\nJess: Coffee for you?\n{name}: Yes, please!\nJess: Milk?\n{name}: Yes, please. No sugar, thanks.\nJess: Sure!\n{name}: Thanks a lot!\nJess: No worries!",
+    "text_fr": "Jess : Salut {name} ! Je suis au café.\nJess : Un café pour toi ?\n{name} : Oui, volontiers !\nJess : Du lait ?\n{name} : Oui, volontiers. Pas de sucre, merci.\nJess : Bien sûr !\n{name} : Merci beaucoup !\nJess : Pas de souci !",
+    "questions": [
+      {
+        "type": "true_false_audio",
+        "statement_en": "Jess is at the café.",
+        "statement_fr": "Jess est au café.",
+        "answer": true
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "{name} says no to coffee.",
+        "statement_fr": "{name} dit non au café.",
+        "answer": false
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "Coffee for you?",
+        "question_fr": "Que demande Jess ?",
+        "choices_fr": [
+          "Un thé pour toi ?",
+          "Un café pour toi ?",
+          "Du lait pour toi ?"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "{name} says yes to milk.",
+        "statement_fr": "{name} dit oui au lait.",
+        "answer": true
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "No sugar, thanks.",
+        "question_fr": "Que dit {name} ?",
+        "choices_fr": [
+          "Du sucre, s'il te plaît.",
+          "Pas de lait, merci.",
+          "Pas de sucre, merci."
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "{name} says sorry.",
+        "statement_fr": "{name} dit pardon.",
+        "answer": false
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Pas de souci !",
+        "choices_en": [
+          "No worries!",
+          "No, thanks!",
+          "Yes, please!"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "{name} says thanks.",
+        "statement_fr": "{name} dit merci.",
+        "answer": true
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "marc",
+    "scenario_en": "{name} is at a Brooklyn café. Marc is the friendly barista. Marc offers coffee, milk, and sugar. {name} answers with short polite phrases.",
+    "tutor_goal_en": "Play Marc, a friendly barista. Use short sentences. Six words or less. Offer coffee, milk, and sugar. Wait for polite answers. Say No worries after any sorry.",
+    "learner_goal_fr": "Commande un café et réponds poliment avec Yes, please, No, thanks et Thanks a lot !",
+    "success_criteria": [
+      "{name} ordered a coffee politely.",
+      "{name} said yes with please.",
+      "{name} said no with thanks.",
+      "{name} thanked Marc."
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hi! Coffee or tea?",
+        "tutor_fr": "Salut ! Café ou thé ?",
+        "learner_en": "Coffee, please.",
+        "learner_fr": "Un café, s'il vous plaît.",
+        "accepted_en": [
+          "Coffee, please.",
+          "A coffee, please.",
+          "Coffee, please!",
+          "Can I have a coffee, please?",
+          "One coffee, please."
+        ]
+      },
+      {
+        "tutor_en": "Sure! Milk?",
+        "tutor_fr": "Bien sûr ! Du lait ?",
+        "learner_en": "Yes, please.",
+        "learner_fr": "Oui, volontiers.",
+        "accepted_en": [
+          "Yes, please.",
+          "Yes, please!",
+          "Sure!",
+          "Sure, thanks.",
+          "Yes, thanks."
+        ]
+      },
+      {
+        "tutor_en": "Sugar?",
+        "tutor_fr": "Du sucre ?",
+        "learner_en": "No, thanks.",
+        "learner_fr": "Non, merci.",
+        "accepted_en": [
+          "No, thanks.",
+          "No, thank you.",
+          "No thanks.",
+          "No sugar, thanks."
+        ]
+      },
+      {
+        "tutor_en": "Name for the cup?",
+        "tutor_fr": "Un nom pour le gobelet ?",
+        "learner_en": "I'm {name}.",
+        "learner_fr": "Moi, c'est {name}.",
+        "accepted_en": [
+          "I'm {name}.",
+          "{name}.",
+          "It's {name}.",
+          "My name is {name}.",
+          "{name}, please."
+        ]
+      },
+      {
+        "tutor_en": "Here you go, {name}. Anything else?",
+        "tutor_fr": "Voilà, {name}. Autre chose ?",
+        "learner_en": "No, thanks. Thanks a lot!",
+        "learner_fr": "Non, merci. Merci beaucoup !",
+        "accepted_en": [
+          "No, thanks. Thanks a lot!",
+          "No, thanks. Thank you!",
+          "No, thank you. Thanks!",
+          "Thanks a lot!",
+          "No, thanks. Thanks!"
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Oh, sorry! One second. Coffee?",
+        "tutor_fr": "Oh, pardon ! Une seconde. Un café ?",
+        "hint_fr": "Marc s'excuse. Dis que ce n'est pas grave, et que tu veux un café.",
+        "accepted_en": [
+          "No worries! Yes, please.",
+          "No worries. Yes, please.",
+          "Yes, please.",
+          "No worries!",
+          "No worries. Coffee, please."
+        ]
+      },
+      {
+        "tutor_en": "Milk?",
+        "tutor_fr": "Du lait ?",
+        "hint_fr": "Tu veux du lait.",
+        "accepted_en": [
+          "Yes, please.",
+          "Yes, please!",
+          "Sure!",
+          "Sure, thanks.",
+          "Yes, thanks."
+        ]
+      },
+      {
+        "tutor_en": "Sugar?",
+        "tutor_fr": "Du sucre ?",
+        "hint_fr": "Tu n'en veux pas.",
+        "accepted_en": [
+          "No, thanks.",
+          "No, thank you.",
+          "No thanks.",
+          "No sugar, thanks."
+        ]
+      },
+      {
+        "tutor_en": "Here you go. Anything else?",
+        "tutor_fr": "Voilà. Autre chose ?",
+        "hint_fr": "Tu as tout. Dis non merci, puis remercie Marc.",
+        "accepted_en": [
+          "No, thanks. Thanks a lot!",
+          "No, thanks. Thank you!",
+          "No, thank you. Thanks!",
+          "That's all, thanks.",
+          "Thanks a lot!"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "No.",
+      "right": "No, thanks.",
+      "explain_fr": "Un No tout seul est sec, presque impoli. Ajoute thanks."
+    },
+    {
+      "wrong": "Thanks you.",
+      "right": "Thank you.",
+      "explain_fr": "Thanks est déjà complet. On dit Thanks ou Thank you, jamais Thanks you."
+    },
+    {
+      "wrong": "Sank you!",
+      "right": "Thank you!",
+      "explain_fr": "Avec un s français, thank devient sank, qui veut dire « a coulé ». Mets la langue entre les dents pour le th !"
+    },
+    {
+      "wrong": "Welcome!",
+      "right": "You're welcome.",
+      "explain_fr": "Seul, Welcome! veut dire « bienvenue ». Pour répondre à un merci, dis You're welcome."
+    },
+    {
+      "wrong": "A café, please.",
+      "right": "A coffee, please.",
+      "explain_fr": "En anglais, a café est un endroit. La boisson, c'est coffee."
+    },
+    {
+      "wrong": "I want a coffee.",
+      "right": "Coffee, please.",
+      "explain_fr": "I want, c'est très direct, presque un ordre. Coffee, please est plus poli."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "No.",
+      "choices_en": [
+        "No, thanks.",
+        "No, hello.",
+        "No, welcome."
+      ],
+      "answer": 0,
+      "explain_fr": "Un No tout seul est sec. Ajoute thanks."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Merci.",
+      "choices_en": [
+        "Thanks you.",
+        "Sank you.",
+        "Thank you."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Thanks you.",
+      "choices_en": [
+        "Thanks you all.",
+        "Thank you.",
+        "Thank thanks."
+      ],
+      "answer": 1,
+      "explain_fr": "Thanks est déjà complet. Dis Thanks ou Thank you."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "café",
+      "choices_fr": [
+        "une boisson chaude",
+        "un petit restaurant, un café (le lieu)",
+        "du café moulu"
+      ],
+      "answer": 1,
+      "explain_fr": "En anglais, café est le lieu. La boisson, c'est coffee."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Sank you!",
+      "choices_en": [
+        "Thank you!",
+        "Tank you!",
+        "Zank you!"
+      ],
+      "answer": 0,
+      "explain_fr": "Pour le th, la langue passe entre les dents. Pas de s, pas de z, pas de t."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "De rien.",
+      "choices_en": [
+        "Welcome.",
+        "You're welcome.",
+        "Of nothing."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Welcome!",
+      "choices_en": [
+        "Be welcome.",
+        "Welcome you.",
+        "You're welcome."
+      ],
+      "answer": 2,
+      "explain_fr": "Pour répondre à un merci, dis You're welcome. Welcome! tout seul accueille quelqu'un."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "coffee",
+      "choices_fr": [
+        "un café (la boisson)",
+        "un café (le lieu)",
+        "une cafetière"
+      ],
+      "answer": 0,
+      "explain_fr": "Coffee est la boisson. Le lieu s'appelle a café."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "A café, please.",
+      "choices_en": [
+        "A caffe, please.",
+        "A cafay, please.",
+        "A coffee, please."
+      ],
+      "answer": 2,
+      "explain_fr": "Pour la boisson, on dit coffee. Un café, c'est l'endroit."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Pas de souci.",
+      "choices_en": [
+        "No worries.",
+        "No worry.",
+        "No worried."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "false_friend",
+      "word_en": "sure",
+      "choices_fr": [
+        "sûr (en sécurité)",
+        "sucré",
+        "bien sûr, certain"
+      ],
+      "answer": 2,
+      "explain_fr": "Sure veut dire « bien sûr, certain ». Pour « en sécurité », on dit safe."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I want a coffee.",
+      "choices_en": [
+        "Coffee, please.",
+        "Coffee, I want.",
+        "I want coffee, you."
+      ],
+      "answer": 0,
+      "explain_fr": "Pour commander, Coffee, please est plus poli que I want."
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Tu es au café. Commande et sois {poli|polie}.",
+    "durations_s": [
+      45,
+      30,
+      20
+    ],
+    "sentences": [
+      "Coffee, please.",
+      "Excuse me. Coffee, please.",
+      "Coffee, please. Milk? Yes, please.",
+      "Coffee, please. Milk? Yes, please. Sugar? No, thanks.",
+      "Excuse me. Coffee, please. Milk? Yes, please. No, thanks. Thanks a lot!"
+    ]
+  },
+  "boss": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Thanks a lot!",
+      "choices_fr": [
+        "Merci beaucoup !",
+        "De rien !",
+        "Pas de souci !"
+      ],
+      "answer": 0,
+      "part": "listening"
+    },
+    {
+      "type": "situation_response",
+      "situation_fr": "Marc te demande Milk? Tu en veux.",
+      "accepted_en": [
+        "Yes, please.",
+        "Yes, please!",
+        "Sure!",
+        "Yes, thanks.",
+        "Sure, thanks."
+      ],
+      "part": "speaking"
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Yes, please.",
+          "fr": "Oui, volontiers."
+        },
+        {
+          "en": "No, thanks.",
+          "fr": "Non, merci."
+        },
+        {
+          "en": "You're welcome.",
+          "fr": "De rien."
+        },
+        {
+          "en": "Excuse me.",
+          "fr": "Excusez-moi."
+        },
+        {
+          "en": "No worries.",
+          "fr": "Pas de souci."
+        }
+      ],
+      "part": "words"
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Un café, s'il vous plaît.",
+      "answer_en": "Coffee, please.",
+      "part": "structures"
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Marc says, Anything else?",
+      "statement_fr": "Marc dit : Autre chose ?",
+      "answer": true,
+      "part": "listening"
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Thanks a lot!",
+      "text_fr": "Merci beaucoup !",
+      "part": "speaking"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Voilà.",
+      "choices_en": [
+        "Excuse me.",
+        "Here you go.",
+        "Anything else?"
+      ],
+      "answer": 1,
+      "part": "words"
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Du lait ? Oui, volontiers.",
+      "answer_en": "Milk? Yes, please.",
+      "part": "structures"
+    },
+    {
+      "type": "type_what_you_hear",
+      "audio_en": "Anything else?",
+      "part": "listening"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : non, merci.",
+      "accepted_en": [
+        "No, thanks.",
+        "No, thank you.",
+        "No thanks."
+      ],
+      "part": "speaking"
+    },
+    {
+      "type": "false_friend",
+      "word_en": "café",
+      "choices_fr": [
+        "une boisson chaude",
+        "du café moulu",
+        "un petit restaurant, un café (le lieu)"
+      ],
+      "answer": 2,
+      "explain_fr": "En anglais, café est le lieu. La boisson, c'est coffee.",
+      "part": "words"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "No, thanks.",
+      "gap": "thanks",
+      "choices_en": [
+        "thanks",
+        "please",
+        "sure"
+      ],
+      "part": "structures"
+    },
+    {
+      "type": "minimal_pair",
+      "contrast_id": "th-s",
+      "heard": "think",
+      "other": "sink",
+      "part": "listening"
+    },
+    {
+      "type": "situation_response",
+      "situation_fr": "Quelqu'un te dit Thanks a lot! Que réponds-tu ?",
+      "accepted_en": [
+        "You're welcome.",
+        "You're welcome!",
+        "No worries.",
+        "No problem."
+      ],
+      "part": "speaking"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Sure!",
+      "choices_fr": [
+        "Désolé !",
+        "Merci !",
+        "Bien sûr !"
+      ],
+      "answer": 2,
+      "part": "words"
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Thanks you.",
+      "choices_en": [
+        "Thank you.",
+        "Thanks you all.",
+        "Thank thanks."
+      ],
+      "answer": 0,
+      "explain_fr": "Thanks est déjà complet. Dis Thanks ou Thank you.",
+      "part": "structures"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Here you go.",
+      "gap": "go",
+      "choices_en": [
+        "get",
+        "give",
+        "go"
+      ],
+      "part": "listening"
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Excuse me.",
+      "text_fr": "Excusez-moi.",
+      "part": "speaking"
+    },
+    {
+      "type": "false_friend",
+      "word_en": "sure",
+      "choices_fr": [
+        "sûr (en sécurité)",
+        "sucré",
+        "bien sûr, certain"
+      ],
+      "answer": 2,
+      "explain_fr": "Sure veut dire « bien sûr, certain ». Pour « en sécurité », on dit safe.",
+      "part": "words"
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Welcome!",
+      "choices_en": [
+        "You're welcome.",
+        "Be welcome.",
+        "Welcome you."
+      ],
+      "answer": 0,
+      "explain_fr": "Pour répondre à un merci, dis You're welcome.",
+      "part": "structures"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "No worries.",
+      "choices_fr": [
+        "Excusez-moi.",
+        "Pas de souci.",
+        "Non, merci."
+      ],
+      "answer": 1,
+      "part": "listening"
+    },
+    {
+      "type": "situation_response",
+      "situation_fr": "Marc te tend ton café : Here you go. Que dis-tu ?",
+      "accepted_en": [
+        "Thanks!",
+        "Thank you!",
+        "Thanks a lot!",
+        "Thank you.",
+        "Thanks a lot."
+      ],
+      "part": "speaking"
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "coffee",
+          "fr": "café (la boisson)"
+        },
+        {
+          "en": "milk",
+          "fr": "lait"
+        },
+        {
+          "en": "sugar",
+          "fr": "sucre"
+        },
+        {
+          "en": "tea",
+          "fr": "thé"
+        }
+      ],
+      "part": "words"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Du sucre ? Non, merci.",
+      "choices_en": [
+        "Sugar? No, please.",
+        "Sugar? No, thanks.",
+        "Sugar? Yes, thanks."
+      ],
+      "answer": 1,
+      "part": "structures"
+    },
+    {
+      "type": "minimal_pair",
+      "contrast_id": "th-s",
+      "heard": "thank",
+      "other": "sank",
+      "part": "listening"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Commande un café, poliment.",
+      "accepted_en": [
+        "Coffee, please.",
+        "A coffee, please.",
+        "Coffee, please!",
+        "Can I have a coffee, please?",
+        "One coffee, please."
+      ],
+      "part": "speaking"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Merci.",
+      "choices_en": [
+        "Sank you.",
+        "Thank you.",
+        "Thanks you."
+      ],
+      "answer": 1,
+      "part": "words"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Yes, please.",
+      "gap": "please",
+      "choices_en": [
+        "thanks",
+        "please",
+        "sure"
+      ],
+      "part": "structures"
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} says no to milk.",
+      "statement_fr": "{name} dit non au lait.",
+      "answer": false,
+      "part": "listening"
+    },
+    {
+      "type": "situation_response",
+      "situation_fr": "Quelqu'un te dit Sorry! parce qu'il t'a {bousculé|bousculée}. Dis que ce n'est pas grave.",
+      "accepted_en": [
+        "No worries.",
+        "No worries!",
+        "No problem.",
+        "It's okay."
+      ],
+      "part": "speaking"
+    }
+  ],
+  "culture_fr": "Aux États-Unis, on dit merci à tout le monde : au chauffeur de bus, à la caissière, au livreur. Et au café, il y a souvent un pot à pourboires (tip jar) près de la caisse. Un dollar ou ta monnaie, et le barista te sourit.",
+  "tip_ids": [
+    "tip-thanks-you-88",
+    "tip-th-voiced-113",
+    "tip-ship-sheep-118",
+    "tip-polite-151",
+    "tip-restroom-158",
+    "tip-no-worries-230",
+    "tip-youre-welcome-231",
+    "tip-excuse-pardon-282"
+  ],
+  "mission_ids": [
+    "mission-thanks-bye-10",
+    "mission-thanks-count-15",
+    "mission-thanks-cashier-35",
+    "mission-bus-thanks-41",
+    "mission-please-day-70"
+  ]
+}

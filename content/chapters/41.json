@@ -1,0 +1,1760 @@
+{
+  "number": 41,
+  "level": "B1",
+  "title_fr": "Messages et e-mails",
+  "title_en": "Messages and emails",
+  "can_do_fr": "Je sais écrire un message pro court, et le lire ou le dicter à voix haute",
+  "vocab": [
+    "receive",
+    "inform",
+    "inquiry",
+    "reach",
+    "via",
+    "suggestion",
+    "recommend",
+    "advise",
+    "press",
+    "filter",
+    "communicate",
+    "commitment",
+    "transfer",
+    "allow",
+    "expect",
+    "term",
+    "carefully",
+    "vital",
+    "symbol",
+    "automatically",
+    "replace",
+    "hesitate",
+    "apologize",
+    "sixty",
+    "promotion",
+    "firm",
+    "administration",
+    "executive",
+    "president",
+    "initiative",
+    "constraint",
+    "designer",
+    "web",
+    "database",
+    "state",
+    "opportunity",
+    "effective",
+    "chain",
+    "input",
+    "practical"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      },
+      {
+        "name": "Jess",
+        "persona_id": "jess",
+        "voice": "af_heart"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "{name}",
+        "en": "Okay, listen to this. Hi Sarah, I'm coming back to you about the quote I sent last week.",
+        "fr": "Écoute ça. Bonjour Sarah, je reviens vers vous au sujet du devis que je vous ai envoyé la semaine dernière."
+      },
+      {
+        "speaker": "Jess",
+        "en": "Coming back to you? That sounds strange in English. Write: Just following up on my last email. It's short and effective.",
+        "fr": "« Coming back to you » ? Ça sonne bizarre en anglais. Écris : Just following up on my last email. C'est court et efficace."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Got it. I'll attach the quote again, in case it went to her spam filter.",
+        "fr": "Compris. Je joins à nouveau le devis, au cas où il serait passé dans son filtre antispam."
+      },
+      {
+        "speaker": "Jess",
+        "en": "Smart. Keep it short, she's busy. State what you need in the first lines.",
+        "fr": "Malin. Fais court, elle est occupée. Dis ce dont tu as besoin dès les premières lignes."
+      },
+      {
+        "speaker": "{name}",
+        "en": "I need her to confirm the design by Friday.",
+        "fr": "J'ai besoin qu'elle confirme le design d'ici vendredi."
+      },
+      {
+        "speaker": "Jess",
+        "en": "Then ask her clearly: Could you confirm the design by Friday?",
+        "fr": "Alors demande-lui clairement : Could you confirm the design by Friday?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "And the ending? In French, I'd write: I remain at your disposal.",
+        "fr": "Et la fin ? En français, j'écrirais : Je reste à votre disposition."
+      },
+      {
+        "speaker": "Jess",
+        "en": "Ha! That sounds like a letter from 1950. Write: Let me know if you have any questions.",
+        "fr": "Ha ! On dirait une lettre de 1950. Écris : Let me know if you have any questions."
+      },
+      {
+        "speaker": "{name}",
+        "en": "And how do I sign off? Cordially?",
+        "fr": "Et pour signer ? Cordially ?"
+      },
+      {
+        "speaker": "Jess",
+        "en": "Nobody writes that. Use Best or Thanks. And add a subject line. It's vital, or she might never open it.",
+        "fr": "Personne n'écrit ça. Mets Best ou Thanks. Et ajoute un objet. C'est vital, sinon elle risque de ne jamais l'ouvrir."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Done. Quick follow-up on the website quote. I'm pressing send... now.",
+        "fr": "C'est fait. Quick follow-up on the website quote. J'appuie sur envoyer... maintenant."
+      },
+      {
+        "speaker": "Jess",
+        "en": "Nice! Let's grab a coffee while we wait. She'll reply, I'm sure.",
+        "fr": "Bien joué ! Allons prendre un café en attendant. Elle va répondre, j'en suis sûre."
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Just following up on my last email.",
+      "question_fr": "Que doit écrire {name} ?",
+      "choices_fr": [
+        "Un message pour dire merci.",
+        "Un message pour relancer Sarah.",
+        "Un message pour annuler le devis."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess thinks coming back to you sounds natural in English.",
+      "statement_fr": "Jess trouve que coming back to you sonne naturel en anglais.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I need her to confirm the design by Friday.",
+      "question_fr": "Que veut {name} ?",
+      "choices_fr": [
+        "Que Sarah paie le devis vendredi.",
+        "Que Sarah vienne à un rendez-vous.",
+        "Que Sarah confirme le design avant vendredi."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess loves the ending I remain at your disposal.",
+      "statement_fr": "Jess adore la fin I remain at your disposal.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Nobody writes that.",
+      "question_fr": "Que dit Jess de Cordially ?",
+      "choices_fr": [
+        "Que tout le monde l'utilise.",
+        "Que personne ne l'écrit.",
+        "Que c'est trop familier."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} sends the email at the end.",
+      "statement_fr": "{name} envoie l'e-mail à la fin.",
+      "answer": true
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} sent the quote last week.",
+      "statement_fr": "{name} a envoyé le devis la semaine dernière.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} will attach the quote again.",
+      "statement_fr": "{name} va joindre à nouveau le devis.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Sarah is not busy.",
+      "statement_fr": "Sarah n'est pas occupée.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} wants Sarah to confirm the design by Monday.",
+      "statement_fr": "{name} veut que Sarah confirme le design d'ici lundi.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess thinks I remain at your disposal sounds modern.",
+      "statement_fr": "Jess trouve que I remain at your disposal fait moderne.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess suggests writing Let me know if you have any questions.",
+      "statement_fr": "Jess propose d'écrire Let me know if you have any questions.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess recommends ending with Cordially.",
+      "statement_fr": "Jess recommande de finir par Cordially.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The subject line is Quick follow-up on the website quote.",
+      "statement_fr": "L'objet est Quick follow-up on the website quote.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Keep it short, she's busy.",
+      "question_fr": "Quel conseil donne Jess ?",
+      "choices_fr": [
+        "Écrire un long message.",
+        "Appeler Sarah.",
+        "Faire un message court."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Let's grab a coffee while we wait.",
+      "question_fr": "Que propose Jess à la fin ?",
+      "choices_fr": [
+        "Prendre un café en attendant.",
+        "Écrire un autre message.",
+        "Appeler un taxi."
+      ],
+      "answer": 0
+    }
+  ],
+  "chunks": [
+    {
+      "en": "Just following up on my last email.",
+      "fr": "Je me permets de relancer suite à mon dernier e-mail.",
+      "note_fr": "To follow up veut dire « relancer, faire un suivi ». Just adoucit : c'est un petit rappel poli, pas un reproche."
+    },
+    {
+      "en": "Let me know if you have any questions.",
+      "fr": "N'hésitez pas à me poser des questions.",
+      "note_fr": "C'est l'équivalent de « je reste à votre disposition ». Après if, garde le présent : if you have, pas if you will have."
+    },
+    {
+      "en": "I'm writing to confirm our meeting on Thursday.",
+      "fr": "Je vous écris pour confirmer notre rendez-vous de jeudi.",
+      "note_fr": "I'm writing to + verbe : la phrase d'ouverture classique d'un e-mail pro. Remplace confirm par ask, thank ou invite."
+    },
+    {
+      "en": "I've attached the quote.",
+      "fr": "Je joins le devis.",
+      "note_fr": "Attach veut dire « joindre ». Le fichier joint s'appelle an attachment. On ne dit pas « the joint document »."
+    },
+    {
+      "en": "Could you confirm by Friday?",
+      "fr": "Pourriez-vous confirmer d'ici vendredi ?",
+      "note_fr": "Could you + verbe : poli et direct. By Friday veut dire « au plus tard vendredi »."
+    },
+    {
+      "en": "Sorry for the late reply.",
+      "fr": "{Désolé|Désolée} pour ma réponse tardive.",
+      "note_fr": "Late reply : réponse en retard. Plus formel : I apologize for the delay."
+    },
+    {
+      "en": "I'll get back to you by Monday.",
+      "fr": "Je reviens vers vous d'ici lundi.",
+      "note_fr": "Get back to you : te répondre plus tard. C'est le vrai équivalent de « revenir vers vous »."
+    },
+    {
+      "en": "Looking forward to hearing from you.",
+      "fr": "J'attends votre retour avec plaisir.",
+      "note_fr": "Après looking forward to, le verbe prend -ing : hearing. Ici to est une préposition."
+    },
+    {
+      "en": "Don't hesitate to reach out.",
+      "fr": "N'hésite pas à me contacter.",
+      "note_fr": "Reach out veut dire « contacter ». Très courant à la fin d'un e-mail."
+    },
+    {
+      "en": "Running a few minutes late. Sorry!",
+      "fr": "J'ai quelques minutes de retard. {Désolé|Désolée} !",
+      "note_fr": "Pour un SMS, on coupe le début de la phrase : (I'm) running late. Très pratique quand le métro est en retard."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "Just following up on my last email.",
+      "text_fr": "Je me permets de relancer suite à mon dernier e-mail."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Let me know if you have any questions.",
+      "choices_fr": [
+        "Je n'ai aucune question.",
+        "Dites-moi si vous avez des questions.",
+        "Posez-moi vos questions demain."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu relances quelqu'un après ton dernier e-mail.",
+      "accepted_en": [
+        "Just following up on my last email.",
+        "I'm just following up on my last email.",
+        "Just following up on my email.",
+        "I wanted to follow up on my last email."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je vous écris pour confirmer notre rendez-vous.",
+      "choices_en": [
+        "I'm writing for confirm our meeting.",
+        "I'm writing to confirm our meeting.",
+        "I write to confirming our meeting."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I've attached the quote.",
+      "text_fr": "Je joins le devis."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'll get back to you by Monday.",
+      "choices_fr": [
+        "Je reviens de voyage lundi.",
+        "Je vous appelle lundi soir.",
+        "Je vous répondrai d'ici lundi."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu joins le devis.",
+      "accepted_en": [
+        "I've attached the quote.",
+        "I'm attaching the quote.",
+        "I attached the quote.",
+        "I have attached the quote."
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "late reply",
+          "fr": "réponse tardive"
+        },
+        {
+          "en": "attachment",
+          "fr": "pièce jointe"
+        },
+        {
+          "en": "subject line",
+          "fr": "objet de l'e-mail"
+        },
+        {
+          "en": "follow up",
+          "fr": "relancer"
+        }
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Pourriez-vous confirmer d'ici vendredi ?",
+      "choices_en": [
+        "Could you confirm by Friday?",
+        "Could you confirm until Friday?",
+        "Can you to confirm for Friday?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Could you confirm by Friday?",
+      "text_fr": "Pourriez-vous confirmer d'ici vendredi ?"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande poliment à Sarah de confirmer d'ici vendredi.",
+      "accepted_en": [
+        "Could you confirm by Friday?",
+        "Could you confirm by Friday, Sarah?",
+        "Can you confirm by Friday?",
+        "Could you let me know by Friday?"
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Sorry for the late reply.",
+      "choices_fr": [
+        "{Désolé|Désolée} pour ma réponse tardive.",
+        "{Désolé|Désolée} pour la mauvaise nouvelle.",
+        "{Désolé|Désolée}, je suis en retard."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Looking forward to hearing from you.",
+      "text_fr": "J'attends votre retour avec plaisir."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu as hâte d'avoir de ses nouvelles.",
+      "accepted_en": [
+        "Looking forward to hearing from you.",
+        "I'm looking forward to hearing from you.",
+        "I look forward to hearing from you.",
+        "Looking forward to hearing from you soon."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "N'hésite pas à me contacter.",
+      "choices_en": [
+        "Not hesitate to reach me.",
+        "Don't hesitate to reach out.",
+        "Don't hesitate to reaching out."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Tu as quelques minutes de retard. Envoie un message rapide.",
+      "accepted_en": [
+        "Running a few minutes late. Sorry!",
+        "I'm running a few minutes late. Sorry!",
+        "Running late. Sorry!",
+        "I'm running late, sorry!"
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Best regards",
+          "fr": "Cordialement"
+        },
+        {
+          "en": "Thanks in advance",
+          "fr": "Merci d'avance"
+        },
+        {
+          "en": "Talk soon",
+          "fr": "À bientôt"
+        },
+        {
+          "en": "Hi Sarah",
+          "fr": "Bonjour Sarah"
+        }
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm writing to confirm our meeting on Thursday.",
+      "question_fr": "Pourquoi écrit-on ?",
+      "choices_fr": [
+        "Pour confirmer un rendez-vous",
+        "Pour annuler un rendez-vous",
+        "Pour demander un prix"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu reviens vers lui d'ici lundi.",
+      "accepted_en": [
+        "I'll get back to you by Monday.",
+        "I'll get back to you on Monday.",
+        "I'll get back to you by Monday, I promise.",
+        "I'll be in touch by Monday."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "{Désolé|Désolée} pour ma réponse tardive.",
+      "choices_en": [
+        "Sorry for my tardy answer.",
+        "Sorry for the late reply.",
+        "Sorry for the lately reply."
+      ],
+      "answer": 1
+    }
+  ],
+  "pattern": {
+    "title_fr": "Un message pro en trois temps : pourquoi, demande, suite",
+    "explain_fr": "Un bon message court dit d'abord pourquoi tu écris (I'm writing to... ou Just following up on...), puis ce que tu demandes (Could you...?), et il finit par la suite (Let me know if... ou I'll get back to you by...). Après if, garde le présent : Let me know if you have questions, pas if you will have.",
+    "examples": [
+      {
+        "en": "I'm writing to confirm our meeting on Thursday.",
+        "fr": "Je vous écris pour confirmer notre rendez-vous de jeudi."
+      },
+      {
+        "en": "I'm writing to inform you that the files are ready.",
+        "fr": "Je vous écris pour vous informer que les fichiers sont prêts."
+      },
+      {
+        "en": "I'm writing to ask the administration about my student card.",
+        "fr": "Je vous écris pour poser une question à l'administration au sujet de ma carte d'étudiant."
+      },
+      {
+        "en": "Just following up on my last email.",
+        "fr": "Je me permets de relancer suite à mon dernier e-mail."
+      },
+      {
+        "en": "Could you send me the logo by Friday?",
+        "fr": "Pourriez-vous m'envoyer le logo d'ici vendredi ?"
+      },
+      {
+        "en": "Could you replace the old file with this one?",
+        "fr": "Pourriez-vous remplacer l'ancien fichier par celui-ci ?"
+      },
+      {
+        "en": "Let me know if you have any questions.",
+        "fr": "N'hésitez pas à me poser des questions."
+      },
+      {
+        "en": "Let me know if Monday works for you.",
+        "fr": "Dites-moi si lundi vous convient."
+      },
+      {
+        "en": "I'll get back to you by Monday.",
+        "fr": "Je reviens vers vous d'ici lundi."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Je vous écris pour confirmer le rendez-vous.",
+      "answer_en": "I'm writing to confirm the meeting."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Let me know if you have any questions.",
+      "gap": "have",
+      "choices_en": [
+        "have",
+        "will have",
+        "are having"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : dites-moi si vous avez des questions.",
+      "accepted_en": [
+        "Let me know if you have any questions.",
+        "Let me know if you have questions.",
+        "Please let me know if you have any questions.",
+        "Let me know if you have any other questions."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Pourriez-vous m'envoyer le logo ?",
+      "choices_en": [
+        "Could you to send me the logo?",
+        "Could you send me the logo?",
+        "Can you sending me the logo?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Let me know if you will have questions.",
+      "choices_en": [
+        "Let me know if you have questions.",
+        "Let me know if you would have questions.",
+        "Let me know if you having questions."
+      ],
+      "answer": 0,
+      "explain_fr": "Après if, on garde le présent : if you have."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Pourriez-vous confirmer la date ?",
+      "answer_en": "Could you confirm the date?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I'm writing to confirm our meeting.",
+      "gap": "confirm",
+      "choices_en": [
+        "confirm",
+        "confirming",
+        "confirmed"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je vous écris pour vous informer que les fichiers sont prêts.",
+      "accepted_en": [
+        "I'm writing to inform you that the files are ready.",
+        "I'm writing to let you know that the files are ready.",
+        "I'm writing to tell you that the files are ready.",
+        "I'd like to inform you that the files are ready."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Dites-moi si lundi vous convient.",
+      "choices_en": [
+        "Tell me if Monday is suiting you.",
+        "Let me know if Monday works for you.",
+        "Say me if Monday works for you."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm writing for ask about the price.",
+      "choices_en": [
+        "I'm writing for asking about the price.",
+        "I'm writing to asking about the price.",
+        "I'm writing to ask about the price."
+      ],
+      "answer": 2,
+      "explain_fr": "Pour exprimer le but, on dit to + verbe : I'm writing to ask."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je reviens vers vous d'ici lundi.",
+      "answer_en": "I'll get back to you by Monday."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Could you reply by Friday?",
+      "gap": "by",
+      "choices_en": [
+        "by",
+        "until",
+        "at"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : pourriez-vous m'envoyer le logo d'ici vendredi ?",
+      "accepted_en": [
+        "Could you send me the logo by Friday?",
+        "Could you send the logo by Friday?",
+        "Can you send me the logo by Friday?",
+        "Could you send me the logo before Friday?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je vous écris pour demander des informations.",
+      "choices_en": [
+        "I'm writing to ask some informations.",
+        "I'm writing for ask information.",
+        "I'm writing to ask for some information."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Could you to send me the file?",
+      "choices_en": [
+        "Could you sending me the file?",
+        "Could you send me the file?",
+        "Could you sent me the file?"
+      ],
+      "answer": 1,
+      "explain_fr": "Après could, le verbe reste simple, sans to : could you send."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Dites-moi si vous avez des questions.",
+      "answer_en": "Let me know if you have questions."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Just following up on my last email.",
+      "gap": "following",
+      "choices_en": [
+        "following",
+        "follow",
+        "followed"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je joins le devis et le plan.",
+      "accepted_en": [
+        "I've attached the quote and the outline.",
+        "I've attached the quote and the plan.",
+        "I'm attaching the quote and the outline.",
+        "I attached the quote and the plan."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Pourriez-vous remplacer l'ancien fichier ?",
+      "choices_en": [
+        "Could you replace the old file?",
+        "Could you replace to old file?",
+        "Could you replacing the old file?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'll get back you by Monday.",
+      "choices_en": [
+        "I'll get back at you by Monday.",
+        "I'll get back for you by Monday.",
+        "I'll get back to you by Monday."
+      ],
+      "answer": 2,
+      "explain_fr": "Il faut to : get back to you. Get back at you veut dire « se venger de toi »."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je vous écris pour confirmer notre rendez-vous de jeudi.",
+      "accepted_en": [
+        "I'm writing to confirm our meeting on Thursday.",
+        "I'm writing to confirm our appointment on Thursday.",
+        "I'm writing to confirm our meeting Thursday.",
+        "I'm emailing to confirm our meeting on Thursday."
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Pourriez-vous m'envoyer la facture par e-mail ?",
+      "answer_en": "Could you send me the invoice by email?"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : pourriez-vous mettre à jour votre base de données avec mon nouvel e-mail ?",
+      "accepted_en": [
+        "Could you update your database with my new email?",
+        "Could you please update your database with my new email?",
+        "Could you update your database with my new email address?",
+        "Can you update your database with my new email?"
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Let me know if Monday works for you.",
+      "gap": "works",
+      "choices_en": [
+        "works",
+        "work",
+        "working"
+      ]
+    }
+  ],
+  "sound": {
+    "contrast_id": "tricky-words",
+    "tip_fr": "En anglais, certaines lettres restent muettes. Dans Wednesday, on dit « WENZ-day » : le premier d disparaît. Dans receipt, le p est muet (« ri-SEET »). Dans answer, le w ne se prononce pas. Schedule se dit « SKEJ-ool » aux États-Unis. Retiens-les avec l'oreille, pas avec les yeux.",
+    "words": [
+      "Wednesday",
+      "receipt",
+      "answer",
+      "schedule",
+      "design",
+      "listen",
+      "business",
+      "colleague"
+    ],
+    "sentences": [
+      "I'll answer by Wednesday.",
+      "Please send me the receipt.",
+      "Can we schedule a call?",
+      "Listen to the voice message.",
+      "Our colleague will design the logo.",
+      "Our business hours start at nine."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "Let me know if you have any questions.",
+      "natural": "Lemme know if ya have any questions.",
+      "tip_fr": "Let me se colle en « lemme », et you devient « ya »."
+    },
+    {
+      "careful": "Did you receive my email?",
+      "natural": "Didja receive my email?",
+      "tip_fr": "Did you se colle en « didja »."
+    },
+    {
+      "careful": "I'll get back to you tomorrow.",
+      "natural": "I'll get back ta ya tomorrow.",
+      "tip_fr": "To et you deviennent « ta » et « ya » : les petits mots sont faibles."
+    },
+    {
+      "careful": "I'm out of the office.",
+      "natural": "I'm outta the office.",
+      "tip_fr": "Out of se dit « outta »."
+    },
+    {
+      "careful": "Could you send it again?",
+      "natural": "Couldja send it again?",
+      "tip_fr": "Could you se colle en « couldja »."
+    },
+    {
+      "careful": "I just wanted to check in.",
+      "natural": "I just wanted ta check in.",
+      "tip_fr": "To se réduit à « ta » dans une phrase rapide."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Tu écris à Sarah pour relancer ton dernier e-mail. Dicte ta première phrase.",
+      "accepted_en": [
+        "Just following up on my last email.",
+        "Hi Sarah, just following up on my last email.",
+        "I'm just following up on my last email.",
+        "Hi Sarah, I'm following up on my last email."
+      ]
+    },
+    {
+      "prompt_fr": "Dicte la phrase qui demande à Sarah de confirmer le design d'ici vendredi.",
+      "accepted_en": [
+        "Could you confirm the design by Friday?",
+        "Could you confirm the design by Friday, please?",
+        "Can you confirm the design by Friday?",
+        "Could you let me know by Friday if the design works?"
+      ]
+    },
+    {
+      "prompt_fr": "Termine ton message : dis à Sarah qu'elle peut te contacter si elle a des questions.",
+      "accepted_en": [
+        "Let me know if you have any questions.",
+        "Let me know if you have questions.",
+        "Don't hesitate to reach out.",
+        "Feel free to ask me any questions."
+      ]
+    },
+    {
+      "prompt_fr": "Tu as répondu en retard à un client. Excuse-toi au début de ton message.",
+      "accepted_en": [
+        "Sorry for the late reply.",
+        "Sorry for my late reply.",
+        "I apologize for the delay.",
+        "Apologies for the delay."
+      ]
+    },
+    {
+      "prompt_fr": "Tu envoies un document en pièce jointe. Dis-le.",
+      "accepted_en": [
+        "I've attached the quote.",
+        "I've attached the file.",
+        "I'm attaching the document.",
+        "Please see the attached quote."
+      ]
+    },
+    {
+      "prompt_fr": "Tu ne peux pas répondre tout de suite à une question. Promets de répondre lundi.",
+      "accepted_en": [
+        "I'll get back to you by Monday.",
+        "I'll get back to you on Monday.",
+        "Let me get back to you by Monday.",
+        "I'll get back to you Monday."
+      ]
+    },
+    {
+      "prompt_fr": "Tu écris pour confirmer un rendez-vous de jeudi à dix heures.",
+      "accepted_en": [
+        "I'm writing to confirm our meeting on Thursday at ten.",
+        "I'm writing to confirm our meeting on Thursday.",
+        "I'm writing to confirm Thursday at ten.",
+        "I'm emailing to confirm our meeting on Thursday at ten."
+      ]
+    },
+    {
+      "prompt_fr": "Tu écris à ton prof. Dicte la première ligne de ton message.",
+      "accepted_en": [
+        "Hi Professor Miller,",
+        "Hello Professor Miller,",
+        "Dear Professor Miller,",
+        "Hi Prof. Miller,"
+      ]
+    },
+    {
+      "prompt_fr": "Tu es en retard au rendez-vous à cause du métro. Envoie un message rapide.",
+      "accepted_en": [
+        "Running a few minutes late. Sorry!",
+        "I'm running a few minutes late. Sorry!",
+        "Running late, sorry!",
+        "Sorry, I'm running late."
+      ]
+    },
+    {
+      "prompt_fr": "On te demande l'adresse e-mail du studio à l'oral. Épelle-la : hello@example.com.",
+      "accepted_en": [
+        "hello at example dot com",
+        "It's hello at example dot com",
+        "Hello at example dot com",
+        "hello at example dot c o m"
+      ]
+    },
+    {
+      "prompt_fr": "Tu proposes un devis gratuit à un futur client. Précise qu'il n'y a aucun engagement.",
+      "accepted_en": [
+        "The quote is free, with no commitment.",
+        "The quote is free and there's no commitment.",
+        "It's a free quote, with no commitment.",
+        "The quote is free, no commitment."
+      ]
+    },
+    {
+      "prompt_fr": "Tu remercies une cliente de t'avoir confié son projet.",
+      "accepted_en": [
+        "Thanks for the opportunity.",
+        "Thank you for the opportunity.",
+        "Thanks for this opportunity.",
+        "I really appreciate the opportunity."
+      ]
+    }
+  ],
+  "dictation": [
+    "Hi Sarah, I'm writing to confirm our meeting on Wednesday.",
+    "Thank you for your inquiry about a new website.",
+    "Our web designer will send the quote on Monday.",
+    "Could you send me the receipt by Friday?",
+    "Sorry for the late reply, I was out of the office.",
+    "My inbox sends a reply automatically when I'm away.",
+    "Please read the contract carefully before you sign it.",
+    "Thanks for your input, it was really useful.",
+    "We can schedule a call on Monday morning.",
+    "I apologize for the delay, and thanks for your patience.",
+    "Support costs sixty dollars a month, with no commitment.",
+    "Don't hesitate to reach out. Best, {name}."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "sarah",
+      "text_en": "Hi {name}, it's Sarah. Sorry for the late reply! Your first email went to my spam filter, and I found it this morning. The design looks great. Could you resend the quote as a PDF? Also, when can I expect the first draft? Thanks!",
+      "text_fr": "Bonjour {name}, c'est Sarah. Désolée pour ma réponse tardive ! Votre premier e-mail est tombé dans mon filtre antispam, et je l'ai trouvé ce matin. Le design est superbe. Pourriez-vous me renvoyer le devis en PDF ? Et quand puis-je m'attendre à recevoir la première version ? Merci !",
+      "expected_keywords": [
+        "send",
+        "resend",
+        "quote",
+        "draft",
+        "week",
+        "Friday",
+        "Monday",
+        "tomorrow"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}, it's Jess. I have to email the president of the student association about our party budget for next term, and I'm stuck. How do I start the email? And how do you say the at symbol in an email address? Help me out, please!",
+      "text_fr": "Salut {name}, c'est Jess. Je dois écrire à la présidente de l'association étudiante au sujet du budget de notre soirée du prochain trimestre, et je suis bloquée. Comment je commence l'e-mail ? Et comment on dit l'arobase dans une adresse e-mail ? Aide-moi, s'il te plaît !",
+      "expected_keywords": [
+        "at",
+        "dear",
+        "hi",
+        "hello",
+        "start",
+        "name",
+        "write",
+        "president"
+      ]
+    },
+    {
+      "persona_id": "priya",
+      "text_en": "Hi {name}, it's Priya. My manager at the firm is a senior executive, and she sent me a long email chain. At the end she wrote: please advise. What does that mean? I want to communicate clearly without looking too eager. Give me a suggestion, please!",
+      "text_fr": "Salut {name}, c'est Priya. Ma responsable au cabinet est une cadre supérieure, et elle m'a envoyé une longue chaîne d'e-mails. À la fin, elle a écrit : please advise. Ça veut dire quoi ? Je veux communiquer clairement sans avoir l'air trop pressée. Donne-moi une suggestion, s'il te plaît !",
+      "expected_keywords": [
+        "means",
+        "opinion",
+        "advice",
+        "reply",
+        "answer",
+        "respond",
+        "think",
+        "suggest"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "email",
+    "text_en": "Subject: Re: Quick follow-up on the website quote. Hi {name}, thanks for following up, and sorry for the late reply! I was out of the office last week, and your first email went to my spam filter. I read the quote carefully, and I love the design. I found you through your spring promotion on social media, and I'm glad I did. I have two practical questions. First, is the logo included in the price? Second, could you send the invoice by email? I'd like to pay via bank transfer, and I need to forward the invoice to my partner Dan, who handles the accounts. Because of some budget constraints, I may ask you to remove the blog page. What would you recommend? I've also attached the photos for the homepage. Our email system doesn't allow files over twenty megabytes, so tell me if anything is missing. Could we talk on Thursday at ten? Let me know if that works for you. Thanks again, Sarah",
+    "text_fr": "Objet : Re : Petit suivi du devis pour le site. Bonjour {name}, merci d'avoir relancé, et désolée pour ma réponse tardive ! J'étais absente du bureau la semaine dernière, et votre premier e-mail est tombé dans mon filtre antispam. J'ai lu le devis attentivement, et j'adore le design. Je vous ai {trouvé|trouvée} grâce à votre promotion de printemps sur les réseaux sociaux, et je suis contente de l'avoir vue. J'ai deux questions pratiques. D'abord, le logo est-il compris dans le prix ? Ensuite, pourriez-vous m'envoyer la facture par e-mail ? Je voudrais payer par virement bancaire, et je dois transmettre la facture à mon associé Dan, qui s'occupe de la comptabilité. À cause de contraintes budgétaires, je vais peut-être vous demander de retirer la page de blog. Que me conseilleriez-vous ? J'ai aussi joint les photos pour la page d'accueil. Notre messagerie n'accepte pas les fichiers de plus de vingt mégaoctets, alors dites-moi s'il manque quelque chose. On peut se parler jeudi à dix heures ? Dites-moi si ça vous convient. Merci encore, Sarah",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Pourquoi Sarah répond-elle en retard ?",
+        "choices_en": [
+          "She didn't like the quote.",
+          "She was out of the office.",
+          "She lost {name}'s number."
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Sarah doesn't like the design.",
+        "statement_fr": "Sarah n'aime pas le design.",
+        "answer": false
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "I'd like to pay via bank transfer.",
+        "question_fr": "Comment Sarah veut-elle payer ?",
+        "choices_fr": [
+          "Par chèque",
+          "En espèces",
+          "Par virement bancaire"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Sarah wants the invoice by email.",
+        "statement_fr": "Sarah veut la facture par e-mail.",
+        "answer": true
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Qui s'occupe de la comptabilité ?",
+        "choices_en": [
+          "Her partner Dan",
+          "{name}",
+          "Her sister"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Dis : {désolé|désolée} pour ma réponse tardive.",
+        "accepted_en": [
+          "Sorry for the late reply.",
+          "Sorry for my late reply.",
+          "Sorry for the delay.",
+          "Apologies for the late reply."
+        ]
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "Let me know if that works for you.",
+        "text_fr": "Dites-moi si ça vous convient."
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Sarah suggests a call on Friday.",
+        "statement_fr": "Sarah propose un appel vendredi.",
+        "answer": false
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "sarah",
+    "scenario_en": "You are Sarah, an American client who makes handmade candles and works with {name} from Bluebird Studio on her new website. You are driving to a market in Boston, so you cannot read your email. You call {name} and ask {him|her} to read {his|her} follow-up email out loud. Listen for a greeting, the reason for the email, a clear request and a polite closing. Ask one or two questions about it (is the logo included? what are the payment terms?). Then ask {him|her} to dictate a short message for your partner Dan. Speak naturally at a normal pace, and rephrase if {name} does not understand.",
+    "tutor_goal_en": "Help {name} read out and dictate short professional messages: a subject line, a greeting, the reason for writing, a polite request with Could you, a closing with Let me know if you have any questions, and a sign-off. Correct {him|her} gently, one thing at a time, and point out stiff phrases translated word for word from French.",
+    "learner_goal_fr": "Sarah conduit et ne peut pas lire ses e-mails. Tu lui lis ton message de relance, tu réponds à ses questions, puis tu dictes un court message pour son associé.",
+    "success_criteria": [
+      "{name} read out a short email with a greeting, a reason, a request and a closing",
+      "{name} used a polite request with Could you",
+      "{name} used Just following up or Let me know if you have any questions",
+      "{name} dictated a short message for Dan"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hi {name}, it's Sarah. I'm driving, so I can't read my email. Thanks for taking the initiative to follow up! Can you read it to me?",
+        "tutor_fr": "Bonjour {name}, c'est Sarah. Je conduis, donc je ne peux pas lire mes e-mails. Merci d'avoir pris l'initiative de relancer ! Vous pouvez me le lire ?",
+        "learner_en": "Sure! The subject is: Quick follow-up on the website quote.",
+        "learner_fr": "Bien sûr ! L'objet est : Quick follow-up on the website quote.",
+        "accepted_en": [
+          "Sure! The subject is: Quick follow-up on the website quote.",
+          "Sure. The subject is quick follow-up on the website quote.",
+          "Of course! The subject is: Quick follow-up on the website quote.",
+          "Sure! Subject: Quick follow-up on the website quote."
+        ]
+      },
+      {
+        "tutor_en": "Okay, go ahead.",
+        "tutor_fr": "D'accord, allez-y.",
+        "learner_en": "Hi Sarah, just following up on my last email. I've attached the quote again.",
+        "learner_fr": "Bonjour Sarah, je me permets de relancer suite à mon dernier e-mail. Je joins à nouveau le devis.",
+        "accepted_en": [
+          "Hi Sarah, just following up on my last email. I've attached the quote again.",
+          "Hi Sarah, just following up on my last email.",
+          "Just following up on my last email. I've attached the quote again.",
+          "Hi Sarah, I'm just following up on my last email. I've attached the quote again."
+        ]
+      },
+      {
+        "tutor_en": "Great. What do you need from me?",
+        "tutor_fr": "Très bien. Qu'attendez-vous de moi ?",
+        "learner_en": "Could you confirm the design by Friday?",
+        "learner_fr": "Pourriez-vous confirmer le design d'ici vendredi ?",
+        "accepted_en": [
+          "Could you confirm the design by Friday?",
+          "Could you confirm the design by Friday, please?",
+          "Can you confirm the design by Friday?",
+          "Could you confirm by Friday?"
+        ]
+      },
+      {
+        "tutor_en": "Friday works. Is the logo included in the price? And what are the payment terms?",
+        "tutor_fr": "Vendredi, ça marche. Le logo est-il compris dans le prix ? Et quelles sont les conditions de paiement ?",
+        "learner_en": "Yes, the logo is included. The terms are fifty percent now, fifty percent at launch.",
+        "learner_fr": "Oui, le logo est compris. Les conditions : cinquante pour cent maintenant, cinquante pour cent au lancement.",
+        "accepted_en": [
+          "Yes, the logo is included. The terms are fifty percent now, fifty percent at launch.",
+          "Yes, the logo is included. Fifty percent now and fifty percent at launch.",
+          "Yes, it's included. The payment terms are fifty percent now and fifty percent at launch.",
+          "Yes, the logo is included. You pay half now and half at launch."
+        ]
+      },
+      {
+        "tutor_en": "That's clear. How does the email end?",
+        "tutor_fr": "C'est clair. Comment se termine l'e-mail ?",
+        "learner_en": "Let me know if you have any questions. Best, {name}.",
+        "learner_fr": "N'hésitez pas à me poser des questions. Cordialement, {name}.",
+        "accepted_en": [
+          "Let me know if you have any questions. Best, {name}.",
+          "Let me know if you have any questions.",
+          "Let me know if you have questions. Best, {name}.",
+          "It ends with: Let me know if you have any questions. Best, {name}."
+        ]
+      },
+      {
+        "tutor_en": "Perfect. Now can you help me with a quick message for my partner, Dan? I want to tell him we're going ahead with the website.",
+        "tutor_fr": "Parfait. Pouvez-vous m'aider avec un petit message pour mon associé, Dan ? Je veux lui dire que nous lançons le site.",
+        "learner_en": "Sure. Hi Dan, I'm writing to confirm that we're going ahead with the website.",
+        "learner_fr": "Bien sûr. Bonjour Dan, je vous écris pour confirmer que nous lançons le site.",
+        "accepted_en": [
+          "Sure. Hi Dan, I'm writing to confirm that we're going ahead with the website.",
+          "Hi Dan, I'm writing to confirm that we're going ahead with the website.",
+          "Hi Dan, I'm writing to let you know that we're going ahead with the website.",
+          "Sure. Hi Dan, we're going ahead with the website."
+        ]
+      },
+      {
+        "tutor_en": "Good. Ask him to reply by Friday.",
+        "tutor_fr": "Bien. Demandez-lui de répondre d'ici vendredi.",
+        "learner_en": "Could you reply by Friday? Thanks!",
+        "learner_fr": "Pourriez-vous répondre d'ici vendredi ? Merci !",
+        "accepted_en": [
+          "Could you reply by Friday? Thanks!",
+          "Could you reply by Friday?",
+          "Can you reply by Friday? Thanks!",
+          "Could you let me know by Friday? Thanks!"
+        ]
+      },
+      {
+        "tutor_en": "Perfect. I'll send it when I park. Thanks for the help, {name}!",
+        "tutor_fr": "Parfait. Je l'enverrai quand je serai garée. Merci pour votre aide, {name} !",
+        "learner_en": "You're welcome! Thanks for the opportunity, Sarah.",
+        "learner_fr": "Avec plaisir ! Merci de m'avoir donné cette occasion, Sarah.",
+        "accepted_en": [
+          "You're welcome! Thanks for the opportunity, Sarah.",
+          "You're welcome! Thank you for the opportunity.",
+          "You're welcome, Sarah! Talk soon.",
+          "No problem! Thanks for the opportunity."
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hi {name}, it's Sarah. I'm driving, so I can't read my email. Thanks for taking the initiative to follow up! Can you read it to me?",
+        "tutor_fr": "Bonjour {name}, c'est Sarah. Je conduis, donc je ne peux pas lire mes e-mails. Merci d'avoir pris l'initiative de relancer ! Vous pouvez me le lire ?",
+        "hint_fr": "Dis oui et lis l'objet : Quick follow-up on the website quote.",
+        "accepted_en": [
+          "Sure! The subject is: Quick follow-up on the website quote.",
+          "Sure. The subject is quick follow-up on the website quote.",
+          "Of course! The subject is: Quick follow-up on the website quote.",
+          "Sure! Subject: Quick follow-up on the website quote."
+        ]
+      },
+      {
+        "tutor_en": "Okay, go ahead.",
+        "tutor_fr": "D'accord, allez-y.",
+        "hint_fr": "Lis le début : bonjour, relance, devis joint.",
+        "accepted_en": [
+          "Hi Sarah, just following up on my last email. I've attached the quote again.",
+          "Hi Sarah, just following up on my last email.",
+          "Just following up on my last email. I've attached the quote again.",
+          "Hi Sarah, I'm just following up on my last email. I've attached the quote again."
+        ]
+      },
+      {
+        "tutor_en": "Great. What do you need from me?",
+        "tutor_fr": "Très bien. Qu'attendez-vous de moi ?",
+        "hint_fr": "Demande poliment de confirmer le design d'ici vendredi.",
+        "accepted_en": [
+          "Could you confirm the design by Friday?",
+          "Could you confirm the design by Friday, please?",
+          "Can you confirm the design by Friday?",
+          "Could you confirm by Friday?"
+        ]
+      },
+      {
+        "tutor_en": "Friday works. Is the logo included in the price? And what are the payment terms?",
+        "tutor_fr": "Vendredi, ça marche. Le logo est-il compris dans le prix ? Et quelles sont les conditions de paiement ?",
+        "hint_fr": "Dis que le logo est compris, puis moitié maintenant, moitié au lancement.",
+        "accepted_en": [
+          "Yes, the logo is included. The terms are fifty percent now, fifty percent at launch.",
+          "Yes, the logo is included. Fifty percent now and fifty percent at launch.",
+          "Yes, it's included. The payment terms are fifty percent now and fifty percent at launch.",
+          "Yes, the logo is included. You pay half now and half at launch."
+        ]
+      },
+      {
+        "tutor_en": "That's clear. How does the email end?",
+        "tutor_fr": "C'est clair. Comment se termine l'e-mail ?",
+        "hint_fr": "Lis la fin : dis-lui de te poser ses questions, puis signe Best, {name}.",
+        "accepted_en": [
+          "Let me know if you have any questions. Best, {name}.",
+          "Let me know if you have any questions.",
+          "Let me know if you have questions. Best, {name}.",
+          "It ends with: Let me know if you have any questions. Best, {name}."
+        ]
+      },
+      {
+        "tutor_en": "Perfect. Now can you help me with a quick message for my partner, Dan? I want to tell him we're going ahead with the website.",
+        "tutor_fr": "Parfait. Pouvez-vous m'aider avec un petit message pour mon associé, Dan ? Je veux lui dire que nous lançons le site.",
+        "hint_fr": "Dicte : bonjour Dan, je vous écris pour confirmer que nous lançons le site.",
+        "accepted_en": [
+          "Sure. Hi Dan, I'm writing to confirm that we're going ahead with the website.",
+          "Hi Dan, I'm writing to confirm that we're going ahead with the website.",
+          "Hi Dan, I'm writing to let you know that we're going ahead with the website.",
+          "Sure. Hi Dan, we're going ahead with the website."
+        ]
+      },
+      {
+        "tutor_en": "Good. Ask him to reply by Friday.",
+        "tutor_fr": "Bien. Demandez-lui de répondre d'ici vendredi.",
+        "hint_fr": "Dicte la demande polie : répondre d'ici vendredi.",
+        "accepted_en": [
+          "Could you reply by Friday? Thanks!",
+          "Could you reply by Friday?",
+          "Can you reply by Friday? Thanks!",
+          "Could you let me know by Friday? Thanks!"
+        ]
+      },
+      {
+        "tutor_en": "Perfect. I'll send it when I park. Thanks for the help, {name}!",
+        "tutor_fr": "Parfait. Je l'enverrai quand je serai garée. Merci pour votre aide, {name} !",
+        "hint_fr": "Réponds avec plaisir et remercie-la de l'occasion.",
+        "accepted_en": [
+          "You're welcome! Thanks for the opportunity, Sarah.",
+          "You're welcome! Thank you for the opportunity.",
+          "You're welcome, Sarah! Talk soon.",
+          "No problem! Thanks for the opportunity."
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "I remain at your disposal.",
+      "right": "Let me know if you have any questions.",
+      "explain_fr": "« Je reste à votre disposition » ne se traduit pas mot à mot : en anglais, ça sonne comme une lettre de 1950. Dis Let me know if you have any questions."
+    },
+    {
+      "wrong": "Please find the joint document.",
+      "right": "I've attached the document.",
+      "explain_fr": "« Joint » se dit attached. On ne dit pas « the joint document ». Écris I've attached ou Please see the attached file."
+    },
+    {
+      "wrong": "I come back to you about the quote.",
+      "right": "I'm getting back to you about the quote.",
+      "explain_fr": "En anglais américain, « revenir vers vous » se dit get back to you. Come back to you est plus rare et sonne maladroit dans un e-mail. Pour relancer, dis follow up."
+    },
+    {
+      "wrong": "Looking forward to hear from you.",
+      "right": "Looking forward to hearing from you.",
+      "explain_fr": "Dans look forward to, le to est une préposition : le verbe suivant prend -ing (hearing)."
+    },
+    {
+      "wrong": "Let me know if you will have questions.",
+      "right": "Let me know if you have questions.",
+      "explain_fr": "Après if, on garde le présent même pour parler de l'avenir : if you have, pas if you will have."
+    },
+    {
+      "wrong": "Cordially, {name}",
+      "right": "Best regards, {name}",
+      "explain_fr": "« Cordialement » se dit Best regards, Best ou Kind regards. Cordially est rare et sonne très formel, voire démodé."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I remain at your disposal.",
+      "choices_en": [
+        "I stay at your disposal.",
+        "Let me know if you have any questions.",
+        "I'm disposable for you."
+      ],
+      "answer": 1,
+      "explain_fr": "La version littérale sonne démodée. La phrase naturelle : Let me know if you have any questions."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je joins le devis.",
+      "choices_en": [
+        "I join the quote.",
+        "I put joint the quote.",
+        "I've attached the quote."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Looking forward to hear from you.",
+      "choices_en": [
+        "Looking forward to hearing from you.",
+        "Looking forward for hear from you.",
+        "Looking forward to heard from you."
+      ],
+      "answer": 0,
+      "explain_fr": "Après looking forward to, le verbe prend -ing : hearing."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "prevent",
+      "choices_fr": [
+        "prévenir quelqu'un",
+        "empêcher",
+        "présenter"
+      ],
+      "answer": 1,
+      "explain_fr": "Prevent veut dire « empêcher ». Pour « prévenir quelqu'un », dis let someone know : I'll let you know."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je reviens vers vous lundi.",
+      "choices_en": [
+        "I come back to you Monday.",
+        "I return to you on Monday.",
+        "I'll get back to you on Monday."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Let me know if you will have questions.",
+      "choices_en": [
+        "Let me know if you would have questions.",
+        "Let me know if you have questions.",
+        "Let me know if you having questions."
+      ],
+      "answer": 1,
+      "explain_fr": "Après if, on garde le présent : if you have."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "demand",
+      "choices_fr": [
+        "demander poliment",
+        "exiger",
+        "démanteler"
+      ],
+      "answer": 1,
+      "explain_fr": "Demand veut dire « exiger ». Pour « demander », dis ask. Dans un e-mail à un client, demand sonne très dur."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Cordially, {name}",
+      "choices_en": [
+        "Kindly yours, {name}",
+        "Best regards, {name}",
+        "Cordial greetings, {name}"
+      ],
+      "answer": 1,
+      "explain_fr": "« Cordialement » se dit Best regards ou Best."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je me permets de relancer.",
+      "choices_en": [
+        "Just relaunching you.",
+        "Just coming back.",
+        "Just following up."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "false_friend",
+      "word_en": "attend",
+      "choices_fr": [
+        "attendre",
+        "s'occuper de",
+        "assister à"
+      ],
+      "answer": 2,
+      "explain_fr": "Attend veut dire « assister à » : attend a meeting. Pour « attendre », dis wait for."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "{Désolé|Désolée} pour ma réponse tardive.",
+      "choices_en": [
+        "Sorry for my tardy answer.",
+        "Sorry for the late reply.",
+        "Sorry for the lately reply."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I come back to you about the quote.",
+      "choices_en": [
+        "I'm coming back you about the quote.",
+        "I return you about the quote.",
+        "I'm getting back to you about the quote."
+      ],
+      "answer": 2,
+      "explain_fr": "Pour répondre plus tard, on dit get back to you."
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Lis à voix haute ton message à Sarah, ou dicte-le : l'objet, pourquoi tu écris, ce que tu demandes et ta formule de fin.",
+    "durations_s": [
+      60,
+      45,
+      30
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Just following up on my last email.",
+      "question_fr": "Pourquoi écrit-on ce message ?",
+      "choices_fr": [
+        "Pour dire merci",
+        "Pour relancer un message précédent",
+        "Pour annuler un rendez-vous"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Let me know if you have any questions.",
+      "question_fr": "Que veut dire cette phrase ?",
+      "choices_fr": [
+        "Dites-moi si vous avez des questions.",
+        "Je n'ai pas de questions.",
+        "Posez-moi cette question demain."
+      ],
+      "answer": 0
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Sarah was out of the office last week.",
+      "statement_fr": "Sarah était absente du bureau la semaine dernière.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Sarah wants to pay by check.",
+      "statement_fr": "Sarah veut payer par chèque.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Could you confirm by Friday?"
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "I'll get back to you by Monday."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "I've attached the quote.",
+      "gap": "attached",
+      "choices_en": [
+        "attached",
+        "attacked",
+        "attach"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "tricky-words",
+      "heard": "receipt",
+      "other": "recipe"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis que tu relances quelqu'un après ton dernier e-mail.",
+      "accepted_en": [
+        "Just following up on my last email.",
+        "I'm just following up on my last email.",
+        "Just following up on my email.",
+        "I wanted to follow up on my last email."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : dites-moi si vous avez des questions.",
+      "accepted_en": [
+        "Let me know if you have any questions.",
+        "Let me know if you have questions.",
+        "Please let me know if you have any questions.",
+        "Let me know if you have any other questions."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "I'm writing to confirm our meeting on Thursday.",
+      "text_fr": "Je vous écris pour confirmer notre rendez-vous de jeudi."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu as répondu en retard à un client. Excuse-toi dans ton message.",
+      "accepted_en": [
+        "Sorry for the late reply.",
+        "Sorry for the delay.",
+        "I apologize for the late reply.",
+        "Apologies for the delay."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu demandes poliment à Sarah de confirmer la date d'ici vendredi.",
+      "accepted_en": [
+        "Could you confirm the date by Friday?",
+        "Could you confirm by Friday?",
+        "Can you confirm by Friday?",
+        "Could you let me know by Friday?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Looking forward to hearing from you.",
+      "text_fr": "J'attends votre retour avec plaisir."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu termines un message pro avec une signature polie.",
+      "accepted_en": [
+        "Best regards, {name}",
+        "Best, {name}",
+        "Thanks, {name}",
+        "Kind regards, {name}"
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "attach",
+          "fr": "joindre"
+        },
+        {
+          "en": "reply",
+          "fr": "réponse"
+        },
+        {
+          "en": "invoice",
+          "fr": "facture"
+        },
+        {
+          "en": "subject line",
+          "fr": "objet"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "une pièce jointe",
+      "choices_en": [
+        "a joint piece",
+        "an attachment",
+        "an attached piece"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "demand",
+      "choices_fr": [
+        "demander poliment",
+        "exiger",
+        "démanteler"
+      ],
+      "answer": 1,
+      "explain_fr": "Demand veut dire « exiger ». Pour « demander », dis ask."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "relancer un client",
+      "choices_en": [
+        "to relaunch a client",
+        "to launch again a client",
+        "to follow up with a client"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Best regards",
+          "fr": "Cordialement"
+        },
+        {
+          "en": "Thanks in advance",
+          "fr": "Merci d'avance"
+        },
+        {
+          "en": "ASAP",
+          "fr": "dès que possible"
+        },
+        {
+          "en": "FYI",
+          "fr": "pour info"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "la boîte de réception",
+      "choices_en": [
+        "inbox",
+        "input box",
+        "reception box"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "attend",
+      "choices_fr": [
+        "attendre",
+        "assister à",
+        "s'occuper de"
+      ],
+      "answer": 1,
+      "explain_fr": "Attend veut dire « assister à » : attend a meeting. Pour « attendre », dis wait for."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Je vous écris pour confirmer le rendez-vous.",
+      "answer_en": "I'm writing to confirm the meeting."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Pourriez-vous m'envoyer le logo ?",
+      "answer_en": "Could you send me the logo?"
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "Let me know if you have any questions.",
+      "gap": "have",
+      "choices_en": [
+        "have",
+        "will have",
+        "are having"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "Looking forward to hear from you.",
+      "choices_en": [
+        "Looking forward to hear you.",
+        "Looking forward to hearing from you.",
+        "Looking forward for hear from you."
+      ],
+      "answer": 1,
+      "explain_fr": "Après looking forward to, le verbe prend -ing : hearing."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I remain at your disposal.",
+      "choices_en": [
+        "Let me know if you have any questions.",
+        "I stay at your disposal.",
+        "I'm disposable for you."
+      ],
+      "answer": 0,
+      "explain_fr": "La version littérale sonne démodée. Dis Let me know if you have any questions."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je reviens vers toi demain.",
+      "choices_en": [
+        "I come back to you tomorrow.",
+        "I'll get back to you tomorrow.",
+        "I'll return me to you tomorrow."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "Could you reply by Friday?",
+      "gap": "by",
+      "choices_en": [
+        "by",
+        "until",
+        "at"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Dites-moi si lundi vous convient.",
+      "answer_en": "Let me know if Monday works for you."
+    }
+  ],
+  "culture_fr": "Aux États-Unis, un e-mail pro est plus court et plus direct qu'en France : on écrit Hi Sarah, on va droit au but et on finit par Best ou Thanks. Les longues formules de politesse à la française sont rares. À New York, beaucoup de gens répondent depuis leur téléphone, parfois en une seule ligne : ce n'est pas impoli, c'est juste rapide. Pour payer un petit prestataire, le virement bancaire et les applis de paiement sont très courants.",
+  "tip_ids": [
+    "tip-explain-me-4",
+    "tip-want-that-24",
+    "tip-look-forward-ing-97",
+    "tip-control-check-109",
+    "tip-touch-base-266",
+    "tip-looking-forward-267"
+  ],
+  "mission_ids": [
+    "mission-pro-email-27",
+    "mission-email-pro-60"
+  ]
+}

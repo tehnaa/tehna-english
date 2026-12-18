@@ -1,0 +1,1723 @@
+{
+  "number": 27,
+  "level": "A2",
+  "title_fr": "Ce que j'ai déjà fait",
+  "title_en": "Experiences",
+  "can_do_fr": "Je sais parler de ce que j'ai déjà fait avec « have you ever... ? »",
+  "vocab": [
+    "success",
+    "achieve",
+    "earn",
+    "survive",
+    "participate",
+    "pursue",
+    "exhibit",
+    "conference",
+    "session",
+    "plot",
+    "cast",
+    "habit",
+    "creation",
+    "fear",
+    "anxiety",
+    "pretend",
+    "mystery",
+    "embrace",
+    "scream",
+    "steal",
+    "flood",
+    "sand",
+    "sea",
+    "horse",
+    "egg",
+    "guilty",
+    "bury",
+    "trap",
+    "trade",
+    "pain",
+    "opponent",
+    "partnership",
+    "wheel",
+    "stain",
+    "fortune",
+    "stomach",
+    "summary",
+    "insight",
+    "roughly",
+    "anymore"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Priya",
+        "persona_id": "priya",
+        "voice": "af_bella"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Priya",
+        "en": "{name}, have you ever been to Chicago?",
+        "fr": "{name}, tu es déjà {allé|allée} à Chicago ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "No, I haven't. I've only been to Boston.",
+        "fr": "Non, jamais. Je suis seulement {allé|allée} à Boston."
+      },
+      {
+        "speaker": "Priya",
+        "en": "Really? You should come! I've lived there all my life.",
+        "fr": "Vraiment ? Tu devrais venir ! J'y ai vécu toute ma vie."
+      },
+      {
+        "speaker": "{name}",
+        "en": "What's it like?",
+        "fr": "C'est comment ?"
+      },
+      {
+        "speaker": "Priya",
+        "en": "It's big and busy. I've seen the Willis Tower a hundred times, but I've never been to the top.",
+        "fr": "C'est grand et animé. J'ai vu la Willis Tower cent fois, mais je ne suis jamais montée tout en haut."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Ha! Same with the Eiffel Tower. I've never been up there either.",
+        "fr": "Ha ! Pareil pour la tour Eiffel. Je n'y suis jamais {monté|montée} non plus."
+      },
+      {
+        "speaker": "Priya",
+        "en": "Have you ever tried hot cider?",
+        "fr": "Tu as déjà goûté le cidre chaud ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Not yet. Is it good?",
+        "fr": "Pas encore. C'est bon ?"
+      },
+      {
+        "speaker": "Priya",
+        "en": "It's amazing! I tried it at a winter festival. It was really hot, but I loved it.",
+        "fr": "C'est génial ! J'en ai goûté à un festival d'hiver. C'était brûlant, mais j'ai adoré."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Then we have to go together!",
+        "fr": "Alors il faut y aller ensemble !"
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Have you ever been to Chicago?",
+      "question_fr": "Que demande Priya ?",
+      "choices_fr": [
+        "Tu es déjà {allé|allée} à Chicago ?",
+        "Tu vas aller à Chicago ?",
+        "Tu habites à Chicago ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} has been to Chicago.",
+      "statement_fr": "{name} est déjà {allé|allée} à Chicago.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I've only been to Boston.",
+      "question_fr": "Où {name} est-{il|elle} {allé|allée} ?",
+      "choices_fr": [
+        "À Philadelphie",
+        "À Boston",
+        "À Chicago"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya has been to the top of the Willis Tower.",
+      "statement_fr": "Priya est montée tout en haut de la Willis Tower.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Have you ever tried hot cider?",
+      "question_fr": "Que veut savoir Priya ?",
+      "choices_fr": [
+        "Si {name} aime l'hiver",
+        "Si {name} a déjà goûté le cidre chaud",
+        "Si {name} cuisine"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Then we have to go together!",
+      "question_fr": "Que propose {name} ?",
+      "choices_fr": [
+        "D'y aller ensemble",
+        "D'y aller {seul|seule}",
+        "De rester à la maison"
+      ],
+      "answer": 0
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya has lived in Chicago all her life.",
+      "statement_fr": "Priya a toujours vécu à Chicago.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} has been to Boston.",
+      "statement_fr": "{name} est déjà {allé|allée} à Boston.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Chicago is small and quiet.",
+      "statement_fr": "Chicago est petite et calme.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya has seen the Willis Tower many times.",
+      "statement_fr": "Priya a vu la Willis Tower plusieurs fois.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} has been to the top of the Eiffel Tower.",
+      "statement_fr": "{name} est {monté|montée} en haut de la tour Eiffel.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} has already tried hot cider.",
+      "statement_fr": "{name} a déjà goûté le cidre chaud.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya tried hot cider at a festival.",
+      "statement_fr": "Priya a goûté le cidre chaud à un festival.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya didn't like the hot cider.",
+      "statement_fr": "Priya n'a pas aimé le cidre chaud.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What's it like?",
+      "question_fr": "Que demande {name} ?",
+      "choices_fr": [
+        "C'est loin ?",
+        "C'est comment ?",
+        "C'est cher ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Not yet.",
+      "question_fr": "Que veut dire {name} ?",
+      "choices_fr": [
+        "Plus jamais.",
+        "Pas encore.",
+        "Pas du tout."
+      ],
+      "answer": 1
+    }
+  ],
+  "chunks": [
+    {
+      "en": "Have you ever been to Chicago?",
+      "fr": "Tu es déjà allé à Chicago ?",
+      "note_fr": "Have you ever + participe passé : la question pour parler de ton expérience, sans date précise."
+    },
+    {
+      "en": "Yes, I have. I've been twice.",
+      "fr": "Oui. J'y suis {allé|allée} deux fois.",
+      "note_fr": "Réponds avec Yes, I have. Puis donne un détail au passé ou avec « twice »."
+    },
+    {
+      "en": "No, I haven't. Not yet.",
+      "fr": "Non, jamais. Pas encore.",
+      "note_fr": "No, I haven't est la réponse courte. Not yet laisse la porte ouverte."
+    },
+    {
+      "en": "I've never tried hot cider.",
+      "fr": "Je n'ai jamais goûté le cidre chaud.",
+      "note_fr": "Never se place entre I've et le participe : I've never tried."
+    },
+    {
+      "en": "I've never seen so much snow.",
+      "fr": "Je n'ai jamais vu autant de neige.",
+      "note_fr": "Seen est le participe de see. Bien utile pour ton hiver à New York !"
+    },
+    {
+      "en": "Have you ever tried skiing?",
+      "fr": "Tu as déjà essayé le ski ?",
+      "note_fr": "Try + -ing : essayer une activité pour voir si on aime."
+    },
+    {
+      "en": "What was it like?",
+      "fr": "C'était comment ?",
+      "note_fr": "Après un Have you ever, on passe au passé pour les détails : What was it like?"
+    },
+    {
+      "en": "It was scary, but I loved it.",
+      "fr": "C'était effrayant, mais j'ai adoré.",
+      "note_fr": "Les détails de l'expérience se disent au passé : was, loved."
+    },
+    {
+      "en": "I've done that before.",
+      "fr": "J'ai déjà fait ça.",
+      "note_fr": "Done est le participe de do. Before = avant, déjà."
+    },
+    {
+      "en": "I've met a lot of people here.",
+      "fr": "J'ai rencontré beaucoup de monde ici.",
+      "note_fr": "Met est le participe de meet, comme le passé : I met, I've met."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "Have you ever been to Chicago?",
+      "text_fr": "Tu es déjà allé à Chicago ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "No, I haven't. Not yet.",
+      "choices_fr": [
+        "Oui, deux fois.",
+        "Non, jamais. Pas encore.",
+        "Non, je déteste ça."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je n'ai jamais goûté le cidre chaud.",
+      "accepted_en": [
+        "I've never tried hot cider.",
+        "I have never tried hot cider.",
+        "I've never had hot cider.",
+        "I never tried hot cider."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu as déjà essayé le ski ?",
+      "choices_en": [
+        "Did you ever skiing?",
+        "Have you ever tried skiing?",
+        "You have ever tried ski?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I've never seen so much snow.",
+      "text_fr": "Je n'ai jamais vu autant de neige."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I've done that before.",
+      "choices_fr": [
+        "Je vais le faire demain.",
+        "J'ai déjà fait ça.",
+        "Je ne le ferai jamais."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : oui, j'y suis {allé|allée} deux fois.",
+      "accepted_en": [
+        "Yes, I have. I've been twice.",
+        "Yes, I've been twice.",
+        "Yes, I have. Twice.",
+        "Yes, I've been there twice."
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "What was it like?",
+      "text_fr": "C'était comment ?"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'était effrayant, mais j'ai adoré.",
+      "choices_en": [
+        "It was scary, but I loved it.",
+        "It is scary, but I love it.",
+        "It was scary, but I love it."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "I've been",
+          "fr": "je suis {allé|allée}"
+        },
+        {
+          "en": "I've seen",
+          "fr": "j'ai vu"
+        },
+        {
+          "en": "I've done",
+          "fr": "j'ai fait"
+        },
+        {
+          "en": "I've met",
+          "fr": "j'ai rencontré"
+        },
+        {
+          "en": "I've tried",
+          "fr": "j'ai essayé"
+        }
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande à Priya si elle est déjà allée à Paris.",
+      "accepted_en": [
+        "Have you ever been to Paris?",
+        "Have you ever been to Paris, Priya?",
+        "Have you been to Paris?",
+        "Have you ever visited Paris?"
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I've met a lot of people here.",
+      "choices_fr": [
+        "J'ai perdu beaucoup d'amis.",
+        "J'ai rencontré beaucoup de monde ici.",
+        "J'ai appelé beaucoup de monde."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "It was scary, but I loved it.",
+      "text_fr": "C'était effrayant, mais j'ai adoré."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : non, pas encore.",
+      "accepted_en": [
+        "No, not yet.",
+        "Not yet.",
+        "No, I haven't. Not yet.",
+        "No, I haven't yet."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai déjà fait ça.",
+      "choices_en": [
+        "I've done that before.",
+        "I did that before ever.",
+        "I have make that before."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I've met a lot of people here.",
+      "text_fr": "J'ai rencontré beaucoup de monde ici."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande : c'était comment ?",
+      "accepted_en": [
+        "What was it like?",
+        "What was it like, Priya?",
+        "How was it?",
+        "And what was it like?"
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Have you ever...?",
+          "fr": "Tu as déjà... ?"
+        },
+        {
+          "en": "twice",
+          "fr": "deux fois"
+        },
+        {
+          "en": "never",
+          "fr": "jamais"
+        },
+        {
+          "en": "not yet",
+          "fr": "pas encore"
+        }
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu n'as jamais vu autant de neige.",
+      "accepted_en": [
+        "I've never seen so much snow.",
+        "I have never seen so much snow.",
+        "I've never seen this much snow.",
+        "I've never seen that much snow."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Have you ever tried skiing?",
+      "question_fr": "Que demande-t-on ?",
+      "choices_fr": [
+        "Tu skies souvent ?",
+        "Tu as déjà essayé le ski ?",
+        "Tu veux skier demain ?"
+      ],
+      "answer": 1
+    }
+  ],
+  "pattern": {
+    "title_fr": "Have you ever...? / I've never...",
+    "explain_fr": "Pour parler de ce que tu as déjà fait, sans dire quand, utilise have + le participe passé : I've been, I've seen, I've tried. Pour demander : Have you ever...? Pour dire jamais : I've never... Dès que tu donnes la date, repasse au passé simple : I went there last year.",
+    "examples": [
+      {
+        "en": "Have you ever been to Chicago?",
+        "fr": "Tu es déjà allé à Chicago ?"
+      },
+      {
+        "en": "Yes, I have. I've been twice.",
+        "fr": "Oui. J'y suis {allé|allée} deux fois."
+      },
+      {
+        "en": "No, I haven't.",
+        "fr": "Non, jamais."
+      },
+      {
+        "en": "I've never tried hot cider.",
+        "fr": "Je n'ai jamais goûté le cidre chaud."
+      },
+      {
+        "en": "She's already seen the show.",
+        "fr": "Elle a déjà vu le spectacle."
+      },
+      {
+        "en": "I've lived here for three months.",
+        "fr": "J'habite ici depuis trois mois."
+      },
+      {
+        "en": "I went there last year.",
+        "fr": "J'y suis {allé|allée} l'an dernier."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Tu es déjà allé à Chicago ?",
+      "answer_en": "Have you ever been to Chicago?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Have you ever tried skiing?",
+      "gap": "ever",
+      "choices_en": [
+        "never",
+        "ever",
+        "always"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je n'ai jamais goûté le pastrami.",
+      "accepted_en": [
+        "I've never tried pastrami.",
+        "I have never tried pastrami.",
+        "I've never had pastrami."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai déjà vu ce film.",
+      "choices_en": [
+        "I have see this movie already.",
+        "I've saw this movie already.",
+        "I've already seen this movie."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Did you ever been to Chicago?",
+      "choices_en": [
+        "Have you ever been to Chicago?",
+        "Do you ever been to Chicago?",
+        "Are you ever been to Chicago?"
+      ],
+      "answer": 0,
+      "explain_fr": "Pour une expérience de vie, on utilise have + participe : Have you ever been ?"
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je ne suis jamais {allé|allée} à Chicago.",
+      "answer_en": "I've never been to Chicago."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I've never seen the sea.",
+      "gap": "seen",
+      "choices_en": [
+        "saw",
+        "seen",
+        "see"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : oui, j'y suis déjà {allé|allée}.",
+      "accepted_en": [
+        "Yes, I have.",
+        "Yes, I have!",
+        "Yes, I've been there.",
+        "Yes, I've been."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Elle a déjà visité trois villes.",
+      "choices_en": [
+        "She has already visited three cities.",
+        "She have already visited three cities.",
+        "She is already visiting three cities."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I have been there yesterday.",
+      "choices_en": [
+        "I have go there yesterday.",
+        "I went there yesterday.",
+        "I am been there yesterday."
+      ],
+      "answer": 1,
+      "explain_fr": "Avec yesterday ou une date précise, on revient au passé simple : went."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "J'ai déjà essayé le ski.",
+      "answer_en": "I've already tried skiing."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'ai vu la mer plusieurs fois.",
+      "accepted_en": [
+        "I've seen the sea several times.",
+        "I have seen the sea several times.",
+        "I've seen the sea many times.",
+        "I've seen the sea a few times."
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "She has been to Chicago twice.",
+      "gap": "been",
+      "choices_en": [
+        "be",
+        "been",
+        "being"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je n'ai pas encore mangé.",
+      "choices_en": [
+        "I haven't ate yet.",
+        "I haven't eaten yet.",
+        "I not have eaten yet."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : non, pas encore.",
+      "accepted_en": [
+        "Not yet.",
+        "No, not yet.",
+        "No, I haven't yet.",
+        "No, I haven't. Not yet."
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I never have tried sushi.",
+      "choices_en": [
+        "I have tried never sushi.",
+        "I've never tried sushi.",
+        "I never tried have sushi."
+      ],
+      "answer": 1,
+      "explain_fr": "Never se place entre have et le participe : I've never tried."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Tu as déjà mangé du cheesecake ?",
+      "answer_en": "Have you ever eaten cheesecake?"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis ici depuis trois mois.",
+      "choices_en": [
+        "I am here since three months.",
+        "I'm here for three months.",
+        "I've been here for three months."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I've met a lot of people.",
+      "gap": "met",
+      "choices_en": [
+        "meet",
+        "meeted",
+        "met"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je ne joue plus au hockey.",
+      "accepted_en": [
+        "I don't play hockey anymore.",
+        "I do not play hockey anymore.",
+        "I don't play hockey any more.",
+        "I don't play hockey anymore!"
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I have went to Chicago.",
+      "choices_en": [
+        "I've been to Chicago.",
+        "I have go to Chicago.",
+        "I have goed to Chicago."
+      ],
+      "answer": 0,
+      "explain_fr": "Went est le passé simple. Avec have, il faut le participe : gone ou, pour une expérience, been."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Il n'a jamais skié.",
+      "answer_en": "He has never skied."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'ai déjà été {coincé|coincée} dans un ascenseur.",
+      "accepted_en": [
+        "I've been trapped in an elevator.",
+        "I have been trapped in an elevator.",
+        "I've been stuck in an elevator.",
+        "I've been trapped in an elevator once."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Elle n'a jamais pris l'avion.",
+      "choices_en": [
+        "She never has flown.",
+        "She has never fly.",
+        "She has never flown."
+      ],
+      "answer": 2
+    }
+  ],
+  "sound": {
+    "contrast_id": "v-w",
+    "tip_fr": "Pour le v de very, visited, ever et have, mets les dents du haut sur la lèvre du bas. Pour le w de went, wow, we've et week, arrondis les lèvres comme pour « ou », sans toucher les dents.",
+    "words": [
+      "very",
+      "visited",
+      "ever",
+      "never",
+      "have",
+      "went",
+      "wow",
+      "we've",
+      "week"
+    ],
+    "sentences": [
+      "Have you ever visited a vineyard?",
+      "We've never been to the West Coast.",
+      "Wow, that was a very wet week!",
+      "I went there with Victor last winter."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "Have you ever been to Chicago?",
+      "natural": "Have ya ever been to Chicago?",
+      "tip_fr": "You devient « ya » : have ya ever. À l'oral, have est presque avalé."
+    },
+    {
+      "careful": "Have you ever been to Chicago?",
+      "natural": "Ever been to Chicago?",
+      "tip_fr": "Entre amis, on saute souvent Have you : Ever been to Chicago? veut dire la même chose."
+    },
+    {
+      "careful": "What was it like?",
+      "natural": "Whuzzit like?",
+      "tip_fr": "What was it se colle en « whuzzit »."
+    },
+    {
+      "careful": "Did you like it?",
+      "natural": "Didja like it?",
+      "tip_fr": "Did you devient « didja »."
+    },
+    {
+      "careful": "It was a lot of fun.",
+      "natural": "It was a lotta fun.",
+      "tip_fr": "A lot of se dit « a lotta »."
+    },
+    {
+      "careful": "I have got to try it.",
+      "natural": "I've gotta try it.",
+      "tip_fr": "Have got to devient « gotta » : I've gotta veut dire « il faut que je »."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Priya demande : « Have you ever been to Chicago? » Tu n'y es jamais {allé|allée}.",
+      "accepted_en": [
+        "No, I haven't.",
+        "No, never.",
+        "No, I've never been.",
+        "Not yet.",
+        "No, I haven't. Not yet."
+      ]
+    },
+    {
+      "prompt_fr": "Priya demande : « Have you ever tried skiing? » Oui, deux fois.",
+      "accepted_en": [
+        "Yes, I have. Twice.",
+        "Yes, I have. I've tried it twice.",
+        "Yes, I've tried it twice.",
+        "Yes, twice."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux demander à Jess si elle est déjà allée à Boston.",
+      "accepted_en": [
+        "Have you ever been to Boston?",
+        "Have you ever been to Boston, Jess?",
+        "Have you been to Boston?",
+        "Have you ever visited Boston?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux dire que tu n'as jamais vu autant de neige.",
+      "accepted_en": [
+        "I've never seen so much snow.",
+        "I have never seen so much snow.",
+        "I've never seen this much snow.",
+        "I've never seen that much snow."
+      ]
+    },
+    {
+      "prompt_fr": "Quelqu'un te demande : « What was it like? » C'était effrayant, mais tu as adoré.",
+      "accepted_en": [
+        "It was scary, but I loved it.",
+        "It was scary, but I loved it!",
+        "It was scary but fun.",
+        "It was scary, but great."
+      ]
+    },
+    {
+      "prompt_fr": "Tu dis que tu as déjà fait semblant de comprendre.",
+      "accepted_en": [
+        "I've pretended to understand.",
+        "I have pretended to understand.",
+        "Yes, I've pretended to understand.",
+        "I've pretended to understand before."
+      ]
+    },
+    {
+      "prompt_fr": "Oliver demande : « Have you ever watched a series with a great plot? » Oui.",
+      "accepted_en": [
+        "Yes, I have.",
+        "Yes, I have! It was great.",
+        "Yes, a few times.",
+        "Yes, I've watched one."
+      ]
+    },
+    {
+      "prompt_fr": "Jess demande : « Have you ever traded baseball cards? » Oui, souvent.",
+      "accepted_en": [
+        "Yes, I have. I've traded a lot of cards.",
+        "Yes, I have. A lot.",
+        "Yes, many times.",
+        "Yes, I've traded many times.",
+        "Yes, I have. Many times."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux dire que Bluebird Studio a un partenariat avec un studio de Boston.",
+      "accepted_en": [
+        "Bluebird Studio has a partnership with a studio in Boston.",
+        "Bluebird Studio has a partnership with a Boston studio.",
+        "We have a partnership with a studio in Boston.",
+        "Bluebird Studio has a partnership with a studio."
+      ]
+    },
+    {
+      "prompt_fr": "Tu as renversé du café sur ta chemise. Jess demande : « Have you ever spilled coffee? » Oui.",
+      "accepted_en": [
+        "Yes, I have. I still have the stain.",
+        "Yes, I have. There's a stain.",
+        "Yes, many times.",
+        "Yes, I have. Look at the stain!"
+      ]
+    },
+    {
+      "prompt_fr": "Quelqu'un demande combien de fois tu es {allé|allée} à Coney Island. À peu près cinq fois.",
+      "accepted_en": [
+        "Roughly five times.",
+        "I've been roughly five times.",
+        "About five times.",
+        "I've been about five times.",
+        "I've been there roughly five times."
+      ]
+    },
+    {
+      "prompt_fr": "Priya te propose d'aller goûter le cidre chaud ensemble. Tu acceptes.",
+      "accepted_en": [
+        "Yes, let's go together!",
+        "Sure! Let's go together.",
+        "Yes! Let's go.",
+        "Sounds great!",
+        "I'd love to!"
+      ]
+    }
+  ],
+  "dictation": [
+    "I've never seen so much snow.",
+    "Have you ever ridden a horse?",
+    "Kids love to bury their feet in the sand.",
+    "I've never had a fear of heights, but I scream on roller coasters.",
+    "We survived the flood last spring.",
+    "Someone tried to steal my bike last year.",
+    "Have you ever participated in a conference?",
+    "My first session at the gym was full of pain, and my stomach hurt.",
+    "I haven't earned a fortune yet, but it's a start.",
+    "It was a big success, and I achieved my goal.",
+    "I've pursued this dream for ten years.",
+    "I've been to Boston roughly five times."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}, it's Jess! I'm making a bucket list for the winter. I want to see an art exhibit, try ice skating, and eat cheesecake without feeling guilty! Have you ever tried ice skating? Tell me about it!",
+      "text_fr": "Salut {name}, c'est Jess ! Je fais une liste de choses à faire cet hiver. Je veux voir une expo d'art, essayer le patin à glace et manger du cheesecake sans culpabiliser ! Tu as déjà essayé le patin à glace ? Raconte-moi !",
+      "expected_keywords": [
+        "skating",
+        "yes",
+        "no",
+        "tried",
+        "never",
+        "ice",
+        "fun",
+        "skate"
+      ]
+    },
+    {
+      "persona_id": "oliver",
+      "text_en": "Hi {name}, Oliver here. I've just watched a mystery series on my laptop. The cast was great, and the plot was crazy! I couldn't stop. Have you ever watched a good series? Tell me which one.",
+      "text_fr": "Salut {name}, c'est Oliver. Je viens de regarder une série à mystère sur mon ordi. La distribution était super, et l'intrigue était dingue ! Je ne pouvais pas m'arrêter. Tu as déjà regardé une bonne série ? Dis-moi laquelle.",
+      "expected_keywords": [
+        "series",
+        "show",
+        "watched",
+        "yes",
+        "no",
+        "love",
+        "favorite",
+        "best"
+      ]
+    },
+    {
+      "persona_id": "mike",
+      "text_en": "Hi {name}, it's Coach Mike. Good work this month! Success comes from small habits. Every new experience also gives you insight. Have you ever set a goal and achieved it? Send me a short summary about it.",
+      "text_fr": "Salut {name}, c'est Coach Mike. Bon travail ce mois-ci ! Le succès vient des petites habitudes. Chaque nouvelle expérience t'apporte aussi du recul. Tu t'es déjà fixé un objectif et tu l'as atteint ? Envoie-moi un petit résumé.",
+      "expected_keywords": [
+        "goal",
+        "yes",
+        "no",
+        "achieved",
+        "learn",
+        "english",
+        "exam",
+        "finished"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "story",
+    "text_en": "{name} has lived in New York for three months, and {he|she} has already done a lot. {He|She} has been to the beach in Brooklyn, and {he|she} has walked on the sand. {He|She} has tried hot cider at a winter festival. It was really hot, but {he|she} loved it. {He|She} has screamed on the big roller coaster at Coney Island, and {he|she} has ridden the giant wheel too. {He|She} has eaten eggs and pancakes at a Sunday brunch, and {he|she} has had a stomachache after too many hot dogs. {He|She} has spilled coffee on {his|her} shirt, and the stain is still there! {He|She} has played ping-pong against a strong opponent, and {he|she} lost. At Bluebird Studio, {he|she} has worked on the creation of two websites. {He|She} has never been to Chicago, but Priya wants to show {him|her} her city. {He|She} feels some anxiety about {his|her} first New York winter, but {he|she} wants to embrace it. {He|She} has never skied. Hopefully {he|she} won't fall too much!",
+    "text_fr": "{name} vit à New York depuis trois mois, et {il|elle} a déjà fait beaucoup de choses. {Il|Elle} est {allé|allée} à la plage à Brooklyn, et {il|elle} a marché sur le sable. {Il|Elle} a goûté du cidre chaud à un festival d'hiver. C'était brûlant, mais {il|elle} a adoré. {Il|Elle} a crié dans les grandes montagnes russes de Coney Island, et {il|elle} est aussi {monté|montée} dans la grande roue. {Il|Elle} a mangé des œufs et des pancakes à un brunch du dimanche, et {il|elle} a eu mal au ventre après trop de hot-dogs. {Il|Elle} a renversé du café sur sa chemise, et la tache est toujours là ! {Il|Elle} a joué au ping-pong contre un adversaire costaud, et {il|elle} a perdu. Chez Bluebird Studio, {il|elle} a travaillé à la création de deux sites. {Il|Elle} n'est jamais {allé|allée} à Chicago, mais Priya veut lui montrer sa ville. {Il|Elle} ressent un peu d'anxiété à l'idée de son premier hiver à New York, mais {il|elle} veut l'accueillir à bras ouverts. {Il|Elle} n'a jamais skié. Avec un peu de chance, {il|elle} ne tombera pas trop !",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Depuis combien de temps {name} vit à New York ?",
+        "choices_en": [
+          "One month",
+          "Three months",
+          "A year"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "{name} has tried hot cider.",
+        "statement_fr": "{name} a goûté le cidre chaud.",
+        "answer": true
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "{He|She} has screamed on the big roller coaster at Coney Island.",
+        "question_fr": "Qu'a fait {name} à Coney Island ?",
+        "choices_fr": [
+          "{Il|Elle} a crié dans les montagnes russes.",
+          "{Il|Elle} a perdu son téléphone.",
+          "{Il|Elle} a mangé une glace."
+        ],
+        "answer": 0
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "{name} won the ping-pong game.",
+        "statement_fr": "{name} a gagné au ping-pong.",
+        "answer": false
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "{name} has been to Chicago.",
+        "statement_fr": "{name} est déjà {allé|allée} à Chicago.",
+        "answer": false
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Qu'est-ce que {name} n'a jamais fait ?",
+        "choices_en": [
+          "{He|She} has never skied.",
+          "{He|She} has never tried hot dogs.",
+          "{He|She} has never seen snow."
+        ],
+        "answer": 0
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Dis : je n'ai jamais skié.",
+        "accepted_en": [
+          "I've never skied.",
+          "I have never skied.",
+          "I've never been skiing.",
+          "I've never tried skiing."
+        ]
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "{He|She} has spilled coffee on {his|her} shirt.",
+        "text_fr": "{Il|Elle} a renversé du café sur sa chemise."
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "jess",
+    "scenario_en": "You are Jess, a funny student in New York. You and {name} are making a winter bucket list in a café in Brooklyn. Ask {name} what {he|she} has already done. Ask: Have you ever tried ice skating? Have you ever been to Boston? Have you ever tried hot cider? Have you ever skied? Ask what it was like when {he|she} says yes. Speak in short, clear sentences.",
+    "tutor_goal_en": "Help {name} talk about {his|her} experiences with have you ever and the present perfect: I've been, I've tried, I've never seen. When {he|she} says yes, ask what it was like so {he|she} uses the past simple. Be patient and kind.",
+    "learner_goal_fr": "Tu fais une liste d'hiver avec Jess. Tu réponds à ses questions « Have you ever... ? » (oui ou non), tu racontes comment c'était, et tu lui poses une question à ton tour.",
+    "success_criteria": [
+      "{name} answered a have you ever question with yes I have or no I haven't",
+      "{name} used I've never or I've been in a sentence",
+      "{name} said what an experience was like using the past",
+      "{name} asked Jess a have you ever question"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hey, {name}! Have you ever tried ice skating?",
+        "tutor_fr": "Salut, {name} ! Tu as déjà essayé le patin à glace ?",
+        "learner_en": "No, I haven't. Not yet.",
+        "learner_fr": "Non, jamais. Pas encore.",
+        "accepted_en": [
+          "No, I haven't. Not yet.",
+          "No, I haven't.",
+          "Not yet.",
+          "No, never.",
+          "No, I've never tried it."
+        ]
+      },
+      {
+        "tutor_en": "You have to try it! Have you ever been to Boston?",
+        "tutor_fr": "Il faut essayer ! Tu es déjà {allé|allée} à Boston ?",
+        "learner_en": "Yes, I have. I've been twice.",
+        "learner_fr": "Oui. J'y suis {allé|allée} deux fois.",
+        "accepted_en": [
+          "Yes, I have. I've been twice.",
+          "Yes, I have. Twice.",
+          "Yes, I've been twice.",
+          "Yes, I have.",
+          "Yes, I've been there twice."
+        ]
+      },
+      {
+        "tutor_en": "Nice! What was it like?",
+        "tutor_fr": "Sympa ! C'était comment ?",
+        "learner_en": "It was beautiful, and I loved it.",
+        "learner_fr": "C'était magnifique, et j'ai adoré.",
+        "accepted_en": [
+          "It was beautiful, and I loved it.",
+          "It was beautiful.",
+          "It was great.",
+          "It was amazing, and I loved it.",
+          "I loved it."
+        ]
+      },
+      {
+        "tutor_en": "Cool. And have you ever tried hot cider?",
+        "tutor_fr": "Cool. Et tu as déjà goûté le cidre chaud ?",
+        "learner_en": "No, I've never tried it.",
+        "learner_fr": "Non, je n'en ai jamais goûté.",
+        "accepted_en": [
+          "No, I've never tried it.",
+          "No, I haven't.",
+          "No, never.",
+          "No, I've never tried hot cider.",
+          "Not yet."
+        ]
+      },
+      {
+        "tutor_en": "Then we have to go this weekend! Now ask me something.",
+        "tutor_fr": "Alors on y va ce week-end ! Maintenant, pose-moi une question.",
+        "learner_en": "Have you ever seen so much snow?",
+        "learner_fr": "Tu as déjà vu autant de neige ?",
+        "accepted_en": [
+          "Have you ever seen so much snow?",
+          "Have you ever skied?",
+          "Have you ever been to Chicago?",
+          "Have you ever tried skiing?",
+          "Have you ever been to Boston?"
+        ]
+      },
+      {
+        "tutor_en": "Never! And I grew up in Florida. See you Saturday!",
+        "tutor_fr": "Jamais ! Et j'ai grandi en Floride. À samedi !",
+        "learner_en": "See you Saturday, Jess!",
+        "learner_fr": "À samedi, Jess !",
+        "accepted_en": [
+          "See you Saturday, Jess!",
+          "See you Saturday!",
+          "See you!",
+          "See you then!",
+          "Bye, Jess!"
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hey, {name}! Have you ever tried ice skating?",
+        "tutor_fr": "Salut, {name} ! Tu as déjà essayé le patin à glace ?",
+        "hint_fr": "Dis non, pas encore.",
+        "accepted_en": [
+          "No, I haven't. Not yet.",
+          "No, I haven't.",
+          "Not yet.",
+          "No, never.",
+          "No, I've never tried it."
+        ]
+      },
+      {
+        "tutor_en": "You have to try it! Have you ever been to Boston?",
+        "tutor_fr": "Il faut essayer ! Tu es déjà {allé|allée} à Boston ?",
+        "hint_fr": "Dis oui, deux fois.",
+        "accepted_en": [
+          "Yes, I have. I've been twice.",
+          "Yes, I have. Twice.",
+          "Yes, I've been twice.",
+          "Yes, I have.",
+          "Yes, I've been there twice."
+        ]
+      },
+      {
+        "tutor_en": "Nice! What was it like?",
+        "tutor_fr": "Sympa ! C'était comment ?",
+        "hint_fr": "Dis que c'était magnifique et que tu as adoré.",
+        "accepted_en": [
+          "It was beautiful, and I loved it.",
+          "It was beautiful.",
+          "It was great.",
+          "It was amazing, and I loved it.",
+          "I loved it."
+        ]
+      },
+      {
+        "tutor_en": "Cool. And have you ever tried hot cider?",
+        "tutor_fr": "Cool. Et tu as déjà goûté le cidre chaud ?",
+        "hint_fr": "Dis que tu n'en as jamais goûté.",
+        "accepted_en": [
+          "No, I've never tried it.",
+          "No, I haven't.",
+          "No, never.",
+          "No, I've never tried hot cider.",
+          "Not yet."
+        ]
+      },
+      {
+        "tutor_en": "Then we have to go this weekend! Now ask me something.",
+        "tutor_fr": "Alors on y va ce week-end ! Maintenant, pose-moi une question.",
+        "hint_fr": "Demande à Jess si elle a déjà vu autant de neige (ou si elle a déjà skié).",
+        "accepted_en": [
+          "Have you ever seen so much snow?",
+          "Have you ever skied?",
+          "Have you ever been to Chicago?",
+          "Have you ever tried skiing?",
+          "Have you ever been to Boston?"
+        ]
+      },
+      {
+        "tutor_en": "Never! And I grew up in Florida. See you Saturday!",
+        "tutor_fr": "Jamais ! Et j'ai grandi en Floride. À samedi !",
+        "hint_fr": "Dis à samedi à Jess.",
+        "accepted_en": [
+          "See you Saturday, Jess!",
+          "See you Saturday!",
+          "See you!",
+          "See you then!",
+          "Bye, Jess!"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "Did you ever been to Chicago?",
+      "right": "Have you ever been to Chicago?",
+      "explain_fr": "Pour parler d'une expérience de vie, on utilise have + participe, pas did."
+    },
+    {
+      "wrong": "I have been there yesterday.",
+      "right": "I went there yesterday.",
+      "explain_fr": "Dès qu'on donne le moment précis (yesterday, last year, in 2020), on utilise le passé simple."
+    },
+    {
+      "wrong": "I am here since three months.",
+      "right": "I've been here for three months.",
+      "explain_fr": "« Depuis » se traduit par for (une durée) ou since (un point de départ), avec have been. Pas de am."
+    },
+    {
+      "wrong": "I never have tried sushi.",
+      "right": "I've never tried sushi.",
+      "explain_fr": "Never se place entre have et le participe : I've never tried."
+    },
+    {
+      "wrong": "I have went to Chicago.",
+      "right": "I've been to Chicago.",
+      "explain_fr": "Went est un passé simple. Avec have, il faut un participe. Pour une visite, on dit been : I've been to Chicago."
+    },
+    {
+      "wrong": "I have seen it last week.",
+      "right": "I saw it last week.",
+      "explain_fr": "Last week est un moment précis : on revient au passé simple, saw."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Did you ever been to Chicago?",
+      "choices_en": [
+        "Have you ever been to Chicago?",
+        "Were you ever be to Chicago?",
+        "Did you ever go been to Chicago?"
+      ],
+      "answer": 0,
+      "explain_fr": "Pour une expérience de vie, on utilise have + participe."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'y suis allé hier.",
+      "choices_en": [
+        "I have been there yesterday.",
+        "I went there yesterday.",
+        "I am gone there yesterday."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I am here since three months.",
+      "choices_en": [
+        "I'm here from three months.",
+        "I've been here for three months.",
+        "I was here since three months."
+      ],
+      "answer": 1,
+      "explain_fr": "Pour « depuis » avec une durée, dis I've been here for three months."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "experience",
+      "choices_fr": [
+        "une expérience scientifique",
+        "ce qu'on a vécu",
+        "une expérimentation"
+      ],
+      "answer": 1,
+      "explain_fr": "Experience veut dire « ce qu'on a vécu » ou « l'expérience ». Pour une expérience de labo, dis experiment."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je n'ai jamais goûté ça.",
+      "choices_en": [
+        "I never have tried it.",
+        "I've never tried it.",
+        "I have tried never it."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I have went to Chicago.",
+      "choices_en": [
+        "I have go to Chicago.",
+        "I've been to Chicago.",
+        "I have wented to Chicago."
+      ],
+      "answer": 1,
+      "explain_fr": "Went est un passé simple. Avec have, on utilise been."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "pretend",
+      "choices_fr": [
+        "prétendre",
+        "faire semblant",
+        "demander"
+      ],
+      "answer": 1,
+      "explain_fr": "Pretend veut dire « faire semblant ». Pour « prétendre », on dit claim."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I have seen it last week.",
+      "choices_en": [
+        "I saw it last week.",
+        "I have saw it last week.",
+        "I seen it last week."
+      ],
+      "answer": 0,
+      "explain_fr": "Avec last week, on utilise le passé simple : saw."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Elle n'est jamais allée à Paris.",
+      "choices_en": [
+        "She has never been to Paris.",
+        "She never has been to Paris.",
+        "She has been never to Paris."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "false_friend",
+      "word_en": "actual",
+      "choices_fr": [
+        "actuel",
+        "réel, véritable",
+        "futur"
+      ],
+      "answer": 1,
+      "explain_fr": "Actual veut dire « réel ». Pour « actuel », on dit current."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "She have visited three cities.",
+      "choices_en": [
+        "She has visited three cities.",
+        "She is visited three cities.",
+        "She haves visited three cities."
+      ],
+      "answer": 0,
+      "explain_fr": "Avec she, he et it, on dit has : she has visited."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai déjà vu ça.",
+      "choices_en": [
+        "I've already seen that.",
+        "I've already saw that.",
+        "I already have see that."
+      ],
+      "answer": 0
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte ce que tu as déjà fait à New York et ce que tu n'as jamais fait.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ],
+    "sentences": [
+      "I've lived in New York for three months.",
+      "I've tried hot cider, and I loved it.",
+      "I've never been to Chicago, but Priya wants to show me.",
+      "I've met a lot of people, and I've never seen so much snow.",
+      "I've never skied, but I'd love to try it this winter.",
+      "I've lived in New York for three months, and I've done a lot, but I've never skied."
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Have you ever tried skiing?",
+      "choices_fr": [
+        "Tu skies souvent ?",
+        "Tu as déjà essayé le ski ?",
+        "Tu veux skier demain ?"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "I've never been to Chicago.",
+      "question_fr": "Que dit la personne ?",
+      "choices_fr": [
+        "Elle y est allée deux fois.",
+        "Elle n'y est jamais allée.",
+        "Elle y habite."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "{name} has tried hot cider.",
+      "statement_fr": "{name} a déjà goûté le cidre chaud.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Priya has never been to the top of the Willis Tower.",
+      "statement_fr": "Priya n'est jamais montée en haut de la Willis Tower.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Have you ever been to Chicago?"
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "I've never seen so much snow."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "I've never tried hot cider.",
+      "gap": "tried",
+      "choices_en": [
+        "try",
+        "tried",
+        "trying"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "v-w",
+      "heard": "vet",
+      "other": "wet"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : je n'ai jamais goûté le cidre chaud.",
+      "accepted_en": [
+        "I've never tried hot cider.",
+        "I have never tried hot cider.",
+        "I've never had hot cider."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Demande à quelqu'un s'il est déjà allé à Chicago.",
+      "accepted_en": [
+        "Have you ever been to Chicago?",
+        "Have you been to Chicago?",
+        "Have you ever visited Chicago?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "What was it like?",
+      "text_fr": "C'était comment ?"
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Priya demande : « Have you ever tried skiing? » Non, jamais.",
+      "accepted_en": [
+        "No, I haven't.",
+        "No, never.",
+        "No, I've never tried it.",
+        "Not yet.",
+        "No, I haven't. Not yet."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Jess demande : « What was it like? » C'était effrayant, mais tu as adoré.",
+      "accepted_en": [
+        "It was scary, but I loved it.",
+        "It was scary, but I loved it!",
+        "It was scary but fun.",
+        "It was scary, but great."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "I've met a lot of people here.",
+      "text_fr": "J'ai rencontré beaucoup de monde ici."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu veux dire que tu habites ici depuis trois mois.",
+      "accepted_en": [
+        "I've lived here for three months.",
+        "I've been here for three months.",
+        "I have lived here for three months.",
+        "I've been here three months."
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "twice",
+          "fr": "deux fois"
+        },
+        {
+          "en": "never",
+          "fr": "jamais"
+        },
+        {
+          "en": "already",
+          "fr": "déjà"
+        },
+        {
+          "en": "not yet",
+          "fr": "pas encore"
+        },
+        {
+          "en": "ever",
+          "fr": "déjà (en question)"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "la mer",
+      "choices_en": [
+        "the sea",
+        "the see",
+        "the sand"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "pretend",
+      "choices_fr": [
+        "prétendre",
+        "faire semblant",
+        "demander"
+      ],
+      "answer": 1,
+      "explain_fr": "Pretend veut dire « faire semblant ». Pour « prétendre », on dit claim."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "un cheval",
+      "choices_en": [
+        "a horse",
+        "a house",
+        "a hose"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "scream",
+          "fr": "crier"
+        },
+        {
+          "en": "fear",
+          "fr": "peur"
+        },
+        {
+          "en": "pain",
+          "fr": "douleur"
+        },
+        {
+          "en": "sand",
+          "fr": "sable"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "experience",
+      "choices_fr": [
+        "une expérience scientifique",
+        "ce qu'on a vécu",
+        "une expérimentation"
+      ],
+      "answer": 1,
+      "explain_fr": "Experience veut dire « ce qu'on a vécu ». Pour une expérience de labo, dis experiment."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "une réussite",
+      "choices_en": [
+        "a success",
+        "a sucks",
+        "a succeeding"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "gagner de l'argent",
+      "choices_en": [
+        "to win money",
+        "to earn money",
+        "to gain money"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Tu es déjà allé à Chicago ?",
+      "answer_en": "Have you ever been to Chicago?"
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Je n'ai jamais skié.",
+      "answer_en": "I've never skied."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "She has been to Chicago twice.",
+      "gap": "been",
+      "choices_en": [
+        "be",
+        "been",
+        "being"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "Did you ever been to Chicago?",
+      "choices_en": [
+        "Have you ever been to Chicago?",
+        "Do you ever been to Chicago?",
+        "Are you ever been to Chicago?"
+      ],
+      "answer": 0,
+      "explain_fr": "Pour une expérience de vie, on utilise have + participe."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I have been there yesterday.",
+      "choices_en": [
+        "I have go there yesterday.",
+        "I went there yesterday.",
+        "I am been there yesterday."
+      ],
+      "answer": 1,
+      "explain_fr": "Avec yesterday, on utilise le passé simple : went."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I never have tried sushi.",
+      "choices_en": [
+        "I have tried never sushi.",
+        "I never tried have sushi.",
+        "I've never tried sushi."
+      ],
+      "answer": 2,
+      "explain_fr": "Never se place entre have et le participe."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis ici depuis trois mois.",
+      "choices_en": [
+        "I'm here since three months.",
+        "I've been here for three months.",
+        "I am here for three months."
+      ],
+      "answer": 1
+    }
+  ],
+  "culture_fr": "L'hiver, les marchés de Noël de New York (Bryant Park, Union Square) servent du hot apple cider : un jus de pomme chaud aux épices, sans alcool. Rien à voir avec le cidre breton ! Et aux États-Unis, la question Have you ever...? lance très bien une conversation : tout le monde adore raconter ses expériences.",
+  "tip_ids": [
+    "tip-since-duration-5",
+    "tip-have-see-67"
+  ],
+  "mission_ids": []
+}

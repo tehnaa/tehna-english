@@ -1,0 +1,1661 @@
+{
+  "number": 2,
+  "level": "A0",
+  "title_fr": "Pardon, quoi ?",
+  "title_en": "Sorry, what?",
+  "can_do_fr": "Je sais m'en sortir quand je ne comprends pas",
+  "vocab": [
+    "sorry",
+    "please",
+    "can",
+    "speak",
+    "little",
+    "mean",
+    "understand",
+    "again",
+    "say",
+    "write",
+    "help",
+    "sign",
+    "teacher",
+    "class",
+    "school",
+    "first",
+    "day",
+    "talk",
+    "study",
+    "after",
+    "now",
+    "okay",
+    "what",
+    "do",
+    "a",
+    "it",
+    "for",
+    "contract"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Priya",
+        "persona_id": "priya",
+        "voice": "af_bella"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Priya",
+        "en": "Hey! Did you sign your lease?",
+        "fr": "Salut ! Tu as signé ton bail ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Sorry? Can you repeat, please?",
+        "fr": "Pardon ? Tu peux répéter, s'il te plaît ?"
+      },
+      {
+        "speaker": "Priya",
+        "en": "Your lease! Did you sign it?",
+        "fr": "Ton bail ! Tu l'as signé ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Slowly, please. What does \"lease\" mean?",
+        "fr": "Doucement, s'il te plaît. Que veut dire « lease » ?"
+      },
+      {
+        "speaker": "Priya",
+        "en": "Oh, sorry! It's a contract for your apartment.",
+        "fr": "Oh, pardon ! C'est un contrat pour ton appartement."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Ah, okay! Sorry, I speak a little English.",
+        "fr": "Ah, d'accord ! {Désolé|Désolée}, je parle un peu anglais."
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Sorry? Can you repeat, please?",
+      "question_fr": "Que demande {name} ?",
+      "choices_fr": [
+        "Qu'elle parte",
+        "Qu'elle répète",
+        "Qu'elle écrive"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "A lease is a contract.",
+      "statement_fr": "Un « lease » est un contrat.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Slowly, please.",
+      "question_fr": "Que veut {name} ?",
+      "choices_fr": [
+        "Que Priya parle plus lentement",
+        "Que Priya parle plus fort",
+        "Un café, s'il te plaît"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya says, Slowly, please.",
+      "statement_fr": "Priya dit : Doucement, s'il te plaît.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I speak a little English.",
+      "choices_fr": [
+        "Je ne parle pas anglais.",
+        "Je parle un peu anglais.",
+        "Je parle très bien anglais."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} says sorry.",
+      "statement_fr": "{name} dit pardon.",
+      "answer": true
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya asks about a lease.",
+      "statement_fr": "Priya pose une question sur un bail.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "A lease is a dog.",
+      "statement_fr": "Un « lease » est un chien.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Your lease! Did you sign it?",
+      "question_fr": "Que dit Priya ?",
+      "choices_fr": [
+        "Ton café ! Tu le veux ?",
+        "Ton nom ! Tu l'as écrit ?",
+        "Ton bail ! Tu l'as signé ?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} says, Slowly, please.",
+      "statement_fr": "{name} dit : Doucement, s'il te plaît.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya says, Can you repeat, please?",
+      "statement_fr": "Priya dit : Tu peux répéter, s'il te plaît ?",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Oh, sorry! It's a contract for your apartment.",
+      "question_fr": "Que dit Priya à la fin ?",
+      "choices_fr": [
+        "Oh, pardon ! C'est un cours pour demain.",
+        "Oh, pardon ! C'est un contrat pour ton appartement.",
+        "Oh, pardon ! C'est un café pour ton ami."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} asks what lease means.",
+      "statement_fr": "{name} demande ce que « lease » veut dire.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} says okay at the end.",
+      "statement_fr": "{name} dit d'accord à la fin.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Ah, okay! Sorry, I speak a little English.",
+      "question_fr": "Que dit {name} à la fin ?",
+      "choices_fr": [
+        "Ah, d'accord ! {Désolé|Désolée}, je parle un peu anglais.",
+        "Ah, d'accord ! Je comprends tout.",
+        "Ah, non ! Je ne parle pas anglais."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya says, What does lease mean?",
+      "statement_fr": "Priya dit : Que veut dire « lease » ?",
+      "answer": false
+    }
+  ],
+  "chunks": [
+    {
+      "en": "Sorry?",
+      "fr": "Pardon ?",
+      "note_fr": "Voix qui monte : tu demandes de répéter. Voix qui descend (Sorry.), ça veut dire « désolé »."
+    },
+    {
+      "en": "Sorry, what?",
+      "fr": "Pardon, quoi ?",
+      "note_fr": "Un peu plus relâché. Entre étudiants, ça passe très bien."
+    },
+    {
+      "en": "Can you repeat, please?",
+      "fr": "Tu peux répéter, s'il te plaît ?",
+      "note_fr": "La phrase magique. Tu peux la dire dix fois par jour, personne ne se vexe."
+    },
+    {
+      "en": "Can you say it again, please?",
+      "fr": "Tu peux le redire, s'il te plaît ?",
+      "note_fr": "Même idée, autre façon de le dire."
+    },
+    {
+      "en": "Slowly, please.",
+      "fr": "Doucement, s'il te plaît.",
+      "note_fr": "Slowly veut dire lentement. Parfait quand ça va trop vite."
+    },
+    {
+      "en": "Can you speak slowly, please?",
+      "fr": "Tu peux parler lentement, s'il te plaît ?",
+      "note_fr": "Plus complet, et très poli."
+    },
+    {
+      "en": "What does \"lease\" mean?",
+      "fr": "Que veut dire « lease » ?",
+      "note_fr": "Remplace lease par n'importe quel mot. C'est ton arme secrète !"
+    },
+    {
+      "en": "I don't understand.",
+      "fr": "Je ne comprends pas.",
+      "note_fr": "Dis-le sans honte. Tout le monde est passé par là."
+    },
+    {
+      "en": "I speak a little English.",
+      "fr": "Je parle un peu anglais.",
+      "note_fr": "A little veut dire « un peu ». Sans le a, little veut dire « presque pas »."
+    },
+    {
+      "en": "Okay, I understand now.",
+      "fr": "D'accord, j'ai compris.",
+      "note_fr": "À dire quand ça s'éclaire enfin. Ça fait toujours plaisir à l'autre !"
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Sorry, what?",
+      "choices_fr": [
+        "Salut, ça va ?",
+        "Pardon, quoi ?",
+        "Merci beaucoup !"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Sorry?",
+      "text_fr": "Pardon ?"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu peux répéter, s'il te plaît ?",
+      "choices_en": [
+        "Can you repeat, please?",
+        "Can you open, please?",
+        "Can you wait, please?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande de répéter : tu peux répéter, s'il te plaît ?",
+      "accepted_en": [
+        "Can you repeat, please?",
+        "Can you repeat that, please?",
+        "Can you repeat it, please?",
+        "Can you say it again, please?",
+        "Could you repeat that, please?"
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Slowly, please.",
+      "choices_fr": [
+        "Vite, s'il te plaît.",
+        "Encore, s'il te plaît.",
+        "Doucement, s'il te plaît."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : lentement, s'il te plaît.",
+      "accepted_en": [
+        "Slowly, please.",
+        "Slowly please.",
+        "More slowly, please.",
+        "Slower, please."
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Can you speak slowly, please?",
+      "text_fr": "Tu peux parler lentement, s'il te plaît ?"
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Sorry?",
+          "fr": "Pardon ?"
+        },
+        {
+          "en": "Slowly, please.",
+          "fr": "Doucement, s'il te plaît."
+        },
+        {
+          "en": "I don't understand.",
+          "fr": "Je ne comprends pas."
+        },
+        {
+          "en": "Okay, I understand now.",
+          "fr": "D'accord, j'ai compris."
+        }
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I don't understand.",
+      "choices_fr": [
+        "Je ne sais pas.",
+        "Je ne comprends pas.",
+        "Je ne parle pas."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu ne comprends pas.",
+      "accepted_en": [
+        "I don't understand.",
+        "I do not understand.",
+        "Sorry, I don't understand."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je parle un peu anglais.",
+      "choices_en": [
+        "I'm a little English.",
+        "I speak English a lot.",
+        "I speak a little English."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu parles un peu anglais.",
+      "accepted_en": [
+        "I speak a little English.",
+        "I speak a little English!",
+        "A little English.",
+        "Sorry, I speak a little English."
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I speak a little English.",
+      "text_fr": "Je parle un peu anglais."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What does lease mean?",
+      "choices_fr": [
+        "Que veut dire « lease » ?",
+        "Où est le « lease » ?",
+        "Tu aimes le « lease » ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande ce que « lease » veut dire.",
+      "accepted_en": [
+        "What does \"lease\" mean?",
+        "What does lease mean?",
+        "What is lease?",
+        "What does that mean?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Pardon, quoi ?",
+      "choices_en": [
+        "Sorry, who?",
+        "Sorry, what?",
+        "Sorry, where?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Can you say it again, please?",
+      "text_fr": "Tu peux le redire, s'il te plaît ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Okay, I understand now.",
+      "choices_fr": [
+        "D'accord, je ne comprends pas.",
+        "Pardon, tu peux répéter ?",
+        "D'accord, j'ai compris."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Tu as enfin compris. Dis-le : d'accord, j'ai compris.",
+      "accepted_en": [
+        "Okay, I understand now.",
+        "Okay, I understand.",
+        "OK, I understand now.",
+        "Ah, okay! I understand now.",
+        "I understand now."
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Sorry, what?",
+          "fr": "Pardon, quoi ?"
+        },
+        {
+          "en": "Can you speak slowly, please?",
+          "fr": "Tu peux parler lentement ?"
+        },
+        {
+          "en": "What does \"lease\" mean?",
+          "fr": "Que veut dire « lease » ?"
+        },
+        {
+          "en": "I speak a little English.",
+          "fr": "Je parle un peu anglais."
+        }
+      ]
+    }
+  ],
+  "pattern": {
+    "title_fr": "Demander poliment : Can you…?",
+    "explain_fr": "Can you…? veut dire « tu peux… ? ». Mets un verbe tout simple derrière (repeat, speak, write, spell, help) et please à la fin.",
+    "examples": [
+      {
+        "en": "Can you repeat, please?",
+        "fr": "Tu peux répéter, s'il te plaît ?"
+      },
+      {
+        "en": "Can you speak slowly, please?",
+        "fr": "Tu peux parler lentement, s'il te plaît ?"
+      },
+      {
+        "en": "Can you say it again, please?",
+        "fr": "Tu peux le redire, s'il te plaît ?"
+      },
+      {
+        "en": "Can you write it, please?",
+        "fr": "Tu peux l'écrire, s'il te plaît ?"
+      },
+      {
+        "en": "Can you spell it, please?",
+        "fr": "Tu peux l'épeler, s'il te plaît ?"
+      },
+      {
+        "en": "Can you help me, please?",
+        "fr": "Tu peux m'aider, s'il te plaît ?"
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Tu peux répéter, s'il te plaît ?",
+      "answer_en": "Can you repeat, please?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Can you repeat, please?",
+      "gap": "Can",
+      "choices_en": [
+        "Can",
+        "Do",
+        "Are"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande poliment de répéter.",
+      "accepted_en": [
+        "Can you repeat, please?",
+        "Can you repeat that, please?",
+        "Can you repeat it, please?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu peux écrire, s'il te plaît ?",
+      "choices_en": [
+        "You can write, please?",
+        "Do you can write, please?",
+        "Can you write, please?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Tu peux parler lentement, s'il te plaît ?",
+      "answer_en": "Can you speak slowly, please?"
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Can you to repeat, please?",
+      "choices_en": [
+        "Can you repeat, please?",
+        "Can you to repeating, please?",
+        "Can to you repeat, please?"
+      ],
+      "answer": 0,
+      "explain_fr": "Après can, le verbe vient tout de suite : pas de to. Can you repeat."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Can you speak slowly, please?",
+      "gap": "slowly",
+      "choices_en": [
+        "again",
+        "slowly",
+        "English"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande à quelqu'un de parler lentement.",
+      "accepted_en": [
+        "Can you speak slowly, please?",
+        "Can you speak more slowly, please?",
+        "Can you speak slower, please?",
+        "Can you slow down, please?"
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Tu peux l'écrire, s'il te plaît ?",
+      "answer_en": "Can you write it, please?"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu peux m'aider, s'il te plaît ?",
+      "choices_en": [
+        "You can help me, please?",
+        "Can you help me, please?",
+        "Can help you me, please?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Can you write it, please?",
+      "gap": "write",
+      "choices_en": [
+        "wait",
+        "wear",
+        "write"
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Can you speaks slowly, please?",
+      "choices_en": [
+        "Can you speaking slowly, please?",
+        "Can you speak slowly, please?",
+        "Can you to speak slowly, please?"
+      ],
+      "answer": 1,
+      "explain_fr": "Après can you, le verbe ne change jamais : pas de s. Can you speak."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande à quelqu'un d'écrire le mot.",
+      "accepted_en": [
+        "Can you write it, please?",
+        "Can you write it down, please?",
+        "Can you write that, please?"
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Tu peux m'aider, s'il te plaît ?",
+      "answer_en": "Can you help me, please?"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu peux l'épeler, s'il te plaît ?",
+      "choices_en": [
+        "Can you spells it, please?",
+        "Can spell you it, please?",
+        "Can you spell it, please?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Can you say it again, please?",
+      "gap": "again",
+      "choices_en": [
+        "again",
+        "now",
+        "here"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande d'épeler le mot (spell).",
+      "accepted_en": [
+        "Can you spell it, please?",
+        "Can you spell that, please?"
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Tu peux le redire, s'il te plaît ?",
+      "answer_en": "Can you say it again, please?"
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "You can repeat, please?",
+      "choices_en": [
+        "You can repeating, please?",
+        "Can you repeat, please?",
+        "Do you can repeat, please?"
+      ],
+      "answer": 1,
+      "explain_fr": "Pour poser la question, can passe avant you : Can you…?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I speak a little English.",
+      "gap": "little",
+      "choices_en": [
+        "lot",
+        "long",
+        "little"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande de l'aide : tu peux m'aider, s'il te plaît ?",
+      "accepted_en": [
+        "Can you help me, please?",
+        "Can you help me?",
+        "Can you help, please?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu peux parler lentement, s'il te plaît ?",
+      "choices_en": [
+        "Can speak you slowly, please?",
+        "You speak slowly, please?",
+        "Can you speak slowly, please?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Do you can write it, please?",
+      "choices_en": [
+        "Can you write it, please?",
+        "Do you can writing it, please?",
+        "Can you to write it, please?"
+      ],
+      "answer": 0,
+      "explain_fr": "En anglais, on ne dit pas Do you can. Pour « tu peux », on commence directement par Can you."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Que veut dire « lease » ?",
+      "answer_en": "What does lease mean?"
+    }
+  ],
+  "sound": {
+    "contrast_id": "schwa",
+    "tip_fr": "Dans une phrase, les petits mots (can, a, to, you) se disent très vite et très faiblement : « keun », « eu », « teu ». C'est le schwa, un « e » presque muet. Les mots importants (repeat, slowly, English) restent forts : ce sont eux qui portent le sens.",
+    "words": [
+      "can",
+      "a",
+      "to",
+      "again",
+      "little",
+      "understand"
+    ],
+    "sentences": [
+      "Can you repeat, please?",
+      "I speak a little English.",
+      "Can you say it again, please?",
+      "Want to study at the library?"
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "Can you repeat, please?",
+      "natural": "Canya repeat, please?",
+      "tip_fr": "Can you se dit « canya » : can devient très faible et you devient ya."
+    },
+    {
+      "careful": "What does lease mean?",
+      "natural": "Whaddiz lease mean?",
+      "tip_fr": "What does se colle en un seul mot : « wa-diz »."
+    },
+    {
+      "careful": "I speak a little English.",
+      "natural": "I speak a liddle English.",
+      "tip_fr": "Dans little, le t se dit presque comme un d. Et a devient un « eu » très court."
+    },
+    {
+      "careful": "Do you speak English?",
+      "natural": "Dya speak English?",
+      "tip_fr": "Do you devient « dya ». On te posera souvent cette question à New York."
+    },
+    {
+      "careful": "Sorry, what did you say?",
+      "natural": "Sorry, whaddja say?",
+      "tip_fr": "What did you se colle en « whaddja ». Tu l'entendras quand on n'a pas compris : redis-le doucement."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Priya parle trop vite et tu n'as rien compris. Que dis-tu ?",
+      "accepted_en": [
+        "Sorry?",
+        "Sorry, what?",
+        "Pardon?",
+        "Can you repeat, please?",
+        "Can you repeat that, please?",
+        "Can you say it again, please?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux qu'elle parle moins vite.",
+      "accepted_en": [
+        "Slowly, please.",
+        "Slowly please.",
+        "Can you speak slowly, please?",
+        "More slowly, please.",
+        "Slower, please.",
+        "Can you slow down, please?"
+      ]
+    },
+    {
+      "prompt_fr": "Demande poliment de répéter.",
+      "accepted_en": [
+        "Can you repeat, please?",
+        "Can you repeat that, please?",
+        "Can you repeat it, please?",
+        "Can you say it again, please?",
+        "Could you repeat that, please?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu ne connais pas le mot lease. Demande ce qu'il veut dire.",
+      "accepted_en": [
+        "What does \"lease\" mean?",
+        "What does lease mean?",
+        "What is lease?",
+        "What does that mean?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu ne connais pas le mot tuition. Demande ce qu'il veut dire.",
+      "accepted_en": [
+        "What does \"tuition\" mean?",
+        "What does tuition mean?",
+        "What is tuition?",
+        "What does that mean?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu ne comprends toujours pas. Dis-le.",
+      "accepted_en": [
+        "I don't understand.",
+        "Sorry, I don't understand.",
+        "I do not understand.",
+        "I don't understand, sorry."
+      ]
+    },
+    {
+      "prompt_fr": "On te demande Do you speak English? Tu en parles un peu.",
+      "accepted_en": [
+        "I speak a little English.",
+        "A little.",
+        "A little English.",
+        "Yes, a little.",
+        "Yes, I speak a little English."
+      ]
+    },
+    {
+      "prompt_fr": "Tu as enfin compris. Dis-le.",
+      "accepted_en": [
+        "Okay, I understand now.",
+        "Okay, I understand.",
+        "I understand now.",
+        "Ah, okay!",
+        "Ah, okay! I understand now.",
+        "Ah, I understand."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux qu'elle écrive le mot (write).",
+      "accepted_en": [
+        "Can you write it, please?",
+        "Can you write it down, please?",
+        "Can you write that, please?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux qu'elle épelle le mot (spell).",
+      "accepted_en": [
+        "Can you spell it, please?",
+        "Can you spell that, please?",
+        "How do you spell that?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu t'excuses de ton niveau : dis que tu parles un peu anglais.",
+      "accepted_en": [
+        "Sorry, I speak a little English.",
+        "I speak a little English.",
+        "Sorry, a little English."
+      ]
+    },
+    {
+      "prompt_fr": "Priya parle très vite. Dis pardon, puis demande-lui de parler lentement.",
+      "accepted_en": [
+        "Sorry? Slowly, please.",
+        "Sorry, slowly please.",
+        "Sorry? Can you speak slowly, please?",
+        "Sorry, can you speak slowly, please?"
+      ]
+    }
+  ],
+  "dictation": [
+    "Sorry, what?",
+    "Can you repeat, please?",
+    "Slowly, please.",
+    "Can you say it again, please?",
+    "Can you speak slowly, please?",
+    "What does lease mean?",
+    "I don't understand.",
+    "I speak a little English.",
+    "Can you write it, please?",
+    "It's a contract for your apartment.",
+    "Okay, I understand now.",
+    "Sorry, I speak a little English."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}! It's Jess. I have a question. Do you speak English?",
+      "text_fr": "Salut {name} ! C'est Jess. J'ai une question. Tu parles anglais ?",
+      "expected_keywords": [
+        "little",
+        "English",
+        "yes",
+        "no",
+        "bit",
+        "speak",
+        "french"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hi {name}! Jess again. Do you have a landlord? Or a roommate?",
+      "text_fr": "Salut {name} ! C'est encore Jess. Tu as un propriétaire ? Ou un colocataire ?",
+      "expected_keywords": [
+        "what",
+        "mean",
+        "roommate",
+        "landlord",
+        "yes",
+        "no",
+        "have",
+        "sorry"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}! Jess here. Wanna grab a coffee tomorrow? My friends come too!",
+      "text_fr": "Salut {name} ! C'est Jess. Ça te dit d'aller boire un café demain ? Mes amis viennent aussi !",
+      "expected_keywords": [
+        "repeat",
+        "please",
+        "yes",
+        "sure",
+        "okay",
+        "coffee",
+        "tomorrow",
+        "thanks"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "message",
+    "text_en": "Hi Jess! My first day at school!\nThe teacher talks fast.\nI say, \"Sorry? Slowly, please.\"\nShe speaks slowly. Now I understand!\nI speak a little English. It works!",
+    "text_fr": "Salut Jess ! Mon premier jour d'école !\nLa prof parle vite.\nJe dis : « Pardon ? Doucement, s'il vous plaît. »\nElle parle doucement. Maintenant, je comprends !\nJe parle un peu anglais. Ça marche !",
+    "questions": [
+      {
+        "type": "true_false_audio",
+        "statement_en": "The message is for Jess.",
+        "statement_fr": "Le message est pour Jess.",
+        "answer": true
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "The teacher talks fast.",
+        "question_fr": "Comment parle la prof ?",
+        "choices_fr": [
+          "Doucement",
+          "Vite",
+          "Très bas"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The message is for Priya.",
+        "statement_fr": "Le message est pour Priya.",
+        "answer": false
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "Sorry? Slowly, please.",
+        "question_fr": "Que dit {name} à la prof ?",
+        "choices_fr": [
+          "Merci ! Au revoir !",
+          "Pardon ? Plus fort, s'il vous plaît.",
+          "Pardon ? Doucement, s'il vous plaît."
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Now {name} understands.",
+        "statement_fr": "Maintenant, {name} comprend.",
+        "answer": true
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Maintenant, je comprends !",
+        "choices_en": [
+          "Now I don't understand!",
+          "Now I understand!",
+          "Now I speak English!"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "{name} is at a party.",
+        "statement_fr": "{name} est à une fête.",
+        "answer": false
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "I speak a little English.",
+        "question_fr": "Que dit {name} à la fin ?",
+        "choices_fr": [
+          "Je parle un peu anglais.",
+          "Je parle très bien anglais.",
+          "Je ne parle pas anglais."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "priya",
+    "scenario_en": "Priya and {name} are classmates. They talk before class. Priya talks very fast. {name} understands only a little.",
+    "tutor_goal_en": "Play Priya, a friendly classmate. Talk fast at first. Use short sentences. Slow down when {name} asks. Repeat when {name} asks. Explain hard words very simply.",
+    "learner_goal_fr": "Priya parle vite. Demande-lui de répéter, de ralentir, et ce que veut dire un mot.",
+    "success_criteria": [
+      "{name} asked Priya to repeat.",
+      "{name} asked Priya to slow down.",
+      "{name} asked what a word means.",
+      "{name} said {he|she} understands now."
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hey! Wanna study after class?",
+        "tutor_fr": "Hé ! Ça te dit de réviser après le cours ?",
+        "learner_en": "Sorry? Can you repeat, please?",
+        "learner_fr": "Pardon ? Tu peux répéter, s'il te plaît ?",
+        "accepted_en": [
+          "Sorry? Can you repeat, please?",
+          "Can you repeat, please?",
+          "Sorry? Can you repeat that, please?",
+          "Sorry, what?",
+          "Sorry?",
+          "Can you say it again, please?",
+          "Sorry? Can you say it again, please?",
+          "Sorry, can you repeat, please?"
+        ]
+      },
+      {
+        "tutor_en": "Study after class? At the library?",
+        "tutor_fr": "Réviser après le cours ? À la bibliothèque ?",
+        "learner_en": "Slowly, please. I speak a little English.",
+        "learner_fr": "Doucement, s'il te plaît. Je parle un peu anglais.",
+        "accepted_en": [
+          "Slowly, please. I speak a little English.",
+          "Slowly, please.",
+          "Can you speak slowly, please?",
+          "More slowly, please.",
+          "Sorry, slowly please.",
+          "I speak a little English."
+        ]
+      },
+      {
+        "tutor_en": "Oh, sorry! Study. At the library.",
+        "tutor_fr": "Oh, pardon ! Réviser. À la bibliothèque.",
+        "learner_en": "What does \"library\" mean?",
+        "learner_fr": "Que veut dire « library » ?",
+        "accepted_en": [
+          "What does \"library\" mean?",
+          "What does library mean?",
+          "What is library?",
+          "What is a library?",
+          "What does that mean?"
+        ]
+      },
+      {
+        "tutor_en": "It's a place for books.",
+        "tutor_fr": "C'est un endroit pour les livres.",
+        "learner_en": "Ah, okay! I understand now.",
+        "learner_fr": "Ah, d'accord ! J'ai compris.",
+        "accepted_en": [
+          "Ah, okay! I understand now.",
+          "Okay, I understand now.",
+          "Ah, okay!",
+          "Okay, I understand.",
+          "I understand now.",
+          "Ah, I understand."
+        ]
+      },
+      {
+        "tutor_en": "Cool! Your English is good!",
+        "tutor_fr": "Cool ! Ton anglais est bon !",
+        "learner_en": "I speak a little English.",
+        "learner_fr": "Je parle un peu anglais.",
+        "accepted_en": [
+          "I speak a little English.",
+          "Sorry, I speak a little English.",
+          "A little English.",
+          "A little.",
+          "Thanks! I speak a little English."
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hey! Did you sign your lease?",
+        "tutor_fr": "Salut ! Tu as signé ton bail ?",
+        "hint_fr": "Tu n'as pas compris. Dis pardon, poliment.",
+        "accepted_en": [
+          "Sorry?",
+          "Sorry, what?",
+          "Pardon?",
+          "Can you repeat, please?",
+          "Can you repeat that, please?",
+          "Can you say it again, please?",
+          "Sorry? Can you repeat, please?"
+        ]
+      },
+      {
+        "tutor_en": "Your lease! Did you sign it?",
+        "tutor_fr": "Ton bail ! Tu l'as signé ?",
+        "hint_fr": "Tu veux qu'elle parle lentement.",
+        "accepted_en": [
+          "Slowly, please.",
+          "Slowly please.",
+          "Can you speak slowly, please?",
+          "More slowly, please.",
+          "Slower, please.",
+          "Slowly, please. I speak a little English."
+        ]
+      },
+      {
+        "tutor_en": "Oh, sorry! Did you sign your lease?",
+        "tutor_fr": "Oh, pardon ! Tu as signé ton bail ?",
+        "hint_fr": "Demande ce que « lease » veut dire.",
+        "accepted_en": [
+          "What does \"lease\" mean?",
+          "What does lease mean?",
+          "What is lease?",
+          "What is a lease?"
+        ]
+      },
+      {
+        "tutor_en": "It's a contract for your apartment.",
+        "tutor_fr": "C'est un contrat pour ton appartement.",
+        "hint_fr": "Dis que tu as compris.",
+        "accepted_en": [
+          "Okay, I understand now.",
+          "Ah, okay! I understand now.",
+          "Okay, I understand.",
+          "Ah, okay!",
+          "I understand now."
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "Can you to repeat, please?",
+      "right": "Can you repeat, please?",
+      "explain_fr": "Après can, le verbe vient tout de suite : pas de to. Can you repeat."
+    },
+    {
+      "wrong": "I speak little English.",
+      "right": "I speak a little English.",
+      "explain_fr": "A little veut dire « un peu ». Sans le a, little veut dire « presque pas ». Une petite lettre change tout !"
+    },
+    {
+      "wrong": "I no understand.",
+      "right": "I don't understand.",
+      "explain_fr": "Pour dire non devant un verbe, on utilise don't : I don't understand."
+    },
+    {
+      "wrong": "What means lease?",
+      "right": "What does lease mean?",
+      "explain_fr": "On ne copie pas « que veut dire ». La question suit l'ordre What does… mean? Et mean ne prend jamais de s."
+    },
+    {
+      "wrong": "I am understand now.",
+      "right": "I understand now.",
+      "explain_fr": "Understand est déjà un verbe. N'ajoute pas am devant."
+    },
+    {
+      "wrong": "What?",
+      "right": "Sorry?",
+      "explain_fr": "What? tout seul peut sembler sec, presque impoli. Sorry? est la version polie pour demander de répéter."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Can you to repeat, please?",
+      "choices_en": [
+        "Can you repeat, please?",
+        "Can you to repeating, please?",
+        "Can to you repeat, please?"
+      ],
+      "answer": 0,
+      "explain_fr": "Après can, pas de to."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je parle un peu anglais.",
+      "choices_en": [
+        "I speak little English.",
+        "I speak a little English.",
+        "I speak a few English."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I speak little English.",
+      "choices_en": [
+        "I speak a little English.",
+        "I speak a little of English.",
+        "I speak few English."
+      ],
+      "answer": 0,
+      "explain_fr": "Il faut a devant little pour dire « un peu »."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I no understand.",
+      "choices_en": [
+        "I not understand.",
+        "I no am understand.",
+        "I don't understand."
+      ],
+      "answer": 2,
+      "explain_fr": "Pour dire non avant un verbe, utilise don't."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je ne comprends pas.",
+      "choices_en": [
+        "I don't understand.",
+        "I no understand.",
+        "I not understand."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "What means lease?",
+      "choices_en": [
+        "What lease means?",
+        "What does lease means?",
+        "What does lease mean?"
+      ],
+      "answer": 2,
+      "explain_fr": "La question est What does… mean? Mean reste sans s."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Que veut dire « lease » ?",
+      "choices_en": [
+        "What means lease?",
+        "What lease wants to say?",
+        "What does lease mean?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I am understand now.",
+      "choices_en": [
+        "I am understood now.",
+        "I understanding now.",
+        "I understand now."
+      ],
+      "answer": 2,
+      "explain_fr": "Understand est déjà un verbe : pas besoin de am."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "library",
+      "choices_fr": [
+        "une librairie",
+        "une bibliothèque",
+        "un livre"
+      ],
+      "answer": 1,
+      "explain_fr": "Library veut dire bibliothèque. Pour une librairie, où on achète des livres, on dit a bookstore."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "What?",
+      "choices_en": [
+        "Sorry?",
+        "Hey!",
+        "Stop!"
+      ],
+      "answer": 0,
+      "explain_fr": "What? tout seul est sec. Sorry? est la version polie pour demander de répéter."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu peux répéter, s'il te plaît ?",
+      "choices_en": [
+        "You can repeat, please?",
+        "Can you to repeat, please?",
+        "Can you repeat, please?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Do you can repeat, please?",
+      "choices_en": [
+        "Can repeat you, please?",
+        "Can you repeat, please?",
+        "Do you can to repeat, please?"
+      ],
+      "answer": 1,
+      "explain_fr": "Pour « tu peux », on commence directement par Can you, sans Do."
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Tu ne comprends pas Priya. Dis-lui comment tu t'en sors.",
+    "durations_s": [
+      45,
+      30,
+      20
+    ],
+    "sentences": [
+      "Sorry? Slowly, please.",
+      "Sorry? Can you repeat, please?",
+      "I speak a little English. Slowly, please.",
+      "Sorry? I don't understand. What does lease mean?",
+      "Sorry? Slowly, please. What does lease mean? Okay, I understand now."
+    ]
+  },
+  "boss": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Can you say it again, please?",
+      "choices_fr": [
+        "Tu peux le redire, s'il te plaît ?",
+        "Tu peux l'écrire, s'il te plaît ?",
+        "Tu peux m'aider, s'il te plaît ?"
+      ],
+      "answer": 0,
+      "part": "listening"
+    },
+    {
+      "type": "situation_response",
+      "situation_fr": "Priya parle trop vite et tu n'as rien compris. Que dis-tu ?",
+      "accepted_en": [
+        "Sorry?",
+        "Sorry, what?",
+        "Pardon?",
+        "Can you repeat, please?",
+        "Can you repeat that, please?",
+        "Can you say it again, please?"
+      ],
+      "part": "speaking"
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "slowly",
+          "fr": "lentement"
+        },
+        {
+          "en": "repeat",
+          "fr": "répéter"
+        },
+        {
+          "en": "mean",
+          "fr": "vouloir dire"
+        },
+        {
+          "en": "understand",
+          "fr": "comprendre"
+        },
+        {
+          "en": "little",
+          "fr": "peu, petit"
+        }
+      ],
+      "part": "words"
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Tu peux répéter, s'il te plaît ?",
+      "answer_en": "Can you repeat, please?",
+      "part": "structures"
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya says, I don't understand.",
+      "statement_fr": "Priya dit : Je ne comprends pas.",
+      "answer": false,
+      "part": "listening"
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Can you repeat, please?",
+      "text_fr": "Tu peux répéter, s'il te plaît ?",
+      "part": "speaking"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Slowly, please.",
+      "choices_fr": [
+        "Doucement, s'il te plaît.",
+        "Vite, s'il te plaît.",
+        "Plus fort, s'il te plaît."
+      ],
+      "answer": 0,
+      "part": "words"
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Que veut dire « lease » ?",
+      "answer_en": "What does lease mean?",
+      "part": "structures"
+    },
+    {
+      "type": "type_what_you_hear",
+      "audio_en": "Can you speak slowly, please?",
+      "part": "listening"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande à quelqu'un de parler lentement.",
+      "accepted_en": [
+        "Can you speak slowly, please?",
+        "Can you speak more slowly, please?",
+        "Can you speak slower, please?",
+        "Can you slow down, please?",
+        "Slowly, please."
+      ],
+      "part": "speaking"
+    },
+    {
+      "type": "false_friend",
+      "word_en": "library",
+      "choices_fr": [
+        "une librairie",
+        "un livre",
+        "une bibliothèque"
+      ],
+      "answer": 2,
+      "explain_fr": "Library veut dire bibliothèque. Pour une librairie, on dit a bookstore.",
+      "part": "words"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Can you speak slowly, please?",
+      "gap": "speak",
+      "choices_en": [
+        "speak",
+        "see",
+        "stop"
+      ],
+      "part": "structures"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "What does lease mean?",
+      "gap": "mean",
+      "choices_en": [
+        "mind",
+        "men",
+        "mean"
+      ],
+      "part": "listening"
+    },
+    {
+      "type": "situation_response",
+      "situation_fr": "Priya te dit lease. Tu ne connais pas ce mot. Demande ce qu'il veut dire.",
+      "accepted_en": [
+        "What does \"lease\" mean?",
+        "What does lease mean?",
+        "What is lease?",
+        "What does that mean?"
+      ],
+      "part": "speaking"
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "lease",
+          "fr": "bail"
+        },
+        {
+          "en": "apartment",
+          "fr": "appartement"
+        },
+        {
+          "en": "contract",
+          "fr": "contrat"
+        },
+        {
+          "en": "teacher",
+          "fr": "professeur"
+        },
+        {
+          "en": "class",
+          "fr": "cours"
+        }
+      ],
+      "part": "words"
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Can you to repeat, please?",
+      "choices_en": [
+        "Can to you repeat, please?",
+        "Can you repeat, please?",
+        "Can you to repeating, please?"
+      ],
+      "answer": 1,
+      "explain_fr": "Après can, le verbe vient tout de suite : pas de to.",
+      "part": "structures"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I don't understand.",
+      "choices_fr": [
+        "Je ne sais pas.",
+        "Je ne comprends pas.",
+        "Je ne parle pas."
+      ],
+      "answer": 1,
+      "part": "listening"
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I speak a little English.",
+      "text_fr": "Je parle un peu anglais.",
+      "part": "speaking"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Un contrat.",
+      "choices_en": [
+        "A lease",
+        "A library",
+        "A contract"
+      ],
+      "answer": 2,
+      "part": "words"
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I speak little English.",
+      "choices_en": [
+        "I speak a little English.",
+        "I speak a few English.",
+        "I speak little of English."
+      ],
+      "answer": 0,
+      "explain_fr": "Il faut a devant little pour dire « un peu ».",
+      "part": "structures"
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "A lease is a contract.",
+      "statement_fr": "Un « lease » est un contrat.",
+      "answer": true,
+      "part": "listening"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu ne comprends pas.",
+      "accepted_en": [
+        "I don't understand.",
+        "I do not understand.",
+        "Sorry, I don't understand."
+      ],
+      "part": "speaking"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Okay, I understand now.",
+      "choices_fr": [
+        "D'accord, j'ai compris.",
+        "D'accord, je suis {désolé|désolée}.",
+        "Pardon, quoi ?"
+      ],
+      "answer": 0,
+      "part": "words"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu peux m'aider, s'il te plaît ?",
+      "choices_en": [
+        "You can help me, please?",
+        "Can you help me, please?",
+        "Can help you me, please?"
+      ],
+      "answer": 1,
+      "part": "structures"
+    },
+    {
+      "type": "type_what_you_hear",
+      "audio_en": "I speak a little English.",
+      "part": "listening"
+    },
+    {
+      "type": "situation_response",
+      "situation_fr": "Tu as enfin compris. Dis-le.",
+      "accepted_en": [
+        "Okay, I understand now.",
+        "Okay, I understand.",
+        "I understand now.",
+        "Ah, okay!",
+        "Ah, okay! I understand now.",
+        "Ah, I understand."
+      ],
+      "part": "speaking"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je comprends maintenant.",
+      "choices_en": [
+        "I am understand now.",
+        "I understanding now.",
+        "I understand now."
+      ],
+      "answer": 2,
+      "part": "words"
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "What means lease?",
+      "choices_en": [
+        "What does lease mean?",
+        "What does lease means?",
+        "What lease means?"
+      ],
+      "answer": 0,
+      "explain_fr": "La question est What does… mean?",
+      "part": "structures"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Can you repeat, please?",
+      "gap": "repeat",
+      "choices_en": [
+        "read",
+        "repeat",
+        "reach"
+      ],
+      "part": "listening"
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Can you speak slowly, please?",
+      "text_fr": "Tu peux parler lentement, s'il te plaît ?",
+      "part": "speaking"
+    }
+  ],
+  "culture_fr": "À New York, on entend des dizaines de langues dans le métro, et la moitié des gens ont un accent. Demander de répéter est tout à fait normal. Les New-Yorkais parlent vite, mais ils ralentissent volontiers si tu demandes poliment.",
+  "tip_ids": [
+    "tip-no-understand-18",
+    "tip-th-tongue-112",
+    "tip-schwa-basic-117",
+    "tip-ask-slowly-147",
+    "tip-dont-speak-201",
+    "tip-sorry-what-232",
+    "tip-say-again-233",
+    "tip-slow-down-234",
+    "tip-dont-understand-235"
+  ],
+  "mission_ids": [
+    "mission-series-vo-2",
+    "mission-kitchen-4",
+    "mission-spell-8",
+    "mission-sorry-what-9",
+    "mission-caption-69"
+  ]
+}

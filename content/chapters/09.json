@@ -1,0 +1,1801 @@
+{
+  "number": 9,
+  "level": "A1",
+  "title_fr": "À l'aéroport",
+  "title_en": "At the airport",
+  "can_do_fr": "Je sais me débrouiller et demander mon chemin à l'aéroport",
+  "vocab": [
+    "will",
+    "stay",
+    "long",
+    "why",
+    "pass",
+    "learn",
+    "visit",
+    "see",
+    "month",
+    "since",
+    "question",
+    "answer",
+    "show",
+    "ready",
+    "wait",
+    "line",
+    "way",
+    "bag",
+    "officer",
+    "lose",
+    "help",
+    "course",
+    "form",
+    "fill",
+    "ask",
+    "worker",
+    "trip",
+    "arrive",
+    "country",
+    "another",
+    "if",
+    "plan",
+    "program",
+    "just",
+    "moment",
+    "let",
+    "check",
+    "fine",
+    "letter",
+    "next",
+    "document",
+    "enough",
+    "money"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Officer Davis",
+        "persona_id": "davis",
+        "voice": "am_fenrir"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Officer Davis",
+        "en": "Excuse me. Is this your passport?",
+        "fr": "Excusez-moi. C'est votre passeport ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Oh no! Yes, it's my passport!",
+        "fr": "Oh non ! Oui, c'est mon passeport !"
+      },
+      {
+        "speaker": "Officer Davis",
+        "en": "Can I see your boarding pass?",
+        "fr": "Je peux voir votre carte d'embarquement ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Sure. Here's my boarding pass.",
+        "fr": "Bien sûr. Voici ma carte d'embarquement."
+      },
+      {
+        "speaker": "Officer Davis",
+        "en": "Thank you. So, why are you here?",
+        "fr": "Merci. Alors, pourquoi êtes-vous ici ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "I'm here to study.",
+        "fr": "Je suis ici pour étudier."
+      },
+      {
+        "speaker": "Officer Davis",
+        "en": "Nice. How long will you stay?",
+        "fr": "Très bien. Combien de temps allez-vous rester ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "For a year.",
+        "fr": "Pendant un an."
+      },
+      {
+        "speaker": "Officer Davis",
+        "en": "Here's your passport. Do you need help?",
+        "fr": "Voici votre passeport. Vous avez besoin d'aide ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Yes, please. Where is the AirTrain?",
+        "fr": "Oui, s'il vous plaît. Où est l'AirTrain ?"
+      },
+      {
+        "speaker": "Officer Davis",
+        "en": "It's this way. Welcome to New York!",
+        "fr": "C'est par ici. Bienvenue à New York !"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Thank you very much!",
+        "fr": "Merci beaucoup !"
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm here to study.",
+      "question_fr": "Pourquoi {name} est à New York ?",
+      "choices_fr": [
+        "Pour travailler",
+        "Pour étudier",
+        "Pour visiter"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} has a boarding pass.",
+      "statement_fr": "{name} a une carte d'embarquement.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "For a year.",
+      "question_fr": "Combien de temps {name} va rester ?",
+      "choices_fr": [
+        "Un mois",
+        "Deux semaines",
+        "Un an"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} is here to work.",
+      "statement_fr": "{name} est ici pour travailler.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Can I see your boarding pass?",
+      "question_fr": "Que demande Officer Davis ?",
+      "choices_fr": [
+        "Il veut voir la carte d'embarquement.",
+        "Il veut voir le billet de train.",
+        "Il veut voir la valise."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Officer Davis says: welcome to New York.",
+      "statement_fr": "Officer Davis dit : bienvenue à New York.",
+      "answer": true
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} says: oh no!",
+      "statement_fr": "{name} dit : oh non !",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Why are you here?",
+      "question_fr": "Que demande Officer Davis ?",
+      "choices_fr": [
+        "Où allez-vous ?",
+        "Pourquoi êtes-vous ici ?",
+        "Comment allez-vous ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} is here to visit.",
+      "statement_fr": "{name} est ici pour visiter.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Officer Davis asks about a boarding pass.",
+      "statement_fr": "Officer Davis parle d'une carte d'embarquement.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "How long will you stay?",
+      "question_fr": "Que veut savoir Officer Davis ?",
+      "choices_fr": [
+        "Combien coûte le séjour",
+        "Quand tu arrives",
+        "Combien de temps tu restes"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} stays for two months.",
+      "statement_fr": "{name} reste deux mois.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} shows {his|her} boarding pass.",
+      "statement_fr": "{name} montre sa carte d'embarquement.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's this way. Welcome to New York!",
+      "question_fr": "Que dit Officer Davis à la fin ?",
+      "choices_fr": [
+        "Au revoir !",
+        "Bienvenue à New York !",
+        "Bonne chance !"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} asks where the taxis are.",
+      "statement_fr": "{name} demande où sont les taxis.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Thank you very much!",
+      "question_fr": "Que dit {name} ?",
+      "choices_fr": [
+        "De rien !",
+        "Merci et au revoir !",
+        "Merci beaucoup !"
+      ],
+      "answer": 2
+    }
+  ],
+  "chunks": [
+    {
+      "en": "Is this your passport?",
+      "fr": "C'est votre passeport ?",
+      "note_fr": "Is this your… ? veut dire « c'est ton… ? ». Ça marche pour tout : Is this your bag? Is this your phone?"
+    },
+    {
+      "en": "Here's my boarding pass.",
+      "fr": "Voici ma carte d'embarquement.",
+      "note_fr": "Here's, c'est here is. La boarding pass, c'est ta carte d'embarquement, sur papier ou dans ton téléphone."
+    },
+    {
+      "en": "I'm here to study.",
+      "fr": "Je suis ici pour étudier.",
+      "note_fr": "I'm here to + un verbe, ça veut dire « je suis ici pour… »."
+    },
+    {
+      "en": "Where is the AirTrain?",
+      "fr": "Où est l'AirTrain ?",
+      "note_fr": "Where is… ? veut dire « où est… ? ». L'AirTrain, c'est le petit train de JFK qui t'emmène jusqu'au métro."
+    },
+    {
+      "en": "Do you need help?",
+      "fr": "Vous avez besoin d'aide ?"
+    },
+    {
+      "en": "How long will you stay?",
+      "fr": "Combien de temps allez-vous rester ?",
+      "note_fr": "How long, c'est « combien de temps »."
+    },
+    {
+      "en": "For a year.",
+      "fr": "Pendant un an.",
+      "note_fr": "For + une durée : for a year, for six months."
+    },
+    {
+      "en": "Why are you here?",
+      "fr": "Pourquoi êtes-vous ici ?",
+      "note_fr": "Why veut dire « pourquoi ». Le w s'arrondit avec les lèvres, comme « ou »."
+    },
+    {
+      "en": "Can I see your boarding pass?",
+      "fr": "Je peux voir votre carte d'embarquement ?",
+      "note_fr": "Can I see… ? veut dire « je peux voir… ? ». Tu peux répondre : Sure. Here's my boarding pass."
+    },
+    {
+      "en": "Welcome to New York!",
+      "fr": "Bienvenue à New York !",
+      "note_fr": "C'est la phrase qu'on veut entendre en arrivant !"
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "Is this your passport?",
+      "text_fr": "C'est votre passeport ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm here to study.",
+      "choices_fr": [
+        "Je suis ici pour travailler.",
+        "Je suis ici pour étudier.",
+        "Je suis ici pour visiter."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : voici ma carte d'embarquement.",
+      "accepted_en": [
+        "Here's my boarding pass.",
+        "Here is my boarding pass.",
+        "Here you go. Here's my boarding pass."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Où est l'AirTrain ?",
+      "choices_en": [
+        "Where is the AirTrain?",
+        "Where the AirTrain is?",
+        "Who is the AirTrain?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "passport",
+          "fr": "passeport"
+        },
+        {
+          "en": "bag",
+          "fr": "sac"
+        },
+        {
+          "en": "stay",
+          "fr": "rester"
+        },
+        {
+          "en": "why",
+          "fr": "pourquoi"
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I'm here to study.",
+      "text_fr": "Je suis ici pour étudier."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "How long will you stay?",
+      "question_fr": "Que demande le policier ?",
+      "choices_fr": [
+        "Combien tu paies ?",
+        "Où tu habites ?",
+        "Combien de temps tu restes ?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : pendant un an.",
+      "accepted_en": [
+        "For a year.",
+        "For one year.",
+        "I'm here for a year.",
+        "I'm here for one year.",
+        "A year.",
+        "One year."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Pourquoi êtes-vous ici ?",
+      "choices_en": [
+        "Where are you here?",
+        "Why are you here?",
+        "Who are you here?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Do you need help?",
+      "text_fr": "Vous avez besoin d'aide ?"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je suis ici pour étudier.",
+      "accepted_en": [
+        "I'm here to study.",
+        "I am here to study."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "For a year.",
+      "question_fr": "Combien de temps ?",
+      "choices_fr": [
+        "Pendant un mois",
+        "Pendant deux jours",
+        "Pendant un an"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Is this your passport?",
+          "fr": "C'est votre passeport ?"
+        },
+        {
+          "en": "Here's my boarding pass.",
+          "fr": "Voici ma carte d'embarquement."
+        },
+        {
+          "en": "For a year.",
+          "fr": "Pendant un an."
+        },
+        {
+          "en": "Welcome to New York!",
+          "fr": "Bienvenue à New York !"
+        }
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : où est l'AirTrain ?",
+      "accepted_en": [
+        "Where is the AirTrain?",
+        "Where's the AirTrain?",
+        "Excuse me, where is the AirTrain?",
+        "Excuse me, where's the AirTrain?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Combien de temps allez-vous rester ?",
+      "choices_en": [
+        "How long will you stay?",
+        "How many time will you stay?",
+        "How much stay will you?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Welcome to New York!",
+      "text_fr": "Bienvenue à New York !"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Can I see your boarding pass?",
+      "question_fr": "Que demande le policier ?",
+      "choices_fr": [
+        "Je peux garder votre carte d'embarquement ?",
+        "Je peux voir votre carte d'embarquement ?",
+        "Je peux imprimer votre carte d'embarquement ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Here's my boarding pass.",
+      "choices_fr": [
+        "Voici ma carte d'embarquement.",
+        "Voici mon passeport.",
+        "Voici ma valise."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Le policier demande « Why are you here? ». Réponds : tu es ici pour étudier.",
+      "accepted_en": [
+        "I'm here to study.",
+        "To study.",
+        "I'm here to study English."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Bienvenue à New York !",
+      "choices_en": [
+        "Welcome at New York!",
+        "Welcome to New York!",
+        "Welcome in New York!"
+      ],
+      "answer": 1
+    }
+  ],
+  "pattern": {
+    "title_fr": "Dire pourquoi et combien de temps : to… et for…",
+    "explain_fr": "Pour dire pourquoi tu es là, tu dis I'm here to puis un verbe : I'm here to study. Pour dire combien de temps, tu dis for puis une durée : for a year, for three months.",
+    "examples": [
+      {
+        "en": "I'm here to study.",
+        "fr": "Je suis ici pour étudier."
+      },
+      {
+        "en": "I'm here to learn English.",
+        "fr": "Je suis ici pour apprendre l'anglais."
+      },
+      {
+        "en": "I'm here to work.",
+        "fr": "Je suis ici pour travailler."
+      },
+      {
+        "en": "I'm here for a year.",
+        "fr": "Je suis ici pour un an."
+      },
+      {
+        "en": "I'm here for three months.",
+        "fr": "Je suis ici pour trois mois."
+      },
+      {
+        "en": "I'm here to study for a year.",
+        "fr": "Je suis ici pour étudier pendant un an."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Je suis ici pour étudier.",
+      "answer_en": "I'm here to study."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I'm here to study.",
+      "gap": "to",
+      "choices_en": [
+        "to",
+        "for",
+        "at"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je suis ici pour étudier.",
+      "accepted_en": [
+        "I'm here to study.",
+        "I am here to study."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis ici pour un an.",
+      "choices_en": [
+        "I'm here for a year.",
+        "I'm here since one year.",
+        "I'm here to a year."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm here for study.",
+      "choices_en": [
+        "I'm here for to study.",
+        "I'm here at study.",
+        "I'm here to study."
+      ],
+      "answer": 2,
+      "explain_fr": "Devant un verbe, on dit to : I'm here to study. Le mot for sert pour une durée."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Pendant un an.",
+      "answer_en": "For a year."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I'm here for a year.",
+      "gap": "for",
+      "choices_en": [
+        "for",
+        "since",
+        "to"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : pendant trois mois.",
+      "accepted_en": [
+        "For three months.",
+        "I'm here for three months."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis ici pour apprendre l'anglais.",
+      "choices_en": [
+        "I'm here for learn English.",
+        "I'm here to learn English.",
+        "I'm here learn English."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm here since one year.",
+      "choices_en": [
+        "I'm here from one year.",
+        "I'm here during one year.",
+        "I'm here for a year."
+      ],
+      "answer": 2,
+      "explain_fr": "Since donne le début (since 2020). Pour une durée, on dit for : for a year."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je suis ici pour travailler.",
+      "answer_en": "I'm here to work."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je suis ici pour visiter New York.",
+      "accepted_en": [
+        "I'm here to visit New York.",
+        "I am here to visit New York.",
+        "I'm here to see New York."
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I'm here to learn English.",
+      "gap": "learn",
+      "choices_en": [
+        "learn",
+        "learns",
+        "learning"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Voici ma carte d'embarquement.",
+      "choices_en": [
+        "Here is me boarding pass.",
+        "Here's my boarding pass.",
+        "This is boarding pass my."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Here's my pass of boarding.",
+      "choices_en": [
+        "Here's my boarding pass.",
+        "Here's my pass boarding.",
+        "Here's my boardings pass."
+      ],
+      "answer": 0,
+      "explain_fr": "En anglais, le mot qui précise passe devant : a boarding pass, comme a coffee cup."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je suis ici pour un an.",
+      "accepted_en": [
+        "I'm here for a year.",
+        "I'm here for one year.",
+        "I am here for a year.",
+        "For a year.",
+        "For one year."
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Voici mon passeport et ma carte d'embarquement.",
+      "answer_en": "Here's my passport and my boarding pass."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Combien de temps allez-vous rester ?",
+      "choices_en": [
+        "How much time will you stay?",
+        "How long will you stay?",
+        "How many will you stay?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je suis ici pour voir un ami.",
+      "accepted_en": [
+        "I'm here to visit a friend.",
+        "I'm here to see a friend.",
+        "I'm here to visit my friend.",
+        "I'm here to see my friend."
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "How long will you stay?",
+      "gap": "long",
+      "choices_en": [
+        "long",
+        "much",
+        "many"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Pourquoi êtes-vous ici ?",
+      "choices_en": [
+        "Why you are here?",
+        "How are you here?",
+        "Why are you here?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je compte rester un an.",
+      "accepted_en": [
+        "I plan to stay for a year.",
+        "I plan to stay a year.",
+        "I plan to stay for one year.",
+        "I'm here for a year.",
+        "I'm here for one year.",
+        "I'm spending a year in New York."
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je suis ici pour étudier pendant un an.",
+      "answer_en": "I'm here to study for a year."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je suis ici pour étudier pendant un an.",
+      "accepted_en": [
+        "I'm here to study for a year.",
+        "I'm here for a year to study.",
+        "I'm here to study. For a year."
+      ]
+    }
+  ],
+  "sound": {
+    "contrast_id": "v-w",
+    "tip_fr": "Pour le « v » de visit et very, pose les dents du haut sur la lèvre du bas et fais vibrer la gorge. Pour le « w » de welcome et why, arrondis les lèvres comme pour dire « ou », sans toucher les dents. Attention : vine (la vigne) et wine (le vin) ne se disent pas pareil !",
+    "words": [
+      "very",
+      "visit",
+      "welcome",
+      "why",
+      "we",
+      "wait",
+      "way"
+    ],
+    "sentences": [
+      "Welcome to New York! Have a very nice visit.",
+      "We wait in a very long line.",
+      "Wait, which way? We're very lost!"
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "How long will you stay?",
+      "natural": "How long'll ya stay?",
+      "tip_fr": "Will you se réduit à « 'll ya » : on entend « how long-lya stay »."
+    },
+    {
+      "careful": "Do you have your boarding pass?",
+      "natural": "Ya got your boarding pass?",
+      "tip_fr": "Do you have devient « ya got » à l'oral. Tu l'entendras souvent."
+    },
+    {
+      "careful": "I'm here to study.",
+      "natural": "I'm here ta study.",
+      "tip_fr": "Le petit mot to est faible : on entend « ta »."
+    },
+    {
+      "careful": "I'm going to study for a year.",
+      "natural": "I'm gonna study for a year.",
+      "tip_fr": "Going to devient « gonna », même quand tu parles à un policier."
+    },
+    {
+      "careful": "Can you repeat that?",
+      "natural": "Can ya repeat that?",
+      "tip_fr": "Can you se colle en « can-ya ». C'est la phrase qui te sauve quand tu n'as pas compris."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Davis te montre un passeport : « Excuse me. Is this your passport? » C'est le tien.",
+      "accepted_en": [
+        "Yes, it's my passport!",
+        "Oh no! Yes, it's my passport!",
+        "Yes, it's mine!",
+        "Yes, it is!",
+        "Yes, it is. Thank you!"
+      ]
+    },
+    {
+      "prompt_fr": "Davis demande : « Why are you here? » Tu es ici pour étudier.",
+      "accepted_en": [
+        "I'm here to study.",
+        "To study.",
+        "I'm here to study English.",
+        "I'm here to study. I have a letter from my school."
+      ]
+    },
+    {
+      "prompt_fr": "Davis demande : « Do you need help? » Tu cherches l'AirTrain.",
+      "accepted_en": [
+        "Yes, please. Where is the AirTrain?",
+        "Yes. Where is the AirTrain?",
+        "Where is the AirTrain?",
+        "Where's the AirTrain?",
+        "Yes, please. Where's the AirTrain?"
+      ]
+    },
+    {
+      "prompt_fr": "Davis veut voir ta carte d'embarquement. Tu la lui donnes.",
+      "accepted_en": [
+        "Here's my boarding pass.",
+        "Here you go. Here's my boarding pass.",
+        "Here is my boarding pass.",
+        "Here you go.",
+        "Sure. Here you go."
+      ]
+    },
+    {
+      "prompt_fr": "Davis demande : « How long will you stay? » Tu restes un an.",
+      "accepted_en": [
+        "For a year.",
+        "For one year.",
+        "I'm here for a year.",
+        "I'm here for one year.",
+        "A year.",
+        "One year.",
+        "I'm here for a year to study.",
+        "I'm here for a one-year program.",
+        "I plan to stay for a year.",
+        "I'm spending a year in New York."
+      ]
+    },
+    {
+      "prompt_fr": "Davis demande : « How long will you stay? » Tu restes six mois.",
+      "accepted_en": [
+        "For six months.",
+        "I'm here for six months.",
+        "Six months.",
+        "I plan to stay for six months."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux prendre l'AirTrain. Tu demandes à Davis combien d'argent il te faut.",
+      "accepted_en": [
+        "How much money do I need for the AirTrain?",
+        "How much money do I need?",
+        "How much is the AirTrain?",
+        "How much is it?",
+        "How much does the AirTrain cost?"
+      ]
+    },
+    {
+      "prompt_fr": "Davis demande : « Where are you going? » Tu vas à Brooklyn.",
+      "accepted_en": [
+        "To Brooklyn.",
+        "I'm going to Brooklyn.",
+        "Brooklyn.",
+        "I'm going to Brooklyn, to my apartment.",
+        "I have an apartment in Brooklyn."
+      ]
+    },
+    {
+      "prompt_fr": "Davis dit : « Welcome to New York! » Tu le remercies.",
+      "accepted_en": [
+        "Thank you!",
+        "Thank you very much!",
+        "Thanks!",
+        "Thank you very much."
+      ]
+    },
+    {
+      "prompt_fr": "Tu n'as pas compris Davis. Tu lui demandes de répéter.",
+      "accepted_en": [
+        "Sorry? Can you repeat, please?",
+        "Can you repeat, please?",
+        "Sorry? Slowly, please.",
+        "Sorry? Can you say that again?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu ne trouves plus ta valise. Tu le dis à Davis.",
+      "accepted_en": [
+        "I lost my bag.",
+        "I can't find my bag.",
+        "I lost my suitcase.",
+        "I can't find my suitcase.",
+        "Excuse me, I lost my bag.",
+        "My bag is lost."
+      ]
+    },
+    {
+      "prompt_fr": "Davis dit : « Just a moment, please. » Tu réponds que ça va.",
+      "accepted_en": [
+        "OK.",
+        "Sure.",
+        "Of course.",
+        "No problem.",
+        "Sure, no problem."
+      ]
+    }
+  ],
+  "dictation": [
+    "Is this your passport?",
+    "Here's my passport and my boarding pass.",
+    "I'm here to study.",
+    "Where is the AirTrain?",
+    "Why are you here?",
+    "How long will you stay?",
+    "For a year.",
+    "Can I see your boarding pass?",
+    "Welcome to New York!",
+    "Thank you very much.",
+    "Do you need help?",
+    "I'm a student, and I'm here for a year."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "jess",
+      "text_en": "Hi {name}, it's Jess! Your flight is today! Are you ready? At JFK, a police officer asks: why are you here? What do you say?",
+      "text_fr": "Salut {name}, c'est Jess ! Ton vol, c'est aujourd'hui ! Tu es {prêt|prête} ? À JFK, un policier te demande : pourquoi êtes-vous ici ? Tu réponds quoi ?",
+      "expected_keywords": [
+        "study",
+        "studying",
+        "student",
+        "university",
+        "school",
+        "college",
+        "visit",
+        "work"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}, Jess here! I'm at JFK with a big sign: Welcome {name}! So, how long will you stay? Tell me!",
+      "text_fr": "Salut {name}, c'est Jess ! Je suis à JFK avec une grande pancarte : Welcome {name} ! Alors, tu restes combien de temps ? Dis-moi !",
+      "expected_keywords": [
+        "for",
+        "years",
+        "year",
+        "months",
+        "month",
+        "weeks",
+        "until",
+        "stay"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hi {name}, it's Jess again! How was your trip? Do you have your passport? Do you have enough money for a taxi? I'm very worried! Tell me, yes or no!",
+      "text_fr": "Salut {name}, c'est encore Jess ! C'était comment, ton voyage ? Tu as ton passeport ? Tu as assez d'argent pour un taxi ? Je suis très inquiète ! Dis-moi, oui ou non !",
+      "expected_keywords": [
+        "passport",
+        "yes",
+        "no",
+        "have",
+        "good",
+        "great",
+        "long",
+        "fine"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "announcement",
+    "text_en": "Welcome to JFK! If you arrive from another country, welcome to the USA! Please keep your passport, documents and bags with you. Do you see a bag alone? Tell a police officer. Going to Manhattan? Take the AirTrain to the subway. Need a taxi? Wait in line outside, please. The line is long, but it moves. Lost something? Fill in a form at the information desk, next to the exit. Do you need help? Ask a worker. Have a nice trip!",
+    "text_fr": "Bienvenue à JFK ! Si vous arrivez d'un autre pays, bienvenue aux États-Unis ! Gardez votre passeport, vos documents et vos sacs avec vous. Vous voyez un sac tout seul ? Prévenez un policier. Vous allez à Manhattan ? Prenez l'AirTrain jusqu'au métro. Besoin d'un taxi ? Faites la queue dehors, s'il vous plaît. La file est longue, mais elle avance. Vous avez perdu quelque chose ? Remplissez un formulaire au comptoir d'information, à côté de la sortie. Vous avez besoin d'aide ? Demandez à un employé. Bon voyage !",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Que faut-il garder avec soi ?",
+        "choices_en": [
+          "A passport, documents and bags",
+          "A coffee and a map",
+          "A taxi and a ticket"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "You take the AirTrain to the subway.",
+        "statement_fr": "On prend l'AirTrain pour aller au métro.",
+        "answer": true
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Tu vois un sac tout seul. Tu fais quoi ?",
+        "choices_en": [
+          "Take it home",
+          "Tell a police officer",
+          "Open it"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The line is short.",
+        "statement_fr": "La file est courte.",
+        "answer": false
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "Wait in line outside, please.",
+        "question_fr": "Que demande l'annonce ?",
+        "choices_fr": [
+          "De payer.",
+          "De courir.",
+          "De faire la queue."
+        ],
+        "answer": 2
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Tu as perdu ta valise. Dis-le à un employé.",
+        "accepted_en": [
+          "I lost my bag.",
+          "I can't find my bag.",
+          "Excuse me, I lost my bag.",
+          "I lost my suitcase.",
+          "I can't find my suitcase."
+        ]
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The taxi line is inside.",
+        "statement_fr": "La file des taxis est à l'intérieur.",
+        "answer": false
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "Please keep your bags with you.",
+        "text_fr": "Gardez vos sacs avec vous, s'il vous plaît."
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "davis",
+    "scenario_en": "You are Officer Davis, a Port Authority police officer at JFK Airport in New York. You are serious and polite. Ask short questions. {name} just arrived to study in New York and dropped {his|her} passport on a bench. Ask if it is {his|her} passport, ask to see {his|her} boarding pass, ask why {he|she} is here and how long {he|she} will stay. Then help {him|her} find the AirTrain and welcome {him|her} to New York.",
+    "tutor_goal_en": "Help {name} talk to a police officer with short, clear sentences: {his|her} passport, {his|her} boarding pass, why {he|she} is here, how long {he|she} will stay and where the AirTrain is. Be serious but kind. Repeat slowly if {he|she} does not understand.",
+    "learner_goal_fr": "Un policier de JFK a trouvé ton passeport : tu dis que c'est le tien, tu montres ta carte d'embarquement, tu dis que tu es là pour étudier et que tu restes un an, puis tu demandes où est l'AirTrain.",
+    "success_criteria": [
+      "{name} said {he|she} is here to study",
+      "{name} asked where the AirTrain is",
+      "{name} showed {his|her} boarding pass with here's my boarding pass",
+      "{name} said how long {he|she} will stay with for"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Excuse me. Is this your passport?",
+        "tutor_fr": "Excusez-moi. C'est votre passeport ?",
+        "learner_en": "Oh no! Yes, it's my passport!",
+        "learner_fr": "Oh non ! Oui, c'est mon passeport !",
+        "accepted_en": [
+          "Oh no! Yes, it's my passport!",
+          "Yes, it's my passport!",
+          "Yes, it's mine!",
+          "Yes, it is!",
+          "Yes, it is. Thank you!"
+        ]
+      },
+      {
+        "tutor_en": "OK. Can I see your boarding pass?",
+        "tutor_fr": "D'accord. Je peux voir votre carte d'embarquement ?",
+        "learner_en": "Sure. Here's my boarding pass.",
+        "learner_fr": "Bien sûr. Voici ma carte d'embarquement.",
+        "accepted_en": [
+          "Sure. Here's my boarding pass.",
+          "Here's my boarding pass.",
+          "Here you go. Here's my boarding pass.",
+          "Of course. Here's my boarding pass.",
+          "Here is my boarding pass.",
+          "Here you go."
+        ]
+      },
+      {
+        "tutor_en": "Thank you. So, why are you here?",
+        "tutor_fr": "Merci. Alors, pourquoi êtes-vous ici ?",
+        "learner_en": "I'm here to study.",
+        "learner_fr": "Je suis ici pour étudier.",
+        "accepted_en": [
+          "I'm here to study.",
+          "To study.",
+          "I'm here to study English.",
+          "I am here to study."
+        ]
+      },
+      {
+        "tutor_en": "Just a moment, please. Let me check. How long will you stay?",
+        "tutor_fr": "Un instant, s'il vous plaît. Je vérifie. Combien de temps allez-vous rester ?",
+        "learner_en": "For a year.",
+        "learner_fr": "Pendant un an.",
+        "accepted_en": [
+          "For a year.",
+          "For one year.",
+          "I'm here for a year.",
+          "I'm here for one year.",
+          "A year.",
+          "One year.",
+          "I'm here for a year to study.",
+          "I plan to stay for a year.",
+          "I'm spending a year in New York."
+        ]
+      },
+      {
+        "tutor_en": "Here's your passport. Do you need help?",
+        "tutor_fr": "Voici votre passeport. Vous avez besoin d'aide ?",
+        "learner_en": "Yes, please. Where is the AirTrain?",
+        "learner_fr": "Oui, s'il vous plaît. Où est l'AirTrain ?",
+        "accepted_en": [
+          "Yes, please. Where is the AirTrain?",
+          "Yes. Where is the AirTrain?",
+          "Where is the AirTrain?",
+          "Where's the AirTrain?",
+          "Yes, please. Where's the AirTrain?"
+        ]
+      },
+      {
+        "tutor_en": "It's this way, on the left. Where are you going?",
+        "tutor_fr": "C'est par ici, à gauche. Où allez-vous ?",
+        "learner_en": "I'm going to Brooklyn.",
+        "learner_fr": "Je vais à Brooklyn.",
+        "accepted_en": [
+          "I'm going to Brooklyn.",
+          "To Brooklyn.",
+          "Brooklyn.",
+          "I have an apartment in Brooklyn.",
+          "I'm going to Brooklyn, to my apartment."
+        ]
+      },
+      {
+        "tutor_en": "Take the AirTrain, then the subway. And keep your passport in your bag, OK?",
+        "tutor_fr": "Prenez l'AirTrain, puis le métro. Et gardez votre passeport dans votre sac, d'accord ?",
+        "learner_en": "Yes, of course.",
+        "learner_fr": "Oui, bien sûr.",
+        "accepted_en": [
+          "Yes, of course.",
+          "Of course.",
+          "Yes, I will.",
+          "OK.",
+          "Sure.",
+          "OK, thank you."
+        ]
+      },
+      {
+        "tutor_en": "Everything is fine. Welcome to New York!",
+        "tutor_fr": "Tout est en ordre. Bienvenue à New York !",
+        "learner_en": "Thank you very much!",
+        "learner_fr": "Merci beaucoup !",
+        "accepted_en": [
+          "Thank you very much!",
+          "Thank you!",
+          "Thanks!",
+          "Thank you very much.",
+          "Thank you, Officer!"
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Excuse me. Is this your passport?",
+        "tutor_fr": "Excusez-moi. C'est votre passeport ?",
+        "hint_fr": "Dis oui, c'est ton passeport.",
+        "accepted_en": [
+          "Oh no! Yes, it's my passport!",
+          "Yes, it's my passport!",
+          "Yes, it's mine!",
+          "Yes, it is!",
+          "Yes, it is. Thank you!"
+        ]
+      },
+      {
+        "tutor_en": "OK. Can I see your boarding pass?",
+        "tutor_fr": "D'accord. Je peux voir votre carte d'embarquement ?",
+        "hint_fr": "Donne ta carte d'embarquement au policier.",
+        "accepted_en": [
+          "Sure. Here's my boarding pass.",
+          "Here's my boarding pass.",
+          "Here you go. Here's my boarding pass.",
+          "Of course. Here's my boarding pass.",
+          "Here is my boarding pass.",
+          "Here you go."
+        ]
+      },
+      {
+        "tutor_en": "Thank you. So, why are you here?",
+        "tutor_fr": "Merci. Alors, pourquoi êtes-vous ici ?",
+        "hint_fr": "Dis que tu es ici pour étudier.",
+        "accepted_en": [
+          "I'm here to study.",
+          "To study.",
+          "I'm here to study English.",
+          "I am here to study."
+        ]
+      },
+      {
+        "tutor_en": "Just a moment, please. Let me check. How long will you stay?",
+        "tutor_fr": "Un instant, s'il vous plaît. Je vérifie. Combien de temps allez-vous rester ?",
+        "hint_fr": "Dis que tu restes un an, avec for.",
+        "accepted_en": [
+          "For a year.",
+          "For one year.",
+          "I'm here for a year.",
+          "I'm here for one year.",
+          "A year.",
+          "One year.",
+          "I'm here for a year to study.",
+          "I plan to stay for a year.",
+          "I'm spending a year in New York."
+        ]
+      },
+      {
+        "tutor_en": "Here's your passport. Do you need help?",
+        "tutor_fr": "Voici votre passeport. Vous avez besoin d'aide ?",
+        "hint_fr": "Dis oui et demande où est l'AirTrain.",
+        "accepted_en": [
+          "Yes, please. Where is the AirTrain?",
+          "Yes. Where is the AirTrain?",
+          "Where is the AirTrain?",
+          "Where's the AirTrain?",
+          "Yes, please. Where's the AirTrain?"
+        ]
+      },
+      {
+        "tutor_en": "It's this way, on the left. Where are you going?",
+        "tutor_fr": "C'est par ici, à gauche. Où allez-vous ?",
+        "hint_fr": "Dis que tu vas à Brooklyn.",
+        "accepted_en": [
+          "I'm going to Brooklyn.",
+          "To Brooklyn.",
+          "Brooklyn.",
+          "I have an apartment in Brooklyn.",
+          "I'm going to Brooklyn, to my apartment."
+        ]
+      },
+      {
+        "tutor_en": "Take the AirTrain, then the subway. And keep your passport in your bag, OK?",
+        "tutor_fr": "Prenez l'AirTrain, puis le métro. Et gardez votre passeport dans votre sac, d'accord ?",
+        "hint_fr": "Dis oui, bien sûr.",
+        "accepted_en": [
+          "Yes, of course.",
+          "Of course.",
+          "Yes, I will.",
+          "OK.",
+          "Sure.",
+          "OK, thank you."
+        ]
+      },
+      {
+        "tutor_en": "Everything is fine. Welcome to New York!",
+        "tutor_fr": "Tout est en ordre. Bienvenue à New York !",
+        "hint_fr": "Remercie le policier.",
+        "accepted_en": [
+          "Thank you very much!",
+          "Thank you!",
+          "Thanks!",
+          "Thank you very much.",
+          "Thank you, Officer!"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "I'm here since one year.",
+      "right": "I'm here for a year.",
+      "explain_fr": "Since donne un point de départ (since 2020). Pour une durée, on dit for : for a year, for three months."
+    },
+    {
+      "wrong": "I'm here for study.",
+      "right": "I'm here to study.",
+      "explain_fr": "Devant un verbe, on dit to : I'm here to study. Le « pour » français ne devient pas toujours for."
+    },
+    {
+      "wrong": "I have two luggages.",
+      "right": "I have two bags.",
+      "explain_fr": "Luggage ne prend jamais de s : on dit my luggage. Pour compter, dis bags : two bags."
+    },
+    {
+      "wrong": "Here's my pass of boarding.",
+      "right": "Here's my boarding pass.",
+      "explain_fr": "En anglais, le mot qui précise passe devant : a boarding pass, comme a coffee cup."
+    },
+    {
+      "wrong": "Why you are here?",
+      "right": "Why are you here?",
+      "explain_fr": "Dans une question, l'ordre est Why, are, you, here. C'est le même que dans Where are you from?"
+    },
+    {
+      "wrong": "How much time will you stay?",
+      "right": "How long will you stay?",
+      "explain_fr": "« Combien de temps » se dit how long, pas how much time."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm here since one year.",
+      "choices_en": [
+        "I'm here for a year.",
+        "I'm here during one year.",
+        "I'm here from one year."
+      ],
+      "answer": 0,
+      "explain_fr": "Since donne le début (since 2020). Pour une durée, on dit for : for a year."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je reste pendant trois mois.",
+      "choices_en": [
+        "I stay for three months.",
+        "I stay since three months.",
+        "I stay at three months."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm here for study.",
+      "choices_en": [
+        "I'm here for to study.",
+        "I'm here at study.",
+        "I'm here to study."
+      ],
+      "answer": 2,
+      "explain_fr": "Devant un verbe, on dit to : I'm here to study."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis ici pour travailler.",
+      "choices_en": [
+        "I'm here for to work.",
+        "I'm here working to.",
+        "I'm here to work."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I have two luggages.",
+      "choices_en": [
+        "I have two luggage.",
+        "I have two bags.",
+        "I have two baggages."
+      ],
+      "answer": 1,
+      "explain_fr": "Luggage ne prend pas de s. Pour compter, dis bags : two bags."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Voici ma carte d'embarquement.",
+      "choices_en": [
+        "Here's my boarding pass.",
+        "Here's my pass of boarding.",
+        "Here's my boardings pass."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Why you are here?",
+      "choices_en": [
+        "Why do you are here?",
+        "Why are you here?",
+        "Why you here are?"
+      ],
+      "answer": 1,
+      "explain_fr": "L'ordre est Why, are, you, here."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Combien de temps allez-vous rester ?",
+      "choices_en": [
+        "How long will you stay?",
+        "How much time will you stay?",
+        "How long time will you stay?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "false_friend",
+      "word_en": "delay",
+      "choices_fr": [
+        "un retard",
+        "un délai (temps limite)",
+        "une livraison"
+      ],
+      "answer": 0,
+      "explain_fr": "Delay veut dire « retard ». Pour un délai à respecter, on dit deadline."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "customs",
+      "choices_fr": [
+        "les coutumes (traditions)",
+        "les coûts",
+        "la douane"
+      ],
+      "answer": 2,
+      "explain_fr": "À l'aéroport, customs veut dire « la douane »."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Bienvenue à New York !",
+      "choices_en": [
+        "Welcome at New York!",
+        "Welcome to New York!",
+        "Welcome in New York!"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis ici pour étudier pendant un an.",
+      "choices_en": [
+        "I'm here to study since one year.",
+        "I'm here for study for a year.",
+        "I'm here to study for a year."
+      ],
+      "answer": 2
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte ton arrivée à JFK : ton passeport perdu, pourquoi tu es là, combien de temps tu restes et où tu vas.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ],
+    "sentences": [
+      "I'm here to study.",
+      "I'm here to study for a year.",
+      "I'm here to study. Where is the AirTrain?",
+      "Yes, it's my passport. I'm here to study.",
+      "I'm here to study for a year. I have a letter from my school.",
+      "Oh no, my passport! I'm here to study for a year. Where is the AirTrain?"
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm here to study.",
+      "question_fr": "Pourquoi cette personne est-elle là ?",
+      "choices_fr": [
+        "Pour travailler",
+        "Pour visiter",
+        "Pour étudier"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "For a year.",
+      "question_fr": "Combien de temps ?",
+      "choices_fr": [
+        "Un an",
+        "Un mois",
+        "Deux semaines"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "{name} has a boarding pass.",
+      "statement_fr": "{name} a une carte d'embarquement.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "{name} is here to work.",
+      "statement_fr": "{name} est ici pour travailler.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Is this your passport?"
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "How long will you stay?"
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "Why are you here?",
+      "gap": "Why",
+      "choices_en": [
+        "Why",
+        "Where",
+        "Who"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "v-w",
+      "heard": "wine",
+      "other": "vine"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : je suis ici pour étudier.",
+      "accepted_en": [
+        "I'm here to study.",
+        "I am here to study."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : où est l'AirTrain ?",
+      "accepted_en": [
+        "Where is the AirTrain?",
+        "Where's the AirTrain?",
+        "Excuse me, where is the AirTrain?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Here's my boarding pass.",
+      "text_fr": "Voici ma carte d'embarquement."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Davis demande : « How long will you stay? » Tu restes un an.",
+      "accepted_en": [
+        "For a year.",
+        "For one year.",
+        "I'm here for a year.",
+        "I'm here for one year.",
+        "A year.",
+        "One year.",
+        "I plan to stay for a year.",
+        "I'm spending a year in New York."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Davis demande : « Why are you here? » Tu es ici pour étudier.",
+      "accepted_en": [
+        "I'm here to study.",
+        "To study.",
+        "I'm here to study English."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Davis te montre un passeport : « Is this your passport? » C'est le tien.",
+      "accepted_en": [
+        "Yes, it's my passport!",
+        "Yes, it's mine!",
+        "Yes, it is!"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Welcome to New York!",
+      "text_fr": "Bienvenue à New York !"
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "passport",
+          "fr": "passeport"
+        },
+        {
+          "en": "bag",
+          "fr": "sac"
+        },
+        {
+          "en": "flight",
+          "fr": "vol"
+        },
+        {
+          "en": "stay",
+          "fr": "rester"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "pourquoi",
+      "choices_en": [
+        "where",
+        "why",
+        "who"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "delay",
+      "choices_fr": [
+        "un délai (temps limite)",
+        "un retard",
+        "une livraison"
+      ],
+      "answer": 1,
+      "explain_fr": "Delay veut dire « retard ». Pour un délai à respecter, on dit deadline."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "rester",
+      "choices_en": [
+        "rest",
+        "wait",
+        "stay"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "customs",
+      "choices_fr": [
+        "la douane",
+        "les coutumes (traditions)",
+        "les coûts"
+      ],
+      "answer": 0,
+      "explain_fr": "À l'aéroport, customs veut dire « la douane »."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "bienvenue",
+      "choices_en": [
+        "goodbye",
+        "thanks",
+        "welcome"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "for a year",
+          "fr": "pendant un an"
+        },
+        {
+          "en": "to study",
+          "fr": "pour étudier"
+        },
+        {
+          "en": "boarding pass",
+          "fr": "carte d'embarquement"
+        },
+        {
+          "en": "Where is the AirTrain",
+          "fr": "Où est l'AirTrain"
+        }
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Je suis ici pour étudier.",
+      "answer_en": "I'm here to study."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Pendant un an.",
+      "answer_en": "For a year."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "I'm here for a year.",
+      "gap": "for",
+      "choices_en": [
+        "since",
+        "for",
+        "to"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm here since one year.",
+      "choices_en": [
+        "I'm here from one year.",
+        "I'm here for a year.",
+        "I'm here during one year."
+      ],
+      "answer": 1,
+      "explain_fr": "Since donne le début (since 2020). Pour une durée, on dit for : for a year."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm here for study.",
+      "choices_en": [
+        "I'm here to study.",
+        "I'm here at study.",
+        "I'm here for to study."
+      ],
+      "answer": 0,
+      "explain_fr": "Devant un verbe, on dit to : I'm here to study."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Combien de temps allez-vous rester ?",
+      "choices_en": [
+        "How much time will you stay?",
+        "How long time will you stay?",
+        "How long will you stay?"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Voici ma carte d'embarquement.",
+      "answer_en": "Here's my boarding pass."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "Why you are here?",
+      "choices_en": [
+        "Why you here are?",
+        "Why are you here?",
+        "Why do you are here?"
+      ],
+      "answer": 1,
+      "explain_fr": "L'ordre est Why, are, you, here."
+    }
+  ],
+  "culture_fr": "À JFK, les policiers de la Port Authority sont là pour aider : demande-leur ton chemin sans hésiter. Pour aller à Manhattan, prends l'AirTrain jusqu'au métro, ou fais la queue à la file des taxis jaunes. Et garde ton passeport dans une poche qui ferme, pas sur un banc ! Si tu ne comprends pas, un « Sorry? » poli suffit.",
+  "tip_ids": [
+    "tip-go-to-home-16",
+    "tip-airport-stress-124",
+    "tip-airport-signs-168",
+    "tip-subway-181",
+    "tip-boarding-pass-183",
+    "tip-carry-on-184",
+    "tip-airtrain-185",
+    "tip-taxi-line-186",
+    "tip-school-letter-187",
+    "tip-address-ready-188",
+    "tip-layover-189",
+    "tip-jet-lag-195",
+    "tip-luggage-lost-202",
+    "tip-excuse-me-242"
+  ],
+  "mission_ids": [
+    "mission-bag-list-18"
+  ]
+}

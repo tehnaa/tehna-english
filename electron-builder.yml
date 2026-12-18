@@ -1,0 +1,41 @@
+appId: com.tehna.english
+productName: Tehna English
+copyright: © 2026 Tehna English contributors
+directories:
+  output: release
+  buildResources: build
+files:
+  - out/**
+  - package.json
+  # The native voice engine: only its Windows x64 runtime, without DirectML (CPU only).
+  - '!node_modules/onnxruntime-node/bin/napi-v*/{darwin,linux}/**'
+  - '!node_modules/onnxruntime-node/bin/napi-v*/win32/arm64/**'
+  - '!node_modules/onnxruntime-node/bin/napi-v*/win32/x64/{DirectML,dxcompiler,dxil}.dll'
+asar: true
+# Licenses next to the installed app (Electron's own are added by electron-builder).
+extraFiles:
+  - LICENSE
+  - NOTICE.md
+  - licenses/**
+asarUnpack:
+  - node_modules/onnxruntime-node/bin/**
+npmRebuild: false
+win:
+  icon: build/icon.ico
+  target:
+    - target: nsis
+      arch: [x64]
+    - target: portable
+      arch: [x64]
+nsis:
+  oneClick: true
+  perMachine: false
+  language: '1036'
+  installerLanguages: [fr_FR]
+  createDesktopShortcut: always
+  createStartMenuShortcut: true
+  shortcutName: Tehna English
+  runAfterFinish: true
+  deleteAppDataOnUninstall: false
+portable:
+  artifactName: ${productName} ${version} portable.${ext}

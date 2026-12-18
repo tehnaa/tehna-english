@@ -1,0 +1,1768 @@
+{
+  "number": 11,
+  "level": "A1",
+  "title_fr": "Au resto",
+  "title_en": "At the restaurant",
+  "can_do_fr": "Je sais commander, payer et laisser un pourboire",
+  "vocab": [
+    "we",
+    "would",
+    "because",
+    "some",
+    "more",
+    "any",
+    "actually",
+    "kind",
+    "both",
+    "pretty",
+    "definitely",
+    "absolutely",
+    "percent",
+    "service",
+    "table",
+    "food",
+    "water",
+    "total",
+    "credit",
+    "seat",
+    "sit",
+    "restaurant",
+    "serve",
+    "fish",
+    "add",
+    "include",
+    "share",
+    "special",
+    "fair",
+    "decide",
+    "hate",
+    "wonderful",
+    "group",
+    "real",
+    "each",
+    "mind",
+    "of",
+    "change",
+    "couple",
+    "might",
+    "still"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Marc",
+        "persona_id": "marc",
+        "voice": "am_michael"
+      },
+      {
+        "name": "Jess",
+        "persona_id": "jess",
+        "voice": "af_heart"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Marc",
+        "en": "Hey, you two! Ready to order?",
+        "fr": "Tiens, vous deux ! {Prêts|Prêtes} à commander ?"
+      },
+      {
+        "speaker": "Jess",
+        "en": "Yes! I'll have the pizza, please.",
+        "fr": "Oui ! Je vais prendre la pizza, s'il vous plaît."
+      },
+      {
+        "speaker": "{name}",
+        "en": "I'll have the burger, please.",
+        "fr": "Je vais prendre le burger, s'il vous plaît."
+      },
+      {
+        "speaker": "Marc",
+        "en": "Great! Anything to drink?",
+        "fr": "Super ! Quelque chose à boire ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Just water, thanks.",
+        "fr": "Juste de l'eau, merci."
+      },
+      {
+        "speaker": "Marc",
+        "en": "All done? How was everything?",
+        "fr": "Vous avez fini ? C'était comment ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "It was great! Can we get the check?",
+        "fr": "C'était super ! On peut avoir l'addition ?"
+      },
+      {
+        "speaker": "Marc",
+        "en": "Sure! Debit or credit?",
+        "fr": "Bien sûr ! Débit ou crédit ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Credit, please.",
+        "fr": "Crédit, s'il vous plaît."
+      },
+      {
+        "speaker": "Jess",
+        "en": "Don't forget the tip!",
+        "fr": "N'oublie pas le pourboire !"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Right! Is eighteen percent okay?",
+        "fr": "C'est vrai ! Dix-huit pour cent, ça va ?"
+      },
+      {
+        "speaker": "Jess",
+        "en": "Eighteen or twenty. Both are good.",
+        "fr": "Dix-huit ou vingt. Les deux, c'est bien."
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'll have the burger, please.",
+      "question_fr": "Que commande {name} ?",
+      "choices_fr": [
+        "Une pizza",
+        "Un burger",
+        "Un café"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess orders the pizza.",
+      "statement_fr": "Jess commande la pizza.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Just water, thanks.",
+      "question_fr": "Que boit {name} ?",
+      "choices_fr": [
+        "Du café",
+        "Du thé",
+        "De l'eau"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Marc asks: debit or credit?",
+      "statement_fr": "Marc demande : débit ou crédit ?",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Don't forget the tip!",
+      "question_fr": "Que dit Jess ?",
+      "choices_fr": [
+        "N'oublie pas le pourboire !",
+        "N'oublie pas l'addition !",
+        "N'oublie pas ta carte !"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} pays with a debit card.",
+      "statement_fr": "{name} paie avec une carte de débit.",
+      "answer": false
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "Marc asks: ready to order?",
+      "statement_fr": "Marc demande : {prêts|prêtes} à commander ?",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess orders the burger.",
+      "statement_fr": "Jess commande le burger.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} orders the burger.",
+      "statement_fr": "{name} commande le burger.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} wants a coffee.",
+      "statement_fr": "{name} veut un café.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "All done? How was everything?",
+      "question_fr": "Que demande Marc ?",
+      "choices_fr": [
+        "Si {name} veut un dessert",
+        "Si le repas était bien",
+        "Si la table est libre"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} says: it was great.",
+      "statement_fr": "{name} dit : c'était super.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} asks for the check.",
+      "statement_fr": "{name} demande l'addition.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} pays in cash.",
+      "statement_fr": "{name} paie en liquide.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess says: don't forget the tip.",
+      "statement_fr": "Jess dit : n'oublie pas le pourboire.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Eighteen or twenty. Both are good.",
+      "question_fr": "Que dit Jess du pourboire ?",
+      "choices_fr": [
+        "Dix-huit ou vingt, c'est bien",
+        "Il faut laisser cinquante pour cent",
+        "Il ne faut rien laisser"
+      ],
+      "answer": 0
+    }
+  ],
+  "chunks": [
+    {
+      "en": "A table for two, please.",
+      "fr": "Une table pour deux, s'il vous plaît.",
+      "note_fr": "Pour trois personnes, change le nombre : a table for three."
+    },
+    {
+      "en": "Are you ready to order?",
+      "fr": "Vous êtes prêts à commander ?",
+      "note_fr": "Le serveur te le demande quelques minutes après ton arrivée."
+    },
+    {
+      "en": "I'll have the burger, please.",
+      "fr": "Je vais prendre le burger, s'il vous plaît.",
+      "note_fr": "I'll have… est la façon normale de commander. Change le plat : I'll have the pizza."
+    },
+    {
+      "en": "Anything to drink?",
+      "fr": "Quelque chose à boire ?",
+      "note_fr": "Tu peux répondre Just water, please. ou A coffee, please."
+    },
+    {
+      "en": "Just water, please.",
+      "fr": "Juste de l'eau, s'il vous plaît.",
+      "note_fr": "À New York, l'eau du robinet est gratuite au restaurant. Demande-la sans gêne !"
+    },
+    {
+      "en": "What do you recommend?",
+      "fr": "Qu'est-ce que vous me conseillez ?",
+      "note_fr": "Parfait quand tu hésites entre deux plats. Pas de me après recommend."
+    },
+    {
+      "en": "How was everything?",
+      "fr": "C'était bien, tout ?",
+      "note_fr": "Le serveur le demande à la fin. Réponds : It was great, thanks!"
+    },
+    {
+      "en": "Can we get the check, please?",
+      "fr": "On peut avoir l'addition, s'il vous plaît ?",
+      "note_fr": "Aux États-Unis, l'addition se dit the check. The bill se comprend aussi, mais à New York tout le monde dit check."
+    },
+    {
+      "en": "Debit or credit?",
+      "fr": "Débit ou crédit ?",
+      "note_fr": "La machine de paiement te pose cette question. Réponds Debit ou Credit."
+    },
+    {
+      "en": "Is eighteen percent okay?",
+      "fr": "Dix-huit pour cent, ça va ?",
+      "note_fr": "À New York, le pourboire habituel va de 18 à 20 %."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "I'll have the burger, please.",
+      "text_fr": "Je vais prendre le burger, s'il vous plaît."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Are you ready to order?",
+      "choices_fr": [
+        "Vous êtes prêts à payer ?",
+        "Vous êtes prêts à partir ?",
+        "Vous êtes prêts à commander ?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : une table pour deux, s'il vous plaît.",
+      "accepted_en": [
+        "A table for two, please.",
+        "A table for two.",
+        "Table for two, please.",
+        "Can we get a table for two?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Juste de l'eau, s'il vous plaît.",
+      "choices_en": [
+        "Water just, please.",
+        "Just water, please.",
+        "Just waiter, please."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "the check",
+          "fr": "l'addition"
+        },
+        {
+          "en": "the tip",
+          "fr": "le pourboire"
+        },
+        {
+          "en": "water",
+          "fr": "l'eau"
+        },
+        {
+          "en": "the burger",
+          "fr": "le burger"
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Can we get the check, please?",
+      "text_fr": "On peut avoir l'addition, s'il vous plaît ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Debit or credit?",
+      "choices_fr": [
+        "Espèces ou carte ?",
+        "Petit ou grand ?",
+        "Débit ou crédit ?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Commande un burger.",
+      "accepted_en": [
+        "I'll have the burger, please.",
+        "I'll have a burger, please.",
+        "I'll have the burger.",
+        "I'll have a burger.",
+        "A burger, please."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Qu'est-ce que vous me conseillez ?",
+      "choices_en": [
+        "What do you recommend?",
+        "What do you recommend me?",
+        "What you recommend?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "What do you recommend?",
+      "text_fr": "Qu'est-ce que vous me conseillez ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Anything to drink?",
+      "question_fr": "Que demande le serveur ?",
+      "choices_fr": [
+        "Quelque chose à boire ?",
+        "Quelque chose à manger ?",
+        "Quelque chose à payer ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande l'addition.",
+      "accepted_en": [
+        "Can we get the check, please?",
+        "Can we get the check?",
+        "The check, please.",
+        "Can I get the check, please?",
+        "Can I get the check?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Dix-huit pour cent, ça va ?",
+      "choices_en": [
+        "Is eighteen percents okay?",
+        "Is eighteen percent okay?",
+        "Is okay eighteen percent?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Debit or credit?",
+      "text_fr": "Débit ou crédit ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "How was everything?",
+      "question_fr": "Que veut savoir le serveur ?",
+      "choices_fr": [
+        "Si tu as faim",
+        "Si tu veux payer",
+        "Si le repas était bien"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Paie par carte de crédit.",
+      "accepted_en": [
+        "Credit, please.",
+        "Credit.",
+        "Credit, thanks.",
+        "Credit card, please."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je vais prendre la pizza.",
+      "choices_en": [
+        "I'll have the pizza.",
+        "I will to have the pizza.",
+        "I take the pizza."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : c'était super, merci !",
+      "accepted_en": [
+        "It was great, thanks!",
+        "It was great!",
+        "It was really good, thanks!",
+        "That was great, thanks!",
+        "It was pretty good, thanks!"
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Debit or credit?",
+          "fr": "Débit ou crédit ?"
+        },
+        {
+          "en": "Anything to drink?",
+          "fr": "Quelque chose à boire ?"
+        },
+        {
+          "en": "Are you ready to order?",
+          "fr": "Vous êtes prêts à commander ?"
+        },
+        {
+          "en": "How was everything?",
+          "fr": "C'était bien, tout ?"
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Is eighteen percent okay?",
+      "text_fr": "Dix-huit pour cent, ça va ?"
+    }
+  ],
+  "pattern": {
+    "title_fr": "Commander et demander : I'll have… et Can we get… ?",
+    "explain_fr": "Pour commander ton plat, dis I'll have puis ce que tu veux : I'll have the burger. Pour demander quelque chose à table, dis Can we get… ? quand vous êtes plusieurs, ou Can I get… ? quand tu es {seul|seule} : Can we get the check?",
+    "examples": [
+      {
+        "en": "I'll have the burger, please.",
+        "fr": "Je vais prendre le burger, s'il vous plaît."
+      },
+      {
+        "en": "I'll have the pizza.",
+        "fr": "Je vais prendre la pizza."
+      },
+      {
+        "en": "I'll have a coffee, please.",
+        "fr": "Je vais prendre un café, s'il vous plaît."
+      },
+      {
+        "en": "Can we get the check?",
+        "fr": "On peut avoir l'addition ?"
+      },
+      {
+        "en": "Can we get some water, please?",
+        "fr": "On peut avoir de l'eau, s'il vous plaît ?"
+      },
+      {
+        "en": "Can we get a table for two?",
+        "fr": "On peut avoir une table pour deux ?"
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Je vais prendre le burger.",
+      "answer_en": "I'll have the burger."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I'll have the burger, please.",
+      "gap": "have",
+      "choices_en": [
+        "has",
+        "have",
+        "had"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Commande la pizza.",
+      "accepted_en": [
+        "I'll have the pizza, please.",
+        "I'll have the pizza.",
+        "I'll have a pizza, please.",
+        "The pizza, please."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je vais prendre un café.",
+      "choices_en": [
+        "I'll having a coffee.",
+        "I'll have a coffee.",
+        "I'll has a coffee."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I want the burger.",
+      "choices_en": [
+        "I'll having the burger.",
+        "Me, the burger.",
+        "I'll have the burger."
+      ],
+      "answer": 2,
+      "explain_fr": "« I want » sonne sec, comme un ordre. Au resto, on préfère I'll have…"
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "On peut avoir l'addition ?",
+      "answer_en": "Can we get the check?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Can we get the check?",
+      "gap": "Can",
+      "choices_en": [
+        "Do",
+        "Can",
+        "Is"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande de l'eau pour la table.",
+      "accepted_en": [
+        "Can we get some water, please?",
+        "Can we get some water?",
+        "Can we get water, please?",
+        "Can we get water?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "On peut avoir de l'eau, s'il vous plaît ?",
+      "choices_en": [
+        "Can we get some water, please?",
+        "We can get some water, please?",
+        "Can we some water get, please?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "We can get the check?",
+      "choices_en": [
+        "Do we can get the check?",
+        "Can we get the check?",
+        "Get we can the check?"
+      ],
+      "answer": 1,
+      "explain_fr": "Pour demander, Can passe devant : Can we get… ?"
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je vais prendre la pizza, s'il vous plaît.",
+      "answer_en": "I'll have the pizza, please."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je vais prendre un café, s'il vous plaît.",
+      "accepted_en": [
+        "I'll have a coffee, please.",
+        "I'll have a coffee.",
+        "A coffee, please."
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I'll have the pizza, please.",
+      "gap": "pizza",
+      "choices_en": [
+        "salad",
+        "pizza",
+        "burger"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "On peut avoir une table pour deux ?",
+      "choices_en": [
+        "Can we get a table to two?",
+        "Can we get a table by two?",
+        "Can we get a table for two?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande la carte.",
+      "accepted_en": [
+        "Can we get the menu, please?",
+        "Can we get the menu?",
+        "Can we get a menu?",
+        "Can I get the menu?",
+        "Can I get a menu, please?"
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'll to have the burger.",
+      "choices_en": [
+        "I'll has the burger.",
+        "I'll having the burger.",
+        "I'll have the burger."
+      ],
+      "answer": 2,
+      "explain_fr": "Après I'll, le verbe reste tout seul, sans to : I'll have."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "On peut avoir de l'eau, s'il vous plaît ?",
+      "answer_en": "Can we get some water, please?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I'll have a coffee, please.",
+      "gap": "I'll",
+      "choices_en": [
+        "I'm",
+        "I'll",
+        "I've"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande plus d'eau.",
+      "accepted_en": [
+        "Can we get more water, please?",
+        "Can we get more water?",
+        "Can I get more water, please?",
+        "More water, please."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "On peut avoir l'addition, s'il vous plaît ?",
+      "choices_en": [
+        "We can get the check, please?",
+        "Can we get the check, please?",
+        "Can we the check get, please?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Give us the check.",
+      "choices_en": [
+        "Can we get the check?",
+        "Us the check, please.",
+        "We giving the check."
+      ],
+      "answer": 0,
+      "explain_fr": "Give us sonne comme un ordre. Au resto, on dit Can we get… ?"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Commande la pizza et de l'eau.",
+      "accepted_en": [
+        "I'll have the pizza and water, please.",
+        "I'll have the pizza and some water.",
+        "I'll have the pizza and a water, please.",
+        "I'll have the pizza and water."
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "On peut avoir deux cafés ?",
+      "answer_en": "Can we get two coffees?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Can we get some water?",
+      "gap": "water",
+      "choices_en": [
+        "winter",
+        "water",
+        "waiter"
+      ]
+    }
+  ],
+  "sound": {
+    "contrast_id": "dh-d",
+    "tip_fr": "Pour the, this, that et they, mets le bout de la langue entre les dents et fais vibrer ta gorge. Si tu dis « d » à la place, they devient day et this devient diss. Pose un doigt sur ta gorge pour sentir la vibration.",
+    "words": [
+      "the",
+      "this",
+      "that",
+      "they",
+      "then",
+      "there"
+    ],
+    "sentences": [
+      "This is the best pizza.",
+      "They bring the check, then we pay.",
+      "That's the tip, and this is the total.",
+      "Is there a table for them?"
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "Are you ready to order?",
+      "natural": "Ya ready ta order?",
+      "tip_fr": "Are you devient « ya », et to devient « ta ». Tout va vite."
+    },
+    {
+      "careful": "Can we get the check?",
+      "natural": "Kin we gedda check?",
+      "tip_fr": "Can est faible (« kin »), et get the se lie en « gedda »."
+    },
+    {
+      "careful": "Debit or credit?",
+      "natural": "Debit er credit?",
+      "tip_fr": "Le petit mot or devient « eur » : « débit-eur-crédit »."
+    },
+    {
+      "careful": "What do you recommend?",
+      "natural": "Whaddaya recommend?",
+      "tip_fr": "What do you se colle en un seul mot : « ouadaya »."
+    },
+    {
+      "careful": "I'll have a burger.",
+      "natural": "I'll hava burger.",
+      "tip_fr": "Have a se lie : « hava ». On n'entend presque plus le a."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Le serveur demande : « Are you ready to order? » Tu veux le burger.",
+      "accepted_en": [
+        "I'll have the burger, please.",
+        "I'll have the burger.",
+        "The burger, please.",
+        "Yes. I'll have the burger, please.",
+        "Yes! I'll have the burger."
+      ]
+    },
+    {
+      "prompt_fr": "Marc demande : « Anything to drink? » Tu veux juste de l'eau.",
+      "accepted_en": [
+        "Just water, please.",
+        "Just water, thanks.",
+        "Water, please.",
+        "Just water."
+      ]
+    },
+    {
+      "prompt_fr": "Tu arrives au resto avec Jess. Demande une table pour deux.",
+      "accepted_en": [
+        "A table for two, please.",
+        "Table for two, please.",
+        "Can we get a table for two?",
+        "Can we get a table for two, please?"
+      ]
+    },
+    {
+      "prompt_fr": "Le serveur demande si vous êtes prêts. Il vous faut encore un peu de temps.",
+      "accepted_en": [
+        "Can we have a couple of minutes?",
+        "A couple of minutes, please.",
+        "Give us a couple of minutes, please.",
+        "Not yet. A couple of minutes, please."
+      ]
+    },
+    {
+      "prompt_fr": "Tu n'arrives pas à te décider. Dis-le et demande un conseil.",
+      "accepted_en": [
+        "I can't decide. What do you recommend?",
+        "I can't decide. What's good here?",
+        "I don't know. What do you recommend?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu as changé d'avis. Tu veux finalement le burger.",
+      "accepted_en": [
+        "Actually, I'll have the burger.",
+        "Actually, I'll have the burger, please.",
+        "Actually, can I get the burger?",
+        "Actually, I'll take the burger."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir s'il y a des plats du jour.",
+      "accepted_en": [
+        "Do you have any specials?",
+        "Any specials today?",
+        "What are the specials?",
+        "What are today's specials?"
+      ]
+    },
+    {
+      "prompt_fr": "Ton verre est vide. Demande encore de l'eau.",
+      "accepted_en": [
+        "Can we get some more water, please?",
+        "Can we get more water, please?",
+        "Can I get more water, please?",
+        "More water, please."
+      ]
+    },
+    {
+      "prompt_fr": "Le serveur demande : « How was everything? » C'était plutôt bon.",
+      "accepted_en": [
+        "It was pretty good, thanks!",
+        "It was pretty good!",
+        "It was good, thanks!",
+        "It was great, thanks!"
+      ]
+    },
+    {
+      "prompt_fr": "Tu as fini de manger. Demande l'addition.",
+      "accepted_en": [
+        "Can we get the check, please?",
+        "Can we get the check?",
+        "The check, please.",
+        "Can I get the check, please?",
+        "Can we have the check, please?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu paies en liquide. Dis au serveur de garder la monnaie.",
+      "accepted_en": [
+        "Keep the change.",
+        "Keep the change, thanks!",
+        "You can keep the change.",
+        "Keep the change, please."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir si le pourboire est compris.",
+      "accepted_en": [
+        "Is the tip included?",
+        "Is tip included?",
+        "Is the tip included in the check?",
+        "Does the check include the tip?"
+      ]
+    }
+  ],
+  "dictation": [
+    "I'll have the burger, please.",
+    "Can we get the check?",
+    "Debit or credit?",
+    "Can we sit by the window?",
+    "Just water, please.",
+    "A table for two, please.",
+    "What do you recommend?",
+    "Would you like to order dessert?",
+    "The food is wonderful, and I'm full.",
+    "Can we share the pizza?",
+    "Is eighteen percent okay?",
+    "The service was great, thanks!"
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "jess",
+      "text_en": "Hi {name}, it's Jess! I love this restaurant because the pizza is wonderful. It's definitely the best in town. Marc is our server tonight. He asks: what do you want? The pizza or the burger? Tell him!",
+      "text_fr": "Salut {name}, c'est Jess ! J'adore ce resto parce que la pizza est délicieuse. C'est clairement la meilleure de la ville. Marc est notre serveur ce soir. Il demande : qu'est-ce que tu veux ? La pizza ou le burger ? Dis-le-lui !",
+      "expected_keywords": [
+        "have",
+        "pizza",
+        "burger",
+        "please",
+        "want",
+        "like",
+        "order",
+        "take"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "{name}, it's Jess. The pizza was so good! We are done, but Marc is far from our table. What do we say to get the check? Tell me!",
+      "text_fr": "{name}, c'est Jess. La pizza était tellement bonne ! On a fini, mais Marc est loin de notre table. Qu'est-ce qu'on dit pour avoir l'addition ? Dis-moi !",
+      "expected_keywords": [
+        "bill",
+        "check",
+        "please",
+        "excuse",
+        "pay",
+        "have",
+        "could"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}, it's Jess! My cousin is in town from France. He asks: do we leave a tip in New York? Is it for the food or the service? How much? Tell him!",
+      "text_fr": "Salut {name}, c'est Jess ! Mon cousin est en ville, il vient de France. Il demande : est-ce qu'on laisse un pourboire à New York ? C'est pour la nourriture ou pour le service ? Combien ? Dis-le-lui !",
+      "expected_keywords": [
+        "percent",
+        "tip",
+        "service",
+        "eighteen",
+        "twenty",
+        "fifteen",
+        "yes",
+        "no"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "menu",
+    "text_en": "Welcome to our restaurant! Each burger comes with fries. Burger and fries: sixteen dollars. Pizza with real mozzarella: twelve dollars. Fish and chips: fifteen dollars. Soup of the day: eight dollars. Water is free! Coffee or tea: three dollars. We serve pizza all day. Tax and tip not included. Groups of six or more: tip included.",
+    "text_fr": "Bienvenue dans notre resto ! Chaque burger est servi avec des frites. Burger et frites : seize dollars. Pizza avec de la vraie mozzarella : douze dollars. Poisson et frites : quinze dollars. Soupe du jour : huit dollars. L'eau est gratuite ! Café ou thé : trois dollars. Nous servons de la pizza toute la journée. Taxes et pourboire non compris. Groupes de six personnes ou plus : pourboire compris.",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Combien coûte la pizza ?",
+        "choices_en": [
+          "Sixteen dollars",
+          "Eight dollars",
+          "Twelve dollars"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The burger and fries are sixteen dollars.",
+        "statement_fr": "Le burger avec frites coûte seize dollars.",
+        "answer": true
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Water costs three dollars.",
+        "statement_fr": "L'eau coûte trois dollars.",
+        "answer": false
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "Soup of the day: eight dollars.",
+        "question_fr": "Combien coûte la soupe du jour ?",
+        "choices_fr": [
+          "18 $",
+          "8 $",
+          "80 $"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Commande la pizza.",
+        "accepted_en": [
+          "I'll have the pizza, please.",
+          "I'll have the pizza.",
+          "The pizza, please."
+        ]
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "Groups of six or more: tip included.",
+        "question_fr": "Que veut dire cette phrase ?",
+        "choices_fr": [
+          "Pour six personnes ou plus, le pourboire est compris.",
+          "Les groupes paient moins cher.",
+          "Il faut être six pour commander."
+        ],
+        "answer": 0
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "There is fish on the menu.",
+        "statement_fr": "Il y a du poisson sur la carte.",
+        "answer": true
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "Water is free!",
+        "text_fr": "L'eau est gratuite !"
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "marc",
+    "scenario_en": "You are Marc. In the morning you work in a café, and at night you are a server in a restaurant in Brooklyn. {name} is your customer. Speak slowly in short sentences. The burger is sixteen dollars, the pizza is twelve dollars, and water is free. With tax, the burger is seventeen forty-two. A good tip in New York is eighteen to twenty percent.",
+    "tutor_goal_en": "Help {name} order a meal and a drink, ask for the check, and pay by card. Remind {him|her} about the tip. Be patient.",
+    "learner_goal_fr": "Tu commandes un plat et une boisson, tu demandes l'addition, tu paies par carte et tu parles du pourboire.",
+    "success_criteria": [
+      "{name} ordered food with I'll have",
+      "{name} asked for the check",
+      "{name} answered debit or credit",
+      "{name} talked about the tip"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hi! Please take a seat. Are you ready to order?",
+        "tutor_fr": "Salut ! Installe-toi. Tu es {prêt|prête} à commander ?",
+        "learner_en": "Yes. I'll have the burger, please.",
+        "learner_fr": "Oui. Je vais prendre le burger, s'il vous plaît.",
+        "accepted_en": [
+          "Yes. I'll have the burger, please.",
+          "I'll have the burger, please.",
+          "I'll have the burger.",
+          "The burger, please.",
+          "Yes! I'll have the burger."
+        ]
+      },
+      {
+        "tutor_en": "Great choice! What would you like to drink?",
+        "tutor_fr": "Excellent choix ! Qu'est-ce que tu veux boire ?",
+        "learner_en": "Just water, please.",
+        "learner_fr": "Juste de l'eau, s'il vous plaît.",
+        "accepted_en": [
+          "Just water, please.",
+          "Just water, thanks.",
+          "Water, please.",
+          "Just water."
+        ]
+      },
+      {
+        "tutor_en": "All done? How was everything?",
+        "tutor_fr": "Tu as fini ? C'était comment ?",
+        "learner_en": "It was great, thanks!",
+        "learner_fr": "C'était super, merci !",
+        "accepted_en": [
+          "It was great, thanks!",
+          "It was great!",
+          "It was really good, thanks!",
+          "It was pretty good, thanks!",
+          "That was great, thanks!"
+        ]
+      },
+      {
+        "tutor_en": "Are you still hungry? You might want a dessert!",
+        "tutor_fr": "Tu as encore faim ? Tu voudras peut-être un dessert !",
+        "learner_en": "No, thanks. Can I get the check, please?",
+        "learner_fr": "Non, merci. Je peux avoir l'addition, s'il vous plaît ?",
+        "accepted_en": [
+          "No, thanks. Can I get the check, please?",
+          "Can I get the check, please?",
+          "Can we get the check, please?",
+          "The check, please.",
+          "No, thanks. The check, please."
+        ]
+      },
+      {
+        "tutor_en": "Absolutely! That's seventeen forty-two. Debit or credit?",
+        "tutor_fr": "Bien sûr ! Ça fait dix-sept quarante-deux. Débit ou crédit ?",
+        "learner_en": "Credit, please.",
+        "learner_fr": "Crédit, s'il vous plaît.",
+        "accepted_en": [
+          "Credit, please.",
+          "Credit.",
+          "Credit, thanks.",
+          "Debit, please.",
+          "Debit."
+        ]
+      },
+      {
+        "tutor_en": "Here's the machine. Don't forget to add the tip!",
+        "tutor_fr": "Voici la machine. N'oublie pas d'ajouter le pourboire !",
+        "learner_en": "Is eighteen percent okay?",
+        "learner_fr": "Dix-huit pour cent, ça va ?",
+        "accepted_en": [
+          "Is eighteen percent okay?",
+          "Is eighteen percent OK?",
+          "Is eighteen okay?",
+          "Eighteen percent?",
+          "Is twenty percent okay?"
+        ]
+      },
+      {
+        "tutor_en": "Eighteen is fair. Thanks! Have a good night!",
+        "tutor_fr": "Dix-huit, c'est correct. Merci ! Bonne soirée !",
+        "learner_en": "You too! Bye!",
+        "learner_fr": "Vous aussi ! Au revoir !",
+        "accepted_en": [
+          "You too! Bye!",
+          "You too!",
+          "Thanks, you too!",
+          "Thanks! Bye!",
+          "Bye, Marc!"
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hi! Please take a seat. Are you ready to order?",
+        "tutor_fr": "Salut ! Installe-toi. Tu es {prêt|prête} à commander ?",
+        "hint_fr": "Commande le burger, poliment.",
+        "accepted_en": [
+          "Yes. I'll have the burger, please.",
+          "I'll have the burger, please.",
+          "I'll have the burger.",
+          "The burger, please.",
+          "Yes! I'll have the burger."
+        ]
+      },
+      {
+        "tutor_en": "Great choice! What would you like to drink?",
+        "tutor_fr": "Excellent choix ! Qu'est-ce que tu veux boire ?",
+        "hint_fr": "Dis que tu veux juste de l'eau.",
+        "accepted_en": [
+          "Just water, please.",
+          "Just water, thanks.",
+          "Water, please.",
+          "Just water."
+        ]
+      },
+      {
+        "tutor_en": "All done? How was everything?",
+        "tutor_fr": "Tu as fini ? C'était comment ?",
+        "hint_fr": "Dis que c'était super.",
+        "accepted_en": [
+          "It was great, thanks!",
+          "It was great!",
+          "It was really good, thanks!",
+          "It was pretty good, thanks!",
+          "That was great, thanks!"
+        ]
+      },
+      {
+        "tutor_en": "Are you still hungry? You might want a dessert!",
+        "tutor_fr": "Tu as encore faim ? Tu voudras peut-être un dessert !",
+        "hint_fr": "Dis non merci et demande l'addition.",
+        "accepted_en": [
+          "No, thanks. Can I get the check, please?",
+          "Can I get the check, please?",
+          "Can we get the check, please?",
+          "The check, please.",
+          "No, thanks. The check, please."
+        ]
+      },
+      {
+        "tutor_en": "Absolutely! That's seventeen forty-two. Debit or credit?",
+        "tutor_fr": "Bien sûr ! Ça fait dix-sept quarante-deux. Débit ou crédit ?",
+        "hint_fr": "Choisis débit ou crédit.",
+        "accepted_en": [
+          "Credit, please.",
+          "Credit.",
+          "Credit, thanks.",
+          "Debit, please.",
+          "Debit."
+        ]
+      },
+      {
+        "tutor_en": "Here's the machine. Don't forget to add the tip!",
+        "tutor_fr": "Voici la machine. N'oublie pas d'ajouter le pourboire !",
+        "hint_fr": "Demande si dix-huit pour cent, c'est bien.",
+        "accepted_en": [
+          "Is eighteen percent okay?",
+          "Is eighteen percent OK?",
+          "Is eighteen okay?",
+          "Eighteen percent?",
+          "Is twenty percent okay?"
+        ]
+      },
+      {
+        "tutor_en": "Eighteen is fair. Thanks! Have a good night!",
+        "tutor_fr": "Dix-huit, c'est correct. Merci ! Bonne soirée !",
+        "hint_fr": "Réponds « vous aussi » et au revoir.",
+        "accepted_en": [
+          "You too! Bye!",
+          "You too!",
+          "Thanks, you too!",
+          "Thanks! Bye!",
+          "Bye, Marc!"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "I take the burger.",
+      "right": "I'll have the burger.",
+      "explain_fr": "« Je prends » au restaurant ne se dit pas I take. On dit I'll have…"
+    },
+    {
+      "wrong": "Can we have the addition?",
+      "right": "Can we get the check?",
+      "explain_fr": "En anglais, addition veut dire « ajout » ou l'opération 2 + 2. Au restaurant, on demande the check."
+    },
+    {
+      "wrong": "I have hunger.",
+      "right": "I'm hungry.",
+      "explain_fr": "En anglais, on « est » hungry : on n'« a » pas faim. Même chose avec thirsty (soif)."
+    },
+    {
+      "wrong": "What do you recommend me?",
+      "right": "What do you recommend?",
+      "explain_fr": "Pas de me après recommend. Pour l'ajouter, dis What do you recommend for me?"
+    },
+    {
+      "wrong": "Eighteen percents.",
+      "right": "Eighteen percent.",
+      "explain_fr": "Percent ne prend jamais de s, même après un nombre."
+    },
+    {
+      "wrong": "Waiter!",
+      "right": "Excuse me!",
+      "explain_fr": "Crier Waiter ! passe mal. Un petit Excuse me! avec un sourire suffit."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I take the burger.",
+      "choices_en": [
+        "I taking the burger.",
+        "I am take the burger.",
+        "I'll have the burger."
+      ],
+      "answer": 2,
+      "explain_fr": "« Je prends » au restaurant ne se dit pas I take. On dit I'll have…"
+    },
+    {
+      "type": "false_friend",
+      "word_en": "addition",
+      "choices_fr": [
+        "l'addition au restaurant",
+        "un ajout, ou une somme en maths",
+        "un pourboire"
+      ],
+      "answer": 1,
+      "explain_fr": "Addition veut dire « ajout », ou l'opération 2 + 2. L'addition au restaurant se dit the check."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I have hunger.",
+      "choices_en": [
+        "I'm hungry.",
+        "I am hunger.",
+        "I have hungry."
+      ],
+      "answer": 0,
+      "explain_fr": "On « est » hungry : on n'« a » pas faim."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai soif.",
+      "choices_en": [
+        "I have thirsty.",
+        "I'm thirsty.",
+        "I'm thirst."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "What do you recommend me?",
+      "choices_en": [
+        "What do you recommend?",
+        "What do you me recommend?",
+        "What you recommend me?"
+      ],
+      "answer": 0,
+      "explain_fr": "Pas de me après recommend."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Dix-huit pour cent.",
+      "choices_en": [
+        "Eighteen percents.",
+        "Fifteen of percent.",
+        "Eighteen percent."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "false_friend",
+      "word_en": "menu",
+      "choices_fr": [
+        "la carte, la liste des plats",
+        "un menu à prix fixe",
+        "le plat du jour"
+      ],
+      "answer": 0,
+      "explain_fr": "Menu veut dire « la carte ». Pour un menu à prix fixe, on dit set menu ou combo."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je vais prendre un burger.",
+      "choices_en": [
+        "I take a burger.",
+        "I'll have a burger.",
+        "I will to have a burger."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Can we have the addition?",
+      "choices_en": [
+        "Can we give the check?",
+        "Can we get the addition?",
+        "Can we get the check?"
+      ],
+      "answer": 2,
+      "explain_fr": "Pour l'addition, on dit the check."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Pour appeler le serveur, tu dis :",
+      "choices_en": [
+        "Waiter!",
+        "Hey, you!",
+        "Excuse me!"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "false_friend",
+      "word_en": "entrée",
+      "choices_fr": [
+        "le début du repas",
+        "le plat principal",
+        "le dessert"
+      ],
+      "answer": 1,
+      "explain_fr": "Aux États-Unis, entrée veut dire « plat principal ». L'entrée se dit appetizer ou starter."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "How much costs the burger?",
+      "choices_en": [
+        "How much is the burger?",
+        "How much the burger costs?",
+        "How much cost the burger?"
+      ],
+      "answer": 0,
+      "explain_fr": "On dit How much is the burger? ou How much does the burger cost?"
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte ton repas au resto avec Jess.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ],
+    "sentences": [
+      "I'm at a restaurant.",
+      "I'll have the burger, please.",
+      "I'll have the burger and some water.",
+      "It was great! Can we get the check?",
+      "Debit or credit? Credit, please. Then I add the tip.",
+      "I'll have the burger and water. It was great. Can we get the check? Credit, please. Eighteen percent is okay."
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Can we get the check?",
+      "question_fr": "Que demande-t-on ?",
+      "choices_fr": [
+        "L'addition",
+        "Le menu",
+        "De l'eau"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Debit or credit?",
+      "choices_fr": [
+        "Petit ou grand ?",
+        "Espèces ou carte ?",
+        "Débit ou crédit ?"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "{name} orders the burger.",
+      "statement_fr": "{name} commande le burger.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "{name} wants a coffee.",
+      "statement_fr": "{name} veut un café.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Anything to drink?"
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "I'll have the pizza."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "Are you ready to order?",
+      "gap": "ready",
+      "choices_en": [
+        "really",
+        "reading",
+        "ready"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Eighteen or twenty percent.",
+      "question_fr": "Quel pourboire est normal ?",
+      "choices_fr": [
+        "De 5 à 10 %",
+        "De 18 à 20 %",
+        "De 50 à 60 %"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Commande un burger.",
+      "accepted_en": [
+        "I'll have the burger, please.",
+        "I'll have a burger, please.",
+        "I'll have the burger.",
+        "I'll have a burger.",
+        "A burger, please."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Demande l'addition.",
+      "accepted_en": [
+        "Can we get the check, please?",
+        "Can we get the check?",
+        "The check, please.",
+        "Can I get the check, please?",
+        "Can I get the check?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu veux savoir quelle sorte de fromage il y a sur la pizza.",
+      "accepted_en": [
+        "What kind of cheese is it?",
+        "What kind of cheese is on the pizza?",
+        "What kind of cheese?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Le serveur demande : « Debit or credit? » Tu paies par carte de crédit.",
+      "accepted_en": [
+        "Credit, please.",
+        "Credit.",
+        "Credit, thanks.",
+        "Credit card, please."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu hésites entre deux plats. Demande un conseil.",
+      "accepted_en": [
+        "What do you recommend?",
+        "What do you recommend, Marc?",
+        "What's good here?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu détestes les oignons. Demande un burger sans oignons.",
+      "accepted_en": [
+        "No onions, please.",
+        "I hate onions. No onions, please.",
+        "No onions, thanks.",
+        "Can I get no onions, please?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Le serveur demande : « Do you mind sharing a table? » Tu es d'accord.",
+      "accepted_en": [
+        "No, I don't mind.",
+        "I don't mind.",
+        "No problem.",
+        "Sure, no problem."
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "the check",
+          "fr": "l'addition"
+        },
+        {
+          "en": "the tip",
+          "fr": "le pourboire"
+        },
+        {
+          "en": "water",
+          "fr": "l'eau"
+        },
+        {
+          "en": "debit",
+          "fr": "débit"
+        },
+        {
+          "en": "credit",
+          "fr": "crédit"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "l'addition",
+      "choices_en": [
+        "the addition",
+        "the check",
+        "the note"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "addition",
+      "choices_fr": [
+        "l'addition au restaurant",
+        "un pourboire",
+        "un ajout, ou une somme en maths"
+      ],
+      "answer": 2,
+      "explain_fr": "Addition veut dire « ajout », ou l'opération 2 + 2. L'addition au restaurant se dit the check."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "le pourboire",
+      "choices_en": [
+        "the tip",
+        "the bonus",
+        "the pour"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "entrée",
+      "choices_fr": [
+        "le début du repas",
+        "le dessert",
+        "le plat principal"
+      ],
+      "answer": 2,
+      "explain_fr": "Aux États-Unis, entrée veut dire « plat principal ». L'entrée se dit appetizer ou starter."
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "burger",
+          "fr": "burger"
+        },
+        {
+          "en": "fries",
+          "fr": "frites"
+        },
+        {
+          "en": "pizza",
+          "fr": "pizza"
+        },
+        {
+          "en": "soup",
+          "fr": "soupe"
+        },
+        {
+          "en": "fish",
+          "fr": "poisson"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai faim.",
+      "choices_en": [
+        "I have hunger.",
+        "I'm hungry.",
+        "I'm hunger."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Je vais prendre le burger.",
+      "answer_en": "I'll have the burger."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "On peut avoir l'addition ?",
+      "answer_en": "Can we get the check?"
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "I'll have the burger, please.",
+      "gap": "I'll",
+      "choices_en": [
+        "I'm",
+        "I'll",
+        "I've"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I want the burger.",
+      "choices_en": [
+        "I'll have the burger.",
+        "I'll having the burger.",
+        "Me, the burger."
+      ],
+      "answer": 0,
+      "explain_fr": "« I want » sonne sec, comme un ordre. Au resto, on préfère I'll have…"
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "We can get the check?",
+      "choices_en": [
+        "Do we can get the check?",
+        "Can we get the check?",
+        "Get we can the check?"
+      ],
+      "answer": 1,
+      "explain_fr": "Pour demander, Can passe devant : Can we get… ?"
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I take the burger.",
+      "choices_en": [
+        "I taking the burger.",
+        "I am take the burger.",
+        "I'll have the burger."
+      ],
+      "answer": 2,
+      "explain_fr": "« Je prends » au restaurant ne se dit pas I take. On dit I'll have…"
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "On peut avoir de l'eau, s'il vous plaît ?",
+      "choices_en": [
+        "Can we get some water, please?",
+        "We can get some water, please?",
+        "Can we some water get, please?"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "On peut avoir une table pour deux ?",
+      "answer_en": "Can we get a table for two?"
+    }
+  ],
+  "culture_fr": "Aux États-Unis, le pourboire n'est pas compris dans l'addition, et à New York on laisse entre 18 et 20 %. C'est une grosse partie du salaire du serveur : ne l'oublie pas ! Souvent, le serveur apporte la machine à ta table et tu choisis le montant à l'écran. Les prix de la carte n'incluent pas les taxes. Et l'addition, ici, c'est the check.",
+  "tip_ids": [
+    "tip-do-you-can-17",
+    "tip-have-hungry-49",
+    "tip-bon-appetit-85",
+    "tip-bill-check-87",
+    "tip-vegetable-127",
+    "tip-chocolate-syll-128",
+    "tip-tipping-148",
+    "tip-pizza-slice-161",
+    "tip-im-good-243",
+    "tip-ill-have-244"
+  ],
+  "mission_ids": [
+    "mission-menu-19",
+    "mission-ill-have-44"
+  ]
+}

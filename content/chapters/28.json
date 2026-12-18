@@ -1,0 +1,1729 @@
+{
+  "number": 28,
+  "level": "A2",
+  "title_fr": "Comparer",
+  "title_en": "Comparing",
+  "can_do_fr": "Je sais comparer deux choses",
+  "vocab": [
+    "young",
+    "tall",
+    "quiet",
+    "slow",
+    "speed",
+    "safe",
+    "average",
+    "excellent",
+    "easily",
+    "glass",
+    "shirt",
+    "coat",
+    "cap",
+    "smooth",
+    "rough",
+    "tough",
+    "rare",
+    "loose",
+    "typical",
+    "unique",
+    "familiar",
+    "calm",
+    "luxury",
+    "shower",
+    "bedroom",
+    "office",
+    "example",
+    "level",
+    "main",
+    "age",
+    "energy",
+    "pool",
+    "urban",
+    "public",
+    "western",
+    "competition",
+    "slight",
+    "minor",
+    "planet",
+    "ocean"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Jess",
+        "persona_id": "jess",
+        "voice": "af_heart"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Jess",
+        "en": "So, is New York better than Paris?",
+        "fr": "Alors, New York, c'est mieux que Paris ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "It's colder, that's for sure! But the people are friendlier.",
+        "fr": "C'est plus froid, ça c'est sûr ! Mais les gens sont plus sympas."
+      },
+      {
+        "speaker": "Jess",
+        "en": "Ha! Is the subway better too?",
+        "fr": "Ha ! Le métro est mieux aussi ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Not really. The Paris metro is cleaner and quieter.",
+        "fr": "Pas vraiment. Le métro de Paris est plus propre et plus calme."
+      },
+      {
+        "speaker": "Jess",
+        "en": "OK, try this bagel. It's the best bagel in town.",
+        "fr": "OK, goûte ce bagel. C'est le meilleur bagel de la ville."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Wow, it's warm and soft! It's not better than a baguette, but it's close!",
+        "fr": "Waouh, il est chaud et moelleux ! Il n'est pas meilleur qu'une baguette, mais il s'en approche !"
+      },
+      {
+        "speaker": "Jess",
+        "en": "Ha! And what about rent? Is it more expensive here?",
+        "fr": "Ha ! Et le loyer ? C'est plus cher ici ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Yes, it's much more expensive. And my room is smaller than my old room!",
+        "fr": "Oui, c'est beaucoup plus cher. Et ma chambre est plus petite que l'ancienne !"
+      },
+      {
+        "speaker": "Jess",
+        "en": "Ouch! So Paris is the winner?",
+        "fr": "Aïe ! Donc Paris est la gagnante ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "No way! But the winter is the worst part.",
+        "fr": "Pas du tout ! Mais l'hiver, c'est le pire."
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's colder, that's for sure!",
+      "question_fr": "Que dit {name} ?",
+      "choices_fr": [
+        "C'est plus chaud, ça c'est sûr !",
+        "C'est plus froid, ça c'est sûr !",
+        "C'est moins cher, ça c'est sûr !"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} says the people in New York are friendlier.",
+      "statement_fr": "{name} dit que les gens à New York sont plus sympas.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} says the Paris metro is louder.",
+      "statement_fr": "{name} dit que le métro de Paris est plus bruyant.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's the best bagel in town.",
+      "question_fr": "Que dit Jess du bagel ?",
+      "choices_fr": [
+        "C'est le bagel le plus cher de la ville.",
+        "C'est le premier bagel de la ville.",
+        "C'est le meilleur bagel de la ville."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Rent in New York is more expensive.",
+      "statement_fr": "Le loyer à New York est plus cher.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "The winter is the worst part.",
+      "question_fr": "Quelle est la pire partie de New York pour {name} ?",
+      "choices_fr": [
+        "Les bagels",
+        "Le métro",
+        "L'hiver"
+      ],
+      "answer": 2
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess asks if New York is better than Paris.",
+      "statement_fr": "Jess demande si New York est mieux que Paris.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} says New York is warmer than Paris.",
+      "statement_fr": "{name} dit que New York est plus chaud que Paris.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} thinks people in New York are friendlier.",
+      "statement_fr": "{name} trouve les gens de New York plus sympas.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The Paris metro is quieter than the New York subway.",
+      "statement_fr": "Le métro de Paris est plus calme que celui de New York.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess says the bagel is the cheapest in town.",
+      "statement_fr": "Jess dit que le bagel est le moins cher de la ville.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} says the bagel is better than a baguette.",
+      "statement_fr": "{name} dit que le bagel est meilleur qu'une baguette.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name}'s room is smaller than {his|her} old room.",
+      "statement_fr": "La chambre de {name} est plus petite que l'ancienne.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Is it more expensive here?",
+      "question_fr": "Que demande Jess ?",
+      "choices_fr": [
+        "C'est moins cher ici ?",
+        "C'est plus cher ici ?",
+        "C'est aussi cher ici ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Yes, it's much more expensive.",
+      "question_fr": "Que répond {name} ?",
+      "choices_fr": [
+        "Oui, c'est beaucoup plus petit.",
+        "Oui, c'est beaucoup plus cher.",
+        "Oui, c'est beaucoup moins bien."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "So Paris is the winner?",
+      "question_fr": "Que demande Jess à la fin ?",
+      "choices_fr": [
+        "Donc Paris est la plus froide ?",
+        "Donc Paris est la plus chère ?",
+        "Donc Paris est la gagnante ?"
+      ],
+      "answer": 2
+    }
+  ],
+  "chunks": [
+    {
+      "en": "New York is colder than Paris.",
+      "fr": "New York est plus froid que Paris.",
+      "note_fr": "Cold est un mot court : on ajoute -er, puis than (« que »). Colder than."
+    },
+    {
+      "en": "It's much cheaper here.",
+      "fr": "C'est beaucoup moins cher ici.",
+      "note_fr": "Much devant un comparatif veut dire « beaucoup ». Cheap devient cheaper."
+    },
+    {
+      "en": "It's more expensive than I thought.",
+      "fr": "C'est plus cher que je pensais.",
+      "note_fr": "Expensive est un mot long : on met more devant, sans -er. Même chose pour more difficult."
+    },
+    {
+      "en": "It's the best bagel in town.",
+      "fr": "C'est le meilleur bagel de la ville.",
+      "note_fr": "Best veut dire « le meilleur » : c'est le superlatif de good. Après un superlatif, on dit in town ou in the US, jamais of."
+    },
+    {
+      "en": "Which one is better?",
+      "fr": "Lequel est mieux ?",
+      "note_fr": "Better est le comparatif de good. On ne dit jamais more good."
+    },
+    {
+      "en": "It's not as big as it looks.",
+      "fr": "C'est moins grand que ça en a l'air.",
+      "note_fr": "As… as veut dire « aussi… que ». Avec not, ça veut dire « moins… que »."
+    },
+    {
+      "en": "It's the cheapest one.",
+      "fr": "C'est le moins cher.",
+      "note_fr": "Pour « le plus » avec un mot court : the + -est. Cheap devient the cheapest."
+    },
+    {
+      "en": "It's way better than I expected.",
+      "fr": "C'est bien mieux que ce que j'attendais.",
+      "note_fr": "Way est un petit mot du quotidien qui veut dire « beaucoup ». Way better, way cheaper."
+    },
+    {
+      "en": "It's the worst part.",
+      "fr": "C'est le pire.",
+      "note_fr": "Bad devient worse, puis the worst. Tu peux aussi dire That's the worst!"
+    },
+    {
+      "en": "They're about the same.",
+      "fr": "C'est à peu près pareil.",
+      "note_fr": "Pratique quand tu hésites entre deux choses et que tu ne vois pas de vraie différence."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "New York is colder than Paris.",
+      "text_fr": "New York est plus froid que Paris."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's much cheaper here.",
+      "choices_fr": [
+        "C'est beaucoup moins cher ici.",
+        "C'est beaucoup plus grand ici.",
+        "C'est beaucoup plus loin d'ici."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : New York est plus froid que Paris.",
+      "accepted_en": [
+        "New York is colder than Paris.",
+        "New York is much colder than Paris.",
+        "It's colder than Paris.",
+        "New York is colder than France."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est plus cher que je pensais.",
+      "choices_en": [
+        "It's expensiver than I thought.",
+        "It's more expensive than I thought.",
+        "It's more expensive that I thought."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "It's the best bagel in town.",
+      "text_fr": "C'est le meilleur bagel de la ville."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Which one is better?",
+      "choices_fr": [
+        "Lequel est le plus cher ?",
+        "Lequel est mieux ?",
+        "Lequel est le plus proche ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : c'est le meilleur bagel de la ville.",
+      "accepted_en": [
+        "It's the best bagel in town.",
+        "This is the best bagel in town.",
+        "It's the best bagel in the city.",
+        "That's the best bagel in town."
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "It's not as big as it looks.",
+      "text_fr": "C'est moins grand que ça en a l'air."
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "colder",
+          "fr": "plus froid"
+        },
+        {
+          "en": "cheaper",
+          "fr": "moins cher"
+        },
+        {
+          "en": "better",
+          "fr": "mieux, meilleur"
+        },
+        {
+          "en": "bigger",
+          "fr": "plus grand"
+        }
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Lequel est mieux ?",
+      "choices_en": [
+        "Which one is better?",
+        "Which one is more good?",
+        "Which one is gooder?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande lequel est mieux.",
+      "accepted_en": [
+        "Which one is better?",
+        "Which is better?",
+        "Which one's better?"
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's not as big as it looks.",
+      "choices_fr": [
+        "C'est plus grand que ça en a l'air.",
+        "Ce n'est pas aussi cher que prévu.",
+        "Ce n'est pas aussi grand que ça en a l'air."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "It's more expensive than I thought.",
+      "text_fr": "C'est plus cher que je pensais."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est le pire.",
+      "choices_en": [
+        "It's the worse.",
+        "It's the baddest.",
+        "It's the worst."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que c'est à peu près pareil.",
+      "accepted_en": [
+        "They're about the same.",
+        "It's about the same.",
+        "They're pretty much the same.",
+        "They're more or less the same."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "They're about the same.",
+      "choices_fr": [
+        "Ils sont très différents.",
+        "Ils sont tous les deux chers.",
+        "Ils sont à peu près pareils."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "the best",
+          "fr": "le meilleur"
+        },
+        {
+          "en": "the worst",
+          "fr": "le pire"
+        },
+        {
+          "en": "the cheapest",
+          "fr": "le moins cher"
+        },
+        {
+          "en": "the biggest",
+          "fr": "le plus grand"
+        }
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : c'est bien mieux que ce que j'attendais.",
+      "accepted_en": [
+        "It's way better than I expected.",
+        "It's much better than I expected.",
+        "It's a lot better than I expected.",
+        "It's way better than I thought."
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "It's the cheapest one.",
+      "text_fr": "C'est le moins cher."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's the worst part.",
+      "choices_fr": [
+        "C'est la meilleure partie.",
+        "C'est la pire partie.",
+        "C'est la première partie."
+      ],
+      "answer": 1
+    }
+  ],
+  "pattern": {
+    "title_fr": "Comparer : -er et more, the -est et the most",
+    "explain_fr": "Pour comparer deux choses, on ajoute -er aux mots courts (colder) ou more aux mots longs (more expensive), puis than. Pour dire « le plus », on met the + -est (the coldest) ou the most (the most expensive). Attention : good devient better, puis the best.",
+    "examples": [
+      {
+        "en": "New York is colder than Paris.",
+        "fr": "New York est plus froid que Paris."
+      },
+      {
+        "en": "The bus is slower than the subway.",
+        "fr": "Le bus est plus lent que le métro."
+      },
+      {
+        "en": "This coat is warmer than that one.",
+        "fr": "Ce manteau est plus chaud que celui-là."
+      },
+      {
+        "en": "Rent is more expensive downtown.",
+        "fr": "Le loyer est plus cher au cœur de la ville."
+      },
+      {
+        "en": "It's not as big as it looks.",
+        "fr": "C'est moins grand que ça en a l'air."
+      },
+      {
+        "en": "It's the best bagel in town.",
+        "fr": "C'est le meilleur bagel de la ville."
+      },
+      {
+        "en": "Winter is the worst part.",
+        "fr": "L'hiver, c'est le pire."
+      },
+      {
+        "en": "It's the most popular café in the neighborhood.",
+        "fr": "C'est le café le plus populaire du quartier."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "New York est plus froid que Paris.",
+      "answer_en": "New York is colder than Paris."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "The bus is slower than the subway.",
+      "gap": "slower",
+      "choices_en": [
+        "slow",
+        "slower",
+        "slowest"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : mon frère est plus jeune que moi.",
+      "accepted_en": [
+        "My brother is younger than me.",
+        "My brother is younger than I am.",
+        "My little brother is younger than me."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Elle est plus grande que moi.",
+      "choices_en": [
+        "She is more tall than me.",
+        "She is tall that me.",
+        "She is taller than me."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "This coat is more cheap than that one.",
+      "choices_en": [
+        "This coat is cheaper than that one.",
+        "This coat is cheapest than that one.",
+        "This coat is more cheaper than that one."
+      ],
+      "answer": 0,
+      "explain_fr": "Cheap est un mot court : on ajoute -er, sans more. Cheaper than, c'est tout."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Le quartier est plus calme que la rue.",
+      "answer_en": "The neighborhood is calmer than the street."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "It's the best bagel in town.",
+      "gap": "best",
+      "choices_en": [
+        "best",
+        "better",
+        "most good"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : l'hiver est la pire partie.",
+      "accepted_en": [
+        "The winter is the worst part.",
+        "Winter is the worst part.",
+        "The winter is the worst.",
+        "Winter is the worst."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ce manteau est plus chaud que l'autre.",
+      "choices_en": [
+        "This coat is more warm than the other one.",
+        "This coat is warm than the other one.",
+        "This coat is warmer than the other one."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "The exam was more tough than I thought.",
+      "choices_en": [
+        "The exam was tougher than I thought.",
+        "The exam was toughest than I thought.",
+        "The exam was more tougher than I thought."
+      ],
+      "answer": 0,
+      "explain_fr": "Tough est un mot court : tougher. Pas de more devant."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Les transports en commun coûtent moins cher qu'une voiture.",
+      "answer_en": "Public transit is cheaper than a car."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "It's more expensive than I thought.",
+      "gap": "more",
+      "choices_en": [
+        "more",
+        "most",
+        "much"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : cette chemise est moins chère que celle-là.",
+      "accepted_en": [
+        "This shirt is cheaper than that one.",
+        "This shirt is cheaper than that shirt.",
+        "This shirt is cheaper than the other one."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ce n'est pas aussi grand que ça en a l'air.",
+      "choices_en": [
+        "It's not so big than it looks.",
+        "It's not as big as it looks.",
+        "It's not big as it looks."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "She is as tall than me.",
+      "choices_en": [
+        "She is tall as me.",
+        "She is as tall as me.",
+        "She is so tall as me."
+      ],
+      "answer": 1,
+      "explain_fr": "Pour « aussi… que », on dit as… as : as tall as me."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : mon bureau est plus petit que ma chambre.",
+      "accepted_en": [
+        "My office is smaller than my bedroom.",
+        "My office is smaller than my room.",
+        "My bedroom is bigger than my office."
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Il a le même âge que moi.",
+      "answer_en": "He's the same age as me."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "The coffee here is smoother than at home.",
+      "gap": "smoother",
+      "choices_en": [
+        "smooth",
+        "smoother",
+        "smoothest"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Mon niveau d'anglais est meilleur que l'an dernier.",
+      "choices_en": [
+        "My English level is more good than last year.",
+        "My English level is better than last year.",
+        "My English level is the best than last year."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'ai plus d'énergie en été.",
+      "accepted_en": [
+        "I have more energy in summer.",
+        "I have more energy in the summer.",
+        "I have more energy in summer than in winter."
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "It's the most good bagel in town.",
+      "choices_en": [
+        "It's the better bagel in town.",
+        "It's the best bagel in town.",
+        "It's the goodest bagel in town."
+      ],
+      "answer": 1,
+      "explain_fr": "Good est irrégulier : good, better, the best. Jamais most good."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Manhattan est plus urbain que le Queens.",
+      "answer_en": "Manhattan is more urban than Queens."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Western Europe is warmer than New York in winter.",
+      "gap": "warmer",
+      "choices_en": [
+        "warm",
+        "warmer",
+        "warmest"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : la piscine est plus calme le matin.",
+      "accepted_en": [
+        "The pool is quieter in the morning.",
+        "The pool is calmer in the morning.",
+        "The pool is quieter early in the morning."
+      ]
+    }
+  ],
+  "sound": {
+    "contrast_id": "schwa",
+    "tip_fr": "Dans une phrase de comparaison, than est très faible : on dit « thun », presque « thn ». La fin des mots en -er (colder, cheaper) est aussi un petit son neutre, un « eur » très léger. Insiste sur colD, pas sur than.",
+    "words": [
+      "than",
+      "colder",
+      "better",
+      "cheaper",
+      "bigger",
+      "faster",
+      "as"
+    ],
+    "sentences": [
+      "It's colder than Paris.",
+      "This one is cheaper than that one.",
+      "It's better than I thought.",
+      "My room is bigger than my old room."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "It's kind of cold.",
+      "natural": "It's kinda cold.",
+      "tip_fr": "Kind of se colle en « kinda » : ça veut dire « plutôt » ou « un peu »."
+    },
+    {
+      "careful": "There's a lot of snow here.",
+      "natural": "There's a lotta snow here.",
+      "tip_fr": "A lot of devient « a lotta » : of se réduit à un petit « a »."
+    },
+    {
+      "careful": "It's better than Paris.",
+      "natural": "It's bedder than Paris.",
+      "tip_fr": "Aux États-Unis, le t de better sonne presque comme un d : « bedder »."
+    },
+    {
+      "careful": "What's the difference?",
+      "natural": "Whatsa difference?",
+      "tip_fr": "What's the se colle en « whatsa » : on avale le the."
+    },
+    {
+      "careful": "It's the best bagel in town.",
+      "natural": "It's the bes' bagel in town.",
+      "tip_fr": "Le t de best tombe devant le b de bagel : « bes' bagel »."
+    },
+    {
+      "careful": "I'm going to try it.",
+      "natural": "I'm gonna try it.",
+      "tip_fr": "Going to devient « gonna » à l'oral, presque tout le temps."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Jess te demande : « Is New York colder than Paris? » Tu dis oui, bien plus froid en hiver.",
+      "accepted_en": [
+        "Yes, it's much colder.",
+        "Yes, it's way colder.",
+        "Yes, New York is much colder than Paris.",
+        "Yes, it's a lot colder."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux dire que ce bagel est le meilleur de la ville.",
+      "accepted_en": [
+        "It's the best bagel in town.",
+        "This is the best bagel in town.",
+        "It's the best bagel in the city.",
+        "That's the best bagel in town."
+      ]
+    },
+    {
+      "prompt_fr": "Tu hésites entre deux manteaux. Demande lequel est mieux.",
+      "accepted_en": [
+        "Which one is better?",
+        "Which coat is better?",
+        "Which is better?",
+        "Which one is better, do you think?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu dis que ton appartement ici est plus cher qu'à Paris.",
+      "accepted_en": [
+        "My place here is more expensive than in Paris.",
+        "My apartment here is more expensive than in Paris.",
+        "It's more expensive here than in Paris.",
+        "My room here is more expensive than in Paris."
+      ]
+    },
+    {
+      "prompt_fr": "Tu dis que le métro de Paris est plus propre.",
+      "accepted_en": [
+        "The Paris metro is cleaner.",
+        "The metro in Paris is cleaner.",
+        "The Paris metro is cleaner than the subway here.",
+        "The metro in Paris is cleaner than the subway."
+      ]
+    },
+    {
+      "prompt_fr": "On te demande si c'est plus cher ici. Tu dis que c'est à peu près pareil.",
+      "accepted_en": [
+        "It's about the same.",
+        "It's more or less the same.",
+        "It's pretty much the same.",
+        "About the same."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux dire que l'hiver est la pire partie.",
+      "accepted_en": [
+        "The winter is the worst part.",
+        "Winter is the worst part.",
+        "The winter is the worst.",
+        "Winter is the worst."
+      ]
+    },
+    {
+      "prompt_fr": "Tu dis que la pizza new-yorkaise est meilleure que ce que tu pensais.",
+      "accepted_en": [
+        "The pizza is better than I thought.",
+        "It's better than I thought.",
+        "The pizza is way better than I thought.",
+        "It's way better than I thought."
+      ]
+    },
+    {
+      "prompt_fr": "Tu dis que Priya est plus grande que toi.",
+      "accepted_en": [
+        "Priya is taller than me.",
+        "Priya is taller than I am.",
+        "She's taller than me.",
+        "Priya is a lot taller than me."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir quelle est la différence entre deux téléphones.",
+      "accepted_en": [
+        "What's the difference?",
+        "What's the difference between them?",
+        "What's the difference between these two?",
+        "What is the difference?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu dis que ce n'est pas aussi grand que ça en a l'air.",
+      "accepted_en": [
+        "It's not as big as it looks.",
+        "It's not as big as it looks!",
+        "It isn't as big as it looks.",
+        "It's smaller than it looks."
+      ]
+    },
+    {
+      "prompt_fr": "Tu demandes si le métro est plus rapide que le bus.",
+      "accepted_en": [
+        "Is the subway faster than the bus?",
+        "Is the subway faster?",
+        "Is the metro faster than the bus?",
+        "Is the subway faster than the bus, do you think?"
+      ]
+    }
+  ],
+  "dictation": [
+    "New York is colder than Paris, but it's friendlier.",
+    "The average rent here is cheaper than in Paris.",
+    "The main street is busier than my street.",
+    "This coat is warmer than my old coat.",
+    "The competition for apartments is tougher in September.",
+    "It's the best bagel in town.",
+    "I have more energy in summer than in winter.",
+    "The new office is bigger than the old one.",
+    "Every neighborhood is unique. For example, Harlem is lively.",
+    "Miami is warmer than New York, and the ocean is warmer too.",
+    "She's the same age as me, and she's taller.",
+    "It's not as expensive as I thought."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "oliver",
+      "text_en": "Hi {name}, it's Oliver! London is older than New York, and it's just as expensive. My flat there was tiny, and it wasn't a luxury flat at all! Here my bedroom is even smaller, and the rent is higher. Is Paris more expensive than New York? Tell me!",
+      "text_fr": "Salut {name}, c'est Oliver ! Londres est plus ancienne que New York, et c'est tout aussi cher. Mon appartement là-bas était minuscule, et ce n'était pas du tout un appartement de luxe ! Ici, ma chambre est encore plus petite, et le loyer est plus élevé. Paris est plus cher que New York ? Dis-moi !",
+      "expected_keywords": [
+        "than",
+        "more",
+        "expensive",
+        "yes",
+        "no",
+        "Paris",
+        "cheaper",
+        "much"
+      ]
+    },
+    {
+      "persona_id": "priya",
+      "text_en": "Hey {name}, Priya here! Chicago is cheaper than New York, and it's a lot calmer. But New York feels less familiar to me, and I think it's more fun! The food is better, and the streets are busier at night. Which city do you like more? Tell me why!",
+      "text_fr": "Salut {name}, c'est Priya ! Chicago est moins cher que New York, et c'est beaucoup plus calme. Mais New York me paraît moins familier, et je trouve que c'est plus amusant ! La cuisine est meilleure, et les rues sont plus animées la nuit. Quelle ville tu préfères ? Dis-moi pourquoi !",
+      "expected_keywords": [
+        "more",
+        "New York",
+        "Chicago",
+        "because",
+        "like",
+        "city",
+        "food",
+        "people"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hi {name}, it's Jess! I'm shopping for a winter cap and a shirt. This cap is warmer, but this one is cheaper. The shirt is a bit loose, though. Which cap is better? I really need your help. Tell me what you think!",
+      "text_fr": "Salut {name}, c'est Jess ! Je cherche une casquette d'hiver et une chemise. Cette casquette est plus chaude, mais celle-ci est moins chère. La chemise est un peu large, par contre. Quelle casquette est mieux ? J'ai vraiment besoin de ton aide. Dis-moi ce que tu en penses !",
+      "expected_keywords": [
+        "better",
+        "cap",
+        "warmer",
+        "cheaper",
+        "first",
+        "second",
+        "think",
+        "buy"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "message",
+    "text_en": "Hi Sami! New York is really different from Paris. It's a lot bigger, and in winter, it's colder: a typical January day is freezing, and the wind is tough. Some days, it feels like the coldest place on the planet! But the people are friendlier, and the city never sleeps. Quiet moments are rare! My room is smaller than my old one, and the rent is way more expensive. The subway is louder than in Paris, but it runs all night. My neighborhood is safe at night, and public transit is easy. The bagels are excellent. They're bigger than in Paris, and fresher. Last week, I bought a new coat. It was the most expensive thing I bought, but it's the warmest! The first month was rough, but now I'm happy. How is Paris? {name}",
+    "text_fr": "Salut Sami ! New York est vraiment différent de Paris. C'est beaucoup plus grand, et en hiver, il fait plus froid : une journée typique de janvier, ça gèle, et le vent est rude. Certains jours, on se croirait à l'endroit le plus froid de la planète ! Mais les gens sont plus sympas, et la ville ne dort jamais. Les moments calmes sont rares ! Ma chambre est plus petite que l'ancienne, et le loyer est bien plus cher. Le métro est plus bruyant qu'à Paris, mais il roule toute la nuit. Mon quartier est sûr la nuit, et les transports en commun sont faciles. Les bagels sont excellents. Ils sont plus gros qu'à Paris, et plus frais. La semaine dernière, j'ai acheté un nouveau manteau. C'est la chose la plus chère que j'ai achetée, mais c'est le plus chaud ! Le premier mois a été difficile, mais maintenant je suis {content|contente}. Et Paris, ça va ? {name}",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Comment sont les gens à New York ?",
+        "choices_en": [
+          "They're colder.",
+          "They're quieter.",
+          "They're friendlier."
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "{name}'s room is bigger than {his|her} old room.",
+        "statement_fr": "La chambre de {name} est plus grande que l'ancienne.",
+        "answer": false
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The rent is more expensive in New York.",
+        "statement_fr": "Le loyer est plus cher à New York.",
+        "answer": true
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "The subway is louder than in Paris.",
+        "question_fr": "Que dit {name} du métro ?",
+        "choices_fr": [
+          "Le métro est moins sûr qu'à Paris.",
+          "Le métro est plus bruyant qu'à Paris.",
+          "Le métro est plus cher qu'à Paris."
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "{name}'s neighborhood is not safe at night.",
+        "statement_fr": "Le quartier de {name} n'est pas sûr la nuit.",
+        "answer": false
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Comment sont les bagels ?",
+        "choices_en": [
+          "They're excellent.",
+          "They're boring.",
+          "They're cold."
+        ],
+        "answer": 0
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The new coat was the cheapest thing {name} bought.",
+        "statement_fr": "Le nouveau manteau était la chose la moins chère que {name} a achetée.",
+        "answer": false
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Dis : le métro est plus bruyant qu'à Paris.",
+        "accepted_en": [
+          "The subway is louder than in Paris.",
+          "The subway is louder than Paris.",
+          "The subway here is louder than in Paris."
+        ]
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "jess",
+    "scenario_en": "You are Jess, a funny student in New York. You and {name} are in a clothing store in SoHo. {name} needs a winter coat. You show {him|her} a red coat (warmer, 150 dollars) and a black coat (cheaper, 80 dollars, but not as warm). Speak slowly in short sentences.",
+    "tutor_goal_en": "Help {name} compare the two coats with comparatives (warmer, cheaper, better) and a superlative (the best, the cheapest). Ask which coat is better and why. Be patient and kind.",
+    "learner_goal_fr": "Tu choisis un manteau d'hiver avec Jess. Compare les deux manteaux (plus chaud, moins cher), dis lequel est mieux, puis achète-en un.",
+    "success_criteria": [
+      "{name} compared two things with a comparative and than",
+      "{name} used a superlative such as the best or the cheapest",
+      "{name} chose a coat and gave a reason"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "OK, let's find you a winter coat! I like the red one. What do you think?",
+        "tutor_fr": "OK, on va te trouver un manteau d'hiver ! J'aime bien le rouge. Tu en penses quoi ?",
+        "learner_en": "The black one is nicer than the red one.",
+        "learner_fr": "Le noir est plus joli que le rouge.",
+        "accepted_en": [
+          "The black one is nicer than the red one.",
+          "The black one is nicer.",
+          "I think the black one is nicer than the red one.",
+          "The black coat is nicer than the red one.",
+          "The black one is nicer than the red."
+        ]
+      },
+      {
+        "tutor_en": "Ha, fair! But the red one is warmer. It's freezing in January!",
+        "tutor_fr": "Ha, d'accord ! Mais le rouge est plus chaud. Ça gèle en janvier !",
+        "learner_en": "Wow, it's colder than Paris!",
+        "learner_fr": "Waouh, c'est plus froid qu'à Paris !",
+        "accepted_en": [
+          "Wow, it's colder than Paris!",
+          "Wow, it's much colder than Paris!",
+          "New York is much colder than Paris!",
+          "It's colder than Paris!",
+          "Wow, New York is colder than Paris!"
+        ]
+      },
+      {
+        "tutor_en": "Yes! So, which one is better for winter?",
+        "tutor_fr": "Oui ! Alors, lequel est mieux pour l'hiver ?",
+        "learner_en": "The red one is better.",
+        "learner_fr": "Le rouge est mieux.",
+        "accepted_en": [
+          "The red one is better.",
+          "The red one is better for winter.",
+          "I think the red one is better.",
+          "The red coat is better.",
+          "The red one."
+        ]
+      },
+      {
+        "tutor_en": "Right. But it's more expensive. It's one hundred and fifty dollars.",
+        "tutor_fr": "Exact. Mais il est plus cher. Il coûte cent cinquante dollars.",
+        "learner_en": "Is the black one cheaper?",
+        "learner_fr": "Le noir est moins cher ?",
+        "accepted_en": [
+          "Is the black one cheaper?",
+          "Is the black coat cheaper?",
+          "Is the other one cheaper?",
+          "Is the black one cheaper than the red one?",
+          "Is the black one cheaper than that?"
+        ]
+      },
+      {
+        "tutor_en": "Yes, the black one is eighty dollars. But it's not as warm as the red one.",
+        "tutor_fr": "Oui, le noir coûte quatre-vingts dollars. Mais il n'est pas aussi chaud que le rouge.",
+        "learner_en": "I'll take the red one. It's warmer.",
+        "learner_fr": "Je prends le rouge. Il est plus chaud.",
+        "accepted_en": [
+          "I'll take the red one. It's warmer.",
+          "I'll take the red one.",
+          "I'll take the red one. It's better.",
+          "I'll take the red coat. It's warmer.",
+          "The red one. It's warmer."
+        ]
+      },
+      {
+        "tutor_en": "Great choice! Now, a beanie? This one is the cheapest.",
+        "tutor_fr": "Bon choix ! Et un bonnet ? Celui-ci est le moins cher.",
+        "learner_en": "Great! I'll take the cheapest one.",
+        "learner_fr": "Super ! Je prends le moins cher.",
+        "accepted_en": [
+          "Great! I'll take the cheapest one.",
+          "I'll take the cheapest one.",
+          "Perfect! I'll take the cheapest one.",
+          "OK, I'll take the cheapest.",
+          "Great! I'll take the cheapest."
+        ]
+      },
+      {
+        "tutor_en": "Now you look like a real New Yorker! Want a coffee?",
+        "tutor_fr": "Maintenant, tu ressembles à {un|une} {vrai|vraie} {New-Yorkais|New-Yorkaise} ! Un café ?",
+        "learner_en": "Yes, please! It's colder than I thought.",
+        "learner_fr": "Oui, volontiers ! Il fait plus froid que je pensais.",
+        "accepted_en": [
+          "Yes, please! It's colder than I thought.",
+          "Yes, please! It's colder than I expected.",
+          "Yes, please!",
+          "Yes! It's colder than I thought.",
+          "Yes, please. It's colder than I thought."
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "OK, let's find you a winter coat! I like the red one. What do you think?",
+        "tutor_fr": "OK, on va te trouver un manteau d'hiver ! J'aime bien le rouge. Tu en penses quoi ?",
+        "hint_fr": "Dis que le noir est plus joli que le rouge.",
+        "accepted_en": [
+          "The black one is nicer than the red one.",
+          "The black one is nicer.",
+          "I think the black one is nicer than the red one.",
+          "The black coat is nicer than the red one.",
+          "The black one is nicer than the red."
+        ]
+      },
+      {
+        "tutor_en": "Ha, fair! But the red one is warmer. It's freezing in January!",
+        "tutor_fr": "Ha, d'accord ! Mais le rouge est plus chaud. Ça gèle en janvier !",
+        "hint_fr": "Dis que c'est plus froid qu'à Paris.",
+        "accepted_en": [
+          "Wow, it's colder than Paris!",
+          "Wow, it's much colder than Paris!",
+          "New York is much colder than Paris!",
+          "It's colder than Paris!",
+          "Wow, New York is colder than Paris!"
+        ]
+      },
+      {
+        "tutor_en": "Yes! So, which one is better for winter?",
+        "tutor_fr": "Oui ! Alors, lequel est mieux pour l'hiver ?",
+        "hint_fr": "Dis que le rouge est mieux.",
+        "accepted_en": [
+          "The red one is better.",
+          "The red one is better for winter.",
+          "I think the red one is better.",
+          "The red coat is better.",
+          "The red one."
+        ]
+      },
+      {
+        "tutor_en": "Right. But it's more expensive. It's one hundred and fifty dollars.",
+        "tutor_fr": "Exact. Mais il est plus cher. Il coûte cent cinquante dollars.",
+        "hint_fr": "Demande si le noir est moins cher.",
+        "accepted_en": [
+          "Is the black one cheaper?",
+          "Is the black coat cheaper?",
+          "Is the other one cheaper?",
+          "Is the black one cheaper than the red one?",
+          "Is the black one cheaper than that?"
+        ]
+      },
+      {
+        "tutor_en": "Yes, the black one is eighty dollars. But it's not as warm as the red one.",
+        "tutor_fr": "Oui, le noir coûte quatre-vingts dollars. Mais il n'est pas aussi chaud que le rouge.",
+        "hint_fr": "Dis que tu prends le rouge, parce qu'il est plus chaud.",
+        "accepted_en": [
+          "I'll take the red one. It's warmer.",
+          "I'll take the red one.",
+          "I'll take the red one. It's better.",
+          "I'll take the red coat. It's warmer.",
+          "The red one. It's warmer."
+        ]
+      },
+      {
+        "tutor_en": "Great choice! Now, a beanie? This one is the cheapest.",
+        "tutor_fr": "Bon choix ! Et un bonnet ? Celui-ci est le moins cher.",
+        "hint_fr": "Dis que tu prends le moins cher.",
+        "accepted_en": [
+          "Great! I'll take the cheapest one.",
+          "I'll take the cheapest one.",
+          "Perfect! I'll take the cheapest one.",
+          "OK, I'll take the cheapest.",
+          "Great! I'll take the cheapest."
+        ]
+      },
+      {
+        "tutor_en": "Now you look like a real New Yorker! Want a coffee?",
+        "tutor_fr": "Maintenant, tu ressembles à {un|une} {vrai|vraie} {New-Yorkais|New-Yorkaise} ! Un café ?",
+        "hint_fr": "Accepte, et dis qu'il fait plus froid que tu pensais.",
+        "accepted_en": [
+          "Yes, please! It's colder than I thought.",
+          "Yes, please! It's colder than I expected.",
+          "Yes, please!",
+          "Yes! It's colder than I thought.",
+          "Yes, please. It's colder than I thought."
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "New York is more cold than Paris.",
+      "right": "New York is colder than Paris.",
+      "explain_fr": "Cold est un mot court : on ajoute -er, sans more. More sert pour les mots longs, comme more expensive."
+    },
+    {
+      "wrong": "New York is bigger that Paris.",
+      "right": "New York is bigger than Paris.",
+      "explain_fr": "Après un comparatif, « que » se dit than. That veut dire autre chose, et il sonne presque pareil à l'oral."
+    },
+    {
+      "wrong": "This one is more good.",
+      "right": "This one is better.",
+      "explain_fr": "Good est irrégulier : good, better, the best. On ne dit jamais more good."
+    },
+    {
+      "wrong": "It's the best bagel of the town.",
+      "right": "It's the best bagel in town.",
+      "explain_fr": "En français, on dit « de la ville ». En anglais, après un superlatif, on dit in town, in the US, in the class. Jamais of."
+    },
+    {
+      "wrong": "He is as tall that me.",
+      "right": "He is as tall as me.",
+      "explain_fr": "Pour « aussi… que », on utilise deux fois as : as tall as me."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "New York is more cold than Paris.",
+      "choices_en": [
+        "New York is colder than Paris.",
+        "New York is more colder than Paris.",
+        "New York is coldest than Paris."
+      ],
+      "answer": 0,
+      "explain_fr": "Cold est un mot court : on ajoute -er, sans more."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est plus petit que Paris.",
+      "choices_en": [
+        "It's smaller that Paris.",
+        "It's smaller than Paris.",
+        "It's more small than Paris."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "This one is more good.",
+      "choices_en": [
+        "This one is gooder.",
+        "This one is the best.",
+        "This one is better."
+      ],
+      "answer": 2,
+      "explain_fr": "Good devient better. On ne dit jamais more good."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "large",
+      "choices_fr": [
+        "grand",
+        "large (de côté à côté)",
+        "fort"
+      ],
+      "answer": 0,
+      "explain_fr": "Large veut dire « grand ». Pour « large », on dit wide."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "It's the best bagel of the town.",
+      "choices_en": [
+        "It's the best bagel in town.",
+        "It's the best bagel at town.",
+        "It's the better bagel of town."
+      ],
+      "answer": 0,
+      "explain_fr": "Après un superlatif, on dit in town, in the US. Pas of."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Il est aussi grand que moi.",
+      "choices_en": [
+        "He's as tall as me.",
+        "He's as tall than me.",
+        "He's tall as me."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est le meilleur restaurant de la ville.",
+      "choices_en": [
+        "It's the best restaurant of the city.",
+        "It's the better restaurant in town.",
+        "It's the best restaurant in town."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "New York is bigger that Paris.",
+      "choices_en": [
+        "New York is bigger than Paris.",
+        "New York is more big than Paris.",
+        "New York is biggest than Paris."
+      ],
+      "answer": 0,
+      "explain_fr": "Après un comparatif, « que » se dit than, pas that."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "sensible",
+      "choices_fr": [
+        "sensible",
+        "raisonnable",
+        "sensuel"
+      ],
+      "answer": 1,
+      "explain_fr": "Sensible veut dire « raisonnable ». Pour « sensible » (émotif), on dit sensitive."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est moins cher qu'à Paris.",
+      "choices_en": [
+        "It's more cheap than in Paris.",
+        "It's cheaper than in Paris.",
+        "It's cheaper that in Paris."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "He is more young than me.",
+      "choices_en": [
+        "He is youngest than me.",
+        "He is younger than me.",
+        "He is more younger than me."
+      ],
+      "answer": 1,
+      "explain_fr": "Young est un mot court : younger. Pas de more devant."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ce n'est pas aussi cher que je pensais.",
+      "choices_en": [
+        "It's not so expensive than I thought.",
+        "It's not as expensive that I thought.",
+        "It's not as expensive as I thought."
+      ],
+      "answer": 2
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Compare New York et Paris pour un ami : le temps, les loyers, le métro et la nourriture.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ],
+    "sentences": [
+      "New York is colder than Paris.",
+      "The people are friendlier, but the rent is more expensive.",
+      "The subway is louder than in Paris, but it's safe.",
+      "The bagels are excellent. They're the best in town!",
+      "Winter is the worst part, but I have a warm coat.",
+      "New York is bigger and louder than Paris, but the people are friendlier, and the bagels are better."
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "New York is colder than Paris.",
+      "question_fr": "Que dit-on ?",
+      "choices_fr": [
+        "New York est aussi froid que Paris.",
+        "New York est plus froid que Paris.",
+        "New York est moins froid que Paris."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's much cheaper here.",
+      "choices_fr": [
+        "C'est beaucoup plus cher ici.",
+        "C'est beaucoup moins cher ici.",
+        "C'est un peu moins cher ici."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Jess says it's the best bagel in town.",
+      "statement_fr": "Jess dit que c'est le meilleur bagel de la ville.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "{name}'s room is bigger than {his|her} old room.",
+      "statement_fr": "La chambre de {name} est plus grande que l'ancienne.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "It's the best bagel in town."
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Which one is better?"
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "It's colder than Paris.",
+      "gap": "colder",
+      "choices_en": [
+        "cold",
+        "colder",
+        "coldest"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "schwa",
+      "heard": "around",
+      "other": "round"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : New York est plus froid que Paris.",
+      "accepted_en": [
+        "New York is colder than Paris.",
+        "New York is much colder than Paris.",
+        "It's colder than Paris."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : c'est le meilleur bagel de la ville.",
+      "accepted_en": [
+        "It's the best bagel in town.",
+        "This is the best bagel in town.",
+        "It's the best bagel in the city."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "It's not as big as it looks.",
+      "text_fr": "C'est moins grand que ça en a l'air."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Jess te demande : « Which one is better? » Tu préfères le rouge.",
+      "accepted_en": [
+        "The red one is better.",
+        "The red one.",
+        "I think the red one is better.",
+        "The red one is better, I think."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Jess te demande : « Is it more expensive here? » C'est moins cher.",
+      "accepted_en": [
+        "No, it's cheaper.",
+        "No, it's much cheaper.",
+        "No, it's cheaper here.",
+        "It's cheaper here."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "The winter is the worst part.",
+      "text_fr": "L'hiver est la pire partie."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu dis que les deux sont à peu près pareils.",
+      "accepted_en": [
+        "They're about the same.",
+        "It's about the same.",
+        "They're pretty much the same."
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "glass",
+          "fr": "verre"
+        },
+        {
+          "en": "shower",
+          "fr": "douche"
+        },
+        {
+          "en": "coat",
+          "fr": "manteau"
+        },
+        {
+          "en": "shirt",
+          "fr": "chemise"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "facilement",
+      "choices_en": [
+        "easy",
+        "easily",
+        "easing"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "large",
+      "choices_fr": [
+        "grand",
+        "large (de côté à côté)",
+        "fort"
+      ],
+      "answer": 0,
+      "explain_fr": "Large veut dire « grand ». Pour « large », on dit wide."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "la vitesse",
+      "choices_en": [
+        "speech",
+        "speed",
+        "spend"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "rare",
+          "fr": "rare, peu courant"
+        },
+        {
+          "en": "minor",
+          "fr": "mineur, petit"
+        },
+        {
+          "en": "slight",
+          "fr": "léger"
+        },
+        {
+          "en": "tough",
+          "fr": "dur, difficile"
+        },
+        {
+          "en": "rough",
+          "fr": "rude, difficile"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "la planète",
+      "choices_en": [
+        "plane",
+        "plant",
+        "planet"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "sensible",
+      "choices_fr": [
+        "sensible",
+        "raisonnable",
+        "sensuel"
+      ],
+      "answer": 1,
+      "explain_fr": "Sensible veut dire « raisonnable ». Pour « sensible » (émotif), on dit sensitive."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "la rue principale",
+      "choices_en": [
+        "the main street",
+        "the mean street",
+        "the many street"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Ce café est meilleur que l'autre.",
+      "answer_en": "This coffee is better than that one."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "It's more expensive than I thought.",
+      "gap": "than",
+      "choices_en": [
+        "than",
+        "that",
+        "then"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "New York is more cold than Paris.",
+      "choices_en": [
+        "New York is more colder than Paris.",
+        "New York is colder than Paris.",
+        "New York is coldest than Paris."
+      ],
+      "answer": 1,
+      "explain_fr": "Cold est un mot court : on ajoute -er, sans more."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "It's the best bagel of the town.",
+      "choices_en": [
+        "It's the best bagel in town.",
+        "It's the best bagel at town.",
+        "It's the better bagel of town."
+      ],
+      "answer": 0,
+      "explain_fr": "Après un superlatif, on dit in town, in the US. Pas of."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Il y a une légère différence.",
+      "choices_en": [
+        "There's a slide difference.",
+        "There's a slightly difference.",
+        "There's a slight difference."
+      ],
+      "answer": 2
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Il est aussi grand que son père.",
+      "answer_en": "He is as tall as his father."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est le moins cher.",
+      "choices_en": [
+        "It's the more cheap.",
+        "It's the most cheap.",
+        "It's the cheapest."
+      ],
+      "answer": 2
+    }
+  ],
+  "culture_fr": "À New York, le bagel est une institution : on le fait bouillir avant de le cuire au four, ce qui le rend dense et moelleux. Le grand classique : « with cream cheese ». Les New-Yorkais se disputent pour savoir quelle boutique fait le meilleur, alors goûte-les tous. Et le métro roule 24 heures sur 24 : plus bruyant que celui de Paris, mais lui non plus ne dort jamais.",
+  "tip_ids": [
+    "tip-double-comparative-21",
+    "tip-more-good-22",
+    "tip-actually-currently-39",
+    "tip-v-vs-w-140",
+    "tip-let-me-think-256"
+  ],
+  "mission_ids": []
+}

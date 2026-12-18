@@ -1,0 +1,1716 @@
+{
+  "number": 25,
+  "level": "A2",
+  "title_fr": "Quand ça ne marche pas",
+  "title_en": "Problems",
+  "can_do_fr": "Je sais régler un problème poliment : un remboursement, un appareil en panne",
+  "vocab": [
+    "handle",
+    "guarantee",
+    "claim",
+    "suggest",
+    "wonder",
+    "remove",
+    "respond",
+    "button",
+    "signal",
+    "drop",
+    "cut",
+    "simple",
+    "immediate",
+    "acceptable",
+    "unable",
+    "mad",
+    "anger",
+    "difficulty",
+    "difference",
+    "actual",
+    "recent",
+    "sudden",
+    "appointment",
+    "complicate",
+    "prevent",
+    "select",
+    "code",
+    "video",
+    "once",
+    "such",
+    "none",
+    "several",
+    "hopefully",
+    "barely",
+    "mechanism",
+    "operation",
+    "essential",
+    "pair",
+    "upon",
+    "site"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Priya",
+        "persona_id": "priya",
+        "voice": "af_bella"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Priya",
+        "en": "Hi, {name}! Can I help you with something?",
+        "fr": "Salut, {name} ! Je peux t'aider ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Yes, please. I bought this pair of earbuds last week, but the left one doesn't work.",
+        "fr": "Oui, s'il te plaît. J'ai acheté cette paire d'écouteurs la semaine dernière, mais celui de gauche ne marche pas."
+      },
+      {
+        "speaker": "Priya",
+        "en": "Oh no! What happened?",
+        "fr": "Oh non ! Qu'est-ce qui s'est passé ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Suddenly, there was no sound. I pushed the button, but nothing happened.",
+        "fr": "Tout à coup, il n'y avait plus de son. J'ai appuyé sur le bouton, mais rien ne s'est passé."
+      },
+      {
+        "speaker": "Priya",
+        "en": "Hmm. Is the battery OK?",
+        "fr": "Hmm. La batterie est bonne ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Yes, I charged it all night. I'd like a refund, please.",
+        "fr": "Oui, je l'ai chargé toute la nuit. Je voudrais un remboursement, s'il te plaît."
+      },
+      {
+        "speaker": "Priya",
+        "en": "Sure. Do you have your receipt?",
+        "fr": "Bien sûr. Tu as ton reçu ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Here it is. The guarantee is thirty days, right?",
+        "fr": "Voilà. La garantie est de trente jours, non ?"
+      },
+      {
+        "speaker": "Priya",
+        "en": "Yes, you're fine. I can give you a refund, or you can exchange them.",
+        "fr": "Oui, pas de souci. Je peux te rembourser, ou tu peux les échanger."
+      },
+      {
+        "speaker": "{name}",
+        "en": "An exchange is OK, thanks. I'm not mad. It's no big deal.",
+        "fr": "Un échange, ça me va, merci. Je ne suis pas {fâché|fâchée}. Ce n'est pas grave."
+      },
+      {
+        "speaker": "Priya",
+        "en": "Thanks for being such a nice customer. Sorry about the problem!",
+        "fr": "Merci d'être {un|une} {client|cliente} aussi sympa. Désolée pour le problème !"
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "The left one doesn't work.",
+      "question_fr": "Quel est le problème ?",
+      "choices_fr": [
+        "Celui de gauche ne marche pas.",
+        "Celui de droite est trop petit.",
+        "Les deux sont perdus."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} bought the earbuds last week.",
+      "statement_fr": "{name} a acheté les écouteurs la semaine dernière.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'd like a refund, please.",
+      "question_fr": "Que demande {name} ?",
+      "choices_fr": [
+        "Une réduction",
+        "Un remboursement",
+        "Un sac"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} lost {his|her} receipt.",
+      "statement_fr": "{name} a perdu son reçu.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I can give you a refund, or you can exchange them.",
+      "question_fr": "Que propose Priya ?",
+      "choices_fr": [
+        "Un remboursement ou un échange",
+        "Une réparation gratuite",
+        "Un autre magasin"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "An exchange is OK, thanks. It's no big deal.",
+      "question_fr": "Que choisit {name} ?",
+      "choices_fr": [
+        "Le remboursement",
+        "{Il|Elle} part sans rien",
+        "L'échange"
+      ],
+      "answer": 2
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} has a problem with {his|her} earbuds.",
+      "statement_fr": "{name} a un problème avec ses écouteurs.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Both earbuds stopped working.",
+      "statement_fr": "Les deux écouteurs ont arrêté de marcher.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} pushed the button.",
+      "statement_fr": "{name} a appuyé sur le bouton.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} charged the battery all night.",
+      "statement_fr": "{name} a chargé la batterie toute la nuit.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya asks for the receipt.",
+      "statement_fr": "Priya demande le reçu.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The guarantee is sixty days.",
+      "statement_fr": "La garantie est de soixante jours.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} is very angry.",
+      "statement_fr": "{name} est très en colère.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya says sorry.",
+      "statement_fr": "Priya s'excuse.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Suddenly, there was no sound.",
+      "question_fr": "Que dit {name} ?",
+      "choices_fr": [
+        "Il y avait trop de bruit.",
+        "Tout à coup, il n'y avait plus de son.",
+        "Le son était très fort."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Do you have your receipt?",
+      "question_fr": "Que demande Priya ?",
+      "choices_fr": [
+        "Tu as ton reçu ?",
+        "Tu as ta carte ?",
+        "Tu as ton téléphone ?"
+      ],
+      "answer": 0
+    }
+  ],
+  "chunks": [
+    {
+      "en": "It doesn't work.",
+      "fr": "Ça ne marche pas.",
+      "note_fr": "Après doesn't, le verbe reste simple : it doesn't work, jamais it doesn't works."
+    },
+    {
+      "en": "It stopped working yesterday.",
+      "fr": "Ça a arrêté de marcher hier.",
+      "note_fr": "Stop working = arrêter de marcher. Pratique pour un téléphone, un casque, un ordi."
+    },
+    {
+      "en": "I'd like a refund, please.",
+      "fr": "Je voudrais un remboursement, s'il vous plaît.",
+      "note_fr": "I'd like est plus poli que I want. Ajoute please, et c'est parfait."
+    },
+    {
+      "en": "Could you check it for me?",
+      "fr": "Vous pourriez vérifier pour moi ?",
+      "note_fr": "Could you... ? est la façon polie de demander un service."
+    },
+    {
+      "en": "Here's my receipt.",
+      "fr": "Voici mon reçu.",
+      "note_fr": "Le reçu de caisse se dit receipt. Un ticket, c'est pour le cinéma ou le métro."
+    },
+    {
+      "en": "I'd like to exchange it.",
+      "fr": "Je voudrais l'échanger.",
+      "note_fr": "Exchange = échanger un article contre un autre. Refund = être remboursé."
+    },
+    {
+      "en": "What's the problem?",
+      "fr": "Quel est le problème ?",
+      "note_fr": "Le vendeur te pose souvent cette question. Réponds avec It doesn't work."
+    },
+    {
+      "en": "I'm sorry to bother you.",
+      "fr": "{Désolé|Désolée} de vous déranger.",
+      "note_fr": "À New York, tout le monde est pressé. Commencer par t'excuser rend la suite très polie."
+    },
+    {
+      "en": "Is there anything you can do?",
+      "fr": "Vous pouvez faire quelque chose ?",
+      "note_fr": "Une façon douce de demander une solution, sans te fâcher."
+    },
+    {
+      "en": "Thanks for your help.",
+      "fr": "Merci de votre aide.",
+      "note_fr": "Dis-le à la fin, même si le problème n'est pas réglé. Ça aide toujours."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "It doesn't work.",
+      "text_fr": "Ça ne marche pas."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'd like a refund, please.",
+      "choices_fr": [
+        "Je voudrais un reçu, s'il vous plaît.",
+        "Je voudrais un remboursement, s'il vous plaît.",
+        "Je voudrais un sac, s'il vous plaît."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : ça ne marche pas.",
+      "accepted_en": [
+        "It doesn't work.",
+        "It's not working.",
+        "It does not work.",
+        "It isn't working."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ça a arrêté de marcher hier.",
+      "choices_en": [
+        "It stopped working yesterday.",
+        "It stops working yesterday.",
+        "It stopping work yesterday."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Could you check it for me?",
+      "text_fr": "Vous pourriez vérifier pour moi ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Here's my receipt.",
+      "choices_fr": [
+        "Voici mon billet.",
+        "Voici ma carte.",
+        "Voici mon reçu."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je voudrais un remboursement, s'il vous plaît.",
+      "accepted_en": [
+        "I'd like a refund, please.",
+        "I would like a refund, please.",
+        "Could I have a refund, please?",
+        "I'd like a refund."
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I'd like to exchange it.",
+      "text_fr": "Je voudrais l'échanger."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Quel est le problème ?",
+      "choices_en": [
+        "Who's the problem?",
+        "What's the problem?",
+        "Where's the problem?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "It doesn't work.",
+          "fr": "Ça ne marche pas."
+        },
+        {
+          "en": "Here's my receipt.",
+          "fr": "Voici mon reçu."
+        },
+        {
+          "en": "I'd like to exchange it.",
+          "fr": "Je voudrais l'échanger."
+        },
+        {
+          "en": "Thanks for your help.",
+          "fr": "Merci de votre aide."
+        }
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande à quelqu'un de vérifier pour toi.",
+      "accepted_en": [
+        "Could you check it for me?",
+        "Could you check it for me, please?",
+        "Can you check it for me?",
+        "Could you check it, please?"
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm sorry to bother you.",
+      "choices_fr": [
+        "Je suis {désolé|désolée} de vous déranger.",
+        "Je suis {content|contente} de vous voir.",
+        "Je suis {pressé|pressée}."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Is there anything you can do?",
+      "text_fr": "Vous pouvez faire quelque chose ?"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je voudrais l'échanger.",
+      "accepted_en": [
+        "I'd like to exchange it.",
+        "I would like to exchange it.",
+        "I'd like to exchange them.",
+        "Can I exchange it?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Voici mon reçu.",
+      "choices_en": [
+        "Here's my ticket.",
+        "Here's my bill.",
+        "Here's my receipt."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Thanks for your help.",
+      "text_fr": "Merci de votre aide."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que ça a arrêté de marcher hier.",
+      "accepted_en": [
+        "It stopped working yesterday.",
+        "It stopped working yesterday!",
+        "It stopped working last night.",
+        "It stopped working."
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "a refund",
+          "fr": "un remboursement"
+        },
+        {
+          "en": "a receipt",
+          "fr": "un reçu"
+        },
+        {
+          "en": "an exchange",
+          "fr": "un échange"
+        },
+        {
+          "en": "a problem",
+          "fr": "un problème"
+        },
+        {
+          "en": "the button",
+          "fr": "le bouton"
+        }
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu es {désolé|désolée} de déranger.",
+      "accepted_en": [
+        "I'm sorry to bother you.",
+        "Sorry to bother you.",
+        "I'm sorry to bother you!",
+        "Sorry to bother you, sir."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Is there anything you can do?",
+      "question_fr": "Que demande-t-on ?",
+      "choices_fr": [
+        "Tu peux me payer ?",
+        "Tu peux m'appeler plus tard ?",
+        "Vous pouvez faire quelque chose ?"
+      ],
+      "answer": 2
+    }
+  ],
+  "pattern": {
+    "title_fr": "Dire le problème et demander poliment",
+    "explain_fr": "Pour dire qu'un appareil est en panne, utilise It doesn't work ou It stopped working. Pour demander poliment, commence par I'd like... ou Could you... ?, puis ajoute please.",
+    "examples": [
+      {
+        "en": "It doesn't work.",
+        "fr": "Ça ne marche pas."
+      },
+      {
+        "en": "It stopped working after two days.",
+        "fr": "Ça a arrêté de marcher au bout de deux jours."
+      },
+      {
+        "en": "The screen is broken.",
+        "fr": "L'écran est cassé."
+      },
+      {
+        "en": "I'd like a refund, please.",
+        "fr": "Je voudrais un remboursement, s'il vous plaît."
+      },
+      {
+        "en": "Could you check it for me?",
+        "fr": "Vous pourriez vérifier pour moi ?"
+      },
+      {
+        "en": "I bought it last week, and the button doesn't work.",
+        "fr": "Je l'ai acheté la semaine dernière, et le bouton ne marche pas."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Ça ne marche pas.",
+      "answer_en": "It doesn't work."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "The screen doesn't work.",
+      "gap": "doesn't",
+      "choices_en": [
+        "doesn't",
+        "don't",
+        "not"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : ça a arrêté de marcher hier.",
+      "accepted_en": [
+        "It stopped working yesterday.",
+        "It stopped working yesterday!",
+        "It stopped working."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je voudrais un remboursement.",
+      "choices_en": [
+        "I like a refund.",
+        "I'd like a refund.",
+        "I'm wanting a refund."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "It doesn't works.",
+      "choices_en": [
+        "It doesn't work.",
+        "It don't works.",
+        "It not work."
+      ],
+      "answer": 0,
+      "explain_fr": "Après doesn't, le verbe reste simple : work, sans -s."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Vous pourriez vérifier pour moi ?",
+      "answer_en": "Could you check it for me?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I'd like to exchange it.",
+      "gap": "exchange",
+      "choices_en": [
+        "exchanged",
+        "exchange",
+        "exchanging"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : le bouton ne marche pas.",
+      "accepted_en": [
+        "The button doesn't work.",
+        "The button isn't working.",
+        "The button does not work.",
+        "The button is broken."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Mes écouteurs ne marchent pas.",
+      "choices_en": [
+        "My earbuds doesn't work.",
+        "My earbuds not working.",
+        "My earbuds don't work."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I have bought them yesterday.",
+      "choices_en": [
+        "I bought them yesterday.",
+        "I buy them yesterday.",
+        "I have buy them yesterday."
+      ],
+      "answer": 0,
+      "explain_fr": "Avec yesterday, on met le verbe au passé simple : bought."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "J'ai acheté ça la semaine dernière.",
+      "answer_en": "I bought this last week."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'ai acheté ce téléphone hier.",
+      "accepted_en": [
+        "I bought this phone yesterday.",
+        "I bought the phone yesterday.",
+        "I bought my phone yesterday."
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Could you help me, please?",
+      "gap": "help",
+      "choices_en": [
+        "helps",
+        "helping",
+        "help"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Pourriez-vous m'aider ?",
+      "choices_en": [
+        "Could you to help me?",
+        "Could you help me?",
+        "Do you could help me?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande poliment un remboursement.",
+      "accepted_en": [
+        "I'd like a refund, please.",
+        "Could I have a refund, please?",
+        "Can I get a refund, please?",
+        "I would like a refund, please."
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I want a refund.",
+      "choices_en": [
+        "Give me a refund.",
+        "I'd like a refund, please.",
+        "I am wanting a refund."
+      ],
+      "answer": 1,
+      "explain_fr": "I want est un peu sec. I'd like... please est poli et normal à l'oral."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Le micro ne marche plus.",
+      "answer_en": "The mic doesn't work anymore."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "L'écran est cassé.",
+      "choices_en": [
+        "The screen is breaking.",
+        "The screen is broke.",
+        "The screen is broken."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "It stopped working after two days.",
+      "gap": "stopped",
+      "choices_en": [
+        "stop",
+        "stopping",
+        "stopped"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'ai perdu mon reçu.",
+      "accepted_en": [
+        "I lost my receipt.",
+        "I lost the receipt.",
+        "I lost my receipt, sorry."
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Can you to check it?",
+      "choices_en": [
+        "Can you checking it?",
+        "Can you check it?",
+        "Can to you check it?"
+      ],
+      "answer": 1,
+      "explain_fr": "Après can ou could, on met le verbe seul, sans to."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je voudrais l'échanger, s'il vous plaît.",
+      "answer_en": "I'd like to exchange it, please."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je ne suis pas {fâché|fâchée}, mais ça ne marche pas.",
+      "accepted_en": [
+        "I'm not mad, but it doesn't work.",
+        "I'm not mad, but it's not working.",
+        "I'm not angry, but it doesn't work."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ça s'est arrêté d'un coup.",
+      "choices_en": [
+        "It stopped sudden.",
+        "It was stopped suddenly.",
+        "It suddenly stopped."
+      ],
+      "answer": 2
+    }
+  ],
+  "sound": {
+    "contrast_id": "ae-uh",
+    "tip_fr": "Dans battery, cracked et back, le a est grand ouvert (comme cat). Dans button, stuck, plug et refund, la bouche est à moitié ouverte et le son est court (comme cut). Ne dis pas « a » partout !",
+    "words": [
+      "battery",
+      "cracked",
+      "back",
+      "button",
+      "stuck",
+      "plug",
+      "refund",
+      "customer"
+    ],
+    "sentences": [
+      "The battery is dead, and the plug is stuck.",
+      "The button is cracked, and I want my money back.",
+      "That customer wants a refund, but the bag is damaged.",
+      "The charger is cut, and the cap is gone."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "Could you check it for me?",
+      "natural": "Couldja check it for me?",
+      "tip_fr": "Could you se colle en « couldja »."
+    },
+    {
+      "careful": "Let me check.",
+      "natural": "Lemme check.",
+      "tip_fr": "Let me devient « lemme » : très courant au travail ou en magasin."
+    },
+    {
+      "careful": "Do you have the receipt?",
+      "natural": "D'ya have the receipt?",
+      "tip_fr": "Do you est avalé : on entend « d'ya »."
+    },
+    {
+      "careful": "What's the problem?",
+      "natural": "Whatsa problem?",
+      "tip_fr": "What's the se colle en « whatsa »."
+    },
+    {
+      "careful": "I don't know.",
+      "natural": "I dunno.",
+      "tip_fr": "Don't know devient « dunno » : tu l'entends tout le temps."
+    },
+    {
+      "careful": "It doesn't work.",
+      "natural": "It dussn't work.",
+      "tip_fr": "Doesn't se réduit presque à « dussn't ». Le mot work reste net."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Ton casque ne marche pas. Tu le dis au vendeur.",
+      "accepted_en": [
+        "It doesn't work.",
+        "My headphones don't work.",
+        "It's not working.",
+        "My headphones aren't working."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux demander poliment un remboursement.",
+      "accepted_en": [
+        "I'd like a refund, please.",
+        "Could I have a refund, please?",
+        "Can I get a refund, please?",
+        "I would like a refund, please."
+      ]
+    },
+    {
+      "prompt_fr": "Le vendeur te demande : « Do you have the receipt? » Tu le lui donnes.",
+      "accepted_en": [
+        "Here's my receipt.",
+        "Here it is.",
+        "Yes, here you go.",
+        "Yes, here it is."
+      ]
+    },
+    {
+      "prompt_fr": "Le vendeur demande : « What's the problem? » Le bouton ne marche pas.",
+      "accepted_en": [
+        "The button doesn't work.",
+        "The button isn't working.",
+        "The button is broken.",
+        "The button does not work."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux échanger l'article contre un autre.",
+      "accepted_en": [
+        "I'd like to exchange it.",
+        "Can I exchange it?",
+        "Could I exchange it?",
+        "I'd like to exchange it, please."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux dire que ça a arrêté de marcher hier.",
+      "accepted_en": [
+        "It stopped working yesterday.",
+        "It stopped working yesterday!",
+        "It stopped working last night."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux dire que tu as acheté ça la semaine dernière sur le site.",
+      "accepted_en": [
+        "I bought it last week on the website.",
+        "I bought it on the site last week.",
+        "I bought it last week online.",
+        "I bought this last week."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux demander à la vendeuse de vérifier pour toi.",
+      "accepted_en": [
+        "Could you check it for me?",
+        "Could you check it for me, please?",
+        "Can you check it for me?",
+        "Could you check it, please?"
+      ]
+    },
+    {
+      "prompt_fr": "La vendeuse te dit : « I'm sorry about that. » Tu réponds que ce n'est pas grave.",
+      "accepted_en": [
+        "That's OK.",
+        "No problem.",
+        "It's no big deal.",
+        "Don't worry about it.",
+        "It's OK."
+      ]
+    },
+    {
+      "prompt_fr": "On te propose un échange ou un remboursement. Tu choisis l'échange.",
+      "accepted_en": [
+        "An exchange is fine.",
+        "An exchange, please.",
+        "I'll take the exchange.",
+        "An exchange is OK, thanks."
+      ]
+    },
+    {
+      "prompt_fr": "Tu t'excuses de déranger quelqu'un.",
+      "accepted_en": [
+        "I'm sorry to bother you.",
+        "Sorry to bother you.",
+        "Sorry to bother you, sir.",
+        "Excuse me, sorry to bother you."
+      ]
+    },
+    {
+      "prompt_fr": "La vendeuse dit : « The refund takes five days. » Tu remercies.",
+      "accepted_en": [
+        "OK, thank you.",
+        "That's fine, thanks.",
+        "Perfect, thank you.",
+        "OK, thanks for your help."
+      ]
+    }
+  ],
+  "dictation": [
+    "I bought these earbuds last week.",
+    "The left one stopped working yesterday.",
+    "Suddenly, there was no sound.",
+    "I pushed the button several times.",
+    "None of the buttons work.",
+    "Could you check it for me, please?",
+    "I'd like a refund, or a new pair.",
+    "Your receipt is essential for a refund.",
+    "Please show your receipt upon return.",
+    "The store offers an immediate refund.",
+    "I can barely hear anything.",
+    "Thanks for your help. I really appreciate it."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "jess",
+      "text_en": "Hi {name}, it's Jess! My laptop suddenly stopped working this morning. The screen is black, and I have a big assignment today. I'm so stressed! I wonder if the battery is dead. What do you suggest? Do you know a good store near school?",
+      "text_fr": "Salut {name}, c'est Jess ! Mon ordi a arrêté de marcher d'un coup ce matin. L'écran est noir, et j'ai un gros devoir aujourd'hui. Je suis trop stressée ! Je me demande si la batterie est morte. Tu me conseilles quoi ? Tu connais un bon magasin près de l'école ?",
+      "expected_keywords": [
+        "store",
+        "shop",
+        "repair",
+        "battery",
+        "charger",
+        "restart",
+        "try",
+        "computer"
+      ]
+    },
+    {
+      "persona_id": "thompson",
+      "text_en": "Hello, {name}. This is Mr. Thompson. You told me the heater in your apartment doesn't work. I'm sorry about that. I'm unable to come today, but I can make an appointment for Tuesday or Wednesday. Which day is better for you? Please call me back.",
+      "text_fr": "Bonjour, {name}. C'est M. Thompson. Vous m'avez dit que le chauffage de votre appartement ne marche pas. Je suis désolé. Je ne peux pas venir aujourd'hui, mais je peux fixer un rendez-vous mardi ou mercredi. Quel jour vous convient le mieux ? Rappelez-moi, s'il vous plaît.",
+      "expected_keywords": [
+        "Tuesday",
+        "Wednesday",
+        "day",
+        "better",
+        "morning",
+        "afternoon",
+        "both",
+        "either"
+      ]
+    },
+    {
+      "persona_id": "marc",
+      "text_en": "Hey {name}, it's Marc from the café. Sorry, your order was wrong yesterday. You asked for a latte, and I gave you a hot chocolate! Next time, I'll write your name on the cup to prevent mistakes. Come back this week, and I'll make you a free latte. Our card machine is out of operation, so bring cash. Is that OK with you?",
+      "text_fr": "Salut {name}, c'est Marc du café. Désolé, ta commande était fausse hier. Tu avais demandé un latte, et je t'ai donné un chocolat chaud ! La prochaine fois, j'écrirai ton nom sur le gobelet pour éviter les erreurs. Reviens cette semaine, et je te fais un latte gratuit. Notre machine à cartes est en panne, alors apporte du liquide. Ça te va ?",
+      "expected_keywords": [
+        "OK",
+        "yes",
+        "sure",
+        "fine",
+        "thanks",
+        "great",
+        "cash",
+        "problem"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "email",
+    "text_en": "Hello, I'm writing about my recent order. My order code is 4471. I bought a pair of wireless earbuds on your site on October 3. I had no difficulty with the order. They worked well, but a few days ago, the left one stopped working. I pushed the button several times, but there was no signal. I removed the ear tips, cleaned the case, and charged them once more. I never dropped them. Maybe the button mechanism is broken. Still no sound. I even made a short video of the problem. None of the tips on your help page worked. I have the receipt and the box. I know the guarantee is thirty days, so I selected the return option on your site, but the page did not load. I would like to make a claim. An exchange for a new pair is acceptable, or a refund. I am not mad, and I don't want to complicate things. I just want a simple solution. Could you respond by Friday? Hopefully this is easy to handle. Thank you for your help. {name}",
+    "text_fr": "Bonjour, je vous écris au sujet de ma commande récente. Mon code de commande est 4471. J'ai acheté une paire d'écouteurs sans fil sur votre site le 3 octobre. Je n'ai eu aucune difficulté avec la commande. Ils marchaient bien, mais il y a quelques jours, celui de gauche a arrêté de fonctionner. J'ai appuyé plusieurs fois sur le bouton, mais il n'y avait aucun signal. J'ai retiré les embouts, nettoyé le boîtier et rechargé les écouteurs encore une fois. Je ne les ai jamais fait tomber. Le mécanisme du bouton est peut-être cassé. Toujours pas de son. J'ai même fait une courte vidéo du problème. Aucun des conseils de votre page d'aide n'a marché. J'ai le reçu et la boîte. Je sais que la garantie est de trente jours, donc j'ai choisi l'option de retour sur votre site, mais la page ne s'est pas chargée. Je voudrais faire une réclamation. Un échange contre une nouvelle paire me convient, ou un remboursement. Je ne suis pas {fâché|fâchée} et je ne veux pas compliquer les choses. Je veux juste une solution simple. Pourriez-vous répondre d'ici vendredi ? J'espère que ce sera facile à régler. Merci de votre aide. {name}",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Qu'est-ce que {name} a acheté ?",
+        "choices_en": [
+          "A laptop",
+          "A pair of earbuds",
+          "A phone case"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "{He|She} bought the earbuds on the store's site.",
+        "statement_fr": "{Il|Elle} a acheté les écouteurs sur le site du magasin.",
+        "answer": true
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The right earbud stopped working.",
+        "statement_fr": "L'écouteur de droite a arrêté de marcher.",
+        "answer": false
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "I even made a short video of the problem.",
+        "question_fr": "Qu'a fait {name} en plus ?",
+        "choices_fr": [
+          "{Il|Elle} a écrit un long texte.",
+          "{Il|Elle} a fait une courte vidéo.",
+          "{Il|Elle} a appelé la police."
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The tips on the help page worked.",
+        "statement_fr": "Les conseils de la page d'aide ont marché.",
+        "answer": false
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Que veut {name} ?",
+        "choices_en": [
+          "An exchange or a refund",
+          "A free coffee",
+          "A new phone number"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Dis : je ne suis pas {fâché|fâchée}.",
+        "accepted_en": [
+          "I'm not mad.",
+          "I am not mad.",
+          "I'm not angry.",
+          "I'm not upset."
+        ]
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "Could you respond by Friday?",
+        "text_fr": "Pourriez-vous répondre d'ici vendredi ?"
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "priya",
+    "scenario_en": "You are Priya, a friendly classmate from Chicago who works part-time at an electronics store in Manhattan. {name} comes to the store with a pair of wireless earbuds. The left one stopped working after a few days. {He|She} bought them last week and has the receipt. Be kind and speak in short, clear sentences. The refund policy is thirty days, so you can offer a refund or an exchange.",
+    "tutor_goal_en": "Help {name} solve a problem politely. {He|She} should say what is wrong, say when {he|she} bought it, show the receipt, ask for a refund or an exchange with I'd like or Could you, and say thanks. Be patient and kind.",
+    "learner_goal_fr": "Tu rapportes des écouteurs en panne au magasin de Priya. Tu expliques le problème, tu montres ton reçu, tu demandes un remboursement ou un échange poliment, et tu remercies.",
+    "success_criteria": [
+      "{name} said what was wrong with the earbuds",
+      "{name} said when {he|she} bought them",
+      "{name} asked for a refund or an exchange politely",
+      "{name} gave the receipt and said thank you"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hi, {name}! Can I help you with something?",
+        "tutor_fr": "Salut, {name} ! Je peux t'aider ?",
+        "learner_en": "Yes, please. The left earbud doesn't work.",
+        "learner_fr": "Oui, s'il te plaît. L'écouteur de gauche ne marche pas.",
+        "accepted_en": [
+          "Yes, please. The left earbud doesn't work.",
+          "Yes, please. The left one doesn't work.",
+          "The left earbud doesn't work.",
+          "The left one doesn't work.",
+          "Yes. The left earbud doesn't work."
+        ]
+      },
+      {
+        "tutor_en": "Oh no! When did you buy them?",
+        "tutor_fr": "Oh non ! Tu les as achetés quand ?",
+        "learner_en": "I bought them last week.",
+        "learner_fr": "Je les ai achetés la semaine dernière.",
+        "accepted_en": [
+          "I bought them last week.",
+          "I bought them last week!",
+          "Last week.",
+          "I bought them a week ago.",
+          "I bought these last week."
+        ]
+      },
+      {
+        "tutor_en": "OK. What exactly happened?",
+        "tutor_fr": "D'accord. Qu'est-ce qui s'est passé exactement ?",
+        "learner_en": "It stopped working yesterday.",
+        "learner_fr": "Ça a arrêté de marcher hier.",
+        "accepted_en": [
+          "It stopped working yesterday.",
+          "It stopped working yesterday!",
+          "It stopped working.",
+          "It stopped working last night.",
+          "Suddenly, it stopped working."
+        ]
+      },
+      {
+        "tutor_en": "I see. Do you have the receipt?",
+        "tutor_fr": "Je vois. Tu as le reçu ?",
+        "learner_en": "Yes, here's my receipt.",
+        "learner_fr": "Oui, voici mon reçu.",
+        "accepted_en": [
+          "Yes, here's my receipt.",
+          "Here's my receipt.",
+          "Yes, here it is.",
+          "Here it is.",
+          "Yes. Here you go."
+        ]
+      },
+      {
+        "tutor_en": "Thanks. I can give you a refund, or you can exchange them. What would you like? There is no difference in price.",
+        "tutor_fr": "Merci. Je peux te rembourser, ou tu peux les échanger. Tu préfères quoi ? Il n'y a pas de différence de prix.",
+        "learner_en": "I'd like to exchange them, please.",
+        "learner_fr": "Je voudrais les échanger, s'il te plaît.",
+        "accepted_en": [
+          "I'd like to exchange them, please.",
+          "I'd like to exchange them.",
+          "An exchange, please.",
+          "I'd like an exchange, please.",
+          "I'd like a refund, please."
+        ]
+      },
+      {
+        "tutor_en": "No problem. Here's a new pair. Sorry about the trouble!",
+        "tutor_fr": "Pas de souci. Voici une nouvelle paire. Désolée pour le désagrément !",
+        "learner_en": "Thanks for your help, Priya!",
+        "learner_fr": "Merci de ton aide, Priya !",
+        "accepted_en": [
+          "Thanks for your help, Priya!",
+          "Thanks for your help!",
+          "Thank you, Priya!",
+          "Thank you so much!",
+          "Thanks, Priya. It's no big deal."
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hi, {name}! Can I help you with something?",
+        "tutor_fr": "Salut, {name} ! Je peux t'aider ?",
+        "hint_fr": "Dis que l'écouteur de gauche ne marche pas.",
+        "accepted_en": [
+          "Yes, please. The left earbud doesn't work.",
+          "Yes, please. The left one doesn't work.",
+          "The left earbud doesn't work.",
+          "The left one doesn't work.",
+          "Yes. The left earbud doesn't work."
+        ]
+      },
+      {
+        "tutor_en": "Oh no! When did you buy them?",
+        "tutor_fr": "Oh non ! Tu les as achetés quand ?",
+        "hint_fr": "Dis que tu les as achetés la semaine dernière.",
+        "accepted_en": [
+          "I bought them last week.",
+          "I bought them last week!",
+          "Last week.",
+          "I bought them a week ago.",
+          "I bought these last week."
+        ]
+      },
+      {
+        "tutor_en": "OK. What exactly happened?",
+        "tutor_fr": "D'accord. Qu'est-ce qui s'est passé exactement ?",
+        "hint_fr": "Dis que ça a arrêté de marcher hier.",
+        "accepted_en": [
+          "It stopped working yesterday.",
+          "It stopped working yesterday!",
+          "It stopped working.",
+          "It stopped working last night.",
+          "Suddenly, it stopped working."
+        ]
+      },
+      {
+        "tutor_en": "I see. Do you have the receipt?",
+        "tutor_fr": "Je vois. Tu as le reçu ?",
+        "hint_fr": "Donne ton reçu à Priya.",
+        "accepted_en": [
+          "Yes, here's my receipt.",
+          "Here's my receipt.",
+          "Yes, here it is.",
+          "Here it is.",
+          "Yes. Here you go."
+        ]
+      },
+      {
+        "tutor_en": "Thanks. I can give you a refund, or you can exchange them. What would you like?",
+        "tutor_fr": "Merci. Je peux te rembourser, ou tu peux les échanger. Tu préfères quoi ?",
+        "hint_fr": "Demande poliment un échange (ou un remboursement).",
+        "accepted_en": [
+          "I'd like to exchange them, please.",
+          "I'd like to exchange them.",
+          "An exchange, please.",
+          "I'd like an exchange, please.",
+          "I'd like a refund, please."
+        ]
+      },
+      {
+        "tutor_en": "No problem. Here's a new pair. Sorry about the trouble!",
+        "tutor_fr": "Pas de souci. Voici une nouvelle paire. Désolée pour le désagrément !",
+        "hint_fr": "Remercie Priya pour son aide.",
+        "accepted_en": [
+          "Thanks for your help, Priya!",
+          "Thanks for your help!",
+          "Thank you, Priya!",
+          "Thank you so much!",
+          "Thanks, Priya. It's no big deal."
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "I want a refund.",
+      "right": "I'd like a refund, please.",
+      "explain_fr": "I want sonne sec en anglais. Avec I'd like et please, tu restes {poli|polie}, même si tu n'es pas {content|contente}."
+    },
+    {
+      "wrong": "Here is my ticket.",
+      "right": "Here's my receipt.",
+      "explain_fr": "Le « ticket de caisse » se dit receipt. Un ticket, c'est pour le cinéma, le métro ou un concert."
+    },
+    {
+      "wrong": "It doesn't works.",
+      "right": "It doesn't work.",
+      "explain_fr": "Après doesn't, le verbe est seul, sans -s : it doesn't work."
+    },
+    {
+      "wrong": "I have bought it yesterday.",
+      "right": "I bought it yesterday.",
+      "explain_fr": "Avec yesterday ou last week, on utilise le passé simple : bought, pas have bought."
+    },
+    {
+      "wrong": "The screen is broke.",
+      "right": "The screen is broken.",
+      "explain_fr": "Après is, on utilise broken (cassé). Broke est le passé : I broke my phone."
+    },
+    {
+      "wrong": "Can you to help me?",
+      "right": "Can you help me?",
+      "explain_fr": "Après can et could, le verbe est seul : pas de to."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I want a refund.",
+      "choices_en": [
+        "I'd like a refund, please.",
+        "I wanting a refund.",
+        "I'm want a refund."
+      ],
+      "answer": 0,
+      "explain_fr": "I'd like... please est la façon polie de demander."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Voici mon reçu.",
+      "choices_en": [
+        "Here is my ticket.",
+        "Here's my receipt.",
+        "Here's my recipe."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "My phone doesn't works.",
+      "choices_en": [
+        "My phone not work.",
+        "My phone doesn't working.",
+        "My phone doesn't work."
+      ],
+      "answer": 2,
+      "explain_fr": "Doesn't est déjà là pour le -s : on garde work tout seul."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "recipe",
+      "choices_fr": [
+        "un reçu",
+        "une recette",
+        "une récompense"
+      ],
+      "answer": 1,
+      "explain_fr": "Recipe veut dire « recette ». Le reçu de caisse, c'est receipt."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I have bought it yesterday.",
+      "choices_en": [
+        "I bought it yesterday.",
+        "I have buy it yesterday.",
+        "I am buying it yesterday."
+      ],
+      "answer": 0,
+      "explain_fr": "Un moment précis (yesterday) demande le passé simple : bought."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "L'écran est cassé.",
+      "choices_en": [
+        "The screen is broke.",
+        "The screen is broken.",
+        "The screen has break."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Can you to help me?",
+      "choices_en": [
+        "Can you help me?",
+        "Can you helping me?",
+        "Can to you help me?"
+      ],
+      "answer": 0,
+      "explain_fr": "Après can, le verbe reste seul, sans to."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "actually",
+      "choices_fr": [
+        "actuellement",
+        "en fait",
+        "activement"
+      ],
+      "answer": 1,
+      "explain_fr": "Actually veut dire « en fait ». Actuellement se dit currently."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je voudrais l'échanger.",
+      "choices_en": [
+        "I want change it.",
+        "I'd like to exchange it.",
+        "I'd like exchange it."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Here is my bill.",
+      "choices_en": [
+        "Here is my receipt.",
+        "Here is my list.",
+        "Here is my ticket."
+      ],
+      "answer": 0,
+      "explain_fr": "Bill est une facture à payer au restaurant ou à la maison. Pour le reçu après un achat, dis receipt."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai acheté ça hier.",
+      "choices_en": [
+        "I have bought this yesterday.",
+        "I bought this yesterday.",
+        "I buy this yesterday."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "The button is broke.",
+      "choices_en": [
+        "The button is breaking.",
+        "The button is broken.",
+        "The button broken is."
+      ],
+      "answer": 1,
+      "explain_fr": "Pour décrire l'état d'un objet cassé, on dit is broken."
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte ton problème au magasin : ce que tu as acheté, ce qui ne marche pas, et ce que tu demandes.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ],
+    "sentences": [
+      "I bought a pair of earbuds.",
+      "The left one stopped working yesterday.",
+      "I pushed the button, but nothing happened.",
+      "I went to the store with my receipt, and I asked for an exchange.",
+      "I was not mad, and the clerk was very nice about it.",
+      "I bought a pair of earbuds last week, but the left one stopped working, so I went to the store and asked for an exchange."
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "The left one doesn't work.",
+      "question_fr": "Quel est le problème ?",
+      "choices_fr": [
+        "Celui de droite est cassé.",
+        "Celui de gauche ne marche pas.",
+        "Les deux sont neufs."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Could you check it for me?",
+      "choices_fr": [
+        "Vous pourriez vérifier pour moi ?",
+        "Vous pourriez le garder ?",
+        "Vous pourriez l'acheter ?"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "{name} asked for a refund.",
+      "statement_fr": "{name} a demandé un remboursement.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "{name} took the exchange.",
+      "statement_fr": "{name} a pris l'échange.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "I'd like a refund, please."
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "It stopped working yesterday."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "Here's my receipt.",
+      "gap": "receipt",
+      "choices_en": [
+        "recipe",
+        "receipt",
+        "reception"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "ae-uh",
+      "heard": "bag",
+      "other": "bug"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : ça ne marche pas.",
+      "accepted_en": [
+        "It doesn't work.",
+        "It's not working.",
+        "It does not work.",
+        "It isn't working."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : je voudrais un remboursement, s'il vous plaît.",
+      "accepted_en": [
+        "I'd like a refund, please.",
+        "I would like a refund, please.",
+        "Could I have a refund, please?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "I'd like to exchange it.",
+      "text_fr": "Je voudrais l'échanger."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Le vendeur demande : « What's the problem? » Ton casque ne marche pas.",
+      "accepted_en": [
+        "It doesn't work.",
+        "My headphones don't work.",
+        "It's not working.",
+        "My headphones aren't working."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Le vendeur demande : « Do you have the receipt? » Tu le donnes.",
+      "accepted_en": [
+        "Here's my receipt.",
+        "Here it is.",
+        "Yes, here you go.",
+        "Yes, here it is."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "I'm sorry to bother you.",
+      "text_fr": "{Désolé|Désolée} de vous déranger."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu veux demander à quelqu'un de vérifier pour toi.",
+      "accepted_en": [
+        "Could you check it for me?",
+        "Could you check it for me, please?",
+        "Can you check it for me?"
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "refund",
+          "fr": "remboursement"
+        },
+        {
+          "en": "receipt",
+          "fr": "reçu"
+        },
+        {
+          "en": "exchange",
+          "fr": "échange"
+        },
+        {
+          "en": "button",
+          "fr": "bouton"
+        },
+        {
+          "en": "battery",
+          "fr": "batterie"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "cassé",
+      "choices_en": [
+        "broken",
+        "broke",
+        "break"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "recipe",
+      "choices_fr": [
+        "un reçu",
+        "une recette",
+        "une récompense"
+      ],
+      "answer": 1,
+      "explain_fr": "Recipe veut dire « recette ». Le reçu de caisse, c'est receipt."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "la garantie",
+      "choices_en": [
+        "the guard",
+        "the guarantee",
+        "the warranty man"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "suddenly",
+          "fr": "tout à coup"
+        },
+        {
+          "en": "barely",
+          "fr": "à peine"
+        },
+        {
+          "en": "several",
+          "fr": "plusieurs"
+        },
+        {
+          "en": "none",
+          "fr": "aucun"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "une paire d'écouteurs",
+      "choices_en": [
+        "a couple of earbuds",
+        "a pair of earbuds",
+        "a pear of earbuds"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "ticket",
+      "choices_fr": [
+        "un reçu de caisse",
+        "un billet (concert, métro)",
+        "une étiquette de prix"
+      ],
+      "answer": 1,
+      "explain_fr": "Ticket veut dire « billet » (cinéma, métro, concert). Le reçu de caisse, c'est receipt."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "la colère",
+      "choices_en": [
+        "angle",
+        "anger",
+        "anchor"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Ça ne marche pas.",
+      "answer_en": "It doesn't work."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Je voudrais un remboursement, s'il vous plaît.",
+      "answer_en": "I'd like a refund, please."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "It stopped working after two days.",
+      "gap": "stopped",
+      "choices_en": [
+        "stop",
+        "stopped",
+        "stopping"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "It doesn't works.",
+      "choices_en": [
+        "It doesn't work.",
+        "It don't works.",
+        "It not work."
+      ],
+      "answer": 0,
+      "explain_fr": "Après doesn't, le verbe reste simple : work, sans -s."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I have bought it yesterday.",
+      "choices_en": [
+        "I have buy it yesterday.",
+        "I did bought it yesterday.",
+        "I bought it yesterday."
+      ],
+      "answer": 2,
+      "explain_fr": "Avec yesterday, on utilise le passé simple : bought."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "Can you to help me?",
+      "choices_en": [
+        "Can you helping me?",
+        "Can you help me?",
+        "Can to you help me?"
+      ],
+      "answer": 1,
+      "explain_fr": "Après can, le verbe reste seul, sans to."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Pourriez-vous vérifier pour moi ?",
+      "choices_en": [
+        "Could you checking for me?",
+        "Could you to check for me?",
+        "Could you check it for me?"
+      ],
+      "answer": 2
+    }
+  ],
+  "culture_fr": "Aux États-Unis, beaucoup de magasins reprennent un article pendant 30 jours si tu as le reçu. Les vendeurs sont souvent très aimables, et un sorry ou un please au début de ta phrase ouvre bien des portes. Presque tout se paie par carte, même un café à 3 $.",
+  "tip_ids": [
+    "tip-sorry-late-89"
+  ],
+  "mission_ids": [
+    "mission-refund-54"
+  ]
+}

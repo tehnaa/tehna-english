@@ -1,0 +1,1750 @@
+{
+  "number": 48,
+  "level": "B2",
+  "title_fr": "Les expressions toutes faites",
+  "title_en": "Idioms",
+  "can_do_fr": "Je sais comprendre et utiliser les expressions courantes : break the ice, a piece of cake, call it a day",
+  "vocab": [
+    "expensive",
+    "expense",
+    "rent",
+    "tip",
+    "count",
+    "deep",
+    "court",
+    "gain",
+    "loss",
+    "market",
+    "investment",
+    "retail",
+    "competitive",
+    "tooth",
+    "chest",
+    "belt",
+    "sheep",
+    "bin",
+    "boom",
+    "build",
+    "round",
+    "single",
+    "resource",
+    "consider",
+    "effect",
+    "instance",
+    "accord",
+    "occur",
+    "anywhere",
+    "besides",
+    "careful",
+    "inch",
+    "clear",
+    "split",
+    "push",
+    "track",
+    "strength",
+    "weakness",
+    "chapter",
+    "honor"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Jess",
+        "persona_id": "jess",
+        "voice": "af_heart"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      },
+      {
+        "name": "Priya",
+        "persona_id": "priya",
+        "voice": "af_bella"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Jess",
+        "en": "Okay, that's it for me. My eyes hurt. Let's call it a day.",
+        "fr": "Bon, moi, j'arrête. J'ai mal aux yeux. On s'arrête là pour aujourd'hui."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Already? I'm on a roll! One more slide, and the pitch is done.",
+        "fr": "Déjà ? Je suis {lancé|lancée} ! Encore une diapo, et le pitch est terminé."
+      },
+      {
+        "speaker": "Priya",
+        "en": "Same here. I'm a bit under the weather. But I'm all ears, {name}. Are you ready for Monday?",
+        "fr": "Moi aussi. Je suis un peu patraque. Mais je suis tout ouïe, {name}. Tu es {prêt|prête} pour lundi ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Honestly? I'm scared. It's my first meeting with a real client, and I don't know how to break the ice.",
+        "fr": "Franchement ? J'ai peur. C'est ma première réunion avec un vrai client, et je ne sais pas comment briser la glace."
+      },
+      {
+        "speaker": "Jess",
+        "en": "That's the easy part. Ask about his restaurant, or joke about the weather. Everyone in New York has an opinion about the weather.",
+        "fr": "C'est la partie facile. Demande-lui des nouvelles de son restaurant, ou fais une blague sur la météo. Tout le monde à New York a un avis sur la météo."
+      },
+      {
+        "speaker": "{name}",
+        "en": "And what if he says a website costs an arm and a leg?",
+        "fr": "Et s'il dit qu'un site coûte les yeux de la tête ?"
+      },
+      {
+        "speaker": "Priya",
+        "en": "Then explain that it's an investment. After that, the ball is in his court. Don't push.",
+        "fr": "Alors explique que c'est un investissement. Après ça, la balle est dans son camp. Ne force pas."
+      },
+      {
+        "speaker": "Jess",
+        "en": "Priya's right. Besides, you've done harder things. Last week's exam was a piece of cake for you.",
+        "fr": "Priya a raison. D'ailleurs, tu as déjà fait plus dur. L'examen de la semaine dernière, c'était du gâteau pour toi."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Only because I hit the books for three days!",
+        "fr": "Seulement parce que j'ai bûché pendant trois jours !"
+      },
+      {
+        "speaker": "Priya",
+        "en": "See? Preparation pays off. Do the same for Monday, and you'll be fine.",
+        "fr": "Tu vois ? La préparation finit par payer. Fais pareil pour lundi, et tout ira bien."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Okay, okay. I'll bite the bullet and practice the pitch one more time. Then I'll call it a day.",
+        "fr": "D'accord, d'accord. Je vais serrer les dents et répéter le pitch une dernière fois. Ensuite, j'arrête."
+      },
+      {
+        "speaker": "Jess",
+        "en": "Deal. And when you're done, the first round is on me.",
+        "fr": "Marché conclu. Et quand tu auras fini, la première tournée est pour moi."
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Let's call it a day.",
+      "question_fr": "Que propose Jess ?",
+      "choices_fr": [
+        "D'arrêter pour aujourd'hui.",
+        "De continuer toute la nuit.",
+        "D'appeler quelqu'un demain."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} wants to stop working right now.",
+      "statement_fr": "{name} veut arrêter de travailler tout de suite.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm a bit under the weather.",
+      "question_fr": "Comment va Priya ?",
+      "choices_fr": [
+        "Elle est un peu patraque.",
+        "Elle est très contente.",
+        "Elle est en retard."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} is nervous about a meeting on Monday.",
+      "statement_fr": "{name} est {inquiet|inquiète} pour une réunion lundi.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "After that, the ball is in his court.",
+      "question_fr": "Que veut dire Priya ?",
+      "choices_fr": [
+        "Il doit jouer au tennis.",
+        "Il doit rappeler {name}.",
+        "C'est à lui de décider ensuite."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'll bite the bullet and practice one more time.",
+      "question_fr": "Que va faire {name} ?",
+      "choices_fr": [
+        "Abandonner le projet.",
+        "Se forcer à répéter encore une fois.",
+        "Appeler le client tout de suite."
+      ],
+      "answer": 1
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess has sore eyes.",
+      "statement_fr": "Jess a mal aux yeux.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} says {he|she} is on a roll.",
+      "statement_fr": "{name} dit être {lancé|lancée}.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya feels perfectly fine.",
+      "statement_fr": "Priya se sent parfaitement bien.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} has met many clients before.",
+      "statement_fr": "{name} a déjà rencontré beaucoup de clients.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess says breaking the ice is the hard part.",
+      "statement_fr": "Jess dit que briser la glace est la partie difficile.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess suggests joking about the weather.",
+      "statement_fr": "Jess suggère de plaisanter sur la météo.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya says a website is an investment.",
+      "statement_fr": "Priya dit qu'un site est un investissement.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} studied for three days before the exam.",
+      "statement_fr": "{name} a révisé trois jours avant l'examen.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "The first round is on me.",
+      "question_fr": "Que veut dire Jess ?",
+      "choices_fr": [
+        "Elle paie la première tournée.",
+        "Elle commande en premier.",
+        "Elle arrive la première."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Preparation pays off.",
+      "question_fr": "Que dit Priya ?",
+      "choices_fr": [
+        "La préparation coûte cher.",
+        "Bien se préparer finit toujours par servir.",
+        "Il faut payer pour se préparer."
+      ],
+      "answer": 1
+    }
+  ],
+  "chunks": [
+    {
+      "en": "I don't know how to break the ice.",
+      "fr": "Je ne sais pas comment briser la glace.",
+      "note_fr": "Break the ice se dit comme en français : « briser la glace ». On l'emploie pour lancer la conversation avec des inconnus."
+    },
+    {
+      "en": "It was a piece of cake.",
+      "fr": "C'était du gâteau.",
+      "note_fr": "A piece of cake veut dire « très facile », comme « c'est du gâteau » en français."
+    },
+    {
+      "en": "Let's call it a day.",
+      "fr": "On s'arrête là pour aujourd'hui.",
+      "note_fr": "Call it a day veut dire « arrêter de travailler pour aujourd'hui ». Le it ne change jamais."
+    },
+    {
+      "en": "I'm a bit under the weather.",
+      "fr": "Je suis un peu patraque.",
+      "note_fr": "Under the weather veut dire « pas en forme ». C'est poli et ça ne dit rien de grave."
+    },
+    {
+      "en": "I'll bite the bullet and call him.",
+      "fr": "Je vais serrer les dents et l'appeler.",
+      "note_fr": "Bite the bullet veut dire « faire une chose désagréable qu'on ne peut pas éviter »."
+    },
+    {
+      "en": "Now the ball is in your court.",
+      "fr": "Maintenant, la balle est dans ton camp.",
+      "note_fr": "L'image vient du tennis. En français, c'est le camp ; en anglais, c'est le court."
+    },
+    {
+      "en": "It cost an arm and a leg.",
+      "fr": "Ça a coûté les yeux de la tête.",
+      "note_fr": "En anglais, ce sont un bras et une jambe, pas les yeux. Selon le moment : it costs, it cost ou it'll cost."
+    },
+    {
+      "en": "I'm all ears.",
+      "fr": "Je suis tout ouïe.",
+      "note_fr": "Tu la dis quand tu veux entendre ce que l'autre va raconter. Elle encourage un ami qui hésite à parler."
+    },
+    {
+      "en": "I need to hit the books.",
+      "fr": "Je dois bûcher mes cours.",
+      "note_fr": "Hit the books veut dire « se mettre à étudier ». Tu peux dire I'm going to hit the books ce soir."
+    },
+    {
+      "en": "You're pulling my leg!",
+      "fr": "Tu me fais marcher !",
+      "note_fr": "Pull someone's leg veut dire « faire marcher quelqu'un ». Ce n'est jamais méchant."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "I don't know how to break the ice.",
+      "text_fr": "Je ne sais pas comment briser la glace."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It was a piece of cake.",
+      "choices_fr": [
+        "C'était du gâteau, très facile.",
+        "C'était trop sucré.",
+        "C'était un gâteau d'anniversaire."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que l'examen était très facile.",
+      "accepted_en": [
+        "It was a piece of cake.",
+        "The exam was a piece of cake.",
+        "That exam was a piece of cake.",
+        "It was a piece of cake!"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "On s'arrête là pour aujourd'hui.",
+      "choices_en": [
+        "Let's call a day.",
+        "Let's call it a day.",
+        "Let's name it a day."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Let's call it a day.",
+      "text_fr": "On s'arrête là pour aujourd'hui."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm a bit under the weather.",
+      "choices_fr": [
+        "Je suis un peu sous la pluie.",
+        "Je suis un peu en retard.",
+        "Je suis un peu patraque."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu es un peu patraque.",
+      "accepted_en": [
+        "I'm a bit under the weather.",
+        "I'm under the weather.",
+        "I'm feeling a bit under the weather.",
+        "I'm a little under the weather."
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "a piece of cake",
+          "fr": "du gâteau, très facile"
+        },
+        {
+          "en": "under the weather",
+          "fr": "patraque"
+        },
+        {
+          "en": "call it a day",
+          "fr": "arrêter pour aujourd'hui"
+        },
+        {
+          "en": "break the ice",
+          "fr": "briser la glace"
+        }
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Maintenant, la balle est dans ton camp.",
+      "choices_en": [
+        "Now the ball is in your camp.",
+        "Now the ball is in your court.",
+        "Now the ball is on your court."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Now the ball is in your court.",
+      "text_fr": "Maintenant, la balle est dans ton camp."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que ça a coûté les yeux de la tête.",
+      "accepted_en": [
+        "It cost an arm and a leg.",
+        "It cost me an arm and a leg.",
+        "That cost an arm and a leg.",
+        "It costs an arm and a leg."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm all ears.",
+      "question_fr": "Que dit cette personne ?",
+      "choices_fr": [
+        "Elle est prête à écouter.",
+        "Elle a mal aux oreilles.",
+        "Elle veut parler."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu vas serrer les dents et l'appeler.",
+      "accepted_en": [
+        "I'll bite the bullet and call him.",
+        "I'll bite the bullet and call her.",
+        "I'm going to bite the bullet and call him.",
+        "I'll bite the bullet and call."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu me fais marcher !",
+      "choices_en": [
+        "You're pulling my leg!",
+        "You're pushing my leg!",
+        "You're pulling my foot!"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "It cost an arm and a leg.",
+      "text_fr": "Ça a coûté les yeux de la tête."
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "bite the bullet",
+          "fr": "serrer les dents"
+        },
+        {
+          "en": "the ball is in your court",
+          "fr": "à toi de jouer"
+        },
+        {
+          "en": "I'm all ears",
+          "fr": "je suis tout ouïe"
+        },
+        {
+          "en": "hit the books",
+          "fr": "bûcher"
+        },
+        {
+          "en": "pull someone's leg",
+          "fr": "faire marcher quelqu'un"
+        }
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu dois bûcher tes cours.",
+      "accepted_en": [
+        "I need to hit the books.",
+        "I have to hit the books.",
+        "I'm going to hit the books.",
+        "I should hit the books."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "You're pulling my leg!",
+      "choices_fr": [
+        "Tu me tires la jambe !",
+        "Tu me pousses !",
+        "Tu me fais marcher !"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I'm all ears.",
+      "text_fr": "Je suis tout ouïe."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis à ton ami que tu es tout ouïe.",
+      "accepted_en": [
+        "I'm all ears.",
+        "I'm all ears. Go ahead.",
+        "Go ahead, I'm all ears.",
+        "Okay, I'm all ears."
+      ]
+    }
+  ],
+  "pattern": {
+    "title_fr": "Une expression est un bloc : on change le verbe, pas les mots",
+    "explain_fr": "Une expression toute faite se comporte comme un bloc : les mots restent les mêmes, dans le même ordre. Seul le verbe s'adapte au temps et à la personne (call it a day, we called it a day). Pour traduire une expression française, cherche son équivalent anglais : les mots sont rarement les mêmes.",
+    "examples": [
+      {
+        "en": "Let's call it a day.",
+        "fr": "On s'arrête là pour aujourd'hui."
+      },
+      {
+        "en": "We called it a day at six.",
+        "fr": "On a arrêté à six heures."
+      },
+      {
+        "en": "He broke the ice with a joke about the snow.",
+        "fr": "Il a brisé la glace avec une blague sur la neige."
+      },
+      {
+        "en": "The exam was a piece of cake.",
+        "fr": "L'examen, c'était du gâteau."
+      },
+      {
+        "en": "I've been under the weather all week.",
+        "fr": "Je suis patraque depuis une semaine."
+      },
+      {
+        "en": "That laptop cost me an arm and a leg.",
+        "fr": "Cet ordinateur m'a coûté les yeux de la tête."
+      },
+      {
+        "en": "She bit the bullet and called the landlord.",
+        "fr": "Elle a serré les dents et appelé le propriétaire."
+      },
+      {
+        "en": "Rome wasn't built in a day.",
+        "fr": "Rome ne s'est pas faite en un jour."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "On a arrêté à six heures.",
+      "answer_en": "We called it a day at six."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "He broke the ice with a joke.",
+      "gap": "broke",
+      "choices_en": [
+        "broke",
+        "break",
+        "broken"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "L'examen, c'était du gâteau.",
+      "choices_en": [
+        "The exam was a piece of cake.",
+        "The exam was a part of cake.",
+        "The exam was a piece from cake."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : un aller-retour à Paris coûte les yeux de la tête.",
+      "accepted_en": [
+        "A round trip to Paris costs an arm and a leg.",
+        "A round trip to Paris costs an arm and a leg!",
+        "A round-trip ticket to Paris costs an arm and a leg.",
+        "A round trip to Paris is going to cost an arm and a leg."
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "He broke ice with a joke.",
+      "choices_en": [
+        "He broke the ice with a joke.",
+        "He broke an ice with a joke.",
+        "He break the ice with a joke."
+      ],
+      "answer": 0,
+      "explain_fr": "L'expression garde son the : break the ice. Au passé, seul le verbe change : he broke the ice."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Elle a serré les dents et elle a appelé le propriétaire.",
+      "answer_en": "She bit the bullet and called the landlord."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "She bit the bullet and called him.",
+      "gap": "bit",
+      "choices_en": [
+        "bit",
+        "bite",
+        "bitten"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis patraque depuis une semaine.",
+      "choices_en": [
+        "I'm under the weather since a week.",
+        "I've been under the weather for a week.",
+        "I was under the weather since a week."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : on a arrêté à six heures.",
+      "accepted_en": [
+        "We called it a day at six.",
+        "We called it a day at six o'clock.",
+        "We called it a day around six.",
+        "We called it a day at six p.m."
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Let's call a day.",
+      "choices_en": [
+        "Let's call a it day.",
+        "Let's call it a day.",
+        "Let's calling it a day."
+      ],
+      "answer": 1,
+      "explain_fr": "Le it fait partie de l'expression : call it a day. On ne le supprime pas."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Rome ne s'est pas faite en un jour.",
+      "answer_en": "Rome wasn't built in a day."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "It cost me an arm and a leg.",
+      "gap": "arm",
+      "choices_en": [
+        "art",
+        "arm",
+        "army"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Elle a vendu la mèche.",
+      "choices_en": [
+        "She spilled the bean.",
+        "She spill the beans.",
+        "She spilled the beans."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : elle a vendu la mèche.",
+      "accepted_en": [
+        "She spilled the beans.",
+        "She spilled the beans!",
+        "She just spilled the beans.",
+        "She spilled all the beans."
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "It was a piece from cake.",
+      "choices_en": [
+        "It was a piece of cake.",
+        "It was a part from cake.",
+        "It was a slice from cake."
+      ],
+      "answer": 0,
+      "explain_fr": "Dans a piece of cake, on emploie of. Les mots ne changent pas."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je la vois une fois tous les trente-six du mois.",
+      "answer_en": "I see her once in a blue moon."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "The ball is in your court now.",
+      "gap": "court",
+      "choices_en": [
+        "caught",
+        "court",
+        "coat"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Il faut serrer les dents.",
+      "choices_en": [
+        "You have to bite the ball.",
+        "You have to eat the bullet.",
+        "You have to bite the bullet."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je la vois une fois tous les trente-six du mois.",
+      "accepted_en": [
+        "I see her once in a blue moon.",
+        "I only see her once in a blue moon.",
+        "I see him once in a blue moon.",
+        "We meet once in a blue moon."
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "The ball is on your court.",
+      "choices_en": [
+        "The ball is at your court.",
+        "The ball is in your court.",
+        "The ball is in you court."
+      ],
+      "answer": 1,
+      "explain_fr": "L'expression garde in your court. Avec on, ça ne veut plus rien dire."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Allez, je suis tout ouïe.",
+      "answer_en": "Go ahead, I'm all ears."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Let's hit the books tonight.",
+      "gap": "books",
+      "choices_en": [
+        "box",
+        "bugs",
+        "books"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu me fais marcher ?",
+      "choices_en": [
+        "Are you pulling my arm?",
+        "Are you pushing my leg?",
+        "Are you pulling my leg?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je vais serrer les dents.",
+      "accepted_en": [
+        "I'll bite the bullet.",
+        "I'm going to bite the bullet.",
+        "I'll just bite the bullet.",
+        "I guess I'll bite the bullet."
+      ]
+    }
+  ],
+  "sound": {
+    "contrast_id": "stress",
+    "tip_fr": "En anglais, chaque mot a une syllabe forte, et dans une expression, ce sont les mots importants qui prennent l'accent : BREAK the ICE, a PIECE of CAKE, CALL it a DAY. Les petits mots (the, of, a, it) restent faibles et rapides. Dans un mot seul, c'est pareil : exPENsive, exPRESSion, ID-i-om. Si tu donnes le même poids à toutes les syllabes, comme en français, l'expression devient difficile à reconnaître.",
+    "words": [
+      "idiom",
+      "expression",
+      "expensive",
+      "competitive",
+      "investment",
+      "weakness"
+    ],
+    "sentences": [
+      "Let's call it a day.",
+      "It cost an arm and a leg.",
+      "That's a piece of cake.",
+      "A joke can break the ice.",
+      "The ball is in your court."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "I'm going to hit the books.",
+      "natural": "I'm gonna hit the books.",
+      "tip_fr": "Going to devient « gonna ». C'est la forme que tu entends quand quelqu'un annonce qu'il va réviser."
+    },
+    {
+      "careful": "It cost an arm and a leg.",
+      "natural": "It cost an arm 'n a leg.",
+      "tip_fr": "And se réduit à un simple « n » : on entend « arm-n-a-leg », presque sans pause."
+    },
+    {
+      "careful": "Let's call it a day.",
+      "natural": "Let's callidaday.",
+      "tip_fr": "Call it a se colle en un seul bloc : le t de it passe sur le a et devient un d rapide, « cal-i-da-day »."
+    },
+    {
+      "careful": "A piece of cake.",
+      "natural": "A piece a cake.",
+      "tip_fr": "Of se réduit à un petit « a » : on entend « piece-a-cake »."
+    },
+    {
+      "careful": "You're pulling my leg.",
+      "natural": "Ya pullin' my leg.",
+      "tip_fr": "You're devient « ya » et le g de pulling tombe : « pullin' »."
+    },
+    {
+      "careful": "Don't let the cat out of the bag.",
+      "natural": "Don't let the cat outta the bag.",
+      "tip_fr": "Out of se dit « outta ». C'est la même réduction que dans out of nowhere."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Ton examen était très facile. Dis-le avec une expression.",
+      "accepted_en": [
+        "It was a piece of cake.",
+        "It was a piece of cake!",
+        "That test was a piece of cake.",
+        "The exam was a piece of cake."
+      ]
+    },
+    {
+      "prompt_fr": "Il est tard et tu veux arrêter le travail pour aujourd'hui.",
+      "accepted_en": [
+        "Let's call it a day.",
+        "I think we should call it a day.",
+        "Let's call it a day, guys.",
+        "I'm going to call it a day."
+      ]
+    },
+    {
+      "prompt_fr": "Tu arrives à une soirée où tu ne connais personne. Dis que tu ne sais pas comment briser la glace.",
+      "accepted_en": [
+        "I don't know how to break the ice.",
+        "I never know how to break the ice.",
+        "How do I break the ice?",
+        "I'm not sure how to break the ice."
+      ]
+    },
+    {
+      "prompt_fr": "Tu dois appeler quelqu'un et ça t'embête. Dis que tu vas te forcer.",
+      "accepted_en": [
+        "I'll just bite the bullet.",
+        "I guess I'll bite the bullet.",
+        "I'll bite the bullet and call.",
+        "I'll bite the bullet."
+      ]
+    },
+    {
+      "prompt_fr": "Un ami te propose de sortir, mais tu es patraque.",
+      "accepted_en": [
+        "I'm a bit under the weather.",
+        "I'm under the weather today.",
+        "I'm feeling a bit under the weather.",
+        "Sorry, I'm under the weather."
+      ]
+    },
+    {
+      "prompt_fr": "Tu as envoyé ton devis. Maintenant, c'est au client de décider.",
+      "accepted_en": [
+        "Now the ball is in his court.",
+        "Now the ball is in her court.",
+        "The ball is in their court now.",
+        "Now the ball's in his court."
+      ]
+    },
+    {
+      "prompt_fr": "Tu vois le prix d'un nouveau téléphone. Dis que ça coûte les yeux de la tête.",
+      "accepted_en": [
+        "It costs an arm and a leg.",
+        "That costs an arm and a leg.",
+        "It's going to cost an arm and a leg.",
+        "That phone costs an arm and a leg."
+      ]
+    },
+    {
+      "prompt_fr": "Ton ami veut te raconter quelque chose. Dis que tu l'écoutes.",
+      "accepted_en": [
+        "I'm all ears.",
+        "Go ahead, I'm all ears.",
+        "I'm all ears. Tell me everything.",
+        "Okay, I'm all ears."
+      ]
+    },
+    {
+      "prompt_fr": "Tu vois cet ami une fois tous les trente-six du mois.",
+      "accepted_en": [
+        "I only see him once in a blue moon.",
+        "I see him once in a blue moon.",
+        "We meet once in a blue moon.",
+        "I see her once in a blue moon."
+      ]
+    },
+    {
+      "prompt_fr": "Tu dis que tu dois réviser ce soir.",
+      "accepted_en": [
+        "I need to hit the books.",
+        "I have to hit the books tonight.",
+        "I'm going to hit the books.",
+        "I'm gonna hit the books tonight."
+      ]
+    },
+    {
+      "prompt_fr": "Ton ami te dit une chose incroyable. Tu crois qu'il te fait marcher.",
+      "accepted_en": [
+        "Are you pulling my leg?",
+        "You're pulling my leg!",
+        "Come on, you're pulling my leg.",
+        "Are you pulling my leg right now?"
+      ]
+    },
+    {
+      "prompt_fr": "Ton ami allait dévoiler une surprise. Dis-lui de ne pas vendre la mèche.",
+      "accepted_en": [
+        "Don't spill the beans.",
+        "Don't spill the beans!",
+        "Please don't spill the beans.",
+        "Don't let the cat out of the bag."
+      ]
+    }
+  ],
+  "dictation": [
+    "Let's call it a day, and we'll finish tomorrow.",
+    "That new laptop is really expensive.",
+    "The rent in this neighborhood is through the roof.",
+    "I was at a loss for words.",
+    "Please count me in for Friday night.",
+    "It never occurred to me that she was joking.",
+    "This isn't getting us anywhere.",
+    "Be careful, or you'll let the cat out of the bag.",
+    "Give them an inch, and they'll take a mile.",
+    "Let's clear the air before we start the project.",
+    "We split the bill, and I left a good tip.",
+    "No pain, no gain, as the saying goes."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "jess",
+      "text_en": "{name}, it's Jess. I have to get something off my chest. I ate your last cookie. I have such a sweet tooth, and my weakness is chocolate chip. Please don't tell my mom. She already calls me the black sheep of the family! Call me back, and I promise to buy you a whole box.",
+      "text_fr": "{name}, c'est Jess. Il faut que je me libère d'un poids. J'ai mangé ton dernier cookie. J'ai tellement un faible pour le sucré, et mon point faible, ce sont les pépites de chocolat. Ne le dis pas à ma mère. Elle me traite déjà de mouton noir de la famille ! Rappelle-moi, et je te promets de t'offrir une boîte entière.",
+      "expected_keywords": [
+        "cookie",
+        "forgive",
+        "mom",
+        "chocolate",
+        "box",
+        "promise",
+        "sorry",
+        "secret"
+      ]
+    },
+    {
+      "persona_id": "thompson",
+      "text_en": "Good morning, {name}, Thompson here. I'm afraid the rent is going up in July. The change takes effect on the first. According to the lease, you have thirty days to decide. It's an honor to have you as a tenant, so if you have any questions, the ball is in your court. Also, please put the recycling in the right bin.",
+      "text_fr": "Bonjour {name}, c'est M. Thompson. Je crains que le loyer n'augmente en juillet. Le changement prend effet le premier. D'après le bail, vous avez trente jours pour décider. C'est un honneur de vous avoir comme locataire, alors si vous avez des questions, la balle est dans votre camp. Et mettez le recyclage dans le bon bac, s'il vous plaît.",
+      "expected_keywords": [
+        "rent",
+        "July",
+        "lease",
+        "question",
+        "thanks",
+        "days",
+        "increase",
+        "decide"
+      ]
+    },
+    {
+      "persona_id": "mike",
+      "text_en": "Hey {name}, Coach Mike. Rome wasn't built in a day, so be patient with idioms. Pick one expression every single day and use it out loud. You gain confidence each time. Keep track of your progress in a notebook. There's strength in numbers, so practice with Jess and Priya. Tell me your favorite idiom so far!",
+      "text_fr": "Salut {name}, c'est Coach Mike. Rome ne s'est pas faite en un jour, alors sois {patient|patiente} avec les expressions. Choisis une expression chaque jour et dis-la à voix haute. Tu prends de l'assurance à chaque fois. Note tes progrès dans un carnet. L'union fait la force, alors entraîne-toi avec Jess et Priya. Dis-moi ton expression préférée jusqu'ici !",
+      "expected_keywords": [
+        "idiom",
+        "best",
+        "favorite",
+        "cake",
+        "ice",
+        "means",
+        "bullet",
+        "court"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "email",
+    "text_en": "Hi {name}, thanks for the proposal. I read it twice, and I have to be upfront: the price is a bit steep for me right now. The retail market for candles is very competitive, and I just spent a lot on stock, so I'm tightening my belt this month. That said, I see the website as an investment, and business is booming in November. All things considered, I'd love to get the ball rolling before the holidays. Could we split the project in two parts? For instance, you build the store first, and we add the blog later. That way, I don't have to pull the trigger on the whole expense at once. If that works, I can sign on Monday. If it's too tight, no hard feelings, and we'll touch base in the new year. By the way, a friend gave me a tip about you. She said you're worth every penny, and she never hands out compliments. I'd be glad to start this new chapter with Bluebird Studio. Best, Sarah",
+    "text_fr": "Bonjour {name}, merci pour la proposition. Je l'ai lue deux fois, et je dois être franche : le prix est un peu élevé pour moi en ce moment. Le marché de la vente au détail de bougies est très concurrentiel, et je viens de dépenser beaucoup pour mon stock, donc je me serre la ceinture ce mois-ci. Cela dit, je vois le site comme un investissement, et les affaires marchent très fort en novembre. Tout bien considéré, j'aimerais lancer les choses avant les fêtes. Pourrions-nous diviser le projet en deux parties ? Par exemple, vous construisez d'abord la boutique, et nous ajoutons le blog plus tard. Comme ça, je n'ai pas à me décider d'un coup pour toute la dépense. Si ça vous convient, je peux signer lundi. Si c'est trop serré, sans rancune, et nous referons le point au début de l'année. Au fait, une amie m'a donné un conseil à votre sujet. Elle dit que vous valez chaque centime, et elle ne distribue jamais de compliments. Je serais ravie de commencer ce nouveau chapitre avec Bluebird Studio. Cordialement, Sarah",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Que pense Sarah du prix ?",
+        "choices_en": [
+          "It is much too low.",
+          "It is a bit too high for her right now.",
+          "It is perfect."
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Sarah wants to wait until next year to start.",
+        "statement_fr": "Sarah veut attendre l'année prochaine pour commencer.",
+        "answer": false
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "I'm tightening my belt this month.",
+        "question_fr": "Que veut dire Sarah ?",
+        "choices_fr": [
+          "Elle dépense moins ce mois-ci.",
+          "Elle perd du poids.",
+          "Elle achète une ceinture."
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Que propose Sarah pour le projet ?",
+        "choices_en": [
+          "To cancel it.",
+          "To give it to someone else.",
+          "To split it in two parts."
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Sarah's friend says {name} is worth every penny.",
+        "statement_fr": "L'amie de Sarah dit que {name} vaut chaque centime.",
+        "answer": true
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Dis : j'aimerais lancer les choses avant les fêtes.",
+        "accepted_en": [
+          "I'd love to get the ball rolling before the holidays.",
+          "I would love to get the ball rolling before the holidays.",
+          "I'd like to get the ball rolling before the holidays."
+        ]
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "If it's too tight, no hard feelings.",
+        "text_fr": "Si c'est trop serré, sans rancune."
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "We'll touch base in the new year.",
+        "question_fr": "Que veut dire Sarah ?",
+        "choices_fr": [
+          "Ils se reparleront au début de l'année.",
+          "Ils se verront le soir du Nouvel An.",
+          "Ils annuleront le projet."
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "jess",
+    "scenario_en": "You are Jess, {name}'s friend. It is Friday night, and the two of you have just finished studying at a library in Brooklyn. You are tired. You use everyday idioms naturally (call it a day, a piece of cake, break the ice, the ball is in your court), and you explain an idiom in simple English if {name} does not understand it. Keep your lines short.",
+    "tutor_goal_en": "Help {name} understand and use common idioms in a natural chat. {He|She} should use at least three idioms from this chapter, such as 'a piece of cake', 'call it a day', 'break the ice', 'bite the bullet' or 'the ball is in your court'. If {he|she} translates an idiom word for word, show {him|her} the English one gently.",
+    "learner_goal_fr": "Tu discutes avec Jess en sortant de la bibliothèque. Tu glisses des expressions du chapitre dans tes réponses : l'examen était du gâteau, on arrête pour aujourd'hui, comment briser la glace, la balle est dans son camp.",
+    "success_criteria": [
+      "{name} used 'a piece of cake' to talk about something easy",
+      "{name} suggested stopping with 'call it a day'",
+      "{name} used 'break the ice' when talking about the client meeting",
+      "{name} used 'the ball is in his court' or 'bite the bullet'"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Wow, we finally finished! That was a long day. How did the exam go this morning?",
+        "tutor_fr": "Ouf, on a enfin fini ! Quelle longue journée. L'examen de ce matin, ça s'est passé comment ?",
+        "learner_en": "It was a piece of cake! I finished early.",
+        "learner_fr": "C'était du gâteau ! J'ai fini en avance.",
+        "accepted_en": [
+          "It was a piece of cake! I finished early.",
+          "It was a piece of cake!",
+          "It was a piece of cake. I finished early.",
+          "The exam was a piece of cake!",
+          "Honestly, it was a piece of cake."
+        ]
+      },
+      {
+        "tutor_en": "Lucky you! Mine was a nightmare. I'm so tired. Let's call it a day, right?",
+        "tutor_fr": "Tu as de la chance ! Le mien, c'était un cauchemar. Je suis crevée. On s'arrête là, non ?",
+        "learner_en": "Yes, let's call it a day. I'm exhausted too.",
+        "learner_fr": "Oui, on s'arrête là. Je suis {épuisé|épuisée} aussi.",
+        "accepted_en": [
+          "Yes, let's call it a day. I'm exhausted too.",
+          "Yes, let's call it a day.",
+          "Let's call it a day. I'm exhausted too.",
+          "Good idea. Let's call it a day.",
+          "Yes, I think we should call it a day."
+        ]
+      },
+      {
+        "tutor_en": "Before we go: are you ready for Monday? The meeting with the restaurant owner?",
+        "tutor_fr": "Avant de partir : tu es {prêt|prête} pour lundi ? La réunion avec le propriétaire du restaurant ?",
+        "learner_en": "A bit nervous. I don't know how to break the ice.",
+        "learner_fr": "Un peu {stressé|stressée}. Je ne sais pas comment briser la glace.",
+        "accepted_en": [
+          "A bit nervous. I don't know how to break the ice.",
+          "I'm a bit nervous. I don't know how to break the ice.",
+          "I don't know how to break the ice.",
+          "A little nervous. I never know how to break the ice.",
+          "A bit nervous. How do I break the ice?"
+        ]
+      },
+      {
+        "tutor_en": "Easy. Ask about his business. People love talking about it. And what if he says your price costs an arm and a leg?",
+        "tutor_fr": "Facile. Pose-lui des questions sur son restaurant. Les gens adorent en parler. Et s'il dit que ton prix coûte les yeux de la tête ?",
+        "learner_en": "I'll explain that it's an investment. Then the ball is in his court.",
+        "learner_fr": "Je lui expliquerai que c'est un investissement. Ensuite, la balle est dans son camp.",
+        "accepted_en": [
+          "I'll explain that it's an investment. Then the ball is in his court.",
+          "I'll tell him it's an investment. Then the ball is in his court.",
+          "I'll explain that it's an investment.",
+          "Then the ball is in his court.",
+          "I'll say it's an investment, and the ball is in his court."
+        ]
+      },
+      {
+        "tutor_en": "Perfect! You sound ready. Take a deep breath, and just bite the bullet. I'm all ears if you want to practice now.",
+        "tutor_fr": "Parfait ! Tu as l'air {prêt|prête}. Respire à fond et serre les dents. Je suis tout ouïe si tu veux t'entraîner maintenant.",
+        "learner_en": "Thanks. Let's pool our resources and practice tomorrow morning.",
+        "learner_fr": "Merci. Mettons nos ressources en commun et répétons demain matin.",
+        "accepted_en": [
+          "Thanks. Let's pool our resources and practice tomorrow morning.",
+          "Thanks. Let's practice tomorrow morning.",
+          "Let's pool our resources and practice tomorrow.",
+          "Thanks, but I'm exhausted. Let's practice tomorrow morning.",
+          "Thanks. Let's practice tomorrow."
+        ]
+      },
+      {
+        "tutor_en": "Deal. And Priya says she'll bring coffee. She's under the weather, but she wants to help.",
+        "tutor_fr": "Marché conclu. Et Priya dit qu'elle apportera du café. Elle est patraque, mais elle veut aider.",
+        "learner_en": "Sweet! Tell her the first round is on me next time.",
+        "learner_fr": "Super ! Dis-lui que la première tournée est pour moi la prochaine fois.",
+        "accepted_en": [
+          "Sweet! Tell her the first round is on me next time.",
+          "Sweet! The first round is on me next time.",
+          "Tell her the first round is on me next time.",
+          "Great! Tell her the first round is on me.",
+          "Nice! Tell her the first round is on me next time."
+        ]
+      },
+      {
+        "tutor_en": "Will do! Now, go home and get some sleep. See you tomorrow!",
+        "tutor_fr": "Je lui dirai ! Maintenant, rentre chez toi et dors un peu. À demain !",
+        "learner_en": "See you tomorrow, Jess. No pain, no gain!",
+        "learner_fr": "À demain, Jess. On n'a rien sans effort !",
+        "accepted_en": [
+          "See you tomorrow, Jess. No pain, no gain!",
+          "See you tomorrow! No pain, no gain!",
+          "No pain, no gain! See you tomorrow, Jess.",
+          "See you tomorrow, Jess.",
+          "See you tomorrow! No pain, no gain."
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Wow, we finally finished! That was a long day. How did the exam go this morning?",
+        "tutor_fr": "Ouf, on a enfin fini ! Quelle longue journée. L'examen de ce matin, ça s'est passé comment ?",
+        "hint_fr": "Dis que l'examen était du gâteau et que tu as fini en avance.",
+        "accepted_en": [
+          "It was a piece of cake! I finished early.",
+          "It was a piece of cake!",
+          "It was a piece of cake. I finished early.",
+          "The exam was a piece of cake!",
+          "Honestly, it was a piece of cake."
+        ]
+      },
+      {
+        "tutor_en": "Lucky you! Mine was a nightmare. I'm so tired. Let's call it a day, right?",
+        "tutor_fr": "Tu as de la chance ! Le mien, c'était un cauchemar. Je suis crevée. On s'arrête là, non ?",
+        "hint_fr": "Dis oui : vous arrêtez pour aujourd'hui, et tu es {épuisé|épuisée} aussi.",
+        "accepted_en": [
+          "Yes, let's call it a day. I'm exhausted too.",
+          "Yes, let's call it a day.",
+          "Let's call it a day. I'm exhausted too.",
+          "Good idea. Let's call it a day.",
+          "Yes, I think we should call it a day."
+        ]
+      },
+      {
+        "tutor_en": "Before we go: are you ready for Monday? The meeting with the restaurant owner?",
+        "tutor_fr": "Avant de partir : tu es {prêt|prête} pour lundi ? La réunion avec le propriétaire du restaurant ?",
+        "hint_fr": "Dis que tu es un peu {stressé|stressée} et que tu ne sais pas comment briser la glace.",
+        "accepted_en": [
+          "A bit nervous. I don't know how to break the ice.",
+          "I'm a bit nervous. I don't know how to break the ice.",
+          "I don't know how to break the ice.",
+          "A little nervous. I never know how to break the ice.",
+          "A bit nervous. How do I break the ice?"
+        ]
+      },
+      {
+        "tutor_en": "Easy. Ask about his business. People love talking about it. And what if he says your price costs an arm and a leg?",
+        "tutor_fr": "Facile. Pose-lui des questions sur son restaurant. Les gens adorent en parler. Et s'il dit que ton prix coûte les yeux de la tête ?",
+        "hint_fr": "Explique que tu diras au client que c'est un investissement, puis que la balle est dans son camp.",
+        "accepted_en": [
+          "I'll explain that it's an investment. Then the ball is in his court.",
+          "I'll tell him it's an investment. Then the ball is in his court.",
+          "I'll explain that it's an investment.",
+          "Then the ball is in his court.",
+          "I'll say it's an investment, and the ball is in his court."
+        ]
+      },
+      {
+        "tutor_en": "Perfect! You sound ready. Take a deep breath, and just bite the bullet. I'm all ears if you want to practice now.",
+        "tutor_fr": "Parfait ! Tu as l'air {prêt|prête}. Respire à fond et serre les dents. Je suis tout ouïe si tu veux t'entraîner maintenant.",
+        "hint_fr": "Remercie Jess et propose de mettre vos ressources en commun pour répéter demain matin.",
+        "accepted_en": [
+          "Thanks. Let's pool our resources and practice tomorrow morning.",
+          "Thanks. Let's practice tomorrow morning.",
+          "Let's pool our resources and practice tomorrow.",
+          "Thanks, but I'm exhausted. Let's practice tomorrow morning.",
+          "Thanks. Let's practice tomorrow."
+        ]
+      },
+      {
+        "tutor_en": "Deal. And Priya says she'll bring coffee. She's under the weather, but she wants to help.",
+        "tutor_fr": "Marché conclu. Et Priya dit qu'elle apportera du café. Elle est patraque, mais elle veut aider.",
+        "hint_fr": "Dis-lui de prévenir Priya que la première tournée est pour toi la prochaine fois.",
+        "accepted_en": [
+          "Sweet! Tell her the first round is on me next time.",
+          "Sweet! The first round is on me next time.",
+          "Tell her the first round is on me next time.",
+          "Great! Tell her the first round is on me.",
+          "Nice! Tell her the first round is on me next time."
+        ]
+      },
+      {
+        "tutor_en": "Will do! Now, go home and get some sleep. See you tomorrow!",
+        "tutor_fr": "Je lui dirai ! Maintenant, rentre chez toi et dors un peu. À demain !",
+        "hint_fr": "Dis à demain à Jess et termine par « On n'a rien sans effort ! » (no pain, no gain).",
+        "accepted_en": [
+          "See you tomorrow, Jess. No pain, no gain!",
+          "See you tomorrow! No pain, no gain!",
+          "No pain, no gain! See you tomorrow, Jess.",
+          "See you tomorrow, Jess.",
+          "See you tomorrow! No pain, no gain."
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "It costs the eyes of the head.",
+      "right": "It costs an arm and a leg.",
+      "explain_fr": "« Coûter les yeux de la tête » se dit cost an arm and a leg. En anglais, ce sont un bras et une jambe."
+    },
+    {
+      "wrong": "It's raining ropes.",
+      "right": "It's pouring.",
+      "explain_fr": "« Il pleut des cordes » se dit it's pouring. Il existe aussi it's raining cats and dogs, avec des chats et des chiens à la place des cordes."
+    },
+    {
+      "wrong": "I have a cat in the throat.",
+      "right": "I have a frog in my throat.",
+      "explain_fr": "Le chat du français devient une grenouille (frog) en anglais. Et on dit my throat, avec my."
+    },
+    {
+      "wrong": "The ball is in your camp.",
+      "right": "The ball is in your court.",
+      "explain_fr": "« La balle est dans ton camp » se dit the ball is in your court. Le mot court vient du tennis."
+    },
+    {
+      "wrong": "He gave me a rabbit.",
+      "right": "He stood me up.",
+      "explain_fr": "« Poser un lapin » se dit stand someone up. Give a rabbit ne veut rien dire en anglais."
+    },
+    {
+      "wrong": "Let's call a day.",
+      "right": "Let's call it a day.",
+      "explain_fr": "Le it fait partie de l'expression : call it a day. On ne le supprime pas."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "It costs the eyes of the head.",
+      "choices_en": [
+        "It costs an arm and an eye.",
+        "It costs a hand and a leg.",
+        "It costs an arm and a leg."
+      ],
+      "answer": 2,
+      "explain_fr": "« Coûter les yeux de la tête » se dit cost an arm and a leg."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Il pleut des cordes.",
+      "choices_en": [
+        "It's pouring.",
+        "It's raining ropes.",
+        "It's raining strings."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I have a cat in the throat.",
+      "choices_en": [
+        "I have a frog in the throat.",
+        "I have a frog in my throat.",
+        "I have a cat in my throat."
+      ],
+      "answer": 1,
+      "explain_fr": "Le chat du français devient une grenouille en anglais : a frog in my throat."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "sensible",
+      "choices_fr": [
+        "sensible, délicat",
+        "sensuel",
+        "raisonnable"
+      ],
+      "answer": 2,
+      "explain_fr": "Sensible veut dire « raisonnable ». Pour « sensible », dis sensitive."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "La balle est dans ton camp.",
+      "choices_en": [
+        "The ball is in your camp.",
+        "The ball is in your court.",
+        "The ball is in your field."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "He gave me a rabbit.",
+      "choices_en": [
+        "He put me a rabbit.",
+        "He gave me up.",
+        "He stood me up."
+      ],
+      "answer": 2,
+      "explain_fr": "« Poser un lapin » se dit stand someone up."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "rude",
+      "choices_fr": [
+        "dur, difficile",
+        "impoli, grossier",
+        "simple, naïf"
+      ],
+      "answer": 1,
+      "explain_fr": "Rude veut dire « impoli ». Pour « rude » au sens de « dur », dis harsh ou tough."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Elle a vendu la mèche.",
+      "choices_en": [
+        "She sold the wick.",
+        "She spilled the beans.",
+        "She sold the beans."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Let's call a day.",
+      "choices_en": [
+        "Let's call it a day.",
+        "Let's call it day.",
+        "Let's calling a day."
+      ],
+      "answer": 0,
+      "explain_fr": "Le it fait partie de l'expression : call it a day."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "deception",
+      "choices_fr": [
+        "tromperie",
+        "déception",
+        "décision"
+      ],
+      "answer": 0,
+      "explain_fr": "Deception veut dire « tromperie ». Pour « déception », dis disappointment."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis un peu patraque.",
+      "choices_en": [
+        "I'm a bit under the rain.",
+        "I'm a bit below the weather.",
+        "I'm a bit under the weather."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "It was a piece from cake.",
+      "choices_en": [
+        "It was a piece of cake.",
+        "It was a part from cake.",
+        "It was a slice from cake."
+      ],
+      "answer": 0,
+      "explain_fr": "Dans a piece of cake, on emploie of. Les mots ne changent pas."
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte ta journée en utilisant au moins trois expressions du chapitre : break the ice, a piece of cake, call it a day ou d'autres. Dis aussi ce que chacune veut dire.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Let's call it a day.",
+      "question_fr": "Que propose cette personne ?",
+      "choices_fr": [
+        "D'arrêter pour aujourd'hui.",
+        "De continuer toute la nuit.",
+        "D'appeler quelqu'un demain."
+      ],
+      "answer": 0
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "It was a piece of cake.",
+      "choices_fr": [
+        "C'était délicieux.",
+        "C'était trop long.",
+        "C'était très facile."
+      ],
+      "answer": 2
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Priya is feeling a bit under the weather.",
+      "statement_fr": "Priya est un peu patraque.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "The first meeting with a client is easy for {name}.",
+      "statement_fr": "La première réunion avec un client est facile pour {name}.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "The ball is in your court."
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "I'm all ears."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "It cost an arm and a leg.",
+      "gap": "cost",
+      "choices_en": [
+        "cost",
+        "coast",
+        "cut"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "stress",
+      "heard": "a record",
+      "other": "to record"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis que l'examen était très facile.",
+      "accepted_en": [
+        "It was a piece of cake.",
+        "The exam was a piece of cake.",
+        "That test was a piece of cake."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Propose d'arrêter pour aujourd'hui.",
+      "accepted_en": [
+        "Let's call it a day.",
+        "Let's call it a day, guys.",
+        "I think we should call it a day."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "I don't know how to break the ice.",
+      "text_fr": "Je ne sais pas comment briser la glace."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Ton ami te raconte une histoire invraisemblable. Dis-lui qu'il te fait marcher.",
+      "accepted_en": [
+        "Are you pulling my leg?",
+        "You're pulling my leg!",
+        "Come on, you're pulling my leg."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu as fait ton offre. Dis que c'est maintenant au client de décider.",
+      "accepted_en": [
+        "Now the ball is in his court.",
+        "Now the ball is in her court.",
+        "The ball is in their court now."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "It cost an arm and a leg.",
+      "text_fr": "Ça a coûté les yeux de la tête."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Ton ami hésite à te raconter quelque chose. Dis-lui que tu l'écoutes.",
+      "accepted_en": [
+        "I'm all ears.",
+        "Go ahead, I'm all ears.",
+        "Okay, I'm all ears."
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "a piece of cake",
+          "fr": "du gâteau, très facile"
+        },
+        {
+          "en": "under the weather",
+          "fr": "patraque"
+        },
+        {
+          "en": "bite the bullet",
+          "fr": "serrer les dents"
+        },
+        {
+          "en": "all ears",
+          "fr": "tout ouïe"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "une dépense",
+      "choices_en": [
+        "a spend",
+        "an expense",
+        "an expend"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "sensible",
+      "choices_fr": [
+        "raisonnable",
+        "sensible, délicat",
+        "sensuel"
+      ],
+      "answer": 0,
+      "explain_fr": "Sensible veut dire « raisonnable ». Pour « sensible », dis sensitive."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "un marché très concurrentiel",
+      "choices_en": [
+        "a very competitive market",
+        "a very competition market",
+        "a very concurrent market"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "strength",
+          "fr": "force, point fort"
+        },
+        {
+          "en": "weakness",
+          "fr": "faiblesse, point faible"
+        },
+        {
+          "en": "rent",
+          "fr": "loyer"
+        },
+        {
+          "en": "investment",
+          "fr": "investissement"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "deception",
+      "choices_fr": [
+        "déception",
+        "décision",
+        "tromperie"
+      ],
+      "answer": 2,
+      "explain_fr": "Deception veut dire « tromperie ». Pour « déception », dis disappointment."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "un aller-retour",
+      "choices_en": [
+        "a go and back",
+        "a round trip",
+        "a return around"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Elle a brisé la glace avec une blague.",
+      "answer_en": "She broke the ice with a joke."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "La balle est dans ton camp maintenant.",
+      "answer_en": "The ball is in your court now."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "She bit the bullet and called him.",
+      "gap": "bit",
+      "choices_en": [
+        "bite",
+        "bit",
+        "bitten"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "Let's call a day.",
+      "choices_en": [
+        "Let's call it a day.",
+        "Let's call it day.",
+        "Let's calling a day."
+      ],
+      "answer": 0,
+      "explain_fr": "Le it fait partie de l'expression : call it a day."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "The ball is in your camp.",
+      "choices_en": [
+        "The ball is in you court.",
+        "The ball is on your camp.",
+        "The ball is in your court."
+      ],
+      "answer": 2,
+      "explain_fr": "« Dans ton camp » donne in your court en anglais."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis patraque depuis une semaine.",
+      "choices_en": [
+        "I'm under the weather since a week.",
+        "I've been under the weather for a week.",
+        "I was under the weather since a week."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "It costs the eyes of the head.",
+      "choices_en": [
+        "It costs an arm and an eye.",
+        "It costs an arm and a leg.",
+        "It costs a hand and a leg."
+      ],
+      "answer": 1,
+      "explain_fr": "« Coûter les yeux de la tête » se dit cost an arm and a leg."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Elle a vendu la mèche.",
+      "choices_en": [
+        "She spilled the bean.",
+        "She spill the beans.",
+        "She spilled the beans."
+      ],
+      "answer": 2
+    }
+  ],
+  "culture_fr": "Beaucoup d'expressions anglaises viennent du sport : the ball is in your court vient du tennis, et touch base vient du baseball. À New York, le baseball est partout, alors tu entendras aussi hit it out of the park (réussir un coup de maître) ou throw someone a curveball (prendre quelqu'un par surprise). Quand tu ne comprends pas une expression, demande What does that mean? Les New-Yorkais adorent les expliquer.",
+  "tip_ids": [
+    "tip-break-leg-273",
+    "tip-piece-cake-274"
+  ],
+  "mission_ids": []
+}

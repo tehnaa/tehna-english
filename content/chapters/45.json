@@ -1,0 +1,1773 @@
+{
+  "number": 45,
+  "level": "B2",
+  "title_fr": "L'entretien d'embauche",
+  "title_en": "Job interview",
+  "can_do_fr": "Je sais réussir un entretien d'embauche : me présenter, raconter une expérience avec la méthode STAR, poser mes questions",
+  "vocab": [
+    "experience",
+    "employer",
+    "qualification",
+    "wage",
+    "department",
+    "duty",
+    "mission",
+    "flexible",
+    "cope",
+    "negotiate",
+    "accomplish",
+    "concentrate",
+    "venture",
+    "resign",
+    "adviser",
+    "contact",
+    "helpful",
+    "patient",
+    "initially",
+    "website",
+    "dear",
+    "award",
+    "competitor",
+    "procedure",
+    "combination",
+    "enable",
+    "enter",
+    "deposit",
+    "cancel",
+    "genuine",
+    "grow",
+    "strong",
+    "technique",
+    "isolate",
+    "error",
+    "capture",
+    "imagine",
+    "selection",
+    "badly",
+    "sharp",
+    "soft"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Sarah",
+        "persona_id": "sarah",
+        "voice": "af_sarah"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Sarah",
+        "en": "Hi {name}, thanks for coming in. Please, have a seat. Did you find us okay?",
+        "fr": "Bonjour {name}, merci d'être {venu|venue}. Asseyez-vous, je vous en prie. Vous nous avez trouvés sans problème ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Yes, no problem at all. Thanks for having me. I've been looking forward to this.",
+        "fr": "Oui, aucun problème. Merci de me recevoir. J'avais hâte."
+      },
+      {
+        "speaker": "Sarah",
+        "en": "Great. I know your work, and I've read your resume, but I'd like to hear it from you. Tell me a little about yourself.",
+        "fr": "Parfait. Je connais votre travail et j'ai lu votre CV, mais j'aimerais l'entendre de votre bouche. Parlez-moi un peu de vous."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Sure. I'm a business student from France, and I'm spending a year in New York. I work part-time at Bluebird Studio, a small web agency in Brooklyn. It's a young venture, and I build websites for local businesses.",
+        "fr": "Bien sûr. Je suis {étudiant|étudiante} en commerce, je viens de France, et je passe un an à New York. Je travaille à temps partiel chez Bluebird Studio, une petite agence web à Brooklyn. C'est une jeune entreprise, et je crée des sites pour des commerces locaux."
+      },
+      {
+        "speaker": "Sarah",
+        "en": "Interesting. Let's start with a classic. Tell me about a time when you handled a difficult client.",
+        "fr": "Intéressant. Commençons par un classique. Parlez-moi d'une fois où vous avez géré un client difficile."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Sure. Last spring, a bakery owner needed a new website in one week for her big sale. My task was to launch it on time without losing quality. I worked evenings, sent her a draft every day, and cut the features she didn't need. The site went live on Friday, and her online orders went up by forty percent.",
+        "fr": "Bien sûr. Au printemps dernier, une boulangère avait besoin d'un nouveau site en une semaine pour sa grande vente. Ma mission était de le lancer à temps sans sacrifier la qualité. J'ai travaillé le soir, je lui ai envoyé un brouillon chaque jour et j'ai supprimé les fonctions dont elle n'avait pas besoin. Le site est passé en ligne le vendredi, et ses commandes en ligne ont augmenté de quarante pour cent."
+      },
+      {
+        "speaker": "Sarah",
+        "en": "That's impressive. What would you say is your biggest weakness?",
+        "fr": "C'est impressionnant. Quelle serait votre plus grande faiblesse, selon vous ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "I used to say yes to every request, even when the deadline was unrealistic. Now I set clear deadlines before I accept a project, and I'm learning to say no politely.",
+        "fr": "J'avais l'habitude de dire oui à toutes les demandes, même quand le délai n'était pas réaliste. Maintenant, je fixe des délais clairs avant d'accepter un projet, et j'apprends à dire non poliment."
+      },
+      {
+        "speaker": "Sarah",
+        "en": "Good answer. Now, why this company? And where do you see yourself in five years?",
+        "fr": "Bonne réponse. Maintenant, pourquoi notre entreprise ? Et où vous voyez-vous dans cinq ans ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "I have a genuine interest in your brand, and I'd love to learn from a real team. In five years, I'd like to lead projects myself, and maybe help an agency like Bluebird Studio grow.",
+        "fr": "Je m'intéresse sincèrement à votre marque, et j'aimerais beaucoup apprendre auprès d'une vraie équipe. Dans cinq ans, j'aimerais diriger des projets moi-même, et peut-être aider une agence comme Bluebird Studio à grandir."
+      },
+      {
+        "speaker": "Sarah",
+        "en": "I like your ambition. Do you have any questions for us?",
+        "fr": "J'aime votre ambition. Avez-vous des questions pour nous ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Yes, two. What does a typical week look like on the team? And what are the next steps in the process?",
+        "fr": "Oui, deux. À quoi ressemble une semaine type dans l'équipe ? Et quelles sont les prochaines étapes du processus ?"
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Tell me about a time when you handled a difficult client.",
+      "question_fr": "Que demande Sarah ?",
+      "choices_fr": [
+        "De raconter une fois où {il|elle} a géré un client difficile",
+        "De décrire son client idéal",
+        "De dire combien {il|elle} gagne"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} is a business student.",
+      "statement_fr": "{name} est {étudiant|étudiante} en commerce.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Her online orders went up by forty percent.",
+      "question_fr": "Quel a été le résultat pour la cliente ?",
+      "choices_fr": [
+        "Ses commandes ont baissé de 40 %.",
+        "Le site est arrivé trop tard.",
+        "Ses commandes en ligne ont augmenté de 40 %."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} used to say no to every request.",
+      "statement_fr": "{name} disait non à toutes les demandes.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Do you have any questions for us?",
+      "question_fr": "Que demande Sarah à la fin ?",
+      "choices_fr": [
+        "Si {name} a des questions à poser",
+        "Si {name} peut commencer demain",
+        "Combien {name} veut gagner"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "In five years, {name} wants to lead projects.",
+      "statement_fr": "Dans cinq ans, {name} veut diriger des projets.",
+      "answer": true
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} found the office without any problem.",
+      "statement_fr": "{name} a trouvé le bureau sans aucun problème.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Sarah has not read {name}'s resume.",
+      "statement_fr": "Sarah n'a pas lu le CV de {name}.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} works at a web agency called Bluebird Studio.",
+      "statement_fr": "{name} travaille dans une agence web appelée Bluebird Studio.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The bakery owner needed her website in one month.",
+      "statement_fr": "La boulangère avait besoin de son site en un mois.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} sent the client a draft every day.",
+      "statement_fr": "{name} a envoyé un brouillon à la cliente chaque jour.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The website went live on Monday.",
+      "statement_fr": "Le site est passé en ligne le lundi.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} now sets clear deadlines before accepting a project.",
+      "statement_fr": "{name} fixe maintenant des délais clairs avant d'accepter un projet.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} has a genuine interest in Sarah's brand.",
+      "statement_fr": "{name} s'intéresse sincèrement à la marque de Sarah.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What does a typical week look like on the team?",
+      "question_fr": "Que demande {name} ?",
+      "choices_fr": [
+        "Combien de semaines de vacances {il|elle} aura",
+        "À quoi ressemble une semaine type dans l'équipe",
+        "Quel est le salaire de l'équipe"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm learning to say no politely.",
+      "question_fr": "Que dit {name} ?",
+      "choices_fr": [
+        "{Il|Elle} refuse tous les projets.",
+        "{Il|Elle} ne veut plus travailler le soir.",
+        "{Il|Elle} apprend à dire non poliment."
+      ],
+      "answer": 2
+    }
+  ],
+  "chunks": [
+    {
+      "en": "Thanks for having me.",
+      "fr": "Merci de me recevoir.",
+      "note_fr": "Se dit au début d'un entretien ou d'une visite. C'est plus naturel que Thanks for inviting me."
+    },
+    {
+      "en": "Tell me a little about yourself.",
+      "fr": "Parlez-moi un peu de vous.",
+      "note_fr": "C'est presque toujours la première question. Réponds en trente secondes : qui tu es, ce que tu fais, pourquoi tu es là."
+    },
+    {
+      "en": "Tell me about a time when you handled a difficult client.",
+      "fr": "Parlez-moi d'une fois où vous avez géré un client difficile.",
+      "note_fr": "Question classique d'entretien. Seule la fin change selon le poste. Réponds avec la méthode STAR."
+    },
+    {
+      "en": "My task was to launch it on time.",
+      "fr": "Ma mission était de le lancer à temps.",
+      "note_fr": "Task veut dire « tâche, mission ». C'est la deuxième étape de la méthode STAR."
+    },
+    {
+      "en": "As a result, her orders went up by forty percent.",
+      "fr": "Résultat : ses commandes ont augmenté de quarante pour cent.",
+      "note_fr": "As a result introduit la dernière étape. Un chiffre rend ton histoire plus crédible."
+    },
+    {
+      "en": "What would you say is your biggest weakness?",
+      "fr": "Quelle serait votre plus grande faiblesse ?",
+      "note_fr": "Choisis un vrai défaut, puis dis ce que tu fais pour l'améliorer."
+    },
+    {
+      "en": "I'm a quick learner.",
+      "fr": "J'apprends vite.",
+      "note_fr": "Phrase classique pour parler de tes points forts. Ajoute un exemple pour qu'elle soit crédible."
+    },
+    {
+      "en": "Where do you see yourself in five years?",
+      "fr": "Où vous voyez-vous dans cinq ans ?",
+      "note_fr": "Pas besoin d'un plan exact. Montre que tu veux apprendre et grandir dans le poste."
+    },
+    {
+      "en": "Do you have any questions for us?",
+      "fr": "Avez-vous des questions pour nous ?",
+      "note_fr": "Réponds toujours oui. Prépare deux questions avant l'entretien."
+    },
+    {
+      "en": "What are the next steps in the process?",
+      "fr": "Quelles sont les prochaines étapes du processus ?",
+      "note_fr": "Question idéale à la fin d'un entretien. Elle montre ton intérêt."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "Thanks for having me.",
+      "text_fr": "Merci de me recevoir."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Thanks for having me.",
+      "choices_fr": [
+        "Merci de m'avoir {invité|invitée} à dîner.",
+        "Merci de me recevoir.",
+        "Merci de m'avoir {attendu|attendue}."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Remercie la recruteuse de te recevoir.",
+      "accepted_en": [
+        "Thanks for having me.",
+        "Thank you for having me.",
+        "Thanks for seeing me.",
+        "Thank you for taking the time to meet me."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Parlez-moi un peu de vous.",
+      "choices_en": [
+        "Tell me a little about yourself.",
+        "Say me a little about you.",
+        "Tell to me a little of yourself."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Tell me a little about yourself.",
+      "text_fr": "Parlez-moi un peu de vous."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Tell me about a time when you handled a difficult client.",
+      "choices_fr": [
+        "Parlez-moi d'une fois où vous avez géré un client difficile.",
+        "Parlez-moi du temps que vous avez passé avec ce client.",
+        "Dites-moi pourquoi ce client est parti."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : ma mission était de lancer le site à temps.",
+      "accepted_en": [
+        "My task was to launch the site on time.",
+        "My task was to launch the website on time.",
+        "My job was to launch the site on time.",
+        "My goal was to launch the site on time."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Résultat : ses commandes ont augmenté de quarante pour cent.",
+      "choices_en": [
+        "As a result, her orders went up of forty percent.",
+        "In result, her orders went up by forty percent.",
+        "As a result, her orders went up by forty percent."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "As a result, her orders went up by forty percent.",
+      "text_fr": "Résultat : ses commandes ont augmenté de quarante pour cent."
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "a draft",
+          "fr": "un brouillon"
+        },
+        {
+          "en": "a deadline",
+          "fr": "une date limite"
+        },
+        {
+          "en": "a weakness",
+          "fr": "une faiblesse"
+        },
+        {
+          "en": "a quick learner",
+          "fr": "quelqu'un qui apprend vite"
+        }
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Quelle serait votre plus grande faiblesse ?",
+      "choices_en": [
+        "What would you say is your most big weakness?",
+        "What would you say is your biggest weakness?",
+        "What is your weakness the biggest?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu apprends vite.",
+      "accepted_en": [
+        "I'm a quick learner.",
+        "I'm a fast learner.",
+        "I learn quickly.",
+        "I learn fast.",
+        "I pick things up quickly."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm a quick learner.",
+      "choices_fr": [
+        "Je suis {un|une} élève {pressé|pressée}.",
+        "J'apprends vite.",
+        "Je lis rapidement."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Où vous voyez-vous dans cinq ans ?",
+      "choices_en": [
+        "Where do you see yourself in five years?",
+        "Where do you look yourself in five years?",
+        "Where you see yourself in five years?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Where do you see yourself in five years?",
+      "text_fr": "Où vous voyez-vous dans cinq ans ?"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : dans cinq ans, j'aimerais diriger des projets.",
+      "accepted_en": [
+        "In five years, I'd like to lead projects.",
+        "In five years, I'd like to lead my own projects.",
+        "I'd like to lead projects in five years.",
+        "In five years, I hope to be leading projects."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Do you have any questions for us?",
+      "question_fr": "Que demande la recruteuse ?",
+      "choices_fr": [
+        "Si tu veux un autre café",
+        "Si tu as déjà travaillé ici",
+        "Si tu as des questions à poser"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "La recruteuse te demande si tu as des questions. Demande les prochaines étapes.",
+      "accepted_en": [
+        "What are the next steps in the process?",
+        "What are the next steps?",
+        "Yes. What are the next steps?",
+        "What happens next?"
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Do you have any questions for us?",
+          "fr": "Avez-vous des questions pour nous ?"
+        },
+        {
+          "en": "What are the next steps in the process?",
+          "fr": "Quelles sont les prochaines étapes du processus ?"
+        },
+        {
+          "en": "Where do you see yourself in five years?",
+          "fr": "Où vous voyez-vous dans cinq ans ?"
+        },
+        {
+          "en": "Thanks for having me.",
+          "fr": "Merci de me recevoir."
+        }
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Quelles sont les prochaines étapes du processus ?",
+      "choices_en": [
+        "What is the next steps in the process?",
+        "What are the next steps in the process?",
+        "What are the next step in the process?"
+      ],
+      "answer": 1
+    }
+  ],
+  "pattern": {
+    "title_fr": "Raconter une expérience : la méthode STAR",
+    "explain_fr": "Quand on te demande « Tell me about a time when... », raconte en quatre temps : Situation (le contexte, en une phrase), Task (ce que tu devais faire), Action (ce que toi, tu as fait) et Result (ce qui a changé, si possible avec un chiffre). Mets tout au passé et dis I pour l'action, même si tu travaillais en équipe.",
+    "examples": [
+      {
+        "en": "Last spring, a bakery owner needed a new website in one week.",
+        "fr": "Situation : au printemps dernier, une boulangère avait besoin d'un nouveau site en une semaine."
+      },
+      {
+        "en": "My task was to launch it before her big sale.",
+        "fr": "Tâche : ma mission était de le lancer avant sa grande vente."
+      },
+      {
+        "en": "I worked evenings and sent her a draft every day.",
+        "fr": "Action : j'ai travaillé le soir et je lui ai envoyé un brouillon chaque jour."
+      },
+      {
+        "en": "As a result, her online orders went up by forty percent.",
+        "fr": "Résultat : ses commandes en ligne ont augmenté de quarante pour cent."
+      },
+      {
+        "en": "Tell me about a time when you solved a problem.",
+        "fr": "Parlez-moi d'une fois où vous avez résolu un problème."
+      },
+      {
+        "en": "I isolated the error myself, so the client never noticed.",
+        "fr": "Action : j'ai isolé l'erreur moi-même, donc le client ne s'est jamais aperçu de rien."
+      },
+      {
+        "en": "Initially, the client wanted ten pages, but I negotiated a smaller plan.",
+        "fr": "Au départ, le client voulait dix pages, mais j'ai négocié un plan plus petit."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Au printemps dernier, un client avait besoin d'un site.",
+      "answer_en": "Last spring, a client needed a website."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "My task was to launch it before her big sale.",
+      "gap": "task",
+      "choices_en": [
+        "tax",
+        "test",
+        "task"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : ma mission était de réduire les coûts.",
+      "accepted_en": [
+        "My task was to reduce the costs.",
+        "My task was to cut costs.",
+        "My task was to reduce costs.",
+        "My job was to reduce the costs.",
+        "My goal was to cut the costs."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai travaillé le soir et j'ai envoyé un brouillon chaque jour.",
+      "choices_en": [
+        "I worked evenings and sent a draft every day.",
+        "I work evenings and sent a draft every day.",
+        "I worked evenings and send a draft every day."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Last year, I am working on a bakery website.",
+      "choices_en": [
+        "Last year, I work on a bakery website.",
+        "Last year, I have worked on a bakery website.",
+        "Last year, I worked on a bakery website."
+      ],
+      "answer": 2,
+      "explain_fr": "Avec Last year, on raconte au passé : I worked. Pas de I am working ni de I have worked."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Résultat : les ventes ont augmenté de trente pour cent.",
+      "answer_en": "As a result, sales went up by thirty percent."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "As a result, sales went up by thirty percent.",
+      "gap": "result",
+      "choices_en": [
+        "result",
+        "resolve",
+        "response"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : au début, le client voulait dix pages.",
+      "accepted_en": [
+        "Initially, the client wanted ten pages.",
+        "At first, the client wanted ten pages.",
+        "In the beginning, the client wanted ten pages.",
+        "The client initially wanted ten pages."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai isolé l'erreur moi-même.",
+      "choices_en": [
+        "I isolate the error myself.",
+        "I isolated the error myself.",
+        "I isolating the error myself."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I have solved the problem last week.",
+      "choices_en": [
+        "I solve the problem last week.",
+        "I was solved the problem last week.",
+        "I solved the problem last week."
+      ],
+      "answer": 2,
+      "explain_fr": "Avec un moment précis (last week), on raconte au passé : I solved."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "J'ai négocié un nouveau délai avec le client.",
+      "answer_en": "I negotiated a new deadline with the client."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I negotiated a new deadline with the client.",
+      "gap": "negotiated",
+      "choices_en": [
+        "negotiate",
+        "negotiated",
+        "negotiating"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'ai redessiné le site pour capter la personnalité de sa marque.",
+      "accepted_en": [
+        "I redesigned the site to capture her brand's personality.",
+        "I redesigned the website to capture her brand's personality.",
+        "I redesigned the site to capture the personality of her brand.",
+        "I redesigned the site to capture her brand's identity."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je me suis {occupé|occupée} de tout le contact avec le client.",
+      "choices_en": [
+        "I handled all the contact with the client.",
+        "I handled all the contact to the client.",
+        "I handled all the contact from the client."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "My task was reduce the costs.",
+      "choices_en": [
+        "My task was to reduce the costs.",
+        "My task was reducing to the costs.",
+        "My task was for reduce the costs."
+      ],
+      "answer": 0,
+      "explain_fr": "Après My task was, on met to + verbe : my task was to reduce."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "J'ai dépassé les objectifs qu'on m'avait fixés.",
+      "answer_en": "I exceeded the goals they had set for me."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'ai accompli tous mes objectifs.",
+      "accepted_en": [
+        "I accomplished all my goals.",
+        "I accomplished all of my goals.",
+        "I accomplished every goal.",
+        "I achieved all my goals."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Quand le client a annulé, j'ai proposé une autre date.",
+      "choices_en": [
+        "When the client canceled, I suggest another date.",
+        "When the client cancels, I suggested another date.",
+        "When the client canceled, I suggested another date."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I lead the project and we finished early.",
+      "choices_en": [
+        "I lead the project, and we finish early.",
+        "I led the project, and we finished early.",
+        "I leaded the project, and we finished early."
+      ],
+      "answer": 1,
+      "explain_fr": "Lead est irrégulier : le passé est led. Et toute l'histoire reste au passé."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "J'ai étudié les concurrents de la cliente.",
+      "answer_en": "I studied the client's competitors."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Last spring, a client needed a new website.",
+      "gap": "needed",
+      "choices_en": [
+        "need",
+        "needed",
+        "needs"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'ai créé une procédure simple pour tester le site.",
+      "accepted_en": [
+        "I created a simple procedure to test the site.",
+        "I created a simple procedure for testing the site.",
+        "I wrote a simple procedure to test the website.",
+        "I set up a simple procedure to test the site."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Mon outil permet à la cliente de modifier son site.",
+      "choices_en": [
+        "My tool enables the client to update her site.",
+        "My tool enables the client updating her site.",
+        "My tool enables to the client to update her site."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'ai demandé un acompte avant de commencer.",
+      "accepted_en": [
+        "I asked for a deposit before I started.",
+        "I asked for a deposit before starting.",
+        "I asked for a deposit before I began.",
+        "I asked for a deposit up front."
+      ]
+    }
+  ],
+  "sound": {
+    "contrast_id": "ed",
+    "tip_fr": "Dans une histoire STAR, tu parles au passé, donc tu prononces beaucoup de -ed. Après un son sourd (p, k, ch, s, f), il se dit t : worked, launched, increased. Après un son voisé ou une voyelle (b, g, l, n, m, v, r), il se dit d : managed, solved, handled. Après t ou d, il ajoute une syllabe « id » : started, needed, decided.",
+    "words": [
+      "worked",
+      "launched",
+      "increased",
+      "managed",
+      "solved",
+      "handled",
+      "started",
+      "decided",
+      "needed"
+    ],
+    "sentences": [
+      "I worked evenings and launched the site on time.",
+      "I managed the project and solved the problem.",
+      "We started late, but I decided to finish it.",
+      "The client needed a draft, so I handled it myself."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "Thanks for having me.",
+      "natural": "Thanks fer havin' me.",
+      "tip_fr": "For devient « fer » et le g de having tombe : on entend « havin' »."
+    },
+    {
+      "careful": "Do you have any questions?",
+      "natural": "D'ya have any questions?",
+      "tip_fr": "Do you se réduit en « d'ya »."
+    },
+    {
+      "careful": "I'm going to be honest.",
+      "natural": "I'm gonna be honest.",
+      "tip_fr": "Going to devient « gonna » à l'oral, même dans un entretien détendu."
+    },
+    {
+      "careful": "I had to learn it myself.",
+      "natural": "I hadta learn it myself.",
+      "tip_fr": "Had to se dit « hadta »."
+    },
+    {
+      "careful": "I have a lot of experience.",
+      "natural": "I have a lotta experience.",
+      "tip_fr": "A lot of devient « a lotta »."
+    },
+    {
+      "careful": "Could you repeat that?",
+      "natural": "Couldja repeat that?",
+      "tip_fr": "Could you se colle en « couldja ». Parfait pour faire répéter une question."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "On te demande tes points forts. Dis que ta plus grande qualité, c'est la communication.",
+      "accepted_en": [
+        "My strongest skill is communication.",
+        "My greatest strength is communication.",
+        "I'd say my strongest skill is communication.",
+        "I'm strong at communication."
+      ]
+    },
+    {
+      "prompt_fr": "On te dit « Tell me a little about yourself. » Présente-toi en une phrase : {étudiant|étudiante} en commerce qui travaille dans une petite agence web.",
+      "accepted_en": [
+        "I'm a business student, and I work at a small web agency.",
+        "I'm a business student, and I work for a small web agency.",
+        "I study business, and I work at a small web agency called Bluebird Studio.",
+        "I'm a business student, and I work part-time at a small web agency."
+      ]
+    },
+    {
+      "prompt_fr": "On te demande de raconter une fois où tu as résolu un problème. Pose la situation : l'an dernier, un client voulait un site en une semaine.",
+      "accepted_en": [
+        "Last year, a client needed a website in one week.",
+        "Last year, a client wanted a website in a week.",
+        "Last year, I had a client who needed a site in one week.",
+        "Last year, a client wanted a site in one week."
+      ]
+    },
+    {
+      "prompt_fr": "Continue ton histoire : ta tâche était de lancer le site avant la vente.",
+      "accepted_en": [
+        "My task was to launch the site before the sale.",
+        "My job was to launch the website before the sale.",
+        "I had to launch the site before the sale.",
+        "My goal was to launch the site before the sale."
+      ]
+    },
+    {
+      "prompt_fr": "Dis ce que tu as fait toi-même : tu as travaillé le soir et tu as envoyé un brouillon chaque jour.",
+      "accepted_en": [
+        "I worked evenings and sent a draft every day.",
+        "I worked in the evenings and sent her a draft every day.",
+        "I worked evenings, and I sent a draft every day.",
+        "I worked at night and sent a draft each day."
+      ]
+    },
+    {
+      "prompt_fr": "Termine ton histoire avec le résultat : les commandes ont augmenté de quarante pour cent.",
+      "accepted_en": [
+        "As a result, orders went up by forty percent.",
+        "As a result, her orders increased by forty percent.",
+        "The result was a forty percent increase in orders.",
+        "In the end, orders went up by forty percent."
+      ]
+    },
+    {
+      "prompt_fr": "La recruteuse demande ton plus grand défaut. Réponds : tu disais oui à tout, mais maintenant tu fixes des délais.",
+      "accepted_en": [
+        "I used to say yes to everything, but now I set clear deadlines.",
+        "I used to say yes to everything. Now I set clear deadlines.",
+        "I used to accept everything, but now I set clear deadlines.",
+        "I said yes to everything before, but now I set clear deadlines."
+      ]
+    },
+    {
+      "prompt_fr": "On te demande où tu te vois dans cinq ans. Dis que tu aimerais diriger des projets.",
+      "accepted_en": [
+        "In five years, I'd like to lead projects.",
+        "I'd like to lead my own projects in five years.",
+        "I see myself leading projects in five years.",
+        "In five years, I hope to be leading projects."
+      ]
+    },
+    {
+      "prompt_fr": "Tu n'as pas compris la question. Demande poliment de la répéter.",
+      "accepted_en": [
+        "Could you repeat the question, please?",
+        "Sorry, could you repeat that?",
+        "Could you say that again, please?",
+        "Sorry, I didn't catch that. Could you repeat it?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu as besoin d'un moment pour réfléchir à ta réponse.",
+      "accepted_en": [
+        "That's a good question. Let me think for a second.",
+        "Let me think about that for a moment.",
+        "Good question. Give me a second.",
+        "Let me think for a second."
+      ]
+    },
+    {
+      "prompt_fr": "La recruteuse demande si tu as des questions. Demande les prochaines étapes.",
+      "accepted_en": [
+        "Yes. What are the next steps?",
+        "What are the next steps in the process?",
+        "Yes, what are the next steps?",
+        "Yes, I do. What are the next steps?"
+      ]
+    },
+    {
+      "prompt_fr": "L'entretien est fini. Dis au revoir poliment en disant que tu as hâte d'avoir des nouvelles.",
+      "accepted_en": [
+        "Thank you for your time. I look forward to hearing from you.",
+        "Thanks again. I look forward to hearing from you.",
+        "Thank you so much. I look forward to hearing from you.",
+        "Thanks for your time. I look forward to hearing from you."
+      ]
+    }
+  ],
+  "dictation": [
+    "My team won an award for the best student project.",
+    "I have two years of experience in web design.",
+    "I'm a quick learner, and I'm very flexible.",
+    "I handled all the contact with the client myself.",
+    "I'm patient with clients, and I have a sharp eye for detail.",
+    "My previous employer offered me a higher wage, but I wanted to learn.",
+    "I resigned because I wanted a new challenge.",
+    "I can cope with stress, and I concentrate well under pressure.",
+    "My mission is to help small businesses grow online.",
+    "I use a simple technique to stay organized: one list per day.",
+    "Soft skills matter as much as technical skills.",
+    "I look forward to hearing from you."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "sarah",
+      "text_en": "Hi {name}, it's Sarah. Thank you again for coming in on Tuesday. The team really liked you. I have one more question before we decide. Imagine a client changes the brief on the last day. How would you handle it? Use the STAR method if you can, and call me back!",
+      "text_fr": "Salut {name}, c'est Sarah. Merci encore d'être {venu|venue} mardi. L'équipe vous a beaucoup {aimé|aimée}. J'ai une dernière question avant de décider. Imaginez qu'un client change le cahier des charges le dernier jour. Comment réagiriez-vous ? Utilisez la méthode STAR si vous pouvez, et rappelez-moi !",
+      "expected_keywords": [
+        "client",
+        "talk",
+        "explain",
+        "negotiate",
+        "plan",
+        "deadline",
+        "call",
+        "priorities"
+      ]
+    },
+    {
+      "persona_id": "mike",
+      "text_en": "Hey {name}, Coach Mike here. Big day tomorrow! Arrive ten minutes early, smile, and say I instead of we. They want to know what you did. If you need a reference, ask your adviser at school. Now tell me out loud: what is your best story for Tell me about a time when? Use four steps!",
+      "text_fr": "Salut {name}, c'est Coach Mike. Grand jour demain ! Arrive dix minutes en avance, souris, et dis I plutôt que we. Ils veulent savoir ce que toi, tu as fait. Si tu as besoin d'une référence, demande à ton conseiller pédagogique. Maintenant, dis-moi à voix haute : quelle est ta meilleure histoire pour Tell me about a time when ? Utilise quatre étapes !",
+      "expected_keywords": [
+        "situation",
+        "task",
+        "action",
+        "result",
+        "bakery",
+        "website",
+        "client",
+        "week"
+      ]
+    },
+    {
+      "persona_id": "priya",
+      "text_en": "Hi {name}, it's Priya! I had my interview yesterday, and it was a disaster. They asked me about my weakness, and I said I work too hard. Ugh, I know. I was so badly prepared! What would you say instead? Give me a better answer, please.",
+      "text_fr": "Salut {name}, c'est Priya ! J'ai passé mon entretien hier, et c'était un désastre. Ils m'ont demandé mon point faible, et j'ai répondu que je travaille trop. Aïe, je sais. J'étais vraiment mal préparée ! Qu'est-ce que tu dirais, toi ? Donne-moi une meilleure réponse, s'il te plaît.",
+      "expected_keywords": [
+        "weakness",
+        "used",
+        "now",
+        "improve",
+        "learning",
+        "real",
+        "deadlines",
+        "working"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "email",
+    "text_en": "Dear {name}, Thank you for applying for our summer position. We would like to invite you to an interview next Tuesday at 2 p.m. at our new studio in Brooklyn. The interview will last about 45 minutes. You will meet me and Daniel, the head of our design department. Please bring a selection of your best projects, and be ready to talk about your experience. We will ask you to describe some past situations, so prepare two or three examples, using the STAR method if you can. The job is for 30 hours a week on a daytime shift, and the starting wage is 22 dollars an hour. Your main duties would be a combination of building pages for our online store, testing them, and answering customer questions. We are a small team, and everybody is friendly and helpful. We are looking for someone flexible who can hit the ground running and is not afraid to ask questions. Previous qualifications are welcome, but attitude matters more than diplomas. If you cannot attend, please contact me by Monday. We look forward to meeting you. Best regards, Sarah",
+    "text_fr": "{Cher|Chère} {name}, Merci d'avoir postulé à notre poste d'été. Nous aimerions vous inviter à un entretien mardi prochain à 14 h dans notre nouvel atelier de Brooklyn. L'entretien durera environ 45 minutes. Vous rencontrerez Daniel, le responsable de notre service de design, et moi. Merci d'apporter une sélection de vos meilleurs projets et d'être {prêt|prête} à parler de votre expérience. Nous vous demanderons de décrire des situations passées, alors préparez deux ou trois exemples, avec la méthode STAR si vous le pouvez. Le poste est de 30 heures par semaine, en journée, et le salaire de départ est de 22 dollars de l'heure. Vos principales tâches seront un mélange de création de pages pour notre boutique en ligne, de tests et de réponses aux questions des clients. Nous sommes une petite équipe, et tout le monde est sympa et serviable. Nous cherchons quelqu'un de flexible, capable d'être opérationnel tout de suite, qui n'a pas peur de poser des questions. Les diplômes sont un plus, mais l'attitude compte davantage. Si vous ne pouvez pas venir, merci de me contacter avant lundi. Nous avons hâte de vous rencontrer. Cordialement, Sarah",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Quand a lieu l'entretien ?",
+        "choices_en": [
+          "Next Monday morning",
+          "Next Friday at 4 p.m.",
+          "Next Tuesday at 2 p.m."
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The interview will last about 45 minutes.",
+        "statement_fr": "L'entretien durera environ 45 minutes.",
+        "answer": true
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "Please bring a selection of your best projects.",
+        "question_fr": "Que doit apporter {name} ?",
+        "choices_fr": [
+          "Une lettre de recommandation",
+          "Une sélection de ses meilleurs projets",
+          "Son passeport"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The starting wage is 30 dollars an hour.",
+        "statement_fr": "Le salaire de départ est de 30 dollars de l'heure.",
+        "answer": false
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Que cherche l'entreprise ?",
+        "choices_en": [
+          "Someone with many diplomas",
+          "Someone who works only at night",
+          "Someone flexible who is not afraid to ask questions"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Attitude matters more than diplomas for this job.",
+        "statement_fr": "Pour ce poste, l'attitude compte plus que les diplômes.",
+        "answer": true
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Dis : j'ai préparé deux exemples.",
+        "accepted_en": [
+          "I prepared two examples.",
+          "I've prepared two examples.",
+          "I prepared two or three examples.",
+          "I have two examples ready."
+        ]
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "We are looking for someone flexible who is not afraid to ask questions.",
+        "text_fr": "Nous cherchons quelqu'un de flexible, qui n'a pas peur de poser des questions."
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "sarah",
+    "scenario_en": "You are Sarah, an American client who makes handmade candles in Boston. Your business is growing, and you are opening a small studio in Brooklyn. You know {name}'s work from Bluebird Studio, the web agency that built your website, but today you are interviewing {him|her} formally for a summer job as a junior web developer on your team. Be friendly but professional. Ask the classic questions: tell me about yourself, tell me about a time when you handled a difficult client, what is your biggest weakness, why do you want to work here, and do you have any questions for us? If {his|her} story is vague, ask a follow-up (What exactly did you do? What was the result?). Speak at a natural pace, and rephrase if {name} does not understand.",
+    "tutor_goal_en": "Help {name} practice a job interview. {He|She} should introduce {himself|herself}, answer a 'Tell me about a time when' question with the four STAR steps (situation, task, action, result), describe a real weakness and what {he|she} does about it, say why {he|she} wants the job, and ask a question at the end. Correct {him|her} gently, one thing at a time.",
+    "learner_goal_fr": "Tu passes un entretien avec Sarah : tu te présentes, tu racontes une expérience avec la méthode STAR, tu parles d'un défaut et de ce que tu fais pour l'améliorer, tu expliques pourquoi tu veux le poste, puis tu poses une question.",
+    "success_criteria": [
+      "{name} introduced {himself|herself} clearly in one or two sentences",
+      "{name} answered Tell me about a time when with a situation, a task, an action and a result",
+      "{name} described a real weakness and what {he|she} does about it",
+      "{name} said why {he|she} wants to work at the company",
+      "{name} asked a question at the end"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hi {name}, thanks for coming in. Please, have a seat. How are you today?",
+        "tutor_fr": "Bonjour {name}, merci d'être {venu|venue}. Asseyez-vous, je vous en prie. Comment allez-vous aujourd'hui ?",
+        "learner_en": "I'm doing well, thank you. Thanks for having me.",
+        "learner_fr": "Je vais bien, merci. Merci de me recevoir.",
+        "accepted_en": [
+          "I'm doing well, thank you. Thanks for having me.",
+          "I'm good, thanks. Thank you for having me.",
+          "I'm well, thank you. Thanks for having me.",
+          "Very well, thank you. Thanks for having me.",
+          "I'm great, thanks. Thanks for having me."
+        ]
+      },
+      {
+        "tutor_en": "Great. Let's start easy. Tell me a little about yourself.",
+        "tutor_fr": "Parfait. Commençons doucement. Parlez-moi un peu de vous.",
+        "learner_en": "I'm a business student from France, and I work at a small web agency called Bluebird Studio.",
+        "learner_fr": "Je suis {étudiant|étudiante} en commerce, je viens de France, et je travaille dans une petite agence web appelée Bluebird Studio.",
+        "accepted_en": [
+          "I'm a business student from France, and I work at a small web agency called Bluebird Studio.",
+          "I'm a business student, and I work at a small web agency.",
+          "I study business, and I work at a web agency called Bluebird Studio.",
+          "I'm from France, and I work at a small web agency while I study business.",
+          "I'm a business student, and I work for a small web agency called Bluebird Studio."
+        ]
+      },
+      {
+        "tutor_en": "Interesting! Tell me about a time when you handled a difficult client.",
+        "tutor_fr": "Intéressant ! Parlez-moi d'une fois où vous avez géré un client difficile.",
+        "learner_en": "Last spring, a bakery owner needed a website in one week. My task was to launch it before her sale.",
+        "learner_fr": "Au printemps dernier, une boulangère avait besoin d'un site en une semaine. Ma mission était de le lancer avant sa vente.",
+        "accepted_en": [
+          "Last spring, a bakery owner needed a website in one week. My task was to launch it before her sale.",
+          "Last spring, a client needed a website in one week. My task was to launch it on time.",
+          "Last year, a client needed a website in a week. My job was to launch it before her sale.",
+          "A bakery owner needed a website in one week. My task was to launch it on time.",
+          "Last spring, a client wanted a site in one week. I had to launch it before her sale."
+        ]
+      },
+      {
+        "tutor_en": "That's a tight deadline. What exactly did you do?",
+        "tutor_fr": "C'est un délai serré. Qu'avez-vous fait exactement ?",
+        "learner_en": "I worked evenings and sent her a draft every day. As a result, her online orders went up by forty percent.",
+        "learner_fr": "J'ai travaillé le soir et je lui ai envoyé un brouillon chaque jour. Résultat : ses commandes en ligne ont augmenté de quarante pour cent.",
+        "accepted_en": [
+          "I worked evenings and sent her a draft every day. As a result, her online orders went up by forty percent.",
+          "I worked evenings and sent her a draft every day. As a result, her orders went up by forty percent.",
+          "I worked in the evenings and sent a draft every day. As a result, her orders went up by 40 percent.",
+          "I sent her a draft every day. As a result, her online orders increased by forty percent.",
+          "I worked at night and sent drafts every day. As a result, orders went up by forty percent."
+        ]
+      },
+      {
+        "tutor_en": "Impressive. What would you say is your biggest weakness?",
+        "tutor_fr": "Impressionnant. Quelle serait votre plus grande faiblesse ?",
+        "learner_en": "I used to say yes to everything. Now I set clear deadlines before I accept a project.",
+        "learner_fr": "Avant, je disais oui à tout. Maintenant, je fixe des délais clairs avant d'accepter un projet.",
+        "accepted_en": [
+          "I used to say yes to everything. Now I set clear deadlines before I accept a project.",
+          "I used to say yes to every request, but now I set clear deadlines.",
+          "I used to accept everything. Now I set clear deadlines.",
+          "I used to say yes to everything, and now I'm learning to say no politely.",
+          "My weakness is that I used to say yes to everything. Now I set clear deadlines."
+        ]
+      },
+      {
+        "tutor_en": "Good answer. Why do you want to work here?",
+        "tutor_fr": "Bonne réponse. Pourquoi voulez-vous travailler chez nous ?",
+        "learner_en": "I admire your work, and I'd love to learn from a real team.",
+        "learner_fr": "J'admire votre travail, et j'aimerais beaucoup apprendre auprès d'une vraie équipe.",
+        "accepted_en": [
+          "I admire your work, and I'd love to learn from a real team.",
+          "I admire your work, and I want to learn from a real team.",
+          "I really like your work, and I'd love to learn from your team.",
+          "I admire your brand, and I'd love to learn from a team.",
+          "I have a genuine interest in your work, and I'd love to learn from your team."
+        ]
+      },
+      {
+        "tutor_en": "Great. Do you have any questions for us?",
+        "tutor_fr": "Parfait. Avez-vous des questions pour nous ?",
+        "learner_en": "Yes. What are the next steps in the process?",
+        "learner_fr": "Oui. Quelles sont les prochaines étapes du processus ?",
+        "accepted_en": [
+          "Yes. What are the next steps in the process?",
+          "Yes, I do. What are the next steps?",
+          "What are the next steps in the process?",
+          "Yes. What does a typical week look like on the team?",
+          "Yes. What are the next steps?"
+        ]
+      },
+      {
+        "tutor_en": "We'll be in touch next week. Thanks for coming in, {name}.",
+        "tutor_fr": "Nous vous recontacterons la semaine prochaine. Merci d'être {venu|venue}, {name}.",
+        "learner_en": "Thank you for your time. I look forward to hearing from you.",
+        "learner_fr": "Merci pour votre temps. J'ai hâte d'avoir de vos nouvelles.",
+        "accepted_en": [
+          "Thank you for your time. I look forward to hearing from you.",
+          "Thanks again. I look forward to hearing from you.",
+          "Thank you so much. I look forward to hearing from you.",
+          "Thanks for your time. I look forward to hearing from you.",
+          "Thank you for the opportunity. I look forward to hearing from you."
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hi {name}, thanks for coming in. Please, have a seat. How are you today?",
+        "tutor_fr": "Bonjour {name}, merci d'être {venu|venue}. Asseyez-vous, je vous en prie. Comment allez-vous aujourd'hui ?",
+        "hint_fr": "Dis que tu vas bien et remercie-la de te recevoir.",
+        "accepted_en": [
+          "I'm doing well, thank you. Thanks for having me.",
+          "I'm good, thanks. Thank you for having me.",
+          "I'm well, thank you. Thanks for having me.",
+          "Very well, thank you. Thanks for having me.",
+          "I'm great, thanks. Thanks for having me."
+        ]
+      },
+      {
+        "tutor_en": "Great. Let's start easy. Tell me a little about yourself.",
+        "tutor_fr": "Parfait. Commençons doucement. Parlez-moi un peu de vous.",
+        "hint_fr": "Présente-toi : {étudiant|étudiante} en commerce, {venu|venue} de France, tu travailles dans une petite agence web.",
+        "accepted_en": [
+          "I'm a business student from France, and I work at a small web agency called Bluebird Studio.",
+          "I'm a business student, and I work at a small web agency.",
+          "I study business, and I work at a web agency called Bluebird Studio.",
+          "I'm from France, and I work at a small web agency while I study business.",
+          "I'm a business student, and I work for a small web agency called Bluebird Studio."
+        ]
+      },
+      {
+        "tutor_en": "Interesting! Tell me about a time when you handled a difficult client.",
+        "tutor_fr": "Intéressant ! Parlez-moi d'une fois où vous avez géré un client difficile.",
+        "hint_fr": "Pose la situation (une boulangère, un site en une semaine), puis ta tâche (le lancer avant la vente).",
+        "accepted_en": [
+          "Last spring, a bakery owner needed a website in one week. My task was to launch it before her sale.",
+          "Last spring, a client needed a website in one week. My task was to launch it on time.",
+          "Last year, a client needed a website in a week. My job was to launch it before her sale.",
+          "A bakery owner needed a website in one week. My task was to launch it on time.",
+          "Last spring, a client wanted a site in one week. I had to launch it before her sale."
+        ]
+      },
+      {
+        "tutor_en": "That's a tight deadline. What exactly did you do?",
+        "tutor_fr": "C'est un délai serré. Qu'avez-vous fait exactement ?",
+        "hint_fr": "Dis ce que tu as fait (le soir, un brouillon chaque jour), puis le résultat avec As a result.",
+        "accepted_en": [
+          "I worked evenings and sent her a draft every day. As a result, her online orders went up by forty percent.",
+          "I worked evenings and sent her a draft every day. As a result, her orders went up by forty percent.",
+          "I worked in the evenings and sent a draft every day. As a result, her orders went up by 40 percent.",
+          "I sent her a draft every day. As a result, her online orders increased by forty percent.",
+          "I worked at night and sent drafts every day. As a result, orders went up by forty percent."
+        ]
+      },
+      {
+        "tutor_en": "Impressive. What would you say is your biggest weakness?",
+        "tutor_fr": "Impressionnant. Quelle serait votre plus grande faiblesse ?",
+        "hint_fr": "Donne un vrai défaut, puis ce que tu fais pour t'améliorer.",
+        "accepted_en": [
+          "I used to say yes to everything. Now I set clear deadlines before I accept a project.",
+          "I used to say yes to every request, but now I set clear deadlines.",
+          "I used to accept everything. Now I set clear deadlines.",
+          "I used to say yes to everything, and now I'm learning to say no politely.",
+          "My weakness is that I used to say yes to everything. Now I set clear deadlines."
+        ]
+      },
+      {
+        "tutor_en": "Good answer. Why do you want to work here?",
+        "tutor_fr": "Bonne réponse. Pourquoi voulez-vous travailler chez nous ?",
+        "hint_fr": "Dis que tu admires leur travail et que tu veux apprendre d'une vraie équipe.",
+        "accepted_en": [
+          "I admire your work, and I'd love to learn from a real team.",
+          "I admire your work, and I want to learn from a real team.",
+          "I really like your work, and I'd love to learn from your team.",
+          "I admire your brand, and I'd love to learn from a team.",
+          "I have a genuine interest in your work, and I'd love to learn from your team."
+        ]
+      },
+      {
+        "tutor_en": "Great. Do you have any questions for us?",
+        "tutor_fr": "Parfait. Avez-vous des questions pour nous ?",
+        "hint_fr": "Réponds oui et demande les prochaines étapes.",
+        "accepted_en": [
+          "Yes. What are the next steps in the process?",
+          "Yes, I do. What are the next steps?",
+          "What are the next steps in the process?",
+          "Yes. What does a typical week look like on the team?",
+          "Yes. What are the next steps?"
+        ]
+      },
+      {
+        "tutor_en": "We'll be in touch next week. Thanks for coming in, {name}.",
+        "tutor_fr": "Nous vous recontacterons la semaine prochaine. Merci d'être {venu|venue}, {name}.",
+        "hint_fr": "Remercie-la et dis que tu as hâte d'avoir de ses nouvelles.",
+        "accepted_en": [
+          "Thank you for your time. I look forward to hearing from you.",
+          "Thanks again. I look forward to hearing from you.",
+          "Thank you so much. I look forward to hearing from you.",
+          "Thanks for your time. I look forward to hearing from you.",
+          "Thank you for the opportunity. I look forward to hearing from you."
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "I have three years of experiences.",
+      "right": "I have three years of experience.",
+      "explain_fr": "Dans ce sens, experience ne se compte pas : pas de s. On dit three years of experience ou a lot of experience. Avec un s, experiences veut dire « des événements vécus »."
+    },
+    {
+      "wrong": "I am graduated from university.",
+      "right": "I graduated from university.",
+      "explain_fr": "Graduate est un verbe : I graduated in 2024, I graduate next year. On ne dit pas I am graduated, même si « je suis {diplômé|diplômée} » ressemble à cette forme."
+    },
+    {
+      "wrong": "I was responsible of the website.",
+      "right": "I was responsible for the website.",
+      "explain_fr": "Responsible va avec for, pas avec of. Tu peux aussi dire I was in charge of the website."
+    },
+    {
+      "wrong": "I look forward to hear from you.",
+      "right": "I look forward to hearing from you.",
+      "explain_fr": "Dans look forward to, le to est une préposition, pas la marque de l'infinitif. On met donc -ing derrière : look forward to hearing, to meeting you."
+    },
+    {
+      "wrong": "I want to enter in your company.",
+      "right": "I want to join your company.",
+      "explain_fr": "En français, on « entre dans une entreprise ». En anglais, on la rejoint : join a company. Enter sert pour une pièce, des données ou un marché : enter the job market."
+    },
+    {
+      "wrong": "We redesigned the menu, and we got more orders.",
+      "right": "I redesigned the menu, and I got more orders.",
+      "explain_fr": "Dans un entretien, la recruteuse veut savoir ce que toi, tu as fait. Dis I pour ton action, et garde we pour le travail d'équipe."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I have three years of experiences.",
+      "choices_en": [
+        "I have three years of experience.",
+        "I have three year of experience.",
+        "I have three years of the experience."
+      ],
+      "answer": 0,
+      "explain_fr": "Dans ce sens, experience ne se compte pas : pas de s."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai beaucoup d'expérience en design.",
+      "choices_en": [
+        "I have a lot of experiences in design.",
+        "I have many of experience in design.",
+        "I have a lot of experience in design."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I am graduated from university.",
+      "choices_en": [
+        "I graduated from university.",
+        "I am graduate from university.",
+        "I have been graduated from university."
+      ],
+      "answer": 0,
+      "explain_fr": "Graduate est un verbe : I graduated. On ne dit pas I am graduated."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai obtenu mon diplôme en 2024.",
+      "choices_en": [
+        "I am graduated in 2024.",
+        "I graduated in 2024.",
+        "I have graduated in 2024."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I was responsible of the website.",
+      "choices_en": [
+        "I was responsible to the website.",
+        "I was responsible about the website.",
+        "I was responsible for the website."
+      ],
+      "answer": 2,
+      "explain_fr": "Responsible va avec for : responsible for."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'étais responsable du budget.",
+      "choices_en": [
+        "I was responsible of the budget.",
+        "I was responsible for the budget.",
+        "I was responsible from the budget."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I look forward to hear from you.",
+      "choices_en": [
+        "I look forward to hearing from you.",
+        "I look forward to hears from you.",
+        "I look forward for hear from you."
+      ],
+      "answer": 0,
+      "explain_fr": "Dans look forward to, to est une préposition : on met -ing derrière."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai hâte de vous rencontrer.",
+      "choices_en": [
+        "I look forward to meeting you.",
+        "I look forward to meet you.",
+        "I look forward for meeting you."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I want to enter in your company.",
+      "choices_en": [
+        "I want to enter into your company.",
+        "I want to go in your company.",
+        "I want to join your company."
+      ],
+      "answer": 2,
+      "explain_fr": "Pour rejoindre une entreprise, dis join. Enter sert pour une pièce ou un marché : enter the job market."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "We redesigned the menu, and we got more orders.",
+      "choices_en": [
+        "We redesign the menu, and we get more orders.",
+        "I redesigned the menu, and I got more orders.",
+        "I redesign the menu, and I got more orders."
+      ],
+      "answer": 1,
+      "explain_fr": "Pour parler de ton action, dis I et garde le passé : I redesigned, I got."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "resume",
+      "choices_fr": [
+        "résumé, synthèse",
+        "CV (curriculum vitae)",
+        "reprise"
+      ],
+      "answer": 1,
+      "explain_fr": "Aux États-Unis, resume veut dire « CV ». Le verbe to resume veut dire « reprendre » : we resume at nine."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "stage",
+      "choices_fr": [
+        "scène, étape",
+        "stage en entreprise",
+        "stade"
+      ],
+      "answer": 0,
+      "explain_fr": "Stage veut dire « scène » ou « étape ». Pour un stage en entreprise, dis internship."
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte une expérience avec la méthode STAR : la situation, ta tâche, ce que tu as fait toi-même, et le résultat avec un chiffre.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Tell me about a time when you handled a difficult client.",
+      "question_fr": "Que demande la recruteuse ?",
+      "choices_fr": [
+        "Le temps que tu as passé avec ce client",
+        "Pourquoi tu aimes ce client",
+        "Une fois où tu as géré un client difficile"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Bluebird Studio is a young venture.",
+      "statement_fr": "Bluebird Studio est une jeune entreprise.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "The bakery owner needed her website in one month.",
+      "statement_fr": "La boulangère avait besoin de son site en un mois.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "I used to say yes to every request.",
+      "choices_fr": [
+        "Je dis toujours non aux demandes.",
+        "Avant, je disais oui à toutes les demandes.",
+        "Je viens de dire oui à une demande."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "What are the next steps in the process?"
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "I look forward to hearing from you."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "As a result, her online orders went up by forty percent.",
+      "gap": "result",
+      "choices_en": [
+        "resolve",
+        "response",
+        "result"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "ed",
+      "heard": "started",
+      "other": "start"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : merci de me recevoir.",
+      "accepted_en": [
+        "Thanks for having me.",
+        "Thank you for having me.",
+        "Thank you for inviting me."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis que tu apprends vite.",
+      "accepted_en": [
+        "I'm a quick learner.",
+        "I'm a fast learner.",
+        "I learn quickly.",
+        "I learn fast."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "My task was to launch it on time.",
+      "text_fr": "Ma mission était de le lancer à temps."
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Do you have any questions for us?",
+      "text_fr": "Avez-vous des questions pour nous ?"
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "On te demande ton plus grand défaut. Réponds avec un vrai défaut et une solution.",
+      "accepted_en": [
+        "I used to say yes to everything. Now I set clear deadlines.",
+        "I used to say yes to everything, but now I set clear deadlines.",
+        "I used to accept every project, but now I set clear deadlines."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu veux demander de répéter la question.",
+      "accepted_en": [
+        "Could you repeat the question, please?",
+        "Sorry, could you repeat that?",
+        "Could you say that again, please?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Termine l'entretien poliment.",
+      "accepted_en": [
+        "Thank you for your time. I look forward to hearing from you.",
+        "Thanks again. I look forward to hearing from you.",
+        "Thank you so much. I look forward to hearing from you."
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "a deadline",
+          "fr": "une date limite"
+        },
+        {
+          "en": "a draft",
+          "fr": "un brouillon"
+        },
+        {
+          "en": "a weakness",
+          "fr": "une faiblesse"
+        },
+        {
+          "en": "an employer",
+          "fr": "un employeur"
+        },
+        {
+          "en": "a wage",
+          "fr": "un salaire horaire"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "un salaire horaire",
+      "choices_en": [
+        "a wage",
+        "a page",
+        "a wave"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "resume",
+      "choices_fr": [
+        "résumé, synthèse",
+        "reprise",
+        "CV (curriculum vitae)"
+      ],
+      "answer": 2,
+      "explain_fr": "Aux États-Unis, resume veut dire « CV ». Le verbe to resume veut dire « reprendre » : we resume at nine."
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "stage",
+      "choices_fr": [
+        "scène, étape",
+        "stage en entreprise",
+        "stade"
+      ],
+      "answer": 0,
+      "explain_fr": "Stage veut dire « scène » ou « étape ». Pour un stage en entreprise, dis internship."
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "actually",
+      "choices_fr": [
+        "actuellement",
+        "en fait",
+        "activement"
+      ],
+      "answer": 1,
+      "explain_fr": "Actually veut dire « en fait ». Pour « actuellement », dis currently."
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "a duty",
+          "fr": "une tâche, un devoir"
+        },
+        {
+          "en": "a mission",
+          "fr": "une mission"
+        },
+        {
+          "en": "a department",
+          "fr": "un service"
+        },
+        {
+          "en": "a qualification",
+          "fr": "une qualification, un diplôme"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis responsable de ce projet.",
+      "choices_en": [
+        "I'm responsible of this project.",
+        "I'm responsible to this project.",
+        "I'm responsible for this project."
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "formation",
+      "choices_fr": [
+        "formation professionnelle",
+        "disposition, structure",
+        "information"
+      ],
+      "answer": 1,
+      "explain_fr": "Formation veut dire « disposition, structure ». Pour une formation professionnelle, dis training."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "J'ai négocié un nouveau délai.",
+      "answer_en": "I negotiated a new deadline."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Résultat : les ventes ont augmenté.",
+      "answer_en": "As a result, sales went up."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "My task was to reduce the costs.",
+      "gap": "to",
+      "choices_en": [
+        "to",
+        "for",
+        "of"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I have three years of experiences.",
+      "choices_en": [
+        "I have three years of experience.",
+        "I have three year of experience.",
+        "I have three years of the experience."
+      ],
+      "answer": 0,
+      "explain_fr": "Dans ce sens, experience ne se compte pas : pas de s."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I look forward to hear from you.",
+      "choices_en": [
+        "I look forward to hears from you.",
+        "I look forward for hear from you.",
+        "I look forward to hearing from you."
+      ],
+      "answer": 2,
+      "explain_fr": "Dans look forward to, to est une préposition : on met -ing derrière."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I was responsible of the website.",
+      "choices_en": [
+        "I was responsible to the website.",
+        "I was responsible for the website.",
+        "I was responsible about the website."
+      ],
+      "answer": 1,
+      "explain_fr": "Responsible va avec for : responsible for."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I have solved the problem last week.",
+      "choices_en": [
+        "I solve the problem last week.",
+        "I solved the problem last week.",
+        "I was solved the problem last week."
+      ],
+      "answer": 1,
+      "explain_fr": "Avec un moment précis (last week), on raconte au passé : I solved."
+    }
+  ],
+  "culture_fr": "Aux États-Unis, l'entretien commence souvent par un peu de conversation légère, puis viennent les questions sur ton expérience (« Tell me about a time when... »). On attend que tu parles de tes réussites avec des faits et des chiffres, sans fausse modestie. Le CV s'appelle resume, et il n'a ni photo ni âge. Après l'entretien, un court e-mail de remerciement dans les 24 heures est presque obligatoire.",
+  "tip_ids": [
+    "tip-tell-me-about-275"
+  ],
+  "mission_ids": [
+    "mission-mock-interview-65"
+  ]
+}

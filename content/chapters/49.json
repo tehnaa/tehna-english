@@ -1,0 +1,1758 @@
+{
+  "number": 49,
+  "level": "B2",
+  "title_fr": "Les réunions",
+  "title_en": "Meetings",
+  "can_do_fr": "Je sais participer à une réunion : prendre la parole, recentrer, conclure",
+  "vocab": [
+    "may",
+    "reason",
+    "perhaps",
+    "within",
+    "involve",
+    "comment",
+    "decision",
+    "choice",
+    "increase",
+    "realize",
+    "step",
+    "accept",
+    "limit",
+    "significant",
+    "agreement",
+    "organize",
+    "except",
+    "refer",
+    "request",
+    "progress",
+    "overall",
+    "percentage",
+    "partner",
+    "objective",
+    "requirement",
+    "improvement",
+    "contribute",
+    "outcome",
+    "tone",
+    "joint",
+    "latter",
+    "prior",
+    "announcement",
+    "specify",
+    "assess",
+    "consult",
+    "boundary",
+    "permission",
+    "seriously",
+    "properly"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Mike",
+        "persona_id": "mike",
+        "voice": "am_echo"
+      },
+      {
+        "name": "Priya",
+        "persona_id": "priya",
+        "voice": "af_bella"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Mike",
+        "en": "Okay, let's get started. First on the agenda is the gym website. Priya, how's the design coming along?",
+        "fr": "Bon, on commence. Premier point à l'ordre du jour : le site de la salle de sport. Priya, où en est le design ?"
+      },
+      {
+        "speaker": "Priya",
+        "en": "We've made good progress. Overall, I'd say we're about seventy percent done. The only thing holding us up is the class photos.",
+        "fr": "On a bien avancé. Dans l'ensemble, on en est à environ soixante-dix pour cent. La seule chose qui nous bloque, ce sont les photos des cours."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Sorry, can I jump in? I spoke to the photographer yesterday, and he promised to send them by Thursday.",
+        "fr": "{Désolé|Désolée}, je peux intervenir ? J'ai parlé au photographe hier, et il a promis de les envoyer d'ici jeudi."
+      },
+      {
+        "speaker": "Mike",
+        "en": "Perfect, thanks for flagging that. {name}, what's the next step on your side?",
+        "fr": "Parfait, merci de l'avoir signalé. {name}, c'est quoi la prochaine étape de ton côté ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "I'll set up the class booking. But I want to flag one thing. You made a request for a mobile app, and that would involve a lot more work.",
+        "fr": "Je vais mettre en place la réservation des cours. Mais je dois te signaler un point. Tu as demandé une appli mobile, et ça demanderait beaucoup plus de travail."
+      },
+      {
+        "speaker": "Priya",
+        "en": "I'm not sure that's realistic right now. An app is a different project. I think we should stick to the original scope.",
+        "fr": "Je ne suis pas sûre que ce soit réaliste maintenant. Une appli, c'est un autre projet. Je pense qu'on devrait s'en tenir au cadre de départ."
+      },
+      {
+        "speaker": "{name}",
+        "en": "I hear you, but it could be a big selling point for the gym's members. Perhaps we could offer it as a second phase?",
+        "fr": "Je comprends, mais ça pourrait être un gros argument pour les membres de la salle. On pourrait peut-être la proposer en deuxième phase ?"
+      },
+      {
+        "speaker": "Mike",
+        "en": "Good idea, but that's a bit off topic. Let's circle back to that at the end. Priya, anything else on the design?",
+        "fr": "Bonne idée, mais on s'éloigne un peu du sujet. On y revient à la fin. Priya, autre chose sur le design ?"
+      },
+      {
+        "speaker": "Priya",
+        "en": "Just one thing. Could you clarify what you mean by class booking? Is it a simple form, or a full calendar with payments?",
+        "fr": "Juste une chose. Tu peux préciser ce que tu entends par réservation des cours ? Un simple formulaire, ou un calendrier complet avec paiements ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Good question. I should have been clearer. It's a simple form to start, so it works properly on phones.",
+        "fr": "Bonne question. J'aurais dû être plus {clair|claire}. C'est un simple formulaire pour commencer, comme ça il marche bien sur téléphone."
+      },
+      {
+        "speaker": "Mike",
+        "en": "Great. Let's wrap up. Priya sends the mockups by Tuesday, {name} confirms the photos, and we revisit the app next week. Any objections?",
+        "fr": "Super. On conclut. Priya envoie les maquettes d'ici mardi, {name} confirme les photos, et on revoit l'appli la semaine prochaine. Des objections ?"
+      },
+      {
+        "speaker": "Priya",
+        "en": "None from me. That works.",
+        "fr": "Aucune de ma part. Ça me va."
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Sorry, can I jump in?",
+      "question_fr": "Que dit {name} ?",
+      "choices_fr": [
+        "{Désolé|Désolée}, je peux intervenir ?",
+        "{Désolé|Désolée}, je dois partir.",
+        "{Désolé|Désolée}, je suis en retard."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya says the project is about seventy percent done.",
+      "statement_fr": "Priya dit que le projet est fait à environ soixante-dix pour cent.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "He promised to send them by Thursday.",
+      "question_fr": "Qu'a promis le photographe ?",
+      "choices_fr": [
+        "Il enverra les photos lundi.",
+        "Il enverra les photos d'ici jeudi.",
+        "Il viendra jeudi à la salle de sport."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya wants to start the mobile app right away.",
+      "statement_fr": "Priya veut commencer l'appli mobile tout de suite.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Let's circle back to that at the end.",
+      "question_fr": "Que propose Mike ?",
+      "choices_fr": [
+        "D'arrêter la réunion maintenant",
+        "De voter tout de suite",
+        "D'en reparler à la fin"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The class booking is a full calendar with payments.",
+      "statement_fr": "La réservation des cours est un calendrier complet avec paiements.",
+      "answer": false
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "The meeting starts with the gym website.",
+      "statement_fr": "La réunion commence par le site de la salle de sport.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} spoke to the photographer yesterday.",
+      "statement_fr": "{name} a parlé au photographe hier.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Perfect, thanks for flagging that.",
+      "question_fr": "Pourquoi Mike remercie {name} ?",
+      "choices_fr": [
+        "{Il|Elle} est {arrivé|arrivée} à l'heure.",
+        "{Il|Elle} a apporté du café.",
+        "{Il|Elle} a signalé une information utile."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The photos are the only thing holding the team up.",
+      "statement_fr": "Les photos sont la seule chose qui bloque l'équipe.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I should have been clearer.",
+      "question_fr": "Que dit {name} ?",
+      "choices_fr": [
+        "Je suis très {clair|claire}.",
+        "J'aurais dû être plus {clair|claire}.",
+        "Je ne veux pas être {clair|claire}."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya thinks the app should be part of the first version.",
+      "statement_fr": "Priya pense que l'appli devrait faire partie de la première version.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I think we should stick to the original scope.",
+      "question_fr": "Que pense Priya ?",
+      "choices_fr": [
+        "Il faut ajouter des fonctions.",
+        "Il faut tout recommencer.",
+        "Il faut s'en tenir au cadre de départ."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Mike wants to talk about the app right now.",
+      "statement_fr": "Mike veut parler de l'appli tout de suite.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya sends the mockups by Tuesday.",
+      "statement_fr": "Priya envoie les maquettes d'ici mardi.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "None from me.",
+      "question_fr": "Que veut dire Priya ?",
+      "choices_fr": [
+        "Rien pour moi, merci.",
+        "Pas d'objection de ma part.",
+        "Personne ne vient."
+      ],
+      "answer": 1
+    }
+  ],
+  "chunks": [
+    {
+      "en": "Can I jump in?",
+      "fr": "Je peux intervenir ?",
+      "note_fr": "Pour prendre la parole au milieu de la discussion sans être impoli. Tu peux ajouter Sorry devant."
+    },
+    {
+      "en": "Let's circle back to that.",
+      "fr": "On y revient plus tard.",
+      "note_fr": "Circle back veut dire « revenir sur un sujet plus tard ». Très courant au bureau."
+    },
+    {
+      "en": "Sorry, I didn't catch that.",
+      "fr": "{Désolé|Désolée}, je n'ai pas saisi.",
+      "note_fr": "Catch, c'est « saisir » ce qui est dit. Demander de répéter n'a rien de honteux."
+    },
+    {
+      "en": "Could you clarify what you mean?",
+      "fr": "Tu peux préciser ce que tu veux dire ?",
+      "note_fr": "Clarify veut dire « rendre plus {clair|claire} ». Utile quand une phrase reste floue."
+    },
+    {
+      "en": "That's a bit off topic.",
+      "fr": "On s'éloigne un peu du sujet.",
+      "note_fr": "Off topic veut dire « hors sujet ». Poli grâce à a bit."
+    },
+    {
+      "en": "Let's park that for now.",
+      "fr": "Mettons ça de côté pour l'instant.",
+      "note_fr": "Park, comme une voiture : on le garde pour plus tard."
+    },
+    {
+      "en": "Can we get back to the agenda?",
+      "fr": "On peut revenir à l'ordre du jour ?",
+      "note_fr": "Agenda veut dire « ordre du jour », pas l'agenda de poche."
+    },
+    {
+      "en": "I couldn't agree more.",
+      "fr": "Je suis tout à fait d'accord.",
+      "note_fr": "Littéralement : « je ne pourrais pas être plus d'accord »."
+    },
+    {
+      "en": "Who's taking that on?",
+      "fr": "Qui s'en charge ?",
+      "note_fr": "Take on veut dire « prendre en charge » une tâche."
+    },
+    {
+      "en": "Just to recap, we need the photos by Thursday.",
+      "fr": "Pour résumer, il nous faut les photos d'ici jeudi.",
+      "note_fr": "Recap vient de recapitulate. On le dit juste avant de conclure."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "Can I jump in?",
+      "text_fr": "Je peux intervenir ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Let's circle back to that.",
+      "choices_fr": [
+        "Sortons de là tout de suite.",
+        "Revenons là-dessus plus tard.",
+        "Faisons un tour de la salle."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Interromps poliment : tu veux ajouter quelque chose.",
+      "accepted_en": [
+        "Can I jump in?",
+        "Sorry, can I jump in?",
+        "Sorry, can I add something?",
+        "Can I add something?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu peux préciser ce que tu veux dire ?",
+      "choices_en": [
+        "Could you clarify what you mean?",
+        "Could you clean what you say?",
+        "Can you clear what mean?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Let's circle back to that.",
+      "text_fr": "On y revient plus tard."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "That's a bit off topic.",
+      "choices_fr": [
+        "C'est un peu en retard.",
+        "C'est un peu trop haut.",
+        "C'est un peu hors sujet."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Propose de mettre un sujet de côté pour l'instant.",
+      "accepted_en": [
+        "Let's park that for now.",
+        "Let's park it for now.",
+        "Let's park this for now.",
+        "Let's park it."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "On peut revenir à l'ordre du jour ?",
+      "choices_en": [
+        "Can we go back to the diary?",
+        "Can we get back to the agenda?",
+        "Can we return on the order?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I couldn't agree more.",
+      "choices_fr": [
+        "Je ne suis pas du tout d'accord.",
+        "Je suis tout à fait d'accord.",
+        "Je ne peux pas venir."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Sorry, I didn't catch that.",
+      "text_fr": "{Désolé|Désolée}, je n'ai pas saisi."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu n'as pas entendu ce que quelqu'un a dit.",
+      "accepted_en": [
+        "Sorry, I didn't catch that.",
+        "Sorry, I didn't catch that. Could you repeat it?",
+        "I didn't catch that, sorry.",
+        "Sorry, could you say that again?"
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Can I jump in?",
+          "fr": "Je peux intervenir ?"
+        },
+        {
+          "en": "Let's park that for now.",
+          "fr": "Mettons ça de côté pour l'instant."
+        },
+        {
+          "en": "I couldn't agree more.",
+          "fr": "Je suis tout à fait d'accord."
+        },
+        {
+          "en": "Just to recap...",
+          "fr": "Pour résumer..."
+        }
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Qui s'en charge ?",
+      "choices_en": [
+        "Who takes it in?",
+        "Who is charging that?",
+        "Who's taking that on?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Just to recap, we need the photos by Thursday.",
+      "choices_fr": [
+        "Pour changer, on a les photos jeudi.",
+        "Pour répondre, on a les photos jeudi.",
+        "Pour résumer, il nous faut les photos d'ici jeudi."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande qui prend en charge les maquettes.",
+      "accepted_en": [
+        "Who's taking that on?",
+        "Who's taking on the mockups?",
+        "Who's going to do the mockups?",
+        "Who's doing the mockups?"
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Can we get back to the agenda?",
+      "text_fr": "On peut revenir à l'ordre du jour ?"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "{Désolé|Désolée}, je n'ai pas saisi.",
+      "choices_en": [
+        "Sorry, I don't catch it.",
+        "Sorry, I not caught that.",
+        "Sorry, I didn't catch that."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : pour résumer, les photos arrivent jeudi.",
+      "accepted_en": [
+        "Just to recap, the photos are coming on Thursday.",
+        "Just to recap, the photos are coming Thursday.",
+        "Just to recap, the photos arrive on Thursday.",
+        "To recap, the photos are coming Thursday."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Could you clarify what you mean?",
+      "choices_fr": [
+        "Tu peux répéter plus fort ?",
+        "Tu peux préciser ce que tu veux dire ?",
+        "Tu peux fermer la porte ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Could you clarify?",
+          "fr": "Tu peux préciser ?"
+        },
+        {
+          "en": "That's a bit off topic.",
+          "fr": "On s'éloigne du sujet."
+        },
+        {
+          "en": "Who's taking that on?",
+          "fr": "Qui s'en charge ?"
+        }
+      ]
+    }
+  ],
+  "pattern": {
+    "title_fr": "Intervenir et guider la réunion : Can I...? / Let's...",
+    "explain_fr": "Pour prendre la parole, demande la permission avec Can I... ? ou May I... ? : Sorry, can I jump in? Pour guider le groupe, utilise Let's + verbe : Let's circle back to that, Let's park it, Let's wrap up.",
+    "examples": [
+      {
+        "en": "Sorry, can I jump in?",
+        "fr": "{Désolé|Désolée}, je peux intervenir ?"
+      },
+      {
+        "en": "May I add something before we move on?",
+        "fr": "Je peux ajouter quelque chose avant de passer à la suite ?"
+      },
+      {
+        "en": "Can I make a quick comment?",
+        "fr": "Je peux faire un petit commentaire ?"
+      },
+      {
+        "en": "Let's circle back to that after the break.",
+        "fr": "On y revient après la pause."
+      },
+      {
+        "en": "Let's park that for now and move on.",
+        "fr": "Mettons ça de côté et passons à la suite."
+      },
+      {
+        "en": "Let's get back to the agenda.",
+        "fr": "Revenons à l'ordre du jour."
+      },
+      {
+        "en": "Let's make a decision by Friday.",
+        "fr": "Prenons une décision d'ici vendredi."
+      },
+      {
+        "en": "Let's wrap up. We're out of time.",
+        "fr": "On conclut. On n'a plus de temps."
+      },
+      {
+        "en": "Could you specify the requirements for the booking form?",
+        "fr": "Tu peux préciser les exigences pour le formulaire de réservation ?"
+      },
+      {
+        "en": "Let's make sure everyone can contribute.",
+        "fr": "Assurons-nous que tout le monde puisse participer."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "{Désolé|Désolée}, je peux intervenir ?",
+      "answer_en": "Sorry, can I jump in?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Let's circle back to that.",
+      "gap": "back",
+      "choices_en": [
+        "back",
+        "over",
+        "away"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande la permission de faire un petit commentaire.",
+      "accepted_en": [
+        "Can I make a quick comment?",
+        "May I make a quick comment?",
+        "Can I make a comment?",
+        "Could I make a quick comment?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Revenons à l'ordre du jour.",
+      "choices_en": [
+        "Let's come back on the agenda.",
+        "We return at the agenda.",
+        "Let's get back to the agenda."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Let's back circle to that.",
+      "choices_en": [
+        "Let's circle to back that.",
+        "Let's circle back to that.",
+        "Let's back to circle that."
+      ],
+      "answer": 1,
+      "explain_fr": "Le verbe vient en premier : circle, puis back. Let's circle back to that."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Mettons ça de côté pour l'instant.",
+      "answer_en": "Let's park that for now."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "May I add something before we move on?",
+      "gap": "add",
+      "choices_en": [
+        "adds",
+        "adding",
+        "add"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Propose de faire une pause, puis de revenir sur ce point.",
+      "accepted_en": [
+        "Let's take a break and circle back to that.",
+        "Let's circle back to that after the break.",
+        "Let's take a break, then circle back to that."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Prenons une décision d'ici vendredi.",
+      "choices_en": [
+        "Let's take a decision by Friday.",
+        "Let's make a decision by Friday.",
+        "Let's do a decision until Friday."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Can I to jump in?",
+      "choices_en": [
+        "Can I jump in?",
+        "Can I jumping in?",
+        "Can me jump in?"
+      ],
+      "answer": 0,
+      "explain_fr": "Après can, le verbe reste seul, sans to : Can I jump in?"
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "On y revient à la fin.",
+      "answer_en": "Let's circle back to that at the end."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Let's wrap up. We're out of time.",
+      "gap": "wrap",
+      "choices_en": [
+        "wait",
+        "warm",
+        "wrap"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Propose de terminer la réunion.",
+      "accepted_en": [
+        "Let's wrap up.",
+        "Let's wrap this up.",
+        "Let's wrap things up.",
+        "Let's wrap up the meeting."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je peux ajouter quelque chose ?",
+      "choices_en": [
+        "May I adding something?",
+        "May I to add something?",
+        "May I add something?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Let's to get back to the agenda.",
+      "choices_en": [
+        "Let's get back to the agenda.",
+        "Let's getting back to the agenda.",
+        "Let's we get back to the agenda."
+      ],
+      "answer": 0,
+      "explain_fr": "Après let's, on met le verbe seul : Let's get back."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je peux faire un petit commentaire ?",
+      "answer_en": "Can I make a quick comment?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Let's park that for now.",
+      "gap": "park",
+      "choices_en": [
+        "pack",
+        "park",
+        "part"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Interromps poliment Priya pour donner une information.",
+      "accepted_en": [
+        "Sorry, can I jump in? I spoke to the photographer yesterday.",
+        "Sorry to interrupt, but I spoke to the photographer yesterday.",
+        "Can I jump in? I talked to the photographer yesterday.",
+        "Sorry, can I jump in for a second?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "{Désolé|Désolée} de t'interrompre, mais...",
+      "choices_en": [
+        "Sorry for interrupt you, but...",
+        "Sorry to interrupt, but...",
+        "Sorry to interrupting, but..."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Sorry to interrupt, but I have a concern.",
+      "gap": "interrupt",
+      "choices_en": [
+        "interest",
+        "introduce",
+        "interrupt"
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "On conclut, on n'a plus de temps.",
+      "answer_en": "Let's wrap up, we're out of time."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Propose de décider d'ici vendredi.",
+      "accepted_en": [
+        "Let's make a decision by Friday.",
+        "Let's decide by Friday.",
+        "Let's make a decision before Friday."
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Let's take a decision by Friday.",
+      "choices_en": [
+        "Let's do a decision by Friday.",
+        "Let's put a decision by Friday.",
+        "Let's make a decision by Friday."
+      ],
+      "answer": 2,
+      "explain_fr": "En anglais, on fait une décision : make a decision. On ne la « prend » pas."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je peux intervenir ?",
+      "choices_en": [
+        "Can I interrupt me?",
+        "Can I jump in?",
+        "Can I enter in?"
+      ],
+      "answer": 1
+    }
+  ],
+  "sound": {
+    "contrast_id": "intonation",
+    "tip_fr": "Une question qui attend oui ou non monte à la fin : Can I jump in? Any objections? Une question en who, what ou when descend : Who's taking that on? Quand tu donnes ton avis, ta voix descend aussi : That works. Une voix qui reste plate ou qui monte partout fait hésitant en réunion.",
+    "words": [
+      "agenda",
+      "objective",
+      "decision",
+      "progress",
+      "outcome",
+      "okay"
+    ],
+    "sentences": [
+      "Can I jump in?",
+      "Who's taking that on?",
+      "Any objections?",
+      "That works.",
+      "Could you clarify what you mean?"
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "Let me add something.",
+      "natural": "Lemme add something.",
+      "tip_fr": "Let me se colle en « lemme ». On l'entend tout le temps pour prendre la parole."
+    },
+    {
+      "careful": "I'm going to send the notes tonight.",
+      "natural": "I'm gonna send the notes tonight.",
+      "tip_fr": "Going to devient « gonna » dans presque toutes les phrases parlées."
+    },
+    {
+      "careful": "Do you know what I mean?",
+      "natural": "D'ya know what I mean?",
+      "tip_fr": "Do you se réduit à « d'ya », presque un seul son."
+    },
+    {
+      "careful": "What did you say?",
+      "natural": "Whadja say?",
+      "tip_fr": "What did you se colle en « whadja ». Sois {prêt|prête} à le comprendre, pas forcément à le dire."
+    },
+    {
+      "careful": "It's kind of off topic.",
+      "natural": "It's kinda off topic.",
+      "tip_fr": "Kind of se dit « kinda » : le mot adoucit la phrase."
+    },
+    {
+      "careful": "I have to jump on another call.",
+      "natural": "I hafta jump on another call.",
+      "tip_fr": "Have to se prononce « hafta », avec un f à la place du v."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Priya parle et tu veux ajouter une information. Tu prends la parole.",
+      "accepted_en": [
+        "Sorry, can I jump in?",
+        "Can I jump in?",
+        "Sorry, can I add something?",
+        "May I add something?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu n'as pas entendu ce que Mike vient de dire.",
+      "accepted_en": [
+        "Sorry, I didn't catch that. Could you repeat it?",
+        "Sorry, I didn't catch that.",
+        "Sorry, could you say that again?",
+        "I didn't catch that, sorry."
+      ]
+    },
+    {
+      "prompt_fr": "La discussion part dans tous les sens. Tu proposes d'y revenir plus tard.",
+      "accepted_en": [
+        "Let's circle back to that.",
+        "Let's circle back to that later.",
+        "Let's park that for now.",
+        "That's a bit off topic. Let's circle back to it."
+      ]
+    },
+    {
+      "prompt_fr": "La réunion se perd en bavardages. Tu veux revenir à l'ordre du jour.",
+      "accepted_en": [
+        "Can we get back to the agenda?",
+        "Let's get back to the agenda.",
+        "Sorry, can we get back to the agenda?",
+        "Can we get back on track?"
+      ]
+    },
+    {
+      "prompt_fr": "Priya propose une idée et tu es entièrement d'accord.",
+      "accepted_en": [
+        "I couldn't agree more.",
+        "I totally agree.",
+        "I couldn't agree more, Priya.",
+        "That makes sense. I agree."
+      ]
+    },
+    {
+      "prompt_fr": "Une phrase de Mike reste floue. Tu lui demandes de préciser.",
+      "accepted_en": [
+        "Could you clarify what you mean?",
+        "Sorry, could you clarify that?",
+        "Can you clarify what you mean by that?",
+        "What do you mean exactly?"
+      ]
+    },
+    {
+      "prompt_fr": "Mike demande : « Who can take the mockups? » Tu t'en charges.",
+      "accepted_en": [
+        "I'll take that.",
+        "I can take that on.",
+        "I'll take care of it.",
+        "I'll do it."
+      ]
+    },
+    {
+      "prompt_fr": "Tu n'es pas d'accord, mais poliment : tu comprends, mais tu as une inquiétude.",
+      "accepted_en": [
+        "I hear you, but I have a concern.",
+        "I see your point, but I'm a bit worried.",
+        "I understand, but I have a concern.",
+        "I hear you, but I'm not sure that's realistic."
+      ]
+    },
+    {
+      "prompt_fr": "Mike propose l'option A (l'appli tout de suite) ou l'option B (la deuxième phase). Tu préfères la seconde.",
+      "accepted_en": [
+        "I prefer the latter.",
+        "I'd go with the latter.",
+        "I'd say the latter.",
+        "I prefer the second option."
+      ]
+    },
+    {
+      "prompt_fr": "Mike demande si quelqu'un a une objection. Tu n'en as aucune.",
+      "accepted_en": [
+        "None from me.",
+        "No objections from me.",
+        "No objections.",
+        "That works for me."
+      ]
+    },
+    {
+      "prompt_fr": "Mike te demande une décision, mais tu dois d'abord en parler à ton équipe.",
+      "accepted_en": [
+        "I need to consult my team first.",
+        "Let me consult my team and get back to you.",
+        "I'll consult my team and circle back to you.",
+        "I need to check with my team first."
+      ]
+    },
+    {
+      "prompt_fr": "La réunion se termine. Tu résumes et tu promets un e-mail.",
+      "accepted_en": [
+        "Just to recap, photos by Thursday and mockups by Tuesday. I'll send the notes by email.",
+        "Just to recap, I'll send the notes by email.",
+        "Let's wrap up. I'll follow up with an email.",
+        "To recap, I'll send everyone the notes."
+      ]
+    }
+  ],
+  "dictation": [
+    "Sorry, can I jump in for a second?",
+    "Let's circle back to that at the end.",
+    "We've made a lot of progress this week.",
+    "Could you clarify what you mean by that?",
+    "That's a bit off topic, so let's park it.",
+    "I'll send the notes to everyone except the client.",
+    "I need your permission to share the file.",
+    "Can we get back to the agenda, please?",
+    "We need to assess the risks before Friday.",
+    "We have to make a decision within a week.",
+    "I couldn't agree more with Priya.",
+    "I'll follow up with an email after the meeting."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "mike",
+      "text_en": "Hey {name}, it's Mike. Quick question before our next meeting. What percentage of the design is done, and when do I get the mockups? Also, I want the tone of the homepage to be friendly, not corporate. Call me back or text me, your choice.",
+      "text_fr": "Salut {name}, c'est Mike. Une petite question avant notre prochaine réunion. Quel pourcentage du design est terminé, et quand est-ce que je reçois les maquettes ? Je veux aussi que le ton de la page d'accueil soit amical, pas corporate. Rappelle-moi ou envoie-moi un texto, comme tu préfères.",
+      "expected_keywords": [
+        "Tuesday",
+        "percent",
+        "done",
+        "mockups",
+        "Friday",
+        "tomorrow",
+        "week",
+        "Monday"
+      ]
+    },
+    {
+      "persona_id": "priya",
+      "text_en": "Hi {name}, it's Priya. I hope I didn't sound negative about the app today. I take the deadline seriously, that's all. If we add an app, we'll have to increase the budget and move the launch. I'd like to set clear boundaries for the first version. What should we tell Mike?",
+      "text_fr": "Salut {name}, c'est Priya. J'espère que je n'ai pas eu l'air négative au sujet de l'appli aujourd'hui. Je prends simplement la date limite au sérieux. Si on ajoute une appli, il faudra augmenter le budget et repousser le lancement. Je voudrais fixer des limites claires pour la première version. Qu'est-ce qu'on dit à Mike ?",
+      "expected_keywords": [
+        "phase",
+        "version",
+        "later",
+        "budget",
+        "deadline",
+        "launch",
+        "scope",
+        "tell"
+      ]
+    },
+    {
+      "persona_id": "sarah",
+      "text_en": "Hi {name}, it's Sarah. I realize this is last minute, but could we move tomorrow's meeting from ten to eleven? I have a doctor's appointment. Let me know if that works for you, and thanks for being flexible.",
+      "text_fr": "Bonjour {name}, c'est Sarah. Je sais que c'est de dernière minute, mais pourrait-on décaler la réunion de demain de dix heures à onze heures ? J'ai un rendez-vous chez le médecin. Dites-moi si ça vous convient, et merci d'être flexible.",
+      "expected_keywords": [
+        "eleven",
+        "yes",
+        "works",
+        "fine",
+        "sure",
+        "perfect",
+        "problem",
+        "okay"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "email",
+    "text_en": "Subject: Notes from Monday's meeting. Hi team, here's a quick recap of today's meeting. Overall, the gym website is on track. The design is about seventy percent done, and our main objective this week is to finish the class booking form. Priya will send the final mockups by Tuesday. I'll confirm the photos with Mike's photographer, who promised to send them by Thursday. Mike also made a request for a mobile app. That would involve a significant amount of extra work, so we all agreed to treat it as a second phase. We'll discuss it again next week. The reason is simple: we want a solid first version before we add anything new. One announcement: Mike will be away next week, so Priya will chair the meeting. To save time, please keep your updates within a five-minute limit. Please refer to the shared document for the full agenda, and send me your comments prior to Friday. I'll also organize a joint call with the photographer. If you have an idea for an improvement, send it my way. Thanks, {name}",
+    "text_fr": "Objet : Compte rendu de la réunion de lundi. Salut l'équipe, voici un petit résumé de la réunion d'aujourd'hui. Dans l'ensemble, le site de la salle de sport est dans les temps. Le design est fait à environ soixante-dix pour cent, et notre objectif principal cette semaine est de finir le formulaire de réservation des cours. Priya enverra les maquettes finales d'ici mardi. Je confirmerai les photos avec le photographe de Mike, qui a promis de les envoyer d'ici jeudi. Mike a aussi demandé une appli mobile. Ça demanderait beaucoup de travail en plus, alors on a tous décidé d'en faire une deuxième phase. On en reparlera la semaine prochaine. La raison est simple : on veut une première version solide avant d'ajouter quoi que ce soit. Une annonce : Mike sera absent la semaine prochaine, donc Priya dirigera la réunion. Pour gagner du temps, gardez vos points d'étape sous la limite de cinq minutes. Reportez-vous au document partagé pour l'ordre du jour complet, et envoyez-moi vos commentaires avant vendredi. Je vais aussi organiser un appel commun avec le photographe. Si vous avez une idée d'amélioration, envoyez-la-moi. Merci, {name}",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Quand Priya envoie-t-elle les maquettes ?",
+        "choices_en": [
+          "By Thursday",
+          "By Friday",
+          "By Tuesday"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The design is about seventy percent done.",
+        "statement_fr": "Le design est fait à environ soixante-dix pour cent.",
+        "answer": true
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "The photographer promised to send them by Thursday.",
+        "question_fr": "Que dit-on du photographe ?",
+        "choices_fr": [
+          "Il enverra les photos d'ici jeudi.",
+          "Il a déjà envoyé les photos.",
+          "Il ne viendra pas."
+        ],
+        "answer": 0
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The team will start the mobile app this week.",
+        "statement_fr": "L'équipe commencera l'appli mobile cette semaine.",
+        "answer": false
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Qui dirigera la réunion la semaine prochaine ?",
+        "choices_en": [
+          "Mike",
+          "{name}",
+          "Priya"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "Please refer to the shared document for the full agenda.",
+        "question_fr": "Que demande {name} ?",
+        "choices_fr": [
+          "D'imprimer le document",
+          "De consulter le document partagé",
+          "D'appeler Mike"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Dis : revenons à l'ordre du jour.",
+        "accepted_en": [
+          "Let's get back to the agenda.",
+          "Can we get back to the agenda?",
+          "Let's go back to the agenda."
+        ]
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "Let's circle back to that.",
+        "text_fr": "On y revient plus tard."
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "mike",
+    "scenario_en": "You are Mike, a fitness coach who owns a small gym in Brooklyn, New York. {name} works at Bluebird Studio, a small web agency in Brooklyn. {He|She} and {his|her} design partner Priya are building your new website. You are chairing the weekly check-in meeting. Ask {name} for an update on the progress and the next steps. Push for a mobile app, which is not in the original scope. At some point, drift into a small tangent so that {name} has to bring you back to the agenda. At the end, ask who is doing what and if there are any objections. Speak naturally, at a normal pace, like a friendly but busy client.",
+    "tutor_goal_en": "Help {name} take part in a business meeting in English: give a short update, push back politely on a request, bring the meeting back to the agenda, agree on action items and recap before the end. Correct {him|her} gently if {his|her} phrases sound unnatural.",
+    "learner_goal_fr": "Tu participes à la réunion de Mike : tu fais le point sur le projet, tu refuses poliment l'appli mobile pour l'instant, tu ramènes la discussion à l'ordre du jour, tu répartis les tâches et tu résumes avant la fin.",
+    "success_criteria": [
+      "{name} gave a short update on the progress of the project",
+      "{name} politely pushed back on the mobile app request",
+      "{name} brought the meeting back to the agenda",
+      "{name} agreed on who does what",
+      "{name} summarized the decisions before the end"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Okay, let's get started. First on the agenda is the gym website. {name}, can you give us a quick update?",
+        "tutor_fr": "Bon, on commence. Premier point à l'ordre du jour : le site de la salle de sport. {name}, tu peux nous faire un point rapide ?",
+        "learner_en": "Sure. Overall, we're making good progress. The homepage is done, but we're still waiting on the photos.",
+        "learner_fr": "Bien sûr. Dans l'ensemble, on avance bien. La page d'accueil est finie, mais on attend encore les photos.",
+        "accepted_en": [
+          "Sure. Overall, we're making good progress. The homepage is done, but we're still waiting on the photos.",
+          "Sure. Overall, we're making good progress, but we're waiting on the photos.",
+          "Overall, we're making good progress. We just need the photos.",
+          "The homepage is done. We're still waiting on the photos.",
+          "Sure! Good progress overall. Only the photos are missing."
+        ]
+      },
+      {
+        "tutor_en": "Got it. I'll chase the photographer myself. What's the next step on your side?",
+        "tutor_fr": "Compris. Je relance le photographe moi-même. Quelle est la prochaine étape de ton côté ?",
+        "learner_en": "I'll set up the class booking this week. Then I'll send you the link to test.",
+        "learner_fr": "Je mets en place la réservation des cours cette semaine. Ensuite, je t'envoie le lien pour tester.",
+        "accepted_en": [
+          "I'll set up the class booking this week. Then I'll send you the link to test.",
+          "I'll set up the class booking this week, then send you a link.",
+          "The next step is the class booking. I'll send you the link to test.",
+          "I'm setting up the class booking this week. I'll send you the link."
+        ]
+      },
+      {
+        "tutor_en": "Now, I really want a mobile app for my members. Can we squeeze it in before the launch?",
+        "tutor_fr": "Maintenant, je veux vraiment une appli mobile pour mes membres. On peut la caser avant le lancement ?",
+        "learner_en": "I understand, but that would involve a lot more work. Perhaps we could do it as a second phase?",
+        "learner_fr": "Je comprends, mais ça demanderait beaucoup plus de travail. On pourrait peut-être la faire en deuxième phase ?",
+        "accepted_en": [
+          "I understand, but that would involve a lot more work. Perhaps we could do it as a second phase?",
+          "I hear you, but an app would involve a lot more work. Can we make it a second phase?",
+          "I get it, but that's a big project. Perhaps we could offer it as a second phase?",
+          "That would involve a lot more work. Maybe we could do it in a second phase?"
+        ]
+      },
+      {
+        "tutor_en": "By the way, did you see the website of the gym across the street? Their animations are crazy. Anyway, where was I?",
+        "tutor_fr": "Au fait, tu as vu le site de la salle d'en face ? Leurs animations sont folles. Bref, où j'en étais ?",
+        "learner_en": "Sorry, can we get back to the agenda? We still need to assign the action items.",
+        "learner_fr": "{Désolé|Désolée}, on peut revenir à l'ordre du jour ? Il faut encore répartir les tâches.",
+        "accepted_en": [
+          "Sorry, can we get back to the agenda? We still need to assign the action items.",
+          "Sorry, can we get back to the agenda?",
+          "Can we get back to the agenda? We still need to assign the action items.",
+          "Let's get back to the agenda. We still have action items to assign.",
+          "Sorry to interrupt, but can we get back to the agenda?"
+        ]
+      },
+      {
+        "tutor_en": "Fair enough. So who's taking the photos and the mockups?",
+        "tutor_fr": "Tu as raison. Alors, qui s'occupe des photos et des maquettes ?",
+        "learner_en": "I'll confirm the photos with your photographer, and Priya will send the mockups by Tuesday.",
+        "learner_fr": "Je confirme les photos avec ton photographe, et Priya envoie les maquettes d'ici mardi.",
+        "accepted_en": [
+          "I'll confirm the photos with your photographer, and Priya will send the mockups by Tuesday.",
+          "I'll confirm the photos, and Priya will send the mockups by Tuesday.",
+          "I'm confirming the photos. Priya is sending the mockups by Tuesday.",
+          "I can take care of the photos. Priya will send the mockups by Tuesday."
+        ]
+      },
+      {
+        "tutor_en": "Great. Does everyone accept that plan? Any objections before we wrap up?",
+        "tutor_fr": "Super. Tout le monde est d'accord avec ce plan ? Des objections avant qu'on conclue ?",
+        "learner_en": "None from me. Just to recap: photos, mockups, and we revisit the app next week.",
+        "learner_fr": "Aucune de ma part. Pour résumer : photos, maquettes, et on revoit l'appli la semaine prochaine.",
+        "accepted_en": [
+          "None from me. Just to recap: photos, mockups, and we revisit the app next week.",
+          "No objections. Just to recap, we have photos, mockups, and the app next week.",
+          "None from me. To recap: the photos, the mockups, and the app next week.",
+          "No objections from me. Just to recap, we revisit the app next week."
+        ]
+      },
+      {
+        "tutor_en": "Perfect. Thanks, everyone. I'll send out the notes tonight.",
+        "tutor_fr": "Parfait. Merci à tous. J'envoie le compte rendu ce soir.",
+        "learner_en": "Thanks, Mike. See you next week!",
+        "learner_fr": "Merci, Mike. À la semaine prochaine !",
+        "accepted_en": [
+          "Thanks, Mike. See you next week!",
+          "Thanks, Mike! See you next week.",
+          "Thank you, Mike. Talk to you next week!",
+          "Sounds good. Thanks, Mike!"
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Okay, let's get started. First on the agenda is the gym website. {name}, can you give us a quick update?",
+        "tutor_fr": "Bon, on commence. Premier point à l'ordre du jour : le site de la salle de sport. {name}, tu peux nous faire un point rapide ?",
+        "hint_fr": "Dis que le projet avance bien, que la page d'accueil est finie et que vous attendez les photos.",
+        "accepted_en": [
+          "Sure. Overall, we're making good progress. The homepage is done, but we're still waiting on the photos.",
+          "Sure. Overall, we're making good progress, but we're waiting on the photos.",
+          "Overall, we're making good progress. We just need the photos.",
+          "The homepage is done. We're still waiting on the photos.",
+          "Sure! Good progress overall. Only the photos are missing."
+        ]
+      },
+      {
+        "tutor_en": "Got it. I'll chase the photographer myself. What's the next step on your side?",
+        "tutor_fr": "Compris. Je relance le photographe moi-même. Quelle est la prochaine étape de ton côté ?",
+        "hint_fr": "Dis que tu mets en place la réservation des cours et que tu enverras un lien.",
+        "accepted_en": [
+          "I'll set up the class booking this week. Then I'll send you the link to test.",
+          "I'll set up the class booking this week, then send you a link.",
+          "The next step is the class booking. I'll send you the link to test.",
+          "I'm setting up the class booking this week. I'll send you the link."
+        ]
+      },
+      {
+        "tutor_en": "Now, I really want a mobile app for my members. Can we squeeze it in before the launch?",
+        "tutor_fr": "Maintenant, je veux vraiment une appli mobile pour mes membres. On peut la caser avant le lancement ?",
+        "hint_fr": "Refuse poliment : ça demande beaucoup de travail, propose une deuxième phase.",
+        "accepted_en": [
+          "I understand, but that would involve a lot more work. Perhaps we could do it as a second phase?",
+          "I hear you, but an app would involve a lot more work. Can we make it a second phase?",
+          "I get it, but that's a big project. Perhaps we could offer it as a second phase?",
+          "That would involve a lot more work. Maybe we could do it in a second phase?"
+        ]
+      },
+      {
+        "tutor_en": "By the way, did you see the website of the gym across the street? Their animations are crazy. Anyway, where was I?",
+        "tutor_fr": "Au fait, tu as vu le site de la salle d'en face ? Leurs animations sont folles. Bref, où j'en étais ?",
+        "hint_fr": "Ramène poliment la réunion à l'ordre du jour.",
+        "accepted_en": [
+          "Sorry, can we get back to the agenda? We still need to assign the action items.",
+          "Sorry, can we get back to the agenda?",
+          "Can we get back to the agenda? We still need to assign the action items.",
+          "Let's get back to the agenda. We still have action items to assign.",
+          "Sorry to interrupt, but can we get back to the agenda?"
+        ]
+      },
+      {
+        "tutor_en": "Fair enough. So who's taking the photos and the mockups?",
+        "tutor_fr": "Tu as raison. Alors, qui s'occupe des photos et des maquettes ?",
+        "hint_fr": "Dis que tu confirmes les photos et que Priya envoie les maquettes mardi.",
+        "accepted_en": [
+          "I'll confirm the photos with your photographer, and Priya will send the mockups by Tuesday.",
+          "I'll confirm the photos, and Priya will send the mockups by Tuesday.",
+          "I'm confirming the photos. Priya is sending the mockups by Tuesday.",
+          "I can take care of the photos. Priya will send the mockups by Tuesday."
+        ]
+      },
+      {
+        "tutor_en": "Great. Does everyone accept that plan? Any objections before we wrap up?",
+        "tutor_fr": "Super. Tout le monde est d'accord avec ce plan ? Des objections avant qu'on conclue ?",
+        "hint_fr": "Dis que tu n'as aucune objection, puis résume : photos, maquettes, appli la semaine prochaine.",
+        "accepted_en": [
+          "None from me. Just to recap: photos, mockups, and we revisit the app next week.",
+          "No objections. Just to recap, we have photos, mockups, and the app next week.",
+          "None from me. To recap: the photos, the mockups, and the app next week.",
+          "No objections from me. Just to recap, we revisit the app next week."
+        ]
+      },
+      {
+        "tutor_en": "Perfect. Thanks, everyone. I'll send out the notes tonight.",
+        "tutor_fr": "Parfait. Merci à tous. J'envoie le compte rendu ce soir.",
+        "hint_fr": "Remercie Mike et dis à la semaine prochaine.",
+        "accepted_en": [
+          "Thanks, Mike. See you next week!",
+          "Thanks, Mike! See you next week.",
+          "Thank you, Mike. Talk to you next week!",
+          "Sounds good. Thanks, Mike!"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "I assist at the meeting.",
+      "right": "I attend the meeting.",
+      "explain_fr": "Assist veut dire « aider ». Pour « assister à » une réunion, on dit attend."
+    },
+    {
+      "wrong": "I'll send you a resume of the meeting.",
+      "right": "I'll send you a summary of the meeting.",
+      "explain_fr": "Resume veut dire « reprendre », et aux États-Unis, a resume, c'est aussi un CV. Pour un résumé, dis summary ou recap."
+    },
+    {
+      "wrong": "Let's do a point on the budget.",
+      "right": "Let's go over the budget.",
+      "explain_fr": "« Faire un point » ne se traduit pas mot à mot. On dit go over ou touch base."
+    },
+    {
+      "wrong": "Let's take a decision.",
+      "right": "Let's make a decision.",
+      "explain_fr": "En anglais, on fait une décision : make a decision. On ne la « prend » pas."
+    },
+    {
+      "wrong": "Let's come back on that later.",
+      "right": "Let's come back to that later.",
+      "explain_fr": "On revient to un sujet, pas on. Let's come back to that."
+    },
+    {
+      "wrong": "Let's discuss about the budget.",
+      "right": "Let's discuss the budget.",
+      "explain_fr": "Discuss se construit sans about, même si en français on dit « discuter de »."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I assist at the meeting.",
+      "choices_en": [
+        "I attend the meeting.",
+        "I assist to the meeting.",
+        "I'm present in the meeting."
+      ],
+      "answer": 0,
+      "explain_fr": "Assist veut dire « aider ». Pour « assister à », on dit attend."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "attend",
+      "choices_fr": [
+        "attendre",
+        "assister à",
+        "s'occuper de"
+      ],
+      "answer": 1,
+      "explain_fr": "Attend veut dire « assister à » : I attend the meeting. Pour « attendre », on dit wait."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je t'envoie un résumé de la réunion.",
+      "choices_en": [
+        "I'll send you a sum of the meeting.",
+        "I'll send you a summary of the meeting.",
+        "I'll send you a resume of the meeting."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "false_friend",
+      "word_en": "resume",
+      "choices_fr": [
+        "un résumé",
+        "reprendre ; (aussi) un CV",
+        "résigner"
+      ],
+      "answer": 1,
+      "explain_fr": "Resume (verbe) veut dire « reprendre » : Let's resume at ten. Pour un résumé, dis summary."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Let's do a point on the budget.",
+      "choices_en": [
+        "Let's make a point on the budget.",
+        "Let's put a point in the budget.",
+        "Let's go over the budget."
+      ],
+      "answer": 2,
+      "explain_fr": "« Faire un point » se dit go over : Let's go over the budget."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Prenons une décision.",
+      "choices_en": [
+        "Let's take a decision.",
+        "Let's make a decision.",
+        "Let's do a decision."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Let's come back on that later.",
+      "choices_en": [
+        "Let's come back at that later.",
+        "Let's come back in that later.",
+        "Let's come back to that later."
+      ],
+      "answer": 2,
+      "explain_fr": "On revient to un sujet : come back to that."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "agenda",
+      "choices_fr": [
+        "un agenda de poche",
+        "l'ordre du jour",
+        "un calendrier"
+      ],
+      "answer": 1,
+      "explain_fr": "Agenda veut dire « ordre du jour ». Pour ton agenda de poche, dis planner ou calendar."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Let's discuss about the budget.",
+      "choices_en": [
+        "Let's discuss the budget.",
+        "Let's discuss of the budget.",
+        "Let's discuss on the budget."
+      ],
+      "answer": 0,
+      "explain_fr": "Discuss prend directement son complément : discuss the budget."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "On peut faire un point rapide ?",
+      "choices_en": [
+        "Can we do a point fast?",
+        "Can we go over this quickly?",
+        "Can we put a quick point?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "false_friend",
+      "word_en": "the minutes (of a meeting)",
+      "choices_fr": [
+        "le compte rendu",
+        "les horaires",
+        "l'ordre du jour"
+      ],
+      "answer": 0,
+      "explain_fr": "Après une réunion, the minutes, c'est le compte rendu écrit. Ailleurs, minutes veut bien dire « minutes »."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je vais assister à la réunion demain.",
+      "choices_en": [
+        "I'm going to assist the meeting tomorrow.",
+        "I'm going to assist at the meeting tomorrow.",
+        "I'm going to attend the meeting tomorrow."
+      ],
+      "answer": 2
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte la réunion : ce que chacun a dit, ce que tu as proposé et ce qui a été décidé.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Sorry, can I jump in?",
+      "question_fr": "Que dit-on ?",
+      "choices_fr": [
+        "{Désolé|Désolée}, je suis en retard.",
+        "{Désolé|Désolée}, je peux intervenir ?",
+        "{Désolé|Désolée}, je dois partir."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Let's circle back to that.",
+      "choices_fr": [
+        "Revenons là-dessus plus tard.",
+        "Faisons une pause maintenant.",
+        "Passons au vote."
+      ],
+      "answer": 0
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Priya sends the mockups by Tuesday.",
+      "statement_fr": "Priya envoie les maquettes d'ici mardi.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "The photographer promised to send the photos by Monday.",
+      "statement_fr": "Le photographe a promis d'envoyer les photos d'ici lundi.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Can we get back to the agenda?"
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "I couldn't agree more."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "Just to recap, we need the photos by Thursday.",
+      "gap": "recap",
+      "choices_en": [
+        "record",
+        "repeat",
+        "recap"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "intonation",
+      "heard": "Right.",
+      "other": "Right?"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Prends la parole poliment : tu veux ajouter quelque chose.",
+      "accepted_en": [
+        "Sorry, can I jump in?",
+        "Can I jump in?",
+        "Sorry, can I add something?",
+        "May I add something?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Could you clarify what you mean?",
+      "text_fr": "Tu peux préciser ce que tu veux dire ?"
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Let's wrap up. I'll send the notes by email.",
+      "text_fr": "On conclut. J'envoie le compte rendu par e-mail."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Un collègue part sur un sujet hors sujet. Tu proposes d'y revenir plus tard.",
+      "accepted_en": [
+        "Let's circle back to that.",
+        "Let's circle back to that later.",
+        "Let's park that for now.",
+        "That's a bit off topic. Let's circle back."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu n'es pas d'accord, mais tu restes {poli|polie} : tu comprends, mais tu as une inquiétude.",
+      "accepted_en": [
+        "I hear you, but I have a concern.",
+        "I see your point, but I'm a bit worried.",
+        "I understand, but I have a concern."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Mike demande : « Who's taking the mockups? » Tu t'en charges.",
+      "accepted_en": [
+        "I'll take that.",
+        "I can take that on.",
+        "I'll do it.",
+        "I'll take care of it."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu n'as pas entendu ce que Priya vient de dire.",
+      "accepted_en": [
+        "Sorry, I didn't catch that.",
+        "Sorry, could you say that again?",
+        "Sorry, I didn't catch that. Could you repeat it?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "La réunion se termine. Tu résumes en une phrase.",
+      "accepted_en": [
+        "Just to recap, the photos come first, then the mockups.",
+        "Just to recap, I'll send the notes by email.",
+        "To recap, we agreed on a second phase for the app."
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "progress",
+          "fr": "progrès"
+        },
+        {
+          "en": "decision",
+          "fr": "décision"
+        },
+        {
+          "en": "agreement",
+          "fr": "accord"
+        },
+        {
+          "en": "objective",
+          "fr": "objectif"
+        },
+        {
+          "en": "request",
+          "fr": "demande"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "l'ordre du jour",
+      "choices_en": [
+        "the diary",
+        "the order",
+        "the agenda"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "agenda",
+      "choices_fr": [
+        "un agenda de poche",
+        "l'ordre du jour",
+        "un rendez-vous"
+      ],
+      "answer": 1,
+      "explain_fr": "Agenda veut dire « ordre du jour »."
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "attend",
+      "choices_fr": [
+        "attendre",
+        "assister à",
+        "aider"
+      ],
+      "answer": 1,
+      "explain_fr": "Attend veut dire « assister à ». Pour « attendre », on dit wait."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Dans l'ensemble, ça va.",
+      "choices_en": [
+        "Overall, it's going well.",
+        "Overhead, it's going well.",
+        "Overtime, it's going well."
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "outcome",
+          "fr": "résultat"
+        },
+        {
+          "en": "improvement",
+          "fr": "amélioration"
+        },
+        {
+          "en": "boundary",
+          "fr": "limite"
+        },
+        {
+          "en": "tone",
+          "fr": "ton"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "the minutes (of a meeting)",
+      "choices_fr": [
+        "le compte rendu",
+        "les horaires",
+        "l'ordre du jour"
+      ],
+      "answer": 0,
+      "explain_fr": "Après une réunion, the minutes, c'est le compte rendu écrit. Ailleurs, minutes veut bien dire « minutes »."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Je peux faire un petit commentaire ?",
+      "answer_en": "Can I make a quick comment?"
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "On y revient à la fin.",
+      "answer_en": "Let's circle back to that at the end."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "Let's take a decision.",
+      "choices_en": [
+        "Let's make a decision.",
+        "Let's do a decision.",
+        "Let's put a decision."
+      ],
+      "answer": 0,
+      "explain_fr": "On fait une décision en anglais : make a decision."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "Let's discuss about the budget.",
+      "choices_en": [
+        "Let's discuss of the budget.",
+        "Let's discuss the budget.",
+        "Let's discuss on the budget."
+      ],
+      "answer": 1,
+      "explain_fr": "Discuss se construit sans about."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Revenons à l'ordre du jour.",
+      "choices_en": [
+        "Let's get back to the agenda.",
+        "Let's come back on the agenda.",
+        "We return at the agenda."
+      ],
+      "answer": 0
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "Let's wrap up. We're out of time.",
+      "gap": "wrap",
+      "choices_en": [
+        "wrap",
+        "warm",
+        "wait"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "Can I to jump in?",
+      "choices_en": [
+        "Can I jumping in?",
+        "Can I jump in?",
+        "Can me jump in?"
+      ],
+      "answer": 1,
+      "explain_fr": "Après can, le verbe reste seul : Can I jump in?"
+    }
+  ],
+  "culture_fr": "À New York, une réunion commence souvent pile à l'heure, avec deux minutes de conversation légère (le small talk). Le temps, c'est de l'argent ! L'ordre du jour (the agenda) est envoyé avant. Des expressions comme circle back, touch base ou take it offline reviennent sans cesse : elles sont polies et ne veulent pas dire que ton idée est rejetée. Couper la parole est acceptable avec une formule comme Can I jump in?, mais on laisse la personne finir sa phrase. À la fin, quelqu'un envoie les notes avec la liste de qui fait quoi (the action items).",
+  "tip_ids": [
+    "tip-enter-in-101",
+    "tip-on-the-same-page-276",
+    "tip-circle-back-279"
+  ],
+  "mission_ids": [
+    "mission-meeting-64"
+  ]
+}

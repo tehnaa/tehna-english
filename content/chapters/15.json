@@ -1,0 +1,1728 @@
+{
+  "number": 15,
+  "level": "A1",
+  "title_fr": "Ce que j'aime",
+  "title_en": "What I like",
+  "can_do_fr": "Je sais dire ce que j'aime",
+  "vocab": [
+    "sport",
+    "film",
+    "game",
+    "win",
+    "favorite",
+    "song",
+    "dance",
+    "sing",
+    "interest",
+    "bit",
+    "quite",
+    "funny",
+    "story",
+    "ever",
+    "club",
+    "bar",
+    "hang",
+    "lovely",
+    "action",
+    "computer",
+    "animal",
+    "awful",
+    "serious",
+    "agree",
+    "exactly",
+    "sort",
+    "anyway",
+    "totally",
+    "yeah",
+    "something",
+    "most",
+    "happy",
+    "color",
+    "draw",
+    "art",
+    "paint",
+    "rock",
+    "television",
+    "popular",
+    "exercise",
+    "stuff"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Oliver",
+        "persona_id": "oliver",
+        "voice": "bm_george"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Oliver",
+        "en": "Hey {name}! What do you like?",
+        "fr": "Salut {name} ! Qu'est-ce que tu aimes ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "I'm really into sports. I love playing football.",
+        "fr": "Je suis vraiment {branché|branchée} sport. J'adore jouer au foot."
+      },
+      {
+        "speaker": "Oliver",
+        "en": "Yeah, same here! I love football!",
+        "fr": "Ouais, pareil ! J'adore le foot !"
+      },
+      {
+        "speaker": "{name}",
+        "en": "And I love watching series.",
+        "fr": "Et j'adore regarder des séries."
+      },
+      {
+        "speaker": "Oliver",
+        "en": "Nice! What's your favorite series?",
+        "fr": "Sympa ! C'est quoi ta série préférée ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Midnight in Queens. I watch it every night!",
+        "fr": "Midnight in Queens. Je la regarde tous les soirs !"
+      },
+      {
+        "speaker": "Oliver",
+        "en": "I'm not a big fan of series. I like films.",
+        "fr": "Je ne suis pas très fan de séries. J'aime les films."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Films? I like films too. I like both!",
+        "fr": "Des films ? J'aime ça aussi. J'aime les deux !"
+      },
+      {
+        "speaker": "Oliver",
+        "en": "Wonderful! Do you like going out?",
+        "fr": "Génial ! Tu aimes sortir ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Absolutely! I love going out with friends.",
+        "fr": "Tout à fait ! J'adore sortir avec des amis."
+      },
+      {
+        "speaker": "Oliver",
+        "en": "Me too! Let's go out this weekend.",
+        "fr": "Moi aussi ! Sortons ce week-end."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Great idea!",
+        "fr": "Super idée !"
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm really into sports.",
+      "question_fr": "Que dit {name} ?",
+      "choices_fr": [
+        "{Il|Elle} adore le sport.",
+        "{Il|Elle} déteste le sport.",
+        "{Il|Elle} travaille dans le sport."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} loves playing football.",
+      "statement_fr": "{name} adore jouer au foot.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I love watching series.",
+      "question_fr": "Qu'est-ce que {name} aime ?",
+      "choices_fr": [
+        "Écouter de la musique",
+        "Regarder des séries",
+        "Lire des livres"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Oliver is a big fan of series.",
+      "statement_fr": "Oliver est un grand fan de séries.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm not a big fan of series.",
+      "question_fr": "Que dit Oliver ?",
+      "choices_fr": [
+        "Il n'est pas très fan des séries.",
+        "Il regarde une série.",
+        "Il adore les séries."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Do you like going out?",
+      "question_fr": "Que demande Oliver ?",
+      "choices_fr": [
+        "Tu veux sortir ce soir ?",
+        "Tu sors souvent ?",
+        "Tu aimes sortir ?"
+      ],
+      "answer": 2
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} is into sports.",
+      "statement_fr": "{name} est {branché|branchée} sport.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Oliver hates football.",
+      "statement_fr": "Oliver déteste le foot.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name}'s favorite series is Midnight in Queens.",
+      "statement_fr": "La série préférée de {name} est Midnight in Queens.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} watches Midnight in Queens every night.",
+      "statement_fr": "{name} regarde Midnight in Queens tous les soirs.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Oliver likes films.",
+      "statement_fr": "Oliver aime les films.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} says: I don't like films.",
+      "statement_fr": "{name} dit : je n'aime pas les films.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What's your favorite series?",
+      "question_fr": "Que demande Oliver ?",
+      "choices_fr": [
+        "Quelle est ta série préférée ?",
+        "Tu regardes quelle série ce soir ?",
+        "Tu aimes cette série ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} loves going out with friends.",
+      "statement_fr": "{name} adore sortir avec des amis.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Oliver loves football too.",
+      "statement_fr": "Oliver adore le foot aussi.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I love going out with friends.",
+      "question_fr": "Que dit {name} ?",
+      "choices_fr": [
+        "{Il|Elle} aime rester chez {lui|elle}.",
+        "{Il|Elle} aime travailler le soir.",
+        "{Il|Elle} aime sortir avec ses amis."
+      ],
+      "answer": 2
+    }
+  ],
+  "chunks": [
+    {
+      "en": "I'm really into sports.",
+      "fr": "Je suis vraiment {branché|branchée} sport.",
+      "note_fr": "Be into… veut dire « être passionné de… ». Très courant à l'oral."
+    },
+    {
+      "en": "I'm not a big fan of…",
+      "fr": "Je ne suis pas {un grand|une grande} fan de…",
+      "note_fr": "C'est plus doux que I hate. Exemple : I'm not a big fan of the cold."
+    },
+    {
+      "en": "I love watching series.",
+      "fr": "J'adore regarder des séries.",
+      "note_fr": "Après love, le verbe prend -ing : watching."
+    },
+    {
+      "en": "I like playing soccer.",
+      "fr": "J'aime jouer au foot.",
+      "note_fr": "Aux États-Unis, football veut dire foot américain. Le foot s'appelle soccer."
+    },
+    {
+      "en": "I hate waiting.",
+      "fr": "Je déteste attendre.",
+      "note_fr": "Hate est fort. Même règle : hate + verbe en -ing."
+    },
+    {
+      "en": "What kind of music do you like?",
+      "fr": "Quel genre de musique tu aimes ?",
+      "note_fr": "What kind of… ? veut dire « quel genre de… ? ». Remplace music par films, sports, food."
+    },
+    {
+      "en": "Do you like going out?",
+      "fr": "Tu aimes sortir ?",
+      "note_fr": "Going out, c'est sortir avec des amis : un café, un bar, une soirée."
+    },
+    {
+      "en": "What's your favorite series?",
+      "fr": "C'est quoi ta série préférée ?",
+      "note_fr": "Favorite veut dire « préféré ». En Angleterre, Oliver l'écrit avec un u en plus. Ça se prononce pareil."
+    },
+    {
+      "en": "I'm bored.",
+      "fr": "Je m'ennuie.",
+      "note_fr": "Bored dit comment TOI tu te sens."
+    },
+    {
+      "en": "This series is boring.",
+      "fr": "Cette série est ennuyeuse.",
+      "note_fr": "Boring dit comment est la CHOSE. Si tu dis I'm boring, tu dis « je suis {ennuyeux|ennuyeuse} »."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "I'm really into sports.",
+      "text_fr": "Je suis vraiment {branché|branchée} sport."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm really into sports.",
+      "choices_fr": [
+        "Je suis vraiment {fatigué|fatiguée} du sport.",
+        "Je suis vraiment {branché|branchée} sport.",
+        "Je déteste le sport."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je suis vraiment {branché|branchée} sport.",
+      "accepted_en": [
+        "I'm really into sports.",
+        "I'm into sports.",
+        "I'm really into sport."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je ne suis pas un grand fan du froid.",
+      "choices_en": [
+        "I'm not big fan of cold.",
+        "I don't fan of the cold.",
+        "I'm not a big fan of the cold."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "love",
+          "fr": "adorer"
+        },
+        {
+          "en": "hate",
+          "fr": "détester"
+        },
+        {
+          "en": "bored",
+          "fr": "qui s'ennuie"
+        },
+        {
+          "en": "boring",
+          "fr": "ennuyeux"
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I love watching series.",
+      "text_fr": "J'adore regarder des séries."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I love watching series.",
+      "question_fr": "Qu'est-ce que cette personne aime ?",
+      "choices_fr": [
+        "Lire des livres",
+        "Regarder des séries",
+        "Écouter de la musique"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'adore regarder des séries.",
+      "accepted_en": [
+        "I love watching series.",
+        "I love watching shows.",
+        "I love to watch series."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'aime jouer au foot.",
+      "choices_en": [
+        "I like play soccer.",
+        "I like to playing soccer.",
+        "I like playing soccer."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I like playing soccer.",
+      "text_fr": "J'aime jouer au foot."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'aime jouer au foot.",
+      "accepted_en": [
+        "I like playing soccer.",
+        "I like playing football.",
+        "I like to play soccer."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What's your favorite series?",
+      "choices_fr": [
+        "Quelle est ta série préférée ?",
+        "Tu regardes quelle série ce soir ?",
+        "Tu aimes cette série ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je déteste attendre.",
+      "accepted_en": [
+        "I hate waiting.",
+        "I really hate waiting.",
+        "I hate waiting!"
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "What kind of music do you like?",
+      "text_fr": "Quel genre de musique tu aimes ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What kind of music do you like?",
+      "choices_fr": [
+        "Tu joues de quel instrument ?",
+        "Quel genre de musique tu aimes ?",
+        "Tu aimes quelle chanson ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande à Oliver quel genre de musique il aime.",
+      "accepted_en": [
+        "What kind of music do you like?",
+        "What kind of music do you like, Oliver?",
+        "What music do you like?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu aimes sortir ?",
+      "choices_en": [
+        "Do you like go out?",
+        "Do you like going out?",
+        "Are you like going out?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Do you like going out?",
+      "text_fr": "Tu aimes sortir ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm bored.",
+      "choices_fr": [
+        "Je suis {ennuyeux|ennuyeuse}.",
+        "Je m'ennuie.",
+        "Je suis {fatigué|fatiguée}."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : cette série est ennuyeuse.",
+      "accepted_en": [
+        "This series is boring.",
+        "This show is boring.",
+        "It's boring."
+      ]
+    }
+  ],
+  "pattern": {
+    "title_fr": "Dire ce que tu aimes : like, love, hate + -ing, et I'm into…",
+    "explain_fr": "Après like, love et hate, le verbe prend -ing : I love watching series. Pour dire que tu es {passionné|passionnée}, dis I'm into puis un nom : I'm into sports.",
+    "examples": [
+      {
+        "en": "I like playing soccer.",
+        "fr": "J'aime jouer au foot."
+      },
+      {
+        "en": "I love watching series.",
+        "fr": "J'adore regarder des séries."
+      },
+      {
+        "en": "I hate waiting.",
+        "fr": "Je déteste attendre."
+      },
+      {
+        "en": "I love going out.",
+        "fr": "J'adore sortir."
+      },
+      {
+        "en": "I'm into sports.",
+        "fr": "Je suis {branché|branchée} sport."
+      },
+      {
+        "en": "I'm into music.",
+        "fr": "Je suis {branché|branchée} musique."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "J'aime jouer au foot.",
+      "answer_en": "I like playing soccer."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I love watching series.",
+      "gap": "watching",
+      "choices_en": [
+        "watching",
+        "watch",
+        "watched"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'adore regarder des séries.",
+      "accepted_en": [
+        "I love watching series.",
+        "I love watching shows.",
+        "I love to watch series."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je déteste attendre.",
+      "choices_en": [
+        "I hate wait.",
+        "I hate waiting.",
+        "I hate to waiting."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I love watch series.",
+      "choices_en": [
+        "I love watched series.",
+        "I love watchs series.",
+        "I love watching series."
+      ],
+      "answer": 2,
+      "explain_fr": "Après love, like et hate, le verbe prend -ing : watching."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je suis {branché|branchée} sport.",
+      "answer_en": "I'm into sports."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I'm into music.",
+      "gap": "into",
+      "choices_en": [
+        "into",
+        "in",
+        "on"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je suis {branché|branchée} musique.",
+      "accepted_en": [
+        "I'm into music.",
+        "I am into music.",
+        "I'm really into music."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'aime sortir.",
+      "choices_en": [
+        "I like going out.",
+        "I like go out.",
+        "I like goes out."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I like play soccer.",
+      "choices_en": [
+        "I like played soccer.",
+        "I like playing soccer.",
+        "I like to playing soccer."
+      ],
+      "answer": 1,
+      "explain_fr": "Après like, on met le verbe en -ing : playing."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "J'adore sortir avec mes amis.",
+      "answer_en": "I love going out with my friends."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I hate waiting.",
+      "gap": "hate",
+      "choices_en": [
+        "hate",
+        "have",
+        "heat"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'aime presque tous les sports.",
+      "accepted_en": [
+        "I like most sports.",
+        "I like almost all sports.",
+        "I love most sports."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je ne suis pas fan de séries.",
+      "choices_en": [
+        "I'm not big fan of series.",
+        "I don't fan of series.",
+        "I'm not a big fan of series."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm fan of sports.",
+      "choices_en": [
+        "I'm fan sports.",
+        "I'm a big fan of sports.",
+        "I fan of sports."
+      ],
+      "answer": 1,
+      "explain_fr": "Fan est un nom : il lui faut un petit a. On dit I'm a fan of… ou I'm a big fan of…"
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je ne suis pas fan de football.",
+      "answer_en": "I'm not a big fan of football."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je ne suis pas fan du froid.",
+      "accepted_en": [
+        "I'm not a big fan of the cold.",
+        "I'm not a big fan of cold.",
+        "I'm not a fan of the cold.",
+        "I'm not a big fan of winter."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'adore regarder les matchs.",
+      "choices_en": [
+        "I love watching games.",
+        "I love watch games.",
+        "I love to watching games."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I like playing soccer.",
+      "gap": "playing",
+      "choices_en": [
+        "playing",
+        "play",
+        "played"
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I love go out.",
+      "choices_en": [
+        "I love went out.",
+        "I love goes out.",
+        "I love going out."
+      ],
+      "answer": 2,
+      "explain_fr": "Après love, le verbe prend -ing : going out."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'adore gagner.",
+      "accepted_en": [
+        "I love winning.",
+        "I love to win.",
+        "I really love winning."
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Tu aimes regarder des séries ?",
+      "answer_en": "Do you like watching series?"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Qu'est-ce que tu aimes ?",
+      "choices_en": [
+        "What you like?",
+        "What like you?",
+        "What do you like?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je suis {branché|branchée} sport et j'adore regarder des séries.",
+      "accepted_en": [
+        "I'm into sports, and I love watching series.",
+        "I'm really into sports. I love watching series.",
+        "I'm into sports and I love watching series."
+      ]
+    }
+  ],
+  "sound": {
+    "contrast_id": "intonation",
+    "tip_fr": "Une question qui attend oui ou non, comme Do you like sports?, monte à la fin. Une question qui commence par What, Where ou Why, comme What sports do you like?, redescend à la fin. Essaie avec ta main : monte-la pour la première, baisse-la pour la seconde.",
+    "words": [
+      "Really?",
+      "Seriously?",
+      "Reading?",
+      "Series?",
+      "Football?"
+    ],
+    "sentences": [
+      "Do you like sports?",
+      "What sports do you like?",
+      "Do you like going out?",
+      "What's your favorite series?",
+      "Are you bored?",
+      "Why are you bored?"
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "Do you like going out?",
+      "natural": "D'ya like goin' out?",
+      "tip_fr": "Do you se réduit à « d'ya », et -ing devient « -in »."
+    },
+    {
+      "careful": "I'm into sports.",
+      "natural": "I'm intuh sports.",
+      "tip_fr": "Le petit mot to dans into est faible : on entend « intuh »."
+    },
+    {
+      "careful": "I'm not a big fan of series.",
+      "natural": "I'm not a big fan'a series.",
+      "tip_fr": "Of se réduit à un petit « a » : « fan-a »."
+    },
+    {
+      "careful": "I sort of like it.",
+      "natural": "I sorta like it.",
+      "tip_fr": "Sort of se dit « sorta » et veut dire « un peu »."
+    },
+    {
+      "careful": "Do you want to go out?",
+      "natural": "Wanna go out?",
+      "tip_fr": "Do you want to devient simplement « wanna »."
+    },
+    {
+      "careful": "I love watching series.",
+      "natural": "I love watchin' series.",
+      "tip_fr": "La fin -ing sonne souvent « -in » à l'oral."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Oliver demande : « What do you like? » Tu aimes le sport.",
+      "accepted_en": [
+        "I'm really into sports.",
+        "I'm into sports.",
+        "I like sports.",
+        "I love sports."
+      ]
+    },
+    {
+      "prompt_fr": "Oliver demande : « Do you like series? » Tu adores en regarder.",
+      "accepted_en": [
+        "Yes! I love watching series.",
+        "Yes, I love watching series.",
+        "I love watching series.",
+        "Yes, I do!"
+      ]
+    },
+    {
+      "prompt_fr": "Oliver demande : « What's your favorite series? » C'est Midnight in Queens.",
+      "accepted_en": [
+        "My favorite series is Midnight in Queens.",
+        "Midnight in Queens.",
+        "It's Midnight in Queens."
+      ]
+    },
+    {
+      "prompt_fr": "Oliver demande : « What kind of music do you like? » Tu aimes le rock.",
+      "accepted_en": [
+        "I like rock.",
+        "I love rock music.",
+        "Rock.",
+        "I'm into rock."
+      ]
+    },
+    {
+      "prompt_fr": "Oliver demande : « Football or hockey? » Tu n'as pas de préférence : tu aimes les deux.",
+      "accepted_en": [
+        "I like both.",
+        "I don't mind. I like both.",
+        "Both!",
+        "I don't mind."
+      ]
+    },
+    {
+      "prompt_fr": "Oliver demande : « What's your favorite color? » C'est le noir.",
+      "accepted_en": [
+        "My favorite color is black.",
+        "Black.",
+        "It's black."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux demander à Oliver quelle est sa chanson préférée.",
+      "accepted_en": [
+        "What's your favorite song?",
+        "What's your favorite song, Oliver?"
+      ]
+    },
+    {
+      "prompt_fr": "Oliver te dit : « Series are great! » Tu es tout à fait d'accord.",
+      "accepted_en": [
+        "I totally agree!",
+        "I agree!",
+        "Absolutely!",
+        "Exactly!",
+        "Me too!"
+      ]
+    },
+    {
+      "prompt_fr": "Tu aimes les films d'action.",
+      "accepted_en": [
+        "I love action movies.",
+        "I love action films.",
+        "I'm into action movies.",
+        "I like action movies."
+      ]
+    },
+    {
+      "prompt_fr": "Tu es {passionné|passionnée} d'ordinateurs.",
+      "accepted_en": [
+        "I'm into computers.",
+        "I'm really into computers.",
+        "I love computers."
+      ]
+    },
+    {
+      "prompt_fr": "Oliver propose une séance de sport. Tu détestes faire de l'exercice.",
+      "accepted_en": [
+        "I hate exercise.",
+        "I hate exercising.",
+        "I'm not a big fan of exercise."
+      ]
+    },
+    {
+      "prompt_fr": "Cette série est ennuyeuse. Tu le dis.",
+      "accepted_en": [
+        "This series is boring.",
+        "This show is boring.",
+        "It's boring.",
+        "This series is so boring."
+      ]
+    }
+  ],
+  "dictation": [
+    "I'm really into sports.",
+    "I love watching series.",
+    "I'm not a big fan of cold weather.",
+    "Do you like going out?",
+    "What's your favorite series?",
+    "I like playing soccer.",
+    "I love drawing and painting.",
+    "This film is a bit boring.",
+    "Oliver loves singing and dancing.",
+    "Do you ever go out on the weekend?",
+    "I totally agree. Exactly!",
+    "I like clubs, but I'm not a big fan of bars."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "oliver",
+      "text_en": "Hi {name}, it's Oliver. Jess says you love series. What's your favorite? I need a good series for tonight!",
+      "text_fr": "Salut {name}, c'est Oliver. Jess dit que tu adores les séries. C'est laquelle, ta préférée ? Il me faut une bonne série pour ce soir !",
+      "expected_keywords": [
+        "series",
+        "favorite",
+        "love",
+        "like",
+        "watch",
+        "show",
+        "comedy"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}, it's Jess! I'm really into art and animals. Look at my dog! There's a party tonight. Do you like going out? Tell me!",
+      "text_fr": "Salut {name}, c'est Jess ! Je suis vraiment branchée art et animaux. Regarde mon chien ! Il y a une fête ce soir. Tu aimes sortir ? Dis-moi !",
+      "expected_keywords": [
+        "out",
+        "yes",
+        "no",
+        "like",
+        "love",
+        "party",
+        "sometimes",
+        "friends"
+      ]
+    },
+    {
+      "persona_id": "oliver",
+      "text_en": "Hi {name}, it's Oliver. The weather is awful today. I'm bored! This film is quite boring too. Are you bored? Tell me what you like doing. Sports, music, stuff like that?",
+      "text_fr": "Salut {name}, c'est Oliver. Il fait un temps affreux aujourd'hui. Je m'ennuie ! Ce film est plutôt ennuyeux aussi. Et toi, tu t'ennuies ? Dis-moi ce que tu aimes faire. Du sport, de la musique, ce genre de trucs ?",
+      "expected_keywords": [
+        "like",
+        "love",
+        "sports",
+        "music",
+        "play",
+        "football",
+        "soccer",
+        "games"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "message",
+    "text_en": "Hi everyone! I'm Oliver, an exchange student from England. I'm really into football. It makes me happy! Football is very popular in England. I love funny films, and I love reading. A good story is great! I'm interested in music too. I'm not a big fan of television. I'm not a big fan of cold weather. On Sundays, I'm bored. Sundays are boring in my neighborhood! Do you like going out? Let's hang out. What do you like? Oliver",
+    "text_fr": "Salut à tous ! Moi, c'est Oliver, étudiant en échange venu d'Angleterre. Je suis vraiment branché foot. Ça me rend heureux ! Le foot est très populaire en Angleterre. J'adore les films drôles et j'adore lire. Une bonne histoire, c'est génial ! Je m'intéresse aussi à la musique. Je ne suis pas très fan de la télé. Je ne suis pas très fan du froid. Le dimanche, je m'ennuie. Les dimanches sont ennuyeux dans mon quartier ! Tu aimes sortir ? Retrouvons-nous. Qu'est-ce que tu aimes ? Oliver",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "D'où vient Oliver ?",
+        "choices_en": [
+          "the USA",
+          "England",
+          "France"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Oliver is into football.",
+        "statement_fr": "Oliver est branché foot.",
+        "answer": true
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "I'm not a big fan of cold weather.",
+        "question_fr": "Qu'est-ce qu'Oliver n'aime pas trop ?",
+        "choices_fr": [
+          "Le football",
+          "Le café",
+          "Le froid"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Oliver is bored on Sundays.",
+        "statement_fr": "Oliver s'ennuie le dimanche.",
+        "answer": true
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Qu'est-ce qu'Oliver propose ?",
+        "choices_en": [
+          "Hang out",
+          "Study English",
+          "Go to work"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Dis que tu es {branché|branchée} sport.",
+        "accepted_en": [
+          "I'm into sports.",
+          "I'm really into sports.",
+          "I'm into sport."
+        ]
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "Sundays are boring in my neighborhood!",
+        "question_fr": "Que dit Oliver ?",
+        "choices_fr": [
+          "Il adore les dimanches dans son quartier !",
+          "Les dimanches sont ennuyeux dans son quartier !",
+          "Il s'ennuie le lundi."
+        ],
+        "answer": 1
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "I'm really into football.",
+        "text_fr": "Je suis vraiment {branché|branchée} foot."
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "oliver",
+    "scenario_en": "You are Oliver, a friendly English exchange student in New York. You meet {name} at a party. Speak slowly in short sentences. You love football and reading. You are not a big fan of series or cold weather. Ask {name} what {he|she} likes.",
+    "tutor_goal_en": "Help {name} say what {he|she} likes and what {he|she} does not like. Ask: what do you like? Do you like series? Do you like going out? Be patient and kind.",
+    "learner_goal_fr": "Tu dis à Oliver ce que tu aimes : le sport, les séries (avec ta préférée) et sortir. Tu dis aussi une chose dont tu n'es pas fan, puis tu lui demandes ce qu'il aime.",
+    "success_criteria": [
+      "{name} said {he|she} is into sports or another hobby",
+      "{name} said {he|she} loves watching series and named {his|her} favorite",
+      "{name} said something {he|she} is not a big fan of",
+      "{name} asked Oliver what he likes"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hi! I'm Oliver. What do you like, {name}?",
+        "tutor_fr": "Salut ! Moi, c'est Oliver. Qu'est-ce que tu aimes, {name} ?",
+        "learner_en": "I'm really into sports.",
+        "learner_fr": "Je suis vraiment {branché|branchée} sport.",
+        "accepted_en": [
+          "I'm really into sports.",
+          "I'm into sports.",
+          "I like sports.",
+          "I love sports.",
+          "Hi, Oliver! I'm really into sports."
+        ]
+      },
+      {
+        "tutor_en": "Cool! I love football. Do you like playing it?",
+        "tutor_fr": "Cool ! J'adore le foot. Tu aimes y jouer ?",
+        "learner_en": "Yes! I love playing soccer.",
+        "learner_fr": "Oui ! J'adore jouer au foot.",
+        "accepted_en": [
+          "Yes! I love playing soccer.",
+          "Yes, I love playing football.",
+          "Yes, I do! I love playing soccer.",
+          "I love playing soccer.",
+          "I love playing football."
+        ]
+      },
+      {
+        "tutor_en": "Nice! Do you like series?",
+        "tutor_fr": "Sympa ! Tu aimes les séries ?",
+        "learner_en": "Yes! I love watching series.",
+        "learner_fr": "Oui ! J'adore regarder des séries.",
+        "accepted_en": [
+          "Yes! I love watching series.",
+          "Yes, I love watching series.",
+          "I love watching series.",
+          "Yes, I do!",
+          "Yes, I do! I love watching series."
+        ]
+      },
+      {
+        "tutor_en": "Pretty cool! What's your favorite series?",
+        "tutor_fr": "Plutôt cool ! C'est quoi ta série préférée ?",
+        "learner_en": "My favorite series is Midnight in Queens.",
+        "learner_fr": "Ma série préférée, c'est Midnight in Queens.",
+        "accepted_en": [
+          "My favorite series is Midnight in Queens.",
+          "Midnight in Queens.",
+          "It's Midnight in Queens.",
+          "My favorite is Midnight in Queens."
+        ]
+      },
+      {
+        "tutor_en": "I'm not a big fan of series. Actually, I love reading. Are you into books?",
+        "tutor_fr": "Je ne suis pas très fan de séries. En fait, j'adore lire. Tu es {branché|branchée} livres ?",
+        "learner_en": "No, I'm not a big fan of books.",
+        "learner_fr": "Non, je ne suis pas très fan des livres.",
+        "accepted_en": [
+          "No, I'm not a big fan of books.",
+          "No, I'm not into books.",
+          "I'm not a big fan of books.",
+          "No. I'm not into books.",
+          "Not really."
+        ]
+      },
+      {
+        "tutor_en": "Are you serious? Ha! Anyway, do you like going out?",
+        "tutor_fr": "Sérieux ? Ha ! Bref, tu aimes sortir ?",
+        "learner_en": "Yes! I love going out.",
+        "learner_fr": "Oui ! J'adore sortir.",
+        "accepted_en": [
+          "Yes! I love going out.",
+          "Yes, I love going out.",
+          "Yes, I do! I love going out.",
+          "I love going out.",
+          "Yes, I like going out."
+        ]
+      },
+      {
+        "tutor_en": "Lovely! Let's do something this weekend.",
+        "tutor_fr": "Parfait ! Faisons quelque chose ce week-end.",
+        "learner_en": "Definitely! What do you like, Oliver?",
+        "learner_fr": "Avec plaisir ! Qu'est-ce que tu aimes, Oliver ?",
+        "accepted_en": [
+          "Definitely! What do you like, Oliver?",
+          "Definitely! What do you like?",
+          "Great idea! What do you like?",
+          "Absolutely! What do you like?",
+          "What do you like, Oliver?"
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hi! I'm Oliver. What do you like, {name}?",
+        "tutor_fr": "Salut ! Moi, c'est Oliver. Qu'est-ce que tu aimes, {name} ?",
+        "hint_fr": "Dis que tu es vraiment {branché|branchée} sport.",
+        "accepted_en": [
+          "I'm really into sports.",
+          "I'm into sports.",
+          "I like sports.",
+          "I love sports.",
+          "Hi, Oliver! I'm really into sports."
+        ]
+      },
+      {
+        "tutor_en": "Cool! I love football. Do you like playing it?",
+        "tutor_fr": "Cool ! J'adore le foot. Tu aimes y jouer ?",
+        "hint_fr": "Dis oui, tu adores jouer au foot.",
+        "accepted_en": [
+          "Yes! I love playing soccer.",
+          "Yes, I love playing football.",
+          "Yes, I do! I love playing soccer.",
+          "I love playing soccer.",
+          "I love playing football."
+        ]
+      },
+      {
+        "tutor_en": "Nice! Do you like series?",
+        "tutor_fr": "Sympa ! Tu aimes les séries ?",
+        "hint_fr": "Dis que tu adores regarder des séries.",
+        "accepted_en": [
+          "Yes! I love watching series.",
+          "Yes, I love watching series.",
+          "I love watching series.",
+          "Yes, I do!",
+          "Yes, I do! I love watching series."
+        ]
+      },
+      {
+        "tutor_en": "Pretty cool! What's your favorite series?",
+        "tutor_fr": "Plutôt cool ! C'est quoi ta série préférée ?",
+        "hint_fr": "Donne ta série préférée.",
+        "accepted_en": [
+          "My favorite series is Midnight in Queens.",
+          "Midnight in Queens.",
+          "It's Midnight in Queens.",
+          "My favorite is Midnight in Queens."
+        ]
+      },
+      {
+        "tutor_en": "I'm not a big fan of series. Actually, I love reading. Are you into books?",
+        "tutor_fr": "Je ne suis pas très fan de séries. En fait, j'adore lire. Tu es {branché|branchée} livres ?",
+        "hint_fr": "Dis que tu n'es pas très fan des livres.",
+        "accepted_en": [
+          "No, I'm not a big fan of books.",
+          "No, I'm not into books.",
+          "I'm not a big fan of books.",
+          "No. I'm not into books.",
+          "Not really."
+        ]
+      },
+      {
+        "tutor_en": "Are you serious? Ha! Anyway, do you like going out?",
+        "tutor_fr": "Sérieux ? Ha ! Bref, tu aimes sortir ?",
+        "hint_fr": "Dis que tu adores sortir.",
+        "accepted_en": [
+          "Yes! I love going out.",
+          "Yes, I love going out.",
+          "Yes, I do! I love going out.",
+          "I love going out.",
+          "Yes, I like going out."
+        ]
+      },
+      {
+        "tutor_en": "Lovely! Let's do something this weekend.",
+        "tutor_fr": "Parfait ! Faisons quelque chose ce week-end.",
+        "hint_fr": "Accepte, puis demande à Oliver ce qu'il aime.",
+        "accepted_en": [
+          "Definitely! What do you like, Oliver?",
+          "Definitely! What do you like?",
+          "Great idea! What do you like?",
+          "Absolutely! What do you like?",
+          "What do you like, Oliver?"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "I'm boring.",
+      "right": "I'm bored.",
+      "explain_fr": "Bored dit ce que TOI tu ressens : je m'ennuie. I'm boring veut dire « je suis {ennuyeux|ennuyeuse} ». Aïe !"
+    },
+    {
+      "wrong": "This series is bored.",
+      "right": "This series is boring.",
+      "explain_fr": "Pour une série, un film ou un cours, on dit boring : c'est la chose qui est ennuyeuse."
+    },
+    {
+      "wrong": "I like watch series.",
+      "right": "I like watching series.",
+      "explain_fr": "Après like, love et hate, le verbe prend -ing : watching."
+    },
+    {
+      "wrong": "I'm fan of football.",
+      "right": "I'm a big fan of football.",
+      "explain_fr": "Fan est un nom : il lui faut un petit a. On dit I'm a fan of… ou I'm a big fan of…"
+    },
+    {
+      "wrong": "I like the sports.",
+      "right": "I like sports.",
+      "explain_fr": "En français, on dit « j'aime LE sport ». En anglais, pas de the quand on parle en général : I like sports."
+    },
+    {
+      "wrong": "I play football.",
+      "right": "I play soccer.",
+      "explain_fr": "Aux États-Unis, football veut dire foot américain. Le foot, c'est soccer."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm boring.",
+      "choices_en": [
+        "I'm bored.",
+        "I'm bore.",
+        "I'm boredom."
+      ],
+      "answer": 0,
+      "explain_fr": "Bored dit ce que tu ressens : je m'ennuie. I'm boring veut dire « je suis {ennuyeux|ennuyeuse} »."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je m'ennuie.",
+      "choices_en": [
+        "I'm boring.",
+        "I bore.",
+        "I'm bored."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "This series is bored.",
+      "choices_en": [
+        "This series is bore.",
+        "This series is boredom.",
+        "This series is boring."
+      ],
+      "answer": 2,
+      "explain_fr": "Pour la série elle-même, on dit boring. Bored, c'est pour une personne."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Cette série est ennuyeuse.",
+      "choices_en": [
+        "This series is bored.",
+        "This series is a bore series.",
+        "This series is boring."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "false_friend",
+      "word_en": "sympathetic",
+      "choices_fr": [
+        "sympathique, agréable",
+        "compatissant, qui comprend ta peine",
+        "antipathique"
+      ],
+      "answer": 1,
+      "explain_fr": "Sympathetic veut dire « compatissant ». Une personne sympa se dit nice."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I like the sports.",
+      "choices_en": [
+        "I like sports.",
+        "I like a sports.",
+        "I like the sport."
+      ],
+      "answer": 0,
+      "explain_fr": "Quand on parle en général, on n'ajoute pas the : I like sports."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'aime le sport.",
+      "choices_en": [
+        "I like sports.",
+        "I like the sport.",
+        "I like a sport."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "false_friend",
+      "word_en": "football",
+      "choices_fr": [
+        "le foot (soccer)",
+        "le foot américain, aux États-Unis",
+        "le rugby"
+      ],
+      "answer": 1,
+      "explain_fr": "Aux États-Unis, football veut dire foot américain. Le foot, c'est soccer. En Angleterre, football veut dire foot, comme chez toi."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I like watch series.",
+      "choices_en": [
+        "I like watched series.",
+        "I like watching series.",
+        "I like to watching series."
+      ],
+      "answer": 1,
+      "explain_fr": "Après like, on met le verbe en -ing : watching."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm fan of football.",
+      "choices_en": [
+        "I'm big fan of football.",
+        "I fan football.",
+        "I'm a big fan of football."
+      ],
+      "answer": 2,
+      "explain_fr": "Fan est un nom : il lui faut un petit a."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "attend",
+      "choices_fr": [
+        "s'occuper de quelqu'un",
+        "attendre",
+        "assister à (un cours, un concert)"
+      ],
+      "answer": 2,
+      "explain_fr": "Attend veut dire « assister à ». Pour « attendre », on dit wait."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "actually",
+      "choices_fr": [
+        "en fait",
+        "actuellement",
+        "activement"
+      ],
+      "answer": 0,
+      "explain_fr": "Actually veut dire « en fait ». Pour « actuellement », on dit currently ou right now."
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Dis à Oliver ce que tu aimes.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ],
+    "sentences": [
+      "I'm into sports.",
+      "I'm really into sports.",
+      "I'm really into sports. I love playing soccer.",
+      "I love watching series. My favorite is Midnight in Queens.",
+      "I'm not a big fan of cold weather, but I love going out.",
+      "I'm really into sports, and I love playing soccer. I love watching series too, and I love going out."
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm really into sports.",
+      "choices_fr": [
+        "Je suis vraiment fatigué du sport.",
+        "Je suis vraiment branché sport.",
+        "Je déteste le sport."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm not a big fan of cold weather.",
+      "choices_fr": [
+        "Il adore le froid.",
+        "Il a froid.",
+        "Il n'est pas fan du froid."
+      ],
+      "answer": 2
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Oliver loves reading.",
+      "statement_fr": "Oliver adore lire.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "{name} hates going out.",
+      "statement_fr": "{name} déteste sortir.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "I love watching series."
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Do you like going out?"
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "Do you like going out?",
+      "gap": "like",
+      "choices_en": [
+        "like",
+        "lake",
+        "look"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "intonation",
+      "heard": "It's free.",
+      "other": "It's free?"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : je suis {branché|branchée} sport.",
+      "accepted_en": [
+        "I'm into sports.",
+        "I'm really into sports.",
+        "I'm into sport."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : j'adore regarder des séries.",
+      "accepted_en": [
+        "I love watching series.",
+        "I love watching shows.",
+        "I love to watch series."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "I'm not a big fan of cold weather.",
+      "text_fr": "Je ne suis pas fan du froid."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Oliver demande : « What do you like? » Tu aimes sortir.",
+      "accepted_en": [
+        "I love going out.",
+        "I like going out.",
+        "I'm into going out.",
+        "I love going out with friends."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu veux demander à Oliver s'il aime le sport.",
+      "accepted_en": [
+        "Do you like sports?",
+        "Are you into sports?",
+        "Do you like sport?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Do you like going out?",
+      "text_fr": "Tu aimes sortir ?"
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu t'ennuies.",
+      "accepted_en": [
+        "I'm bored.",
+        "I'm so bored.",
+        "I'm really bored."
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "love",
+          "fr": "adorer"
+        },
+        {
+          "en": "hate",
+          "fr": "détester"
+        },
+        {
+          "en": "like",
+          "fr": "aimer"
+        },
+        {
+          "en": "bored",
+          "fr": "qui s'ennuie"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "ennuyeux",
+      "choices_en": [
+        "bored",
+        "boring",
+        "borrow"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "football",
+      "choices_fr": [
+        "le foot (soccer)",
+        "le foot américain, aux États-Unis",
+        "le rugby"
+      ],
+      "answer": 1,
+      "explain_fr": "Aux États-Unis, football veut dire foot américain. Le foot, c'est soccer."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "une série",
+      "choices_en": [
+        "a serious",
+        "a serial",
+        "a series"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "sympathetic",
+      "choices_fr": [
+        "sympathique, agréable",
+        "compatissant, qui comprend ta peine",
+        "antipathique"
+      ],
+      "answer": 1,
+      "explain_fr": "Sympathetic veut dire « compatissant ». Une personne sympa se dit nice."
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "going out",
+          "fr": "sortir"
+        },
+        {
+          "en": "reading",
+          "fr": "lire"
+        },
+        {
+          "en": "playing",
+          "fr": "jouer"
+        },
+        {
+          "en": "watching",
+          "fr": "regarder"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "attend",
+      "choices_fr": [
+        "s'occuper de quelqu'un",
+        "attendre",
+        "assister à (un cours, un concert)"
+      ],
+      "answer": 2,
+      "explain_fr": "Attend veut dire « assister à ». Pour « attendre », on dit wait."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "J'adore regarder des séries.",
+      "answer_en": "I love watching series."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Je suis branché sport.",
+      "answer_en": "I'm into sports."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "I love watching series.",
+      "gap": "love",
+      "choices_en": [
+        "love",
+        "live",
+        "leave"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm boring.",
+      "choices_en": [
+        "I'm bore.",
+        "I'm boredom.",
+        "I'm bored."
+      ],
+      "answer": 2,
+      "explain_fr": "Bored dit ce que tu ressens. I'm boring veut dire « je suis {ennuyeux|ennuyeuse} »."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I like the sports.",
+      "choices_en": [
+        "I like a sports.",
+        "I like sports.",
+        "I like the sport."
+      ],
+      "answer": 1,
+      "explain_fr": "Quand on parle en général, on n'ajoute pas the."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I like watch series.",
+      "choices_en": [
+        "I like watching series.",
+        "I like watched series.",
+        "I like to watching series."
+      ],
+      "answer": 0,
+      "explain_fr": "Après like, on met le verbe en -ing : watching."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je ne suis pas fan de séries.",
+      "choices_en": [
+        "I'm not a big fan of series.",
+        "I'm not fan from series.",
+        "I no am fan of series."
+      ],
+      "answer": 0
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Tu aimes sortir ?",
+      "answer_en": "Do you like going out?"
+    }
+  ],
+  "culture_fr": "Aux États-Unis, football veut dire foot américain, et le foot s'appelle soccer. Oliver est anglais : pour lui, football, c'est le foot, comme pour toi. Il dit aussi films là où les Américains disent movies. À New York, les bars sont pleins les soirs de match : on y regarde le basket ou le foot américain entre amis, même sans rien comprendre aux règles.",
+  "tip_ids": [
+    "tip-be-agree-1",
+    "tip-make-photo-10",
+    "tip-boring-bored-12",
+    "tip-missing-s-third-person-14",
+    "tip-interesting-interested-28",
+    "tip-look-watch-32",
+    "tip-hear-listen-33",
+    "tip-very-much-position-52",
+    "tip-very-like-53",
+    "tip-the-general-55",
+    "tip-can-to-60",
+    "tip-short-answer-61",
+    "tip-make-sport-74",
+    "tip-play-the-football-75",
+    "tip-sports-str-132",
+    "tip-beach-long-i-133",
+    "tip-im-into-245"
+  ],
+  "mission_ids": [
+    "mission-likes-21",
+    "mission-sports-chat-50",
+    "mission-series-quote-71"
+  ]
+}

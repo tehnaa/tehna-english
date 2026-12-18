@@ -1,0 +1,1740 @@
+{
+  "number": 10,
+  "level": "A1",
+  "title_fr": "Se déplacer",
+  "title_en": "Getting around",
+  "can_do_fr": "Je sais prendre le métro et le bus à New York",
+  "vocab": [
+    "which",
+    "know",
+    "up",
+    "out",
+    "when",
+    "could",
+    "other",
+    "way",
+    "down",
+    "only",
+    "last",
+    "same",
+    "leave",
+    "end",
+    "place",
+    "car",
+    "side",
+    "few",
+    "yet",
+    "already",
+    "ago",
+    "stand",
+    "train",
+    "full",
+    "front",
+    "across",
+    "follow",
+    "pass",
+    "soon",
+    "miss",
+    "middle",
+    "near",
+    "toward",
+    "behind",
+    "catch",
+    "travel",
+    "ahead",
+    "park",
+    "station",
+    "direction",
+    "not",
+    "red",
+    "blue",
+    "green"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Jess",
+        "persona_id": "jess",
+        "voice": "af_heart"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Jess",
+        "en": "Hey, {name}! Are you lost?",
+        "fr": "Salut, {name} ! Tu es {perdu|perdue} ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "A little! How do I get downtown?",
+        "fr": "Un peu ! Comment je vais dans le sud de Manhattan ?"
+      },
+      {
+        "speaker": "Jess",
+        "en": "Take the subway. It's quick.",
+        "fr": "Prends le métro. C'est rapide."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Which line is it?",
+        "fr": "C'est quelle ligne ?"
+      },
+      {
+        "speaker": "Jess",
+        "en": "The Green line. It's easy!",
+        "fr": "La ligne verte. C'est facile !"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Where do I get off?",
+        "fr": "Je descends où ?"
+      },
+      {
+        "speaker": "Jess",
+        "en": "At City Hall. Then walk to the Brooklyn Bridge.",
+        "fr": "À City Hall. Ensuite, marche jusqu'au pont de Brooklyn."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Do I need a MetroCard?",
+        "fr": "J'ai besoin d'une MetroCard ?"
+      },
+      {
+        "speaker": "Jess",
+        "en": "Yes! Buy one at the station.",
+        "fr": "Oui ! Achètes-en une à la station."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Great. Thanks, Jess!",
+        "fr": "Super. Merci, Jess !"
+      },
+      {
+        "speaker": "Jess",
+        "en": "No problem. Have fun at the bridge!",
+        "fr": "Pas de souci. Amuse-toi bien sur le pont !"
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "How do I get downtown?",
+      "question_fr": "Que demande {name} ?",
+      "choices_fr": [
+        "Où est le café ?",
+        "Comment aller dans le sud de Manhattan ?",
+        "Combien coûte le métro ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} is a little lost.",
+      "statement_fr": "{name} est un peu {perdu|perdue}.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Take the subway. It's quick.",
+      "question_fr": "Que conseille Jess ?",
+      "choices_fr": [
+        "Prendre un taxi",
+        "Prendre le vélo",
+        "Prendre le métro"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess says: take the Blue line.",
+      "statement_fr": "Jess dit : prends la ligne bleue.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "At City Hall. Then walk to the Brooklyn Bridge.",
+      "question_fr": "Que doit faire {name} après le métro ?",
+      "choices_fr": [
+        "Marcher jusqu'au pont de Brooklyn",
+        "Prendre un bus",
+        "Appeler Jess"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Buy one at the station.",
+      "question_fr": "Où acheter la MetroCard ?",
+      "choices_fr": [
+        "Dans le bus",
+        "Au café de Marc",
+        "À la station de métro"
+      ],
+      "answer": 2
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess asks: are you lost?",
+      "statement_fr": "Jess demande : tu es {perdu|perdue} ?",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} wants to go downtown.",
+      "statement_fr": "{name} veut aller dans le sud de Manhattan.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess says: take the bus.",
+      "statement_fr": "Jess dit : prends le bus.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess says: take the Green line.",
+      "statement_fr": "Jess dit : prends la ligne verte.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} asks: which line is it?",
+      "statement_fr": "{name} demande : c'est quelle ligne ?",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} gets off at the Brooklyn Bridge.",
+      "statement_fr": "{name} descend au pont de Brooklyn.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Where do I get off?",
+      "question_fr": "Que demande {name} ?",
+      "choices_fr": [
+        "Où je descends ?",
+        "Où je monte ?",
+        "Où est la sortie ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} has a MetroCard.",
+      "statement_fr": "{name} a une MetroCard.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess says: buy one at the café.",
+      "statement_fr": "Jess dit : achètes-en une au café.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "No problem. Have fun at the bridge!",
+      "question_fr": "Que dit Jess à la fin ?",
+      "choices_fr": [
+        "Désolée, je suis en retard !",
+        "Pas de souci. Amuse-toi bien sur le pont !",
+        "À demain, au cours !"
+      ],
+      "answer": 1
+    }
+  ],
+  "chunks": [
+    {
+      "en": "How do I get downtown?",
+      "fr": "Comment je vais dans le sud de Manhattan ?",
+      "note_fr": "À New York, downtown, c'est le sud de Manhattan, et uptown, le nord. Tu peux changer le lieu : How do I get to the Brooklyn Bridge?"
+    },
+    {
+      "en": "Which line is it?",
+      "fr": "C'est quelle ligne ?",
+      "note_fr": "Which sert à choisir parmi quelques options. Ici, les lignes du métro."
+    },
+    {
+      "en": "Where do I get off?",
+      "fr": "Je descends où ?",
+      "note_fr": "Get off veut dire « descendre » du bus ou du métro. Pour monter, c'est get on."
+    },
+    {
+      "en": "Take the Green line.",
+      "fr": "Prends la ligne verte.",
+      "note_fr": "À New York, chaque ligne a une couleur et des trains avec un numéro ou une lettre : la ligne verte, ce sont les trains 4, 5 et 6. La couleur passe avant le mot line."
+    },
+    {
+      "en": "Does this bus go downtown?",
+      "fr": "Ce bus va dans le sud de Manhattan ?",
+      "note_fr": "Une bonne question à poser au chauffeur."
+    },
+    {
+      "en": "What's the next stop?",
+      "fr": "C'est quoi le prochain arrêt ?"
+    },
+    {
+      "en": "How long does it take?",
+      "fr": "Ça prend combien de temps ?",
+      "note_fr": "Tu peux l'utiliser pour un trajet comme pour une attente."
+    },
+    {
+      "en": "Where do I buy a MetroCard?",
+      "fr": "Où est-ce que j'achète une MetroCard ?",
+      "note_fr": "La MetroCard sert pour le métro et le bus. Pour passer le tourniquet, tu la glisses dans le lecteur : en anglais, swipe your card."
+    },
+    {
+      "en": "Excuse me, I'm getting off.",
+      "fr": "Pardon, je descends.",
+      "note_fr": "À dire quand le métro est plein et que tu dois passer. Un petit Sorry! marche aussi."
+    },
+    {
+      "en": "I missed my stop!",
+      "fr": "J'ai raté mon arrêt !",
+      "note_fr": "Missed veut dire « raté ». Retiens la phrase en bloc : tout le monde l'a déjà dite."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "How do I get downtown?",
+      "text_fr": "Comment je vais dans le sud de Manhattan ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Which line is it?",
+      "choices_fr": [
+        "C'est quelle ligne ?",
+        "C'est quelle heure ?",
+        "C'est quel prix ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je descends où ?",
+      "accepted_en": [
+        "Where do I get off?",
+        "Where do I get off, please?",
+        "Where should I get off?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Prends la ligne verte.",
+      "choices_en": [
+        "Take the line Green.",
+        "Take the Green line.",
+        "Take a green line."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "downtown",
+          "fr": "le sud de Manhattan"
+        },
+        {
+          "en": "stop",
+          "fr": "l'arrêt"
+        },
+        {
+          "en": "line",
+          "fr": "la ligne"
+        },
+        {
+          "en": "station",
+          "fr": "la station"
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Where do I get off?",
+      "text_fr": "Je descends où ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What's the next stop?",
+      "choices_fr": [
+        "C'est quoi cette ligne ?",
+        "C'est quoi ton prénom ?",
+        "C'est quoi le prochain arrêt ?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande comment aller dans le sud de Manhattan.",
+      "accepted_en": [
+        "How do I get downtown?",
+        "How do I get downtown, please?",
+        "How can I get downtown?",
+        "Excuse me, how do I get downtown?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ce bus va dans le sud de Manhattan ?",
+      "choices_en": [
+        "Do this bus goes downtown?",
+        "Is this bus downtown?",
+        "Does this bus go downtown?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Take the Green line.",
+      "text_fr": "Prends la ligne verte."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "How long does it take?",
+      "choices_fr": [
+        "Ça coûte combien ?",
+        "Ça prend combien de temps ?",
+        "Il est quelle heure ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande quelle ligne il faut prendre.",
+      "accepted_en": [
+        "Which line is it?",
+        "Which line?",
+        "Which line do I take?",
+        "Which line should I take?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai raté mon arrêt !",
+      "choices_en": [
+        "I missed my stop!",
+        "I lost my stop!",
+        "I failed my stop!"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I missed my stop!",
+      "text_fr": "J'ai raté mon arrêt !"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Excuse me, I'm getting off.",
+      "question_fr": "Que dit cette personne ?",
+      "choices_fr": [
+        "Pardon, je monte.",
+        "Pardon, je descends.",
+        "Pardon, je suis perdue."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande où acheter une MetroCard.",
+      "accepted_en": [
+        "Where do I buy a MetroCard?",
+        "Where can I buy a MetroCard?",
+        "Where do I get a MetroCard?"
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Which line is it?",
+          "fr": "C'est quelle ligne ?"
+        },
+        {
+          "en": "Where do I get off?",
+          "fr": "Je descends où ?"
+        },
+        {
+          "en": "What's the next stop?",
+          "fr": "C'est quoi le prochain arrêt ?"
+        },
+        {
+          "en": "How long does it take?",
+          "fr": "Ça prend combien de temps ?"
+        }
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Où est-ce que j'achète une MetroCard ?",
+      "choices_en": [
+        "Where I buy a MetroCard?",
+        "Where buy I a MetroCard?",
+        "Where do I buy a MetroCard?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : pardon, je descends.",
+      "accepted_en": [
+        "Excuse me, I'm getting off.",
+        "Excuse me, I'm getting off here.",
+        "Sorry, I'm getting off."
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "What's the next stop?",
+      "text_fr": "C'est quoi le prochain arrêt ?"
+    }
+  ],
+  "pattern": {
+    "title_fr": "Demander ton chemin : How do I… ? Which… ? Where do I… ?",
+    "explain_fr": "Pour demander comment ou où faire quelque chose, dis How do I… ? ou Where do I… ? puis un verbe tout seul : How do I get there? Where do I get off? Pour choisir parmi quelques options, dis Which… ? : Which line is it?",
+    "examples": [
+      {
+        "en": "How do I get downtown?",
+        "fr": "Comment je vais dans le sud de Manhattan ?"
+      },
+      {
+        "en": "How do I get to the Brooklyn Bridge?",
+        "fr": "Comment je vais au pont de Brooklyn ?"
+      },
+      {
+        "en": "Which line is it?",
+        "fr": "C'est quelle ligne ?"
+      },
+      {
+        "en": "Which bus goes downtown?",
+        "fr": "Quel bus va dans le sud de Manhattan ?"
+      },
+      {
+        "en": "Where do I get off?",
+        "fr": "Je descends où ?"
+      },
+      {
+        "en": "Where do I buy a ticket?",
+        "fr": "Où est-ce que j'achète un billet ?"
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Comment je vais dans le sud de Manhattan ?",
+      "answer_en": "How do I get downtown?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Which line is it?",
+      "gap": "Which",
+      "choices_en": [
+        "Where",
+        "Which",
+        "Who"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande comment aller dans le sud de Manhattan.",
+      "accepted_en": [
+        "How do I get downtown?",
+        "How do I get downtown, please?",
+        "How can I get downtown?",
+        "Excuse me, how do I get downtown?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je descends où ?",
+      "choices_en": [
+        "Where do I get off?",
+        "Where I get off do?",
+        "Which do I get off?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "How I get downtown?",
+      "choices_en": [
+        "How get I downtown?",
+        "How do I get downtown?",
+        "How I do get downtown?"
+      ],
+      "answer": 1,
+      "explain_fr": "Dans une question, il faut do après How : How do I… ?"
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "C'est quelle ligne ?",
+      "answer_en": "Which line is it?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Where do I get off?",
+      "gap": "do",
+      "choices_en": [
+        "does",
+        "do",
+        "am"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande : c'est quelle ligne ?",
+      "accepted_en": [
+        "Which line is it?",
+        "Which line?",
+        "Which line do I take?",
+        "Which line should I take?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Comment je vais au pont de Brooklyn ?",
+      "choices_en": [
+        "How do I get to the Brooklyn Bridge?",
+        "How do I going to the Brooklyn Bridge?",
+        "How I go to the Brooklyn Bridge?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Where I get off?",
+      "choices_en": [
+        "Where I do get off?",
+        "Where get I off?",
+        "Where do I get off?"
+      ],
+      "answer": 2,
+      "explain_fr": "Même règle : Where do I… ? Le do ne s'oublie pas."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Où est-ce que j'achète une MetroCard ?",
+      "answer_en": "Where do I buy a MetroCard?"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande où tu descends.",
+      "accepted_en": [
+        "Where do I get off?",
+        "Where should I get off?",
+        "Where do I get off, please?"
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "How do I get downtown?",
+      "gap": "How",
+      "choices_en": [
+        "Which",
+        "Who",
+        "How"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Quel bus va dans le sud de Manhattan ?",
+      "choices_en": [
+        "What bus I go downtown?",
+        "Which bus go I downtown?",
+        "Which bus goes downtown?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande comment aller au pont de Brooklyn.",
+      "accepted_en": [
+        "How do I get to the Brooklyn Bridge?",
+        "How do I get to the Brooklyn Bridge, please?",
+        "How can I get to the Brooklyn Bridge?",
+        "Excuse me, how do I get to the Brooklyn Bridge?"
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Où est-ce que je descends pour le pont de Brooklyn ?",
+      "answer_en": "Where do I get off for the Brooklyn Bridge?"
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Take the line orange.",
+      "choices_en": [
+        "Take the Orange line.",
+        "Take the line of orange.",
+        "Take orange the line."
+      ],
+      "answer": 0,
+      "explain_fr": "La couleur passe avant le nom : the Orange line."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Where do I buy a ticket?",
+      "gap": "Where",
+      "choices_en": [
+        "Where",
+        "Which",
+        "How"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Quelle ligne je prends ?",
+      "choices_en": [
+        "Which line I take?",
+        "Which line do I take?",
+        "Which line take I?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande où acheter une MetroCard.",
+      "accepted_en": [
+        "Where do I buy a MetroCard?",
+        "Where can I buy a MetroCard?",
+        "Where do I get a MetroCard?"
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Which line it is?",
+      "choices_en": [
+        "Which line is it?",
+        "Which is line it?",
+        "Which line does it?"
+      ],
+      "answer": 0,
+      "explain_fr": "Dans une question, on inverse : Which line is it?, pas Which line it is?"
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Quel bus va au pont de Brooklyn ?",
+      "answer_en": "Which bus goes to the Brooklyn Bridge?"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande quel bus va dans le sud de Manhattan.",
+      "accepted_en": [
+        "Which bus goes downtown?",
+        "Which bus goes downtown, please?",
+        "Which bus is going downtown?",
+        "Which bus do I take downtown?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Comment je vais à la station ?",
+      "choices_en": [
+        "How I get to the station?",
+        "How get I to the station?",
+        "How do I get to the station?"
+      ],
+      "answer": 2
+    }
+  ],
+  "sound": {
+    "contrast_id": "uh-uw",
+    "tip_fr": "Dans full, look et good, le « ou » est court : garde les lèvres souples. Dans two, blue et you, il est long : arrondis les lèvres et tiens le son. Si tu dis fool au lieu de full, ton métro devient idiot au lieu d'être plein !",
+    "words": [
+      "full",
+      "look",
+      "good",
+      "two",
+      "blue",
+      "you"
+    ],
+    "sentences": [
+      "The subway is full today.",
+      "Look! The Blue line is full.",
+      "Is the new train full?",
+      "Good news: it's only two stops."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "Where do I get off?",
+      "natural": "Where d'I geddoff?",
+      "tip_fr": "Do I devient « d'I », et get off se colle : le t se change en petit d, « guedoff »."
+    },
+    {
+      "careful": "Which line is it?",
+      "natural": "Which lineizit?",
+      "tip_fr": "Line is it se lie en un seul bloc : « laïnizit »."
+    },
+    {
+      "careful": "What's the next stop?",
+      "natural": "Whatsa nex' stop?",
+      "tip_fr": "What's the devient « whatsa », et le t de next disparaît presque : « nex stop »."
+    },
+    {
+      "careful": "Excuse me, I'm getting off.",
+      "natural": "'Scuse me, I'm gettin' off.",
+      "tip_fr": "Excuse me perd son début : « skiouz mi ». Et -ing devient souvent « -in »."
+    },
+    {
+      "careful": "I'm going to miss my stop!",
+      "natural": "I'm gonna miss my stop!",
+      "tip_fr": "Going to se dit « gonna » à l'oral. Tu l'entendras partout."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Tu es {perdu|perdue}. Tu veux aller dans le sud de Manhattan. Demande à Jess.",
+      "accepted_en": [
+        "How do I get downtown?",
+        "How do I get downtown, please?",
+        "Excuse me, how do I get downtown?",
+        "How can I get downtown?"
+      ]
+    },
+    {
+      "prompt_fr": "Jess dit : « Take the subway. » Tu demandes quelle ligne.",
+      "accepted_en": [
+        "Which line is it?",
+        "Which line?",
+        "Which line do I take?",
+        "Which line should I take?"
+      ]
+    },
+    {
+      "prompt_fr": "Jess dit : « The Green line. » Tu demandes où tu descends.",
+      "accepted_en": [
+        "Where do I get off?",
+        "And where do I get off?",
+        "Where should I get off?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu cherches la sortie de la station.",
+      "accepted_en": [
+        "Where's the way out?",
+        "Where is the way out?",
+        "Where's the exit?",
+        "How do I get out?",
+        "Excuse me, where's the way out?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu montes dans un bus. Tu veux savoir s'il va dans le sud de Manhattan.",
+      "accepted_en": [
+        "Does this bus go downtown?",
+        "Excuse me, does this bus go downtown?",
+        "Is this bus going downtown?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir quel est le prochain arrêt.",
+      "accepted_en": [
+        "What's the next stop?",
+        "What is the next stop?",
+        "Excuse me, what's the next stop?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir combien de temps ça prend jusqu'au pont de Brooklyn.",
+      "accepted_en": [
+        "How long does it take?",
+        "How long does it take to get there?",
+        "How long is the trip?",
+        "How long is it?"
+      ]
+    },
+    {
+      "prompt_fr": "Le métro est plein et tu dois descendre. Tu veux passer.",
+      "accepted_en": [
+        "Excuse me, I'm getting off.",
+        "Excuse me, I'm getting off here.",
+        "Sorry, I'm getting off.",
+        "Sorry! I'm getting off."
+      ]
+    },
+    {
+      "prompt_fr": "Tu as raté ton arrêt. Tu le dis à Jess au téléphone.",
+      "accepted_en": [
+        "I missed my stop!",
+        "I missed my stop.",
+        "Oh no, I missed my stop!"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir quand part le dernier bus.",
+      "accepted_en": [
+        "When does the last bus leave?",
+        "When is the last bus?",
+        "What time is the last bus?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir combien d'arrêts il y a jusqu'à City Hall.",
+      "accepted_en": [
+        "How many stops is it?",
+        "How many stops?",
+        "How many stops are there?",
+        "How many stops to City Hall?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir dans quelle direction aller pour le sud de Manhattan.",
+      "accepted_en": [
+        "Which direction is downtown?",
+        "Which direction is it?",
+        "Which direction do I go?",
+        "Which direction is it for downtown?"
+      ]
+    }
+  ],
+  "dictation": [
+    "How do I get downtown?",
+    "Which line is it?",
+    "Where do I get off?",
+    "Is this the train toward downtown?",
+    "Wait for the next train.",
+    "Could you help me, please?",
+    "Do you know the way to the station?",
+    "Run! The last bus leaves soon!",
+    "I missed my stop two minutes ago.",
+    "The station is across the street.",
+    "The subway is full, and I'm already late.",
+    "Please stand behind the yellow line."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "jess",
+      "text_en": "Hi {name}, it's Jess! I'm on the bus and it's full. There are so many people! I'm in the middle. The door is at the front. I want to get off! What do I say? Tell me!",
+      "text_fr": "Salut {name}, c'est Jess ! Je suis dans le bus et il est plein. Il y a tellement de monde ! Je suis au milieu, et la porte est à l'avant. Je veux descendre ! Qu'est-ce que je dis ? Dis-moi !",
+      "expected_keywords": [
+        "off",
+        "stop",
+        "excuse",
+        "please",
+        "sorry",
+        "next",
+        "door",
+        "getting"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "{name}, it's Jess! Priya is at the Brooklyn Bridge. She wants to go to Central Park. Is it the same line? Which line is it? Tell her!",
+      "text_fr": "{name}, c'est Jess ! Priya est au pont de Brooklyn, et elle veut aller à Central Park. C'est la même ligne ? C'est quelle ligne ? Dis-le-lui !",
+      "expected_keywords": [
+        "green",
+        "line",
+        "subway",
+        "take",
+        "yes",
+        "no",
+        "station",
+        "same"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}, it's Jess. Oh no! I lost my MetroCard, and I need one today. Where do I buy a new one? Do you know? Tell me!",
+      "text_fr": "Salut {name}, c'est Jess. Oh non ! J'ai perdu ma MetroCard, et il m'en faut une aujourd'hui. Où est-ce que j'en achète une nouvelle ? Tu sais ? Dis-moi !",
+      "expected_keywords": [
+        "station",
+        "subway",
+        "store",
+        "shop",
+        "buy",
+        "machine",
+        "office",
+        "counter"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "message",
+    "text_en": "Hi {name}! Come to my place on Saturday. I live in Brooklyn. Take the Orange line, the F train. Get off at 7th Avenue. Go up the stairs. Walk straight ahead for five minutes. My building is near the park. Look for the red stairs! The subway runs all night, so no stress. Call me if you're lost. Jess",
+    "text_fr": "Salut {name} ! Viens chez moi samedi. J'habite à Brooklyn. Prends la ligne orange, le train F. Descends à 7th Avenue. Monte l'escalier. Marche tout droit pendant cinq minutes. Mon immeuble est près du parc. Cherche l'escalier rouge ! Le métro roule toute la nuit, alors pas de stress. Appelle-moi si tu es {perdu|perdue}. Jess",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Où habite Jess ?",
+        "choices_en": [
+          "In Manhattan",
+          "In Brooklyn",
+          "Near the airport"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "{name} takes the Orange line.",
+        "statement_fr": "{name} prend la ligne orange.",
+        "answer": true
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "{name} descend où ?",
+        "choices_en": [
+          "At City Hall",
+          "At Times Square",
+          "At 7th Avenue"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Jess's building is far from the park.",
+        "statement_fr": "L'immeuble de Jess est loin du parc.",
+        "answer": false
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Demande à Jess comment aller chez elle.",
+        "accepted_en": [
+          "How do I get to your place?",
+          "How do I get to your place, Jess?",
+          "How can I get to your place?"
+        ]
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "Look for the red stairs!",
+        "question_fr": "Que doit chercher {name} ?",
+        "choices_fr": [
+          "Un escalier rouge",
+          "Une porte rouge",
+          "Un bus rouge"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "The subway runs all night.",
+        "question_fr": "Que dit Jess du métro ?",
+        "choices_fr": [
+          "Il ferme à minuit.",
+          "Il roule toute la nuit.",
+          "Il est toujours plein."
+        ],
+        "answer": 1
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "Walk straight ahead for five minutes.",
+        "text_fr": "Marche tout droit pendant cinq minutes."
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "jess",
+    "scenario_en": "You are Jess, a friendly student in New York. {name} is lost near Central Park. {He|She} wants to go downtown to the Brooklyn Bridge. Speak slowly in short sentences. {He|She} takes the Green line (the 4 or 5 express train) and gets off at City Hall. It is only a few stops. With the walk, the trip takes about twenty minutes. {He|She} also needs a MetroCard, sold at the subway station.",
+    "tutor_goal_en": "Help {name} ask how to get downtown, which line to take, and where to get off. Be patient and answer in short sentences.",
+    "learner_goal_fr": "Tu demandes comment aller dans le sud de Manhattan, quelle ligne prendre, où descendre, puis où acheter ta MetroCard.",
+    "success_criteria": [
+      "{name} asked how to get downtown",
+      "{name} asked which line to take",
+      "{name} asked where to get off",
+      "{name} asked where to buy a MetroCard"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hey, {name}! Are you lost?",
+        "tutor_fr": "Salut, {name} ! Tu es {perdu|perdue} ?",
+        "learner_en": "A little! How do I get downtown?",
+        "learner_fr": "Un peu ! Comment je vais dans le sud de Manhattan ?",
+        "accepted_en": [
+          "A little! How do I get downtown?",
+          "How do I get downtown?",
+          "Yes! How do I get downtown?",
+          "Yes, a little. How do I get downtown?",
+          "Hi, Jess! How do I get downtown?"
+        ]
+      },
+      {
+        "tutor_en": "Easy! Take the subway.",
+        "tutor_fr": "Facile ! Prends le métro.",
+        "learner_en": "Which line is it?",
+        "learner_fr": "C'est quelle ligne ?",
+        "accepted_en": [
+          "Which line is it?",
+          "Which line?",
+          "Which line do I take?",
+          "Which line should I take?"
+        ]
+      },
+      {
+        "tutor_en": "The Green line. It's quick.",
+        "tutor_fr": "La ligne verte. C'est rapide.",
+        "learner_en": "Where do I get off?",
+        "learner_fr": "Je descends où ?",
+        "accepted_en": [
+          "Where do I get off?",
+          "And where do I get off?",
+          "Where should I get off?"
+        ]
+      },
+      {
+        "tutor_en": "At City Hall. Only a few stops! Then walk to the Brooklyn Bridge.",
+        "tutor_fr": "À City Hall. Seulement quelques arrêts ! Ensuite, marche jusqu'au pont de Brooklyn.",
+        "learner_en": "How long does it take?",
+        "learner_fr": "Ça prend combien de temps ?",
+        "accepted_en": [
+          "How long does it take?",
+          "How long does it take to get there?",
+          "How long is the trip?"
+        ]
+      },
+      {
+        "tutor_en": "About twenty minutes. Do you have a MetroCard yet?",
+        "tutor_fr": "Environ vingt minutes. Tu as déjà une MetroCard ?",
+        "learner_en": "Not yet. Where do I buy one?",
+        "learner_fr": "Pas encore. Où est-ce que j'en achète une ?",
+        "accepted_en": [
+          "Not yet. Where do I buy one?",
+          "Not yet. Where do I buy a MetroCard?",
+          "No, not yet. Where do I buy one?",
+          "No. Where do I buy a MetroCard?",
+          "Where do I buy a MetroCard?"
+        ]
+      },
+      {
+        "tutor_en": "At the station. It's easy!",
+        "tutor_fr": "À la station. C'est facile !",
+        "learner_en": "Great! Thanks, Jess!",
+        "learner_fr": "Super ! Merci, Jess !",
+        "accepted_en": [
+          "Great! Thanks, Jess!",
+          "Thanks, Jess!",
+          "Thank you, Jess!",
+          "Great, thanks!",
+          "Thanks a lot!"
+        ]
+      },
+      {
+        "tutor_en": "No problem. Have fun at the bridge!",
+        "tutor_fr": "Pas de souci. Amuse-toi bien sur le pont !",
+        "learner_en": "Thanks! See you later!",
+        "learner_fr": "Merci ! À plus tard !",
+        "accepted_en": [
+          "Thanks! See you later!",
+          "Thanks! Bye!",
+          "See you later!",
+          "Thanks, Jess! Bye!",
+          "Thanks! See you!"
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hey, {name}! Are you lost?",
+        "tutor_fr": "Salut, {name} ! Tu es {perdu|perdue} ?",
+        "hint_fr": "Dis que tu es un peu {perdu|perdue} et demande comment aller dans le sud de Manhattan.",
+        "accepted_en": [
+          "A little! How do I get downtown?",
+          "How do I get downtown?",
+          "Yes! How do I get downtown?",
+          "Yes, a little. How do I get downtown?",
+          "Hi, Jess! How do I get downtown?"
+        ]
+      },
+      {
+        "tutor_en": "Easy! Take the subway.",
+        "tutor_fr": "Facile ! Prends le métro.",
+        "hint_fr": "Demande quelle ligne il faut prendre.",
+        "accepted_en": [
+          "Which line is it?",
+          "Which line?",
+          "Which line do I take?",
+          "Which line should I take?"
+        ]
+      },
+      {
+        "tutor_en": "The Green line. It's quick.",
+        "tutor_fr": "La ligne verte. C'est rapide.",
+        "hint_fr": "Demande où tu dois descendre.",
+        "accepted_en": [
+          "Where do I get off?",
+          "And where do I get off?",
+          "Where should I get off?"
+        ]
+      },
+      {
+        "tutor_en": "At City Hall. Only a few stops! Then walk to the Brooklyn Bridge.",
+        "tutor_fr": "À City Hall. Seulement quelques arrêts ! Ensuite, marche jusqu'au pont de Brooklyn.",
+        "hint_fr": "Demande combien de temps ça prend.",
+        "accepted_en": [
+          "How long does it take?",
+          "How long does it take to get there?",
+          "How long is the trip?"
+        ]
+      },
+      {
+        "tutor_en": "About twenty minutes. Do you have a MetroCard yet?",
+        "tutor_fr": "Environ vingt minutes. Tu as déjà une MetroCard ?",
+        "hint_fr": "Dis que pas encore et demande où acheter une MetroCard.",
+        "accepted_en": [
+          "Not yet. Where do I buy one?",
+          "Not yet. Where do I buy a MetroCard?",
+          "No, not yet. Where do I buy one?",
+          "No. Where do I buy a MetroCard?",
+          "Where do I buy a MetroCard?"
+        ]
+      },
+      {
+        "tutor_en": "At the station. It's easy!",
+        "tutor_fr": "À la station. C'est facile !",
+        "hint_fr": "Remercie Jess.",
+        "accepted_en": [
+          "Great! Thanks, Jess!",
+          "Thanks, Jess!",
+          "Thank you, Jess!",
+          "Great, thanks!",
+          "Thanks a lot!"
+        ]
+      },
+      {
+        "tutor_en": "No problem. Have fun at the bridge!",
+        "tutor_fr": "Pas de souci. Amuse-toi bien sur le pont !",
+        "hint_fr": "Dis merci et à plus tard.",
+        "accepted_en": [
+          "Thanks! See you later!",
+          "Thanks! Bye!",
+          "See you later!",
+          "Thanks, Jess! Bye!",
+          "Thanks! See you!"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "Where do I descend?",
+      "right": "Where do I get off?",
+      "explain_fr": "Descend veut dire « aller vers le bas », comme dans un escalier. Pour sortir du bus ou du métro, on dit get off."
+    },
+    {
+      "wrong": "I'm in the bus.",
+      "right": "I'm on the bus.",
+      "explain_fr": "On est on the bus, on the subway, on the train. Pour une voiture, c'est différent : in the car."
+    },
+    {
+      "wrong": "I'm waiting the bus.",
+      "right": "I'm waiting for the bus.",
+      "explain_fr": "Après wait, on met toujours for. Le français n'a pas ce petit mot, alors on l'oublie vite."
+    },
+    {
+      "wrong": "Take the line orange.",
+      "right": "Take the Orange line.",
+      "explain_fr": "La couleur passe avant le nom : the Orange line, comme a large coffee."
+    },
+    {
+      "wrong": "How I get downtown?",
+      "right": "How do I get downtown?",
+      "explain_fr": "Une question avec How a besoin de do : How do I… ? Sans do, ça ne marche pas."
+    },
+    {
+      "wrong": "Where is the stop of the bus?",
+      "right": "Where's the bus stop?",
+      "explain_fr": "On colle les deux noms : bus stop, subway station. Le premier mot décrit le second."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Where do I descend?",
+      "choices_en": [
+        "Where do I go down?",
+        "Where do I get off?",
+        "Where do I go out?"
+      ],
+      "answer": 1,
+      "explain_fr": "Descend veut dire « aller vers le bas ». Pour sortir du métro, on dit get off."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis dans le bus.",
+      "choices_en": [
+        "I'm on the bus.",
+        "I'm in the bus.",
+        "I'm at the bus."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "false_friend",
+      "word_en": "descend",
+      "choices_fr": [
+        "sortir d'un bus",
+        "attendre un bus",
+        "aller vers le bas"
+      ],
+      "answer": 2,
+      "explain_fr": "Descend veut dire « aller vers le bas ». Pour descendre du bus, on dit get off."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm waiting the bus.",
+      "choices_en": [
+        "I'm waiting to the bus.",
+        "I'm waiting at the bus.",
+        "I'm waiting for the bus."
+      ],
+      "answer": 2,
+      "explain_fr": "Après wait, on met toujours for : wait for the bus."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis en voiture.",
+      "choices_en": [
+        "I'm on the car.",
+        "I'm in the car.",
+        "I'm at the car."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "How I get downtown?",
+      "choices_en": [
+        "How do I get downtown?",
+        "How I do get downtown?",
+        "How get I downtown?"
+      ],
+      "answer": 0,
+      "explain_fr": "Une question avec How a besoin de do : How do I… ?"
+    },
+    {
+      "type": "false_friend",
+      "word_en": "correspondence",
+      "choices_fr": [
+        "une correspondance de métro",
+        "du courrier, des lettres",
+        "une carte de transport"
+      ],
+      "answer": 1,
+      "explain_fr": "Correspondence veut dire « du courrier ». Une correspondance de métro se dit a transfer."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Où est l'arrêt de bus ?",
+      "choices_en": [
+        "Where's the bus stop?",
+        "Where's the stop bus?",
+        "Where's the stop of the bus?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "How long it takes?",
+      "choices_en": [
+        "How long takes it?",
+        "How long it does take?",
+        "How long does it take?"
+      ],
+      "answer": 2,
+      "explain_fr": "Dans une question, il faut do : How long does it take?"
+    },
+    {
+      "type": "false_friend",
+      "word_en": "travel",
+      "choices_fr": [
+        "travailler",
+        "voyager",
+        "traverser"
+      ],
+      "answer": 1,
+      "explain_fr": "Travel veut dire « voyager ». Travailler se dit work."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Le métro est plein.",
+      "choices_en": [
+        "The subway is fool.",
+        "The subway is fill.",
+        "The subway is full."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Excuse me, I descend here.",
+      "choices_en": [
+        "Excuse me, I'm getting off here.",
+        "Excuse me, I'm descending here.",
+        "Excuse me, I go out here."
+      ],
+      "answer": 0,
+      "explain_fr": "Pour dire « je descends » du métro, on dit I'm getting off."
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte comment tu vas de Central Park au pont de Brooklyn.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ],
+    "sentences": [
+      "I take the subway.",
+      "I take the Green line downtown.",
+      "I get off at City Hall. Then I walk.",
+      "I take the Green line. I get off at City Hall.",
+      "I swipe my MetroCard. I take the Green line. I get off at City Hall.",
+      "I swipe my MetroCard. I take the Green line. I get off at City Hall. Then I walk to the Brooklyn Bridge."
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Which line is it?",
+      "choices_fr": [
+        "C'est quelle heure ?",
+        "C'est quel arrêt ?",
+        "C'est quelle ligne ?"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Take the Orange line.",
+      "question_fr": "Quelle ligne faut-il prendre ?",
+      "choices_fr": [
+        "La ligne orange",
+        "La ligne bleue",
+        "La ligne verte"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "{name} gets off at City Hall.",
+      "statement_fr": "{name} descend à City Hall.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "This is the end of the line.",
+      "question_fr": "Que veut dire cette phrase ?",
+      "choices_fr": [
+        "C'est la ligne verte.",
+        "C'est le terminus.",
+        "C'est le prochain arrêt."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Where do I get off?"
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Follow the signs."
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Go down the stairs.",
+      "question_fr": "Que doit-on faire ?",
+      "choices_fr": [
+        "Descendre l'escalier",
+        "Monter l'escalier",
+        "Attendre en haut"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "The train is on the other side.",
+      "question_fr": "Où est le train ?",
+      "choices_fr": [
+        "Devant la porte",
+        "Dans la rue",
+        "De l'autre côté"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Demande comment aller dans le sud de Manhattan.",
+      "accepted_en": [
+        "How do I get downtown?",
+        "How do I get downtown, please?",
+        "Excuse me, how do I get downtown?",
+        "How can I get downtown?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Demande où tu descends.",
+      "accepted_en": [
+        "Where do I get off?",
+        "And where do I get off?",
+        "Where should I get off?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "How long does it take?",
+      "text_fr": "Ça prend combien de temps ?"
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu montes dans un bus. Demande s'il va dans le sud de Manhattan.",
+      "accepted_en": [
+        "Does this bus go downtown?",
+        "Excuse me, does this bus go downtown?",
+        "Is this bus going downtown?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Le métro est plein et tu dois descendre. Dis-le.",
+      "accepted_en": [
+        "Excuse me, I'm getting off.",
+        "Excuse me, I'm getting off here.",
+        "Sorry, I'm getting off."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu veux une MetroCard illimitée pour sept jours. Demande-la.",
+      "accepted_en": [
+        "Can I get a seven-day pass?",
+        "Can I get a seven-day MetroCard?",
+        "Can I get a weekly pass?",
+        "I need a seven-day pass.",
+        "Can I get a seven-day pass, please?",
+        "Can I get an unlimited MetroCard?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "On te demande si tu conduis. Dis non : tu prends le métro.",
+      "accepted_en": [
+        "No, I don't drive. I take the subway.",
+        "I don't drive. I take the subway.",
+        "No. I take the subway.",
+        "No, I take the subway."
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "downtown",
+          "fr": "le sud de Manhattan"
+        },
+        {
+          "en": "stop",
+          "fr": "l'arrêt"
+        },
+        {
+          "en": "station",
+          "fr": "la station"
+        },
+        {
+          "en": "line",
+          "fr": "la ligne"
+        },
+        {
+          "en": "ticket",
+          "fr": "le billet"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "descendre du bus",
+      "choices_en": [
+        "go down",
+        "get off",
+        "descend"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "descend",
+      "choices_fr": [
+        "aller vers le bas",
+        "sortir d'un bus",
+        "attendre un bus"
+      ],
+      "answer": 0,
+      "explain_fr": "Descend veut dire « aller vers le bas ». Pour descendre du bus, on dit get off."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "le prochain arrêt",
+      "choices_en": [
+        "the last stop",
+        "the next stop",
+        "the first stop"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "plein",
+      "choices_en": [
+        "fool",
+        "fill",
+        "full"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Orange line",
+          "fr": "ligne orange"
+        },
+        {
+          "en": "Green line",
+          "fr": "ligne verte"
+        },
+        {
+          "en": "Blue line",
+          "fr": "ligne bleue"
+        },
+        {
+          "en": "Yellow line",
+          "fr": "ligne jaune"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "marcher",
+      "choices_en": [
+        "wait",
+        "walk",
+        "work"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Comment je vais dans le sud de Manhattan ?",
+      "answer_en": "How do I get downtown?"
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Je descends où ?",
+      "answer_en": "Where do I get off?"
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "Which line is it?",
+      "gap": "Which",
+      "choices_en": [
+        "Where",
+        "How",
+        "Which"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "How I get downtown?",
+      "choices_en": [
+        "How do I get downtown?",
+        "How I do get downtown?",
+        "How get I downtown?"
+      ],
+      "answer": 0,
+      "explain_fr": "Une question avec How a besoin de do : How do I… ?"
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "Take the line orange.",
+      "choices_en": [
+        "Take orange the line.",
+        "Take the line of orange.",
+        "Take the Orange line."
+      ],
+      "answer": 2,
+      "explain_fr": "La couleur passe avant le nom : the Orange line."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm in the bus.",
+      "choices_en": [
+        "I'm on the bus.",
+        "I'm over the bus.",
+        "I'm at the bus."
+      ],
+      "answer": 0,
+      "explain_fr": "On est on the bus, on the subway, on the train."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "I need to catch the bus.",
+      "gap": "catch",
+      "choices_en": [
+        "cash",
+        "catch",
+        "cut"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Quel bus va dans le sud de Manhattan ?",
+      "answer_en": "Which bus goes downtown?"
+    }
+  ],
+  "culture_fr": "À New York, on dit the subway, et il roule 24 heures sur 24, même la nuit ! Chaque ligne a une couleur et des trains avec un numéro ou une lettre (le 4, le F). À Manhattan, les streets vont d'est en ouest et les avenues du nord au sud. Uptown, c'est vers le nord, downtown vers le sud : avec ça, tu ne te perds presque jamais.",
+  "tip_ids": [
+    "tip-go-to-home-16",
+    "tip-manhattan-125",
+    "tip-greenwich-126",
+    "tip-metrocard-160",
+    "tip-ask-station-190",
+    "tip-uber-taxi-191",
+    "tip-ticket-transit-192",
+    "tip-airport-wifi-193"
+  ],
+  "mission_ids": [
+    "mission-subway-ticket-38"
+  ]
+}

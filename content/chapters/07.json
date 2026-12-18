@@ -1,0 +1,1728 @@
+{
+  "number": 7,
+  "level": "A1",
+  "title_fr": "Qui je suis",
+  "title_en": "About me",
+  "can_do_fr": "Je sais parler de moi, de mes études et de mon travail",
+  "vocab": [
+    "student",
+    "design",
+    "work",
+    "make",
+    "have",
+    "own",
+    "business",
+    "live",
+    "love",
+    "great",
+    "really",
+    "everyone",
+    "but",
+    "also",
+    "job",
+    "weekend",
+    "with",
+    "sister",
+    "brother",
+    "dog",
+    "music",
+    "about",
+    "in",
+    "the",
+    "year",
+    "old",
+    "college",
+    "life",
+    "company",
+    "family",
+    "big",
+    "like",
+    "that",
+    "home",
+    "city",
+    "tell",
+    "everything",
+    "fun",
+    "hard",
+    "on"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Priya",
+        "persona_id": "priya",
+        "voice": "af_bella"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Priya",
+        "en": "Hi! I'm Priya. I'm a student here.",
+        "fr": "Salut ! Moi, c'est Priya. Je suis étudiante ici."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Hi, Priya! I'm {name}. I'm a student too.",
+        "fr": "Salut, Priya ! Moi, c'est {name}. Je suis {étudiant|étudiante} aussi."
+      },
+      {
+        "speaker": "Priya",
+        "en": "Cool! I study design. And you?",
+        "fr": "Cool ! J'étudie le design. Et toi ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "I study English. And I work too.",
+        "fr": "J'étudie l'anglais. Et je travaille aussi."
+      },
+      {
+        "speaker": "Priya",
+        "en": "Oh, nice! What do you do?",
+        "fr": "Ah, sympa ! Tu fais quoi dans la vie ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "I make websites. I work for a small company.",
+        "fr": "Je crée des sites web. Je travaille pour une petite entreprise."
+      },
+      {
+        "speaker": "Priya",
+        "en": "Really? That's great! Where do you live?",
+        "fr": "Vraiment ? C'est génial ! Tu habites où ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "I live downtown. I love it!",
+        "fr": "J'habite dans le sud de Manhattan. J'adore !"
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I study design. And you?",
+      "question_fr": "Que dit Priya ?",
+      "choices_fr": [
+        "Elle travaille dans un bureau. Et toi ?",
+        "Elle étudie le design. Et toi ?",
+        "Elle habite dans le sud de Manhattan. Et toi ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya is a student.",
+      "statement_fr": "Priya est étudiante.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I make websites.",
+      "question_fr": "Que fait {name} comme travail ?",
+      "choices_fr": [
+        "{Il|Elle} vend des ordinateurs",
+        "{Il|Elle} donne des cours d'anglais",
+        "{Il|Elle} crée des sites web"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} studies French.",
+      "statement_fr": "{name} étudie le français.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I work for a small company.",
+      "question_fr": "Que veut dire {name} ?",
+      "choices_fr": [
+        "Je travaille pour une petite entreprise.",
+        "Je travaille dans un petit café.",
+        "Je travaille pour une grande banque."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} lives downtown.",
+      "statement_fr": "{name} habite dans le sud de Manhattan.",
+      "answer": true
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya studies design.",
+      "statement_fr": "Priya étudie le design.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} is a teacher.",
+      "statement_fr": "{name} est prof.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What do you do?",
+      "question_fr": "Que demande Priya ?",
+      "choices_fr": [
+        "Tu habites où ?",
+        "Tu fais quoi dans la vie ?",
+        "Tu viens d'où ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} studies English.",
+      "statement_fr": "{name} étudie l'anglais.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} works too.",
+      "statement_fr": "{name} travaille aussi.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} makes cars.",
+      "statement_fr": "{name} fabrique des voitures.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I live downtown. I love it!",
+      "question_fr": "Que dit {name} ?",
+      "choices_fr": [
+        "{Il|Elle} habite chez Priya.",
+        "{Il|Elle} habite loin de Manhattan et {il|elle} déteste.",
+        "{Il|Elle} habite dans le sud de Manhattan et {il|elle} adore."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya asks: where do you live?",
+      "statement_fr": "Priya demande : tu habites où ?",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya says: I work for a small company.",
+      "statement_fr": "Priya dit : je travaille pour une petite entreprise.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm a student too.",
+      "question_fr": "Que veut dire {name} ?",
+      "choices_fr": [
+        "Je suis {étudiant|étudiante} aussi.",
+        "Je suis prof aussi.",
+        "Je suis très {fatigué|fatiguée}."
+      ],
+      "answer": 0
+    }
+  ],
+  "chunks": [
+    {
+      "en": "I'm a student.",
+      "fr": "Je suis {étudiant|étudiante}.",
+      "note_fr": "En français, on ne met pas d'article : « je suis {étudiant|étudiante} ». En anglais, il faut un petit a : I'm a student."
+    },
+    {
+      "en": "I study English.",
+      "fr": "J'étudie l'anglais.",
+      "note_fr": "Pas de the devant une langue : English, pas the English."
+    },
+    {
+      "en": "I make websites.",
+      "fr": "Je crée des sites web.",
+      "note_fr": "Make veut dire « faire » ou « fabriquer ». C'est le verbe idéal pour dire ce que tu crées."
+    },
+    {
+      "en": "I work for a small company.",
+      "fr": "Je travaille pour une petite entreprise.",
+      "note_fr": "Work for veut dire « travailler pour ». Ça marche pour une agence, un café ou une banque."
+    },
+    {
+      "en": "What do you do?",
+      "fr": "Tu fais quoi dans la vie ?",
+      "note_fr": "Cette question demande ton métier ou tes études, pas ce que tu fais là, tout de suite."
+    },
+    {
+      "en": "I work from home.",
+      "fr": "Je travaille de chez moi.",
+      "note_fr": "Très utile les jours où tu bosses en pyjama !"
+    },
+    {
+      "en": "Where do you live?",
+      "fr": "Tu habites où ?"
+    },
+    {
+      "en": "I live downtown.",
+      "fr": "J'habite dans le sud de Manhattan.",
+      "note_fr": "À New York, downtown, c'est le sud de Manhattan. Ailleurs, c'est le quartier des bureaux et des magasins. Pas de in devant."
+    },
+    {
+      "en": "I'm twenty.",
+      "fr": "J'ai vingt ans.",
+      "note_fr": "En anglais, on « est » vingt ans, on ne les « a » pas. Change le nombre pour dire ton âge."
+    },
+    {
+      "en": "It's called Bluebird Studio.",
+      "fr": "Ça s'appelle Bluebird Studio.",
+      "note_fr": "It's called… donne le nom d'une entreprise, d'un café ou d'un film."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "I'm a student.",
+      "text_fr": "Je suis {étudiant|étudiante}."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I make websites.",
+      "choices_fr": [
+        "Je visite des sites web.",
+        "Je crée des sites web.",
+        "Je vends des sites web."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je suis {étudiant|étudiante}.",
+      "accepted_en": [
+        "I'm a student.",
+        "I am a student."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je travaille pour une petite entreprise.",
+      "choices_en": [
+        "I work for a company small.",
+        "I works for a small company.",
+        "I work for a small company."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "student",
+          "fr": "étudiant"
+        },
+        {
+          "en": "business",
+          "fr": "entreprise"
+        },
+        {
+          "en": "live",
+          "fr": "habiter"
+        },
+        {
+          "en": "work",
+          "fr": "travailler"
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "What do you do?",
+      "text_fr": "Tu fais quoi dans la vie ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What do you do?",
+      "question_fr": "Que demande-t-on ?",
+      "choices_fr": [
+        "Où tu habites ?",
+        "Tu viens d'où ?",
+        "Tu fais quoi dans la vie ?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'étudie l'anglais.",
+      "accepted_en": [
+        "I study English.",
+        "I'm studying English."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je crée des sites web.",
+      "choices_en": [
+        "I makes websites.",
+        "I make websites.",
+        "Me make websites."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I work for a small company.",
+      "text_fr": "Je travaille pour une petite entreprise."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'habite dans le sud de Manhattan.",
+      "accepted_en": [
+        "I live downtown.",
+        "I live in downtown.",
+        "I live in downtown Manhattan."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I work from home.",
+      "choices_fr": [
+        "Je travaille de chez moi.",
+        "Je travaille dans une banque.",
+        "Je travaille tous les jours."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "I'm a student.",
+          "fr": "Je suis {étudiant|étudiante}."
+        },
+        {
+          "en": "I study English.",
+          "fr": "J'étudie l'anglais."
+        },
+        {
+          "en": "I work from home.",
+          "fr": "Je travaille de chez moi."
+        },
+        {
+          "en": "I live downtown.",
+          "fr": "J'habite dans le sud de Manhattan."
+        }
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je travaille pour une petite entreprise.",
+      "accepted_en": [
+        "I work for a small company.",
+        "I work at a small company.",
+        "I work for a small business.",
+        "I work at a small business."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu habites où ?",
+      "choices_en": [
+        "What do you live?",
+        "Where you live?",
+        "Where do you live?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "It's called Bluebird Studio.",
+      "text_fr": "Ça s'appelle Bluebird Studio."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je crée des sites web.",
+      "accepted_en": [
+        "I make websites.",
+        "I build websites.",
+        "I create websites.",
+        "I design websites."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm twenty.",
+      "question_fr": "Quel âge a cette personne ?",
+      "choices_fr": [
+        "12 ans",
+        "20 ans",
+        "22 ans"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu as vingt ans.",
+      "accepted_en": [
+        "I'm twenty.",
+        "I'm 20.",
+        "I am twenty.",
+        "I am 20."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis {étudiant|étudiante} aussi.",
+      "choices_en": [
+        "I'm a student too.",
+        "I'm student too.",
+        "I have a student too."
+      ],
+      "answer": 0
+    }
+  ],
+  "pattern": {
+    "title_fr": "Parler de toi : I'm… et I + verbe",
+    "explain_fr": "Pour dire qui tu es, tu utilises I'm : I'm a student. Pour dire ce que tu fais, tu mets I devant le verbe, sans rien ajouter : I study. I work. I make websites.",
+    "examples": [
+      {
+        "en": "I'm a student.",
+        "fr": "Je suis {étudiant|étudiante}."
+      },
+      {
+        "en": "I study English.",
+        "fr": "J'étudie l'anglais."
+      },
+      {
+        "en": "I work from home.",
+        "fr": "Je travaille de chez moi."
+      },
+      {
+        "en": "I make websites.",
+        "fr": "Je crée des sites web."
+      },
+      {
+        "en": "I work for a small company.",
+        "fr": "Je travaille pour une petite entreprise."
+      },
+      {
+        "en": "I live downtown.",
+        "fr": "J'habite dans le sud de Manhattan."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Je suis {étudiant|étudiante}.",
+      "answer_en": "I'm a student."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I study English.",
+      "gap": "study",
+      "choices_en": [
+        "study",
+        "studies",
+        "studying"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je travaille aussi.",
+      "accepted_en": [
+        "I work too.",
+        "I also work.",
+        "I work as well."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'habite à New York.",
+      "choices_en": [
+        "I live in New York.",
+        "I lives in New York.",
+        "I'm live in New York."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I am study English.",
+      "choices_en": [
+        "I am studies English.",
+        "I studying English.",
+        "I study English."
+      ],
+      "answer": 2,
+      "explain_fr": "Study est déjà le verbe : pas besoin de am devant. Dis simplement I study."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "J'étudie l'anglais.",
+      "answer_en": "I study English."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I work from home.",
+      "gap": "from",
+      "choices_en": [
+        "from",
+        "to",
+        "on"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'habite à New York.",
+      "accepted_en": [
+        "I live in New York.",
+        "I live in New York now.",
+        "I live in New York City."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai un chien.",
+      "choices_en": [
+        "I has a dog.",
+        "I have a dog.",
+        "I'm have a dog."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm student.",
+      "choices_en": [
+        "I'm the student.",
+        "I student.",
+        "I'm a student."
+      ],
+      "answer": 2,
+      "explain_fr": "Il faut un petit a devant student : I'm a student."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je travaille pour une petite entreprise.",
+      "answer_en": "I work for a small company."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I make websites.",
+      "gap": "make",
+      "choices_en": [
+        "make",
+        "makes",
+        "making"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je suis {étudiant|étudiante} et je travaille.",
+      "accepted_en": [
+        "I'm a student and I work.",
+        "I'm a student. I work.",
+        "I'm a student, and I work.",
+        "I am a student and I work."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je travaille de chez moi.",
+      "choices_en": [
+        "I work from home.",
+        "I work of home.",
+        "I work in me."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I works in New York.",
+      "choices_en": [
+        "I working in New York.",
+        "I work in New York.",
+        "I am work in New York."
+      ],
+      "answer": 1,
+      "explain_fr": "Avec I, le verbe ne change jamais : I work. Le -s, c'est pour he et she, on le verra au chapitre suivant."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "J'étudie et je travaille.",
+      "answer_en": "I study and I work."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'ai une grande famille.",
+      "accepted_en": [
+        "I have a big family.",
+        "I've got a big family."
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I have a brother.",
+      "gap": "have",
+      "choices_en": [
+        "have",
+        "has",
+        "am"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'habite dans le sud de Manhattan et j'adore ça.",
+      "choices_en": [
+        "I live downtown and I love.",
+        "I live downtown and I love it.",
+        "I'm live downtown and I love it."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I make a websites.",
+      "choices_en": [
+        "I makes websites.",
+        "I make the website.",
+        "I make websites."
+      ],
+      "answer": 2,
+      "explain_fr": "Websites est au pluriel : pas de a devant. Dis I make websites."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'aime mon travail.",
+      "accepted_en": [
+        "I like my job.",
+        "I love my job.",
+        "I really like my job."
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je suis {étudiant|étudiante} et je travaille pour une petite entreprise.",
+      "answer_en": "I'm a student and I work for a small company."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je travaille dans un café.",
+      "choices_en": [
+        "I work in a café.",
+        "I works in a café.",
+        "I'm work in a café."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Présente-toi : tu es {étudiant|étudiante} et tu crées des sites web.",
+      "accepted_en": [
+        "I'm a student. I make websites.",
+        "I'm a student and I make websites.",
+        "I'm a student, and I make websites.",
+        "I am a student and I make websites."
+      ]
+    }
+  ],
+  "sound": {
+    "contrast_id": "ih-iy",
+    "tip_fr": "Dans live, le « i » est court et mou : la bouche reste détendue. Dans leave, il est long : étire les lèvres comme pour sourire et tiens le son. Attention, it (ça) et eat (manger), ou his (son) et he's (il est), ne veulent pas dire la même chose !",
+    "words": [
+      "live",
+      "leave",
+      "it",
+      "eat",
+      "his",
+      "he's",
+      "business"
+    ],
+    "sentences": [
+      "I live downtown, but I leave class at five.",
+      "He's a student, and this is his business.",
+      "I eat it at the café."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "What do you do?",
+      "natural": "Whaddaya do?",
+      "tip_fr": "What do you se colle en un seul mot : « ouada-ya-dou ». Tu l'entendras tout le temps."
+    },
+    {
+      "careful": "Where do you live?",
+      "natural": "Where d'ya live?",
+      "tip_fr": "Do you devient « d'ya », très rapide et très léger."
+    },
+    {
+      "careful": "I'm twenty.",
+      "natural": "I'm twenny.",
+      "tip_fr": "Le t au milieu de twenty disparaît presque : on dit « touéni »."
+    },
+    {
+      "careful": "I work from home.",
+      "natural": "I work frum home.",
+      "tip_fr": "Le petit mot from est faible : on entend presque « frm »."
+    },
+    {
+      "careful": "I'm a student and I work.",
+      "natural": "I'm a student 'n I work.",
+      "tip_fr": "And se réduit à un petit « n » : « student-n-I »."
+    },
+    {
+      "careful": "I work for a small business.",
+      "natural": "I work for a small bizness.",
+      "tip_fr": "Business n'a que deux syllabes : « biz-nis », pas « bi-zi-nesse »."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Priya te dit : « Hi! I'm Priya. I'm a student here. » Tu te présentes et tu dis que tu es {étudiant|étudiante} aussi.",
+      "accepted_en": [
+        "Hi, Priya! I'm {name}. I'm a student too.",
+        "Hi! I'm {name}. I'm a student too.",
+        "Hi, I'm {name}. I'm a student too.",
+        "I'm {name}. I'm a student too.",
+        "I'm a student too."
+      ]
+    },
+    {
+      "prompt_fr": "Priya demande : « What do you do? » Tu crées des sites web.",
+      "accepted_en": [
+        "I make websites.",
+        "I make websites. I work for a small company.",
+        "I build websites.",
+        "I create websites.",
+        "I design websites."
+      ]
+    },
+    {
+      "prompt_fr": "Priya demande : « Where do you live? » Tu habites dans le sud de Manhattan.",
+      "accepted_en": [
+        "I live downtown.",
+        "I live in downtown.",
+        "I live downtown. I love it!",
+        "I live in downtown Manhattan.",
+        "I live in Manhattan."
+      ]
+    },
+    {
+      "prompt_fr": "Priya demande : « Do you have your own business? » Tu dis non : tu travailles pour une petite entreprise.",
+      "accepted_en": [
+        "No, I work for a small company.",
+        "No. I work for a small company.",
+        "No, I don't. I work for a small company.",
+        "No, I work at a small company.",
+        "No, I work for a small business."
+      ]
+    },
+    {
+      "prompt_fr": "Priya demande : « What do you study? » Tu étudies l'anglais.",
+      "accepted_en": [
+        "I study English.",
+        "English.",
+        "I'm studying English."
+      ]
+    },
+    {
+      "prompt_fr": "Priya demande : « Do you work? » Tu travailles de chez toi.",
+      "accepted_en": [
+        "Yes, I work from home.",
+        "Yes. I work from home.",
+        "I work from home.",
+        "Yes, I do. I work from home."
+      ]
+    },
+    {
+      "prompt_fr": "Priya demande : « How old are you? » Tu as vingt ans.",
+      "accepted_en": [
+        "I'm twenty.",
+        "I'm 20.",
+        "I am twenty.",
+        "I am 20."
+      ]
+    },
+    {
+      "prompt_fr": "Priya demande : « What's it called? » Tu parles de l'agence où tu travailles : elle s'appelle Bluebird Studio.",
+      "accepted_en": [
+        "It's called Bluebird Studio.",
+        "Bluebird Studio.",
+        "It's Bluebird Studio.",
+        "It's called Bluebird Studio. I make websites."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux demander l'âge de Priya.",
+      "accepted_en": [
+        "How old are you?",
+        "And you? How old are you?",
+        "How old are you, Priya?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux demander à Priya ce qu'elle fait dans la vie.",
+      "accepted_en": [
+        "What do you do?",
+        "And you? What do you do?",
+        "What do you study?",
+        "What about you?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux demander à Priya où elle habite.",
+      "accepted_en": [
+        "Where do you live?",
+        "And you? Where do you live?",
+        "Where do you live, Priya?"
+      ]
+    },
+    {
+      "prompt_fr": "Priya dit : « Wow, you make websites! That's so cool. » Tu la remercies.",
+      "accepted_en": [
+        "Thanks!",
+        "Thank you!",
+        "Thanks! I love it.",
+        "Thanks a lot!",
+        "Thank you! It's fun."
+      ]
+    }
+  ],
+  "dictation": [
+    "I'm a student.",
+    "I study English.",
+    "I make websites for small businesses.",
+    "I work for a small company.",
+    "What do you do?",
+    "Where do you live?",
+    "I live downtown, and I love it.",
+    "I work from home.",
+    "I'm a student, and I work too.",
+    "It's called Bluebird Studio.",
+    "Nice to meet you. I'm {name}.",
+    "I have a sister and a brother."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "jess",
+      "text_en": "Hi {name}! It's Jess. I'm a student too. I study art at the university. It's fun, but it's hard! And you? What do you study? Tell me!",
+      "text_fr": "Salut {name} ! C'est Jess. Je suis étudiante aussi. J'étudie l'art à l'université. C'est sympa, mais c'est dur ! Et toi ? Qu'est-ce que tu étudies ? Dis-moi !",
+      "expected_keywords": [
+        "study",
+        "studying",
+        "student",
+        "design",
+        "web",
+        "computer",
+        "business",
+        "english"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}, Jess here! Priya says you make websites. That's so cool! Where do you work? Tell me everything!",
+      "text_fr": "Salut {name}, c'est Jess ! Priya dit que tu crées des sites web. C'est trop cool ! Tu travailles où ? Raconte-moi tout !",
+      "expected_keywords": [
+        "websites",
+        "website",
+        "web",
+        "design",
+        "work",
+        "make",
+        "business",
+        "company",
+        "agency",
+        "Bluebird"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hi {name}, it's Jess again! I live with my sister in the city. It's small, but I love it. Where do you live? Tell me about your home!",
+      "text_fr": "Salut {name}, c'est encore Jess ! J'habite avec ma sœur en ville. C'est petit, mais j'adore. Et toi, tu habites où ? Parle-moi de chez toi !",
+      "expected_keywords": [
+        "live",
+        "living",
+        "apartment",
+        "house",
+        "downtown",
+        "home",
+        "city",
+        "room"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "message",
+    "text_en": "Hi everyone! I'm Priya. I'm 22 and I'm from Chicago, but I live in New York now. I'm a student. I study design. I also have a job: I work in a café on the weekend. I live with my sister, and I have a dog. I love music. What about you?",
+    "text_fr": "Salut à tous ! Moi, c'est Priya. J'ai 22 ans et je viens de Chicago, mais j'habite à New York maintenant. Je suis étudiante. J'étudie le design. J'ai aussi un petit boulot : je travaille dans un café le week-end. J'habite avec ma sœur, et j'ai un chien. J'adore la musique. Et vous ?",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "D'où vient Priya ?",
+        "choices_en": [
+          "New York",
+          "Chicago",
+          "Boston"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Priya is twenty-two.",
+        "statement_fr": "Priya a 22 ans.",
+        "answer": true
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Qu'est-ce que Priya étudie ?",
+        "choices_en": [
+          "Music",
+          "English",
+          "Design"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Priya has a brother.",
+        "statement_fr": "Priya a un frère.",
+        "answer": false
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "I work in a café on the weekend.",
+        "question_fr": "Que fait Priya le week-end ?",
+        "choices_fr": [
+          "Elle travaille dans un café.",
+          "Elle étudie à la bibliothèque.",
+          "Elle dort jusqu'à midi."
+        ],
+        "answer": 0
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Présente-toi comme Priya : ton prénom et ce que tu étudies.",
+        "accepted_en": [
+          "I'm {name}. I study English.",
+          "Hi, I'm {name}. I study English.",
+          "My name is {name}. I study English.",
+          "I'm {name}. I'm a student. I study English."
+        ]
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "What about you?",
+        "question_fr": "Que demande Priya à la fin ?",
+        "choices_fr": [
+          "Pourquoi ?",
+          "Et eux ?",
+          "Et toi ?"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "I have a sister and a dog.",
+        "text_fr": "J'ai une sœur et un chien."
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "priya",
+    "scenario_en": "You are Priya, a friendly classmate from Chicago. It is the first day of class in New York. You meet {name}. {name} is spending a year in New York and works at Bluebird Studio, a small web agency. Speak slowly in short sentences. Ask what {he|she} studies, what {he|she} does and where {he|she} lives.",
+    "tutor_goal_en": "Help {name} talk about {himself|herself}. Ask: are you a student? What do you study? What do you do? Do you have your own business? Where do you live? Be patient and kind.",
+    "learner_goal_fr": "Tu te présentes à Priya : tu es {étudiant|étudiante}, tu dis ce que tu étudies, ce que tu fais comme travail, le nom de l'agence où tu travailles et où tu habites.",
+    "success_criteria": [
+      "{name} said {he|she} is a student",
+      "{name} said what {he|she} studies",
+      "{name} said what {he|she} does for work",
+      "{name} said where {he|she} lives"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hi! I'm Priya. Are you a student here?",
+        "tutor_fr": "Salut ! Moi, c'est Priya. Tu es {étudiant|étudiante} ici ?",
+        "learner_en": "Yes, I'm a student.",
+        "learner_fr": "Oui, je suis {étudiant|étudiante}.",
+        "accepted_en": [
+          "Yes, I'm a student.",
+          "Yes, I am.",
+          "Yes. I'm a student.",
+          "Hi, Priya! Yes, I'm a student.",
+          "I'm a student."
+        ]
+      },
+      {
+        "tutor_en": "Cool! What do you study?",
+        "tutor_fr": "Cool ! Qu'est-ce que tu étudies ?",
+        "learner_en": "I study English.",
+        "learner_fr": "J'étudie l'anglais.",
+        "accepted_en": [
+          "I study English.",
+          "English.",
+          "I'm studying English.",
+          "I study English. And you?"
+        ]
+      },
+      {
+        "tutor_en": "Nice! And what do you do?",
+        "tutor_fr": "Sympa ! Et tu fais quoi dans la vie ?",
+        "learner_en": "I make websites.",
+        "learner_fr": "Je crée des sites web.",
+        "accepted_en": [
+          "I make websites.",
+          "I build websites.",
+          "I create websites.",
+          "I design websites.",
+          "I make websites. I work from home."
+        ]
+      },
+      {
+        "tutor_en": "Wow! Do you have your own business?",
+        "tutor_fr": "Waouh ! Tu as ta propre entreprise ?",
+        "learner_en": "No, I work for a small company.",
+        "learner_fr": "Non, je travaille pour une petite entreprise.",
+        "accepted_en": [
+          "No, I work for a small company.",
+          "No. I work for a small company.",
+          "No, I don't. I work for a small company.",
+          "No, I work at a small company.",
+          "No, I work for a small business."
+        ]
+      },
+      {
+        "tutor_en": "Oh, cool! What's it called?",
+        "tutor_fr": "Ah, cool ! Elle s'appelle comment ?",
+        "learner_en": "It's called Bluebird Studio.",
+        "learner_fr": "Ça s'appelle Bluebird Studio.",
+        "accepted_en": [
+          "It's called Bluebird Studio.",
+          "Bluebird Studio.",
+          "It's Bluebird Studio.",
+          "It's called Bluebird Studio, Priya."
+        ]
+      },
+      {
+        "tutor_en": "I love that name! Where do you live?",
+        "tutor_fr": "J'adore ce nom ! Tu habites où ?",
+        "learner_en": "I live downtown.",
+        "learner_fr": "J'habite dans le sud de Manhattan.",
+        "accepted_en": [
+          "I live downtown.",
+          "I live in downtown.",
+          "I live downtown. I love it!",
+          "I live in downtown Manhattan.",
+          "I live in Manhattan."
+        ]
+      },
+      {
+        "tutor_en": "Me too! See you in class, {name}!",
+        "tutor_fr": "Moi aussi ! À tout à l'heure en cours, {name} !",
+        "learner_en": "See you! Bye!",
+        "learner_fr": "À plus ! Salut !",
+        "accepted_en": [
+          "See you! Bye!",
+          "See you!",
+          "Bye!",
+          "See you, Priya!",
+          "See you later!"
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hi! I'm Priya. Are you a student here?",
+        "tutor_fr": "Salut ! Moi, c'est Priya. Tu es {étudiant|étudiante} ici ?",
+        "hint_fr": "Dis oui, tu es {étudiant|étudiante}.",
+        "accepted_en": [
+          "Yes, I'm a student.",
+          "Yes, I am.",
+          "Yes. I'm a student.",
+          "Hi, Priya! Yes, I'm a student.",
+          "I'm a student."
+        ]
+      },
+      {
+        "tutor_en": "Cool! What do you study?",
+        "tutor_fr": "Cool ! Qu'est-ce que tu étudies ?",
+        "hint_fr": "Dis que tu étudies l'anglais.",
+        "accepted_en": [
+          "I study English.",
+          "English.",
+          "I'm studying English.",
+          "I study English. And you?"
+        ]
+      },
+      {
+        "tutor_en": "Nice! And what do you do?",
+        "tutor_fr": "Sympa ! Et tu fais quoi dans la vie ?",
+        "hint_fr": "Dis que tu crées des sites web.",
+        "accepted_en": [
+          "I make websites.",
+          "I build websites.",
+          "I create websites.",
+          "I design websites.",
+          "I make websites. I work from home."
+        ]
+      },
+      {
+        "tutor_en": "Wow! Do you have your own business?",
+        "tutor_fr": "Waouh ! Tu as ta propre entreprise ?",
+        "hint_fr": "Dis non : tu travailles pour une petite entreprise.",
+        "accepted_en": [
+          "No, I work for a small company.",
+          "No. I work for a small company.",
+          "No, I don't. I work for a small company.",
+          "No, I work at a small company.",
+          "No, I work for a small business."
+        ]
+      },
+      {
+        "tutor_en": "Oh, cool! What's it called?",
+        "tutor_fr": "Ah, cool ! Elle s'appelle comment ?",
+        "hint_fr": "Donne le nom de l'agence : Bluebird Studio.",
+        "accepted_en": [
+          "It's called Bluebird Studio.",
+          "Bluebird Studio.",
+          "It's Bluebird Studio.",
+          "It's called Bluebird Studio, Priya."
+        ]
+      },
+      {
+        "tutor_en": "I love that name! Where do you live?",
+        "tutor_fr": "J'adore ce nom ! Tu habites où ?",
+        "hint_fr": "Dis que tu habites dans le sud de Manhattan.",
+        "accepted_en": [
+          "I live downtown.",
+          "I live in downtown.",
+          "I live downtown. I love it!",
+          "I live in downtown Manhattan.",
+          "I live in Manhattan."
+        ]
+      },
+      {
+        "tutor_en": "Me too! See you in class, {name}!",
+        "tutor_fr": "Moi aussi ! À tout à l'heure en cours, {name} !",
+        "hint_fr": "Dis au revoir à Priya.",
+        "accepted_en": [
+          "See you! Bye!",
+          "See you!",
+          "Bye!",
+          "See you, Priya!",
+          "See you later!"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "I have 20 years.",
+      "right": "I'm 20.",
+      "explain_fr": "En français, on a vingt ans. En anglais, on est vingt ans : I'm 20. Avec I have, on te comprendrait, mais ça sonne bizarre."
+    },
+    {
+      "wrong": "I'm student.",
+      "right": "I'm a student.",
+      "explain_fr": "En anglais, il faut un petit a devant un métier ou un statut : I'm a student, I'm a teacher."
+    },
+    {
+      "wrong": "I am work at Bluebird Studio.",
+      "right": "I work at Bluebird Studio.",
+      "explain_fr": "Work est déjà le verbe. Pas besoin de am devant : I work, comme « je travaille »."
+    },
+    {
+      "wrong": "I study the English.",
+      "right": "I study English.",
+      "explain_fr": "En français, on dit « l'anglais ». En anglais, pas de the devant une langue : English tout court."
+    },
+    {
+      "wrong": "What are you doing in life?",
+      "right": "What do you do?",
+      "explain_fr": "« Tu fais quoi dans la vie ? » se dit What do you do? Avec What are you doing?, on demande ce que tu fais là, maintenant."
+    },
+    {
+      "wrong": "I'm independent.",
+      "right": "I work for myself.",
+      "explain_fr": "« Je suis {indépendant|indépendante} » ne se dit pas I'm independent. Pour dire qu'on travaille à son compte, on dit I work for myself ou I'm self-employed."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I have 20 years.",
+      "choices_en": [
+        "I have 20.",
+        "I'm 20.",
+        "I am have 20 years."
+      ],
+      "answer": 1,
+      "explain_fr": "En anglais, on est 20 ans : I'm 20."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai vingt-cinq ans.",
+      "choices_en": [
+        "I have twenty-five years.",
+        "I'm having twenty-five.",
+        "I'm twenty-five."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm student too.",
+      "choices_en": [
+        "I'm a student too.",
+        "I'm the student too.",
+        "I student too."
+      ],
+      "answer": 0,
+      "explain_fr": "Il faut un petit a devant student : I'm a student too."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis {étudiant|étudiante}.",
+      "choices_en": [
+        "I'm student.",
+        "I'm a student.",
+        "I have student."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I am work at Bluebird Studio.",
+      "choices_en": [
+        "I work at Bluebird Studio.",
+        "I am working to Bluebird Studio.",
+        "I works at Bluebird Studio."
+      ],
+      "answer": 0,
+      "explain_fr": "Work est déjà le verbe : pas besoin de am. Dis I work."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'étudie l'anglais.",
+      "choices_en": [
+        "I study the English.",
+        "I study of English.",
+        "I study English."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "What are you doing in life?",
+      "choices_en": [
+        "What do you do?",
+        "What you do?",
+        "What do you doing?"
+      ],
+      "answer": 0,
+      "explain_fr": "Pour parler du métier, dis What do you do? Avec are you doing, on parle de maintenant."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu fais quoi dans la vie ?",
+      "choices_en": [
+        "What are you doing?",
+        "What do you make?",
+        "What do you do?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm independent.",
+      "choices_en": [
+        "I'm free.",
+        "I work for myself.",
+        "I'm alone."
+      ],
+      "answer": 1,
+      "explain_fr": "I'm independent parle de liberté ou de caractère. Pour dire qu'on travaille à son compte : I work for myself."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "college",
+      "choices_fr": [
+        "un collège (avant le lycée)",
+        "un lycée",
+        "une école après le lycée"
+      ],
+      "answer": 2,
+      "explain_fr": "Aux États-Unis, college veut dire « études après le lycée ». Pour « collège », on dit middle school."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "lecture",
+      "choices_fr": [
+        "un cours dans un grand amphi",
+        "une lecture, un livre à lire",
+        "un lecteur de musique"
+      ],
+      "answer": 0,
+      "explain_fr": "Lecture veut dire « cours magistral ». Pour la lecture d'un livre, on dit reading."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "resume",
+      "choices_fr": [
+        "un résumé de film",
+        "un CV",
+        "une reprise"
+      ],
+      "answer": 1,
+      "explain_fr": "Aux États-Unis, resume (ou résumé) veut dire « CV ». Un résumé de film se dit summary."
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Présente-toi à Priya : tes études, ton travail et l'endroit où tu habites.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ],
+    "sentences": [
+      "I'm a student.",
+      "I'm a student. I study English.",
+      "I make websites. I work for a small company.",
+      "I'm {name}. I'm a student, and I study English.",
+      "I live downtown, and I work from home. I make websites.",
+      "Hi, I'm {name}. I'm a student, and I work at Bluebird Studio. I make websites, and I live downtown."
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "I make websites.",
+      "question_fr": "Que fait cette personne ?",
+      "choices_fr": [
+        "Elle crée des sites web",
+        "Elle vend des livres",
+        "Elle fait la cuisine"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "I work for a small company.",
+      "choices_fr": [
+        "Je travaille dans un petit café.",
+        "Je cherche une petite entreprise.",
+        "Je travaille pour une petite entreprise."
+      ],
+      "answer": 2
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Priya is a student.",
+      "statement_fr": "Priya est étudiante.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "I study English."
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Where do you live?"
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "I live downtown.",
+      "gap": "live",
+      "choices_en": [
+        "live",
+        "leave",
+        "love"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm twenty.",
+      "question_fr": "Quel âge a cette personne ?",
+      "choices_fr": [
+        "12 ans",
+        "20 ans",
+        "22 ans"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "ih-iy",
+      "heard": "it",
+      "other": "eat"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : je suis {étudiant|étudiante}.",
+      "accepted_en": [
+        "I'm a student.",
+        "I am a student."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : je crée des sites web.",
+      "accepted_en": [
+        "I make websites.",
+        "I build websites.",
+        "I create websites.",
+        "I design websites."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "I work for a small company.",
+      "text_fr": "Je travaille pour une petite entreprise."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Priya te demande : « Where do you live? » Tu habites dans le sud de Manhattan.",
+      "accepted_en": [
+        "I live downtown.",
+        "I live in downtown.",
+        "I live in downtown Manhattan.",
+        "I live in Manhattan."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Priya te demande : « What do you study? » Tu étudies l'anglais.",
+      "accepted_en": [
+        "I study English.",
+        "English.",
+        "I'm studying English."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Priya te demande : « How old are you? » Tu as vingt ans.",
+      "accepted_en": [
+        "I'm twenty.",
+        "I'm 20.",
+        "I am twenty.",
+        "I am 20."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "I work from home.",
+      "text_fr": "Je travaille de chez moi."
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "student",
+          "fr": "étudiant"
+        },
+        {
+          "en": "business",
+          "fr": "entreprise"
+        },
+        {
+          "en": "live",
+          "fr": "habiter"
+        },
+        {
+          "en": "work",
+          "fr": "travailler"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "habiter",
+      "choices_en": [
+        "live",
+        "leave",
+        "love"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "college",
+      "choices_fr": [
+        "un collège (avant le lycée)",
+        "un lycée",
+        "une école après le lycée"
+      ],
+      "answer": 2,
+      "explain_fr": "Aux États-Unis, college veut dire « études après le lycée ». Pour « collège », on dit middle school."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "travailler",
+      "choices_en": [
+        "walk",
+        "wear",
+        "work"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "lecture",
+      "choices_fr": [
+        "un cours dans un grand amphi",
+        "une lecture, un livre à lire",
+        "un lecteur de musique"
+      ],
+      "answer": 0,
+      "explain_fr": "Lecture veut dire « cours magistral ». Pour la lecture d'un livre, on dit reading."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "le sud de Manhattan",
+      "choices_en": [
+        "uptown",
+        "downtown",
+        "downstairs"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "I study",
+          "fr": "j'étudie"
+        },
+        {
+          "en": "I make",
+          "fr": "je crée"
+        },
+        {
+          "en": "I have",
+          "fr": "j'ai"
+        },
+        {
+          "en": "I live",
+          "fr": "j'habite"
+        }
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Je suis {étudiant|étudiante}.",
+      "answer_en": "I'm a student."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Je travaille pour une petite entreprise.",
+      "answer_en": "I work for a small company."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "I study English.",
+      "gap": "study",
+      "choices_en": [
+        "studies",
+        "study",
+        "studying"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I have 30 years.",
+      "choices_en": [
+        "I have 30.",
+        "I'm 30 years.",
+        "I'm 30."
+      ],
+      "answer": 2,
+      "explain_fr": "En anglais, on est 30 ans : I'm 30."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I study the English.",
+      "choices_en": [
+        "I study English.",
+        "I study of English.",
+        "I study in English."
+      ],
+      "answer": 0,
+      "explain_fr": "Pas de the devant une langue : I study English."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je travaille de chez moi.",
+      "choices_en": [
+        "I work of home.",
+        "I work from home.",
+        "I work at me."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Je crée des sites web.",
+      "answer_en": "I make websites."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "What are you doing in life?",
+      "choices_en": [
+        "What you do?",
+        "What do you doing?",
+        "What do you do?"
+      ],
+      "answer": 2,
+      "explain_fr": "Pour demander le métier, on dit What do you do?"
+    }
+  ],
+  "culture_fr": "« What do you do? » est une des premières questions qu'on te posera aux États-Unis, et elle n'a rien d'indiscret. Beaucoup d'étudiants new-yorkais ont un petit boulot à côté, comme toi chez Bluebird Studio ! Et attention : college veut dire « études après le lycée », pas « collège ».",
+  "tip_ids": [
+    "tip-have-age-2",
+    "tip-what-means-6",
+    "tip-coming-from-19",
+    "tip-born-was-68",
+    "tip-missing-article-job-69",
+    "tip-live-at-95",
+    "tip-the-country-96",
+    "tip-feet-pounds-163"
+  ],
+  "mission_ids": [
+    "mission-mirror-6",
+    "mission-intro-notes-16",
+    "mission-introduce-42"
+  ]
+}

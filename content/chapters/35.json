@@ -1,0 +1,1767 @@
+{
+  "number": 35,
+  "level": "B1",
+  "title_fr": "Donner son avis",
+  "title_en": "Opinions",
+  "can_do_fr": "Je sais donner mon avis, être d'accord ou pas d'accord poliment, et demander celui des autres",
+  "vocab": [
+    "transport",
+    "vehicle",
+    "electric",
+    "environmental",
+    "crowd",
+    "narrow",
+    "space",
+    "committee",
+    "newspaper",
+    "research",
+    "statement",
+    "logic",
+    "regard",
+    "describe",
+    "interpret",
+    "distinction",
+    "important",
+    "natural",
+    "normal",
+    "odd",
+    "terrible",
+    "sad",
+    "emotional",
+    "sensitive",
+    "constantly",
+    "nowadays",
+    "mix",
+    "wide",
+    "completely",
+    "individual",
+    "themselves",
+    "communication",
+    "remote",
+    "efficiency",
+    "pro",
+    "tradition",
+    "charm",
+    "impress",
+    "scale",
+    "accident"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Priya",
+        "persona_id": "priya",
+        "voice": "af_bella"
+      },
+      {
+        "name": "Oliver",
+        "persona_id": "oliver",
+        "voice": "bm_george"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Priya",
+        "en": "Okay, I'm writing a short piece for the student newspaper. What do you think about the new bike lane on our street?",
+        "fr": "Bon, j'écris un petit article pour le journal étudiant. Qu'est-ce que vous pensez de la nouvelle piste cyclable de notre rue ?"
+      },
+      {
+        "speaker": "Oliver",
+        "en": "I love it. In my opinion, a city should be built for people, not for cars.",
+        "fr": "Je l'adore. À mon avis, une ville devrait être construite pour les gens, pas pour les voitures."
+      },
+      {
+        "speaker": "Priya",
+        "en": "I see your point, Oliver, but the street is narrow. Now the traffic is terrible.",
+        "fr": "Je vois ce que tu veux dire, Oliver, mais la rue est étroite. Maintenant, la circulation est affreuse."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Honestly, I can see both sides. I take the subway, so the traffic doesn't affect me, but I feel like the bike lane is safer.",
+        "fr": "Franchement, je vois les deux côtés. Je prends le métro, donc la circulation ne me touche pas, mais j'ai l'impression que la piste cyclable est plus sûre."
+      },
+      {
+        "speaker": "Oliver",
+        "en": "Exactly! Fewer accidents, less noise, cleaner air. What more do you want?",
+        "fr": "Exactement ! Moins d'accidents, moins de bruit, un air plus propre. Que voulez-vous de plus ?"
+      },
+      {
+        "speaker": "Priya",
+        "en": "My mom works downtown, and she can't take public transportation easily. For her, driving is the only option.",
+        "fr": "Ma mère travaille au centre-ville et elle ne peut pas facilement prendre les transports en commun. Pour elle, conduire est la seule option."
+      },
+      {
+        "speaker": "{name}",
+        "en": "That's a good point. I hadn't thought about that. What do you think, Oliver?",
+        "fr": "C'est un bon argument. Je n'y avais pas pensé. Qu'en penses-tu, Oliver ?"
+      },
+      {
+        "speaker": "Oliver",
+        "en": "Hmm, I'm not sure about that. Nowadays there are electric buses and more subway lines.",
+        "fr": "Hmm, je n'en suis pas sûr. De nos jours, il y a des bus électriques et plus de lignes de métro."
+      },
+      {
+        "speaker": "Priya",
+        "en": "Not everyone lives near a subway line. Sorry, but I don't really agree.",
+        "fr": "Tout le monde n'habite pas près d'une ligne de métro. Désolée, mais je ne suis pas vraiment d'accord."
+      },
+      {
+        "speaker": "Oliver",
+        "en": "Okay, okay. Let's agree to disagree!",
+        "fr": "D'accord, d'accord. Restons chacun sur notre avis !"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Maybe you're both right. The city can build bike lanes and still improve public transportation.",
+        "fr": "Vous avez peut-être tous les deux raison. La ville peut construire des pistes cyclables et quand même améliorer les transports en commun."
+      },
+      {
+        "speaker": "Priya",
+        "en": "I totally agree with that. Can I quote you in the newspaper, {name}?",
+        "fr": "Là-dessus, je suis tout à fait d'accord. Je peux te citer dans le journal, {name} ?"
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What do you think about the new bike lane?",
+      "question_fr": "Que demande Priya ?",
+      "choices_fr": [
+        "Où se trouve la piste cyclable",
+        "Ce qu'ils pensent de la nouvelle piste cyclable",
+        "Combien a coûté la piste cyclable"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Oliver likes the new bike lane.",
+      "statement_fr": "Oliver aime la nouvelle piste cyclable.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I see your point, but the street is narrow.",
+      "question_fr": "Que dit Priya ?",
+      "choices_fr": [
+        "Elle comprend Oliver, mais elle n'est pas d'accord.",
+        "Elle est totalement d'accord avec Oliver.",
+        "Elle n'a pas compris Oliver."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} goes to class by car.",
+      "statement_fr": "{name} va en cours en voiture.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Let's agree to disagree.",
+      "question_fr": "Que veut dire Oliver ?",
+      "choices_fr": [
+        "On vote pour décider.",
+        "Tout le monde est d'accord.",
+        "Chacun garde son avis, sans se fâcher."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya's mom works downtown.",
+      "statement_fr": "La mère de Priya travaille au centre-ville.",
+      "answer": true
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya writes for the student newspaper.",
+      "statement_fr": "Priya écrit pour le journal étudiant.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Oliver thinks a city should be built for cars.",
+      "statement_fr": "Oliver pense qu'une ville devrait être construite pour les voitures.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya says the traffic is terrible now.",
+      "statement_fr": "Priya dit que la circulation est affreuse maintenant.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I take the subway, so the traffic doesn't affect me.",
+      "question_fr": "Pourquoi la circulation ne gêne-t-elle pas {name} ?",
+      "choices_fr": [
+        "{Il|Elle} va au travail à vélo.",
+        "{Il|Elle} travaille à la maison.",
+        "{Il|Elle} prend le métro."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Oliver says there are fewer accidents.",
+      "statement_fr": "Oliver dit qu'il y a moins d'accidents.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya's mom can take public transportation easily.",
+      "statement_fr": "La mère de Priya peut facilement prendre les transports en commun.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I hadn't thought about that.",
+      "question_fr": "Que veut dire {name} ?",
+      "choices_fr": [
+        "{Il|Elle} n'est pas d'accord.",
+        "{Il|Elle} n'y avait pas pensé.",
+        "{Il|Elle} n'a pas entendu."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya says everyone lives near a subway line.",
+      "statement_fr": "Priya dit que tout le monde habite près d'une ligne de métro.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Nowadays there are electric buses and more subway lines.",
+      "question_fr": "Que dit Oliver ?",
+      "choices_fr": [
+        "Aujourd'hui, il y a des bus électriques et plus de lignes de métro.",
+        "Il n'y a plus de bus.",
+        "Le métro va bientôt fermer."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya wants to quote {name} in the newspaper.",
+      "statement_fr": "Priya veut citer {name} dans le journal.",
+      "answer": true
+    }
+  ],
+  "chunks": [
+    {
+      "en": "What do you think?",
+      "fr": "Qu'en penses-tu ?",
+      "note_fr": "C'est la question de base pour demander un avis. Ajoute about + le sujet : What do you think about the new bike lane?"
+    },
+    {
+      "en": "In my opinion, it's a good idea.",
+      "fr": "À mon avis, c'est une bonne idée.",
+      "note_fr": "In my opinion est suivi d'une virgule. « Selon moi » ne se dit pas according to me."
+    },
+    {
+      "en": "I feel like it's too expensive.",
+      "fr": "J'ai l'impression que c'est trop cher.",
+      "note_fr": "I feel like est très courant à l'oral pour donner un avis en douceur."
+    },
+    {
+      "en": "I see your point, but I think it's too expensive.",
+      "fr": "Je vois ce que tu veux dire, mais je trouve que c'est trop cher.",
+      "note_fr": "C'est la façon polie de ne pas être d'accord. Tu reconnais l'idée de l'autre, puis tu donnes la tienne."
+    },
+    {
+      "en": "I'm not sure about that.",
+      "fr": "Je n'en suis pas {sûr|sûre}.",
+      "note_fr": "Pour douter sans attaquer. C'est plus doux que I disagree."
+    },
+    {
+      "en": "I don't really agree.",
+      "fr": "Je ne suis pas vraiment d'accord.",
+      "note_fr": "Really adoucit la phrase. Sans lui, I don't agree sonne plus sec."
+    },
+    {
+      "en": "I totally agree.",
+      "fr": "Je suis tout à fait d'accord.",
+      "note_fr": "Agree est un verbe : I agree, jamais I am agree. Pour insister, ajoute totally ou completely."
+    },
+    {
+      "en": "That's a good point.",
+      "fr": "C'est un bon argument.",
+      "note_fr": "Tu peux le dire même si tu n'es pas d'accord. Ça montre que tu écoutes."
+    },
+    {
+      "en": "I can see both sides.",
+      "fr": "Je vois les deux côtés.",
+      "note_fr": "Pratique quand tu n'as pas d'avis tranché."
+    },
+    {
+      "en": "Let's agree to disagree.",
+      "fr": "Restons chacun sur notre avis.",
+      "note_fr": "On le dit pour finir une discussion sans se fâcher."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "What do you think?",
+      "text_fr": "Qu'en penses-tu ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What do you think about the new park?",
+      "choices_fr": [
+        "Où est le nouveau parc ?",
+        "Qu'est-ce que tu penses du nouveau parc ?",
+        "Quand ouvre le nouveau parc ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande son avis à Oliver.",
+      "accepted_en": [
+        "What do you think?",
+        "What do you think, Oliver?",
+        "What's your opinion?",
+        "What's your opinion, Oliver?",
+        "How do you feel about it?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "À mon avis, c'est une bonne idée.",
+      "choices_en": [
+        "According to me, it's a good idea.",
+        "In my mind, it's a good idea.",
+        "In my opinion, it's a good idea."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "In my opinion, it's a good idea.",
+      "text_fr": "À mon avis, c'est une bonne idée."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I feel like it's too expensive.",
+      "choices_fr": [
+        "J'ai l'impression que c'est trop cher.",
+        "Je suis {sûr|sûre} que c'est gratuit.",
+        "Je trouve que c'est un bon prix."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Donne ton avis : tu as l'impression que c'est trop cher.",
+      "accepted_en": [
+        "I feel like it's too expensive.",
+        "I feel like that's too expensive.",
+        "I think it's too expensive.",
+        "I feel like it's a bit expensive."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I see your point, but I think it's too expensive.",
+      "choices_fr": [
+        "Je suis tout à fait d'accord, c'est trop cher.",
+        "Je ne vois pas ce que tu veux dire.",
+        "Je vois ce que tu veux dire, mais je trouve que c'est trop cher."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis poliment que tu vois son point, mais que tu trouves ça trop cher.",
+      "accepted_en": [
+        "I see your point, but I think it's too expensive.",
+        "I see your point, but it's too expensive.",
+        "I see what you mean, but I think it's too expensive.",
+        "I see your point, but I feel like it's too expensive."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je n'en suis pas {sûr|sûre}.",
+      "choices_en": [
+        "I'm not sure about that.",
+        "I'm not sure to that.",
+        "I don't sure about that."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I don't really agree.",
+      "text_fr": "Je ne suis pas vraiment d'accord."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I don't really agree.",
+      "choices_fr": [
+        "Je suis tout à fait d'accord.",
+        "Je ne suis pas vraiment d'accord.",
+        "Je ne comprends pas vraiment."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu es tout à fait d'accord.",
+      "accepted_en": [
+        "I totally agree.",
+        "I completely agree.",
+        "I totally agree with you.",
+        "I agree with you.",
+        "I couldn't agree more."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis tout à fait d'accord.",
+      "choices_en": [
+        "I'm totally agree.",
+        "I totally agree.",
+        "I totally am agree."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "That's a good point.",
+      "choices_fr": [
+        "C'est un bon endroit.",
+        "C'est un détail sans importance.",
+        "C'est un bon argument."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que c'est un bon argument.",
+      "accepted_en": [
+        "That's a good point.",
+        "That's a really good point.",
+        "Good point!",
+        "That's a fair point."
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I can see both sides.",
+      "text_fr": "Je vois les deux côtés."
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "both sides",
+          "fr": "les deux côtés"
+        },
+        {
+          "en": "a good point",
+          "fr": "un bon argument"
+        },
+        {
+          "en": "totally",
+          "fr": "tout à fait"
+        },
+        {
+          "en": "to disagree",
+          "fr": "ne pas être d'accord"
+        }
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Let's agree to disagree.",
+      "choices_fr": [
+        "Restons chacun sur notre avis.",
+        "Mettons-nous d'accord pour voter.",
+        "Soyons tous d'accord."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Termine la discussion sans te fâcher.",
+      "accepted_en": [
+        "Let's agree to disagree.",
+        "Okay, let's agree to disagree.",
+        "We can agree to disagree.",
+        "Let's just agree to disagree."
+      ]
+    }
+  ],
+  "pattern": {
+    "title_fr": "Donner son avis et nuancer : I think... / I see your point, but...",
+    "explain_fr": "Pour donner ton avis, dis I think, In my opinion ou I feel like, puis ajoute une raison avec because. Pour ne pas être d'accord poliment, commence par I see your point, but et donne ta propre idée : ça adoucit le désaccord.",
+    "examples": [
+      {
+        "en": "I think the bike lane is a great idea.",
+        "fr": "Je pense que la piste cyclable est une excellente idée."
+      },
+      {
+        "en": "In my opinion, remote work improves efficiency.",
+        "fr": "À mon avis, le travail à distance améliore l'efficacité."
+      },
+      {
+        "en": "I feel like the street is too narrow.",
+        "fr": "J'ai l'impression que la rue est trop étroite."
+      },
+      {
+        "en": "I see your point, but it's too expensive.",
+        "fr": "Je vois ce que tu veux dire, mais c'est trop cher."
+      },
+      {
+        "en": "I'm not sure about that, because the traffic is terrible.",
+        "fr": "Je n'en suis pas {sûr|sûre}, parce que la circulation est affreuse."
+      },
+      {
+        "en": "I totally agree with you.",
+        "fr": "Je suis tout à fait d'accord avec toi."
+      },
+      {
+        "en": "I don't really agree. I think it's a bad idea.",
+        "fr": "Je ne suis pas vraiment d'accord. Je pense que c'est une mauvaise idée."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Je pense que c'est une bonne idée.",
+      "answer_en": "I think it's a good idea."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "In my opinion, the street is too narrow.",
+      "gap": "opinion",
+      "choices_en": [
+        "opinion",
+        "option",
+        "operation"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Donne ton avis sur la nouvelle piste cyclable : tu trouves que c'est une bonne idée.",
+      "accepted_en": [
+        "I think the new bike lane is a good idea.",
+        "In my opinion, the bike lane is a good idea.",
+        "I think the bike lane is a good idea.",
+        "I feel like the bike lane is a good idea."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je vois ce que tu veux dire, mais c'est trop cher.",
+      "choices_en": [
+        "I see your point, but it's too expensive.",
+        "I see your point, but it's too much expensive.",
+        "I see your point, but is too expensive."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I am agree with you.",
+      "choices_en": [
+        "I do agree me with you.",
+        "I am agreed with you.",
+        "I agree with you."
+      ],
+      "answer": 2,
+      "explain_fr": "Agree est un verbe : I agree. On n'ajoute pas am devant."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "À mon avis, la rue est trop étroite.",
+      "answer_en": "In my opinion, the street is too narrow."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I feel like it's a terrible idea.",
+      "gap": "terrible",
+      "choices_en": [
+        "terrible",
+        "terrific",
+        "tolerable"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu n'es pas {sûr|sûre}, poliment.",
+      "accepted_en": [
+        "I'm not sure about that.",
+        "I'm not so sure about that.",
+        "I'm not sure.",
+        "I'm not really sure about that."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je ne suis pas vraiment d'accord.",
+      "choices_en": [
+        "I'm not really agree.",
+        "I don't really agree.",
+        "I don't really agreeing."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "According to me, it's a good idea.",
+      "choices_en": [
+        "On my opinion, it's a good idea.",
+        "In my opinion, it's a good idea.",
+        "For my opinion, it's a good idea."
+      ],
+      "answer": 1,
+      "explain_fr": "« Selon moi » ne se dit pas according to me. Dis in my opinion, ou simplement I think."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je suis tout à fait d'accord avec toi.",
+      "answer_en": "I totally agree with you."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "That's a good point, but I'm not sure.",
+      "gap": "point",
+      "choices_en": [
+        "paint",
+        "point",
+        "joint"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Tu n'es pas d'accord, poliment : tu vois son point, mais tu trouves la rue trop étroite.",
+      "accepted_en": [
+        "I see your point, but I think the street is too narrow.",
+        "I see your point, but the street is too narrow.",
+        "I see what you mean, but the street is too narrow.",
+        "I see your point, but I feel like the street is too narrow."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai l'impression que la circulation est affreuse.",
+      "choices_en": [
+        "I feel like the traffic are terrible.",
+        "I feel like the traffic is terribly.",
+        "I feel like the traffic is terrible."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "We have the same opinion than you.",
+      "choices_en": [
+        "We have the same opinion as you.",
+        "We have the same opinion like you.",
+        "We have the same opinion that you."
+      ],
+      "answer": 0,
+      "explain_fr": "Après same, on dit as : the same opinion as you."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "De nos jours, il y a des bus électriques dans toute la ville.",
+      "answer_en": "Nowadays there are electric buses all over the city."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Donne une raison : tu es d'accord parce que c'est plus sûr.",
+      "accepted_en": [
+        "I agree because it's safer.",
+        "I totally agree, because it's safer.",
+        "I agree with you because it's safer.",
+        "I think so too, because it's safer."
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Nowadays, everyone is constantly online.",
+      "gap": "constantly",
+      "choices_en": [
+        "constantly",
+        "constant",
+        "instantly"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je ne suis pas {sûr|sûre} que ce soit normal.",
+      "choices_en": [
+        "I'm not sure it's normally.",
+        "I'm not sure it's normal.",
+        "I don't sure it's normal."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm not agree with this.",
+      "choices_en": [
+        "I am not agree with this.",
+        "I not agree with this.",
+        "I don't agree with this."
+      ],
+      "answer": 2,
+      "explain_fr": "Agree est un verbe. Pour le nier, on utilise don't : I don't agree."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Tu peux voir les deux côtés de la question.",
+      "answer_en": "You can see both sides of the question."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu trouves l'idée un peu bizarre.",
+      "accepted_en": [
+        "That's a bit odd.",
+        "I think that's a bit odd.",
+        "That sounds a bit odd to me.",
+        "I feel like that's a bit odd.",
+        "That's kind of odd."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je trouve ça triste.",
+      "choices_en": [
+        "I think it's sad.",
+        "I find sad it.",
+        "I think it sad."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je vois les deux côtés, mais je préfère le vélo.",
+      "answer_en": "I can see both sides, but I prefer the bike."
+    }
+  ],
+  "sound": {
+    "contrast_id": "intonation",
+    "tip_fr": "Quand tu donnes un avis, ta voix descend à la fin : I think it's a good idea. Une question qui attend oui ou non monte : Do you agree? Une question en what ou why descend : What do you think? Pour nuancer, monte un peu sur point dans I see your point, but : ta voix dit « j'ai encore quelque chose à ajouter ».",
+    "words": [
+      "opinion",
+      "agree",
+      "disagree",
+      "point",
+      "really",
+      "sure",
+      "maybe",
+      "honestly"
+    ],
+    "sentences": [
+      "I think it's a good idea.",
+      "Do you agree with me?",
+      "What do you think?",
+      "I see your point, but I'm not sure.",
+      "Really? That's interesting!"
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "I don't know.",
+      "natural": "I dunno.",
+      "tip_fr": "Don't know se réduit en « dunno ». C'est très courant quand on hésite."
+    },
+    {
+      "careful": "It's kind of boring.",
+      "natural": "It's kinda boring.",
+      "tip_fr": "Kind of se dit « kinda » et adoucit l'avis."
+    },
+    {
+      "careful": "You know what I mean?",
+      "natural": "Y'know what I mean?",
+      "tip_fr": "You know se réduit en « y'know »."
+    },
+    {
+      "careful": "What do you think?",
+      "natural": "Whaddaya think?",
+      "tip_fr": "What do you se colle en « whaddaya »."
+    },
+    {
+      "careful": "I'm not sure about that.",
+      "natural": "I'm not sure 'bout that.",
+      "tip_fr": "About perd son début : on entend « 'bout »."
+    },
+    {
+      "careful": "I'm going to be honest.",
+      "natural": "I'm gonna be honest.",
+      "tip_fr": "Going to devient « gonna » presque partout à l'oral."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Un ami demande : « What do you think of winter in New York? » Tu aimes ça. Donne ton avis.",
+      "accepted_en": [
+        "I think it's beautiful.",
+        "In my opinion, winter in New York is beautiful.",
+        "I think winter here is great.",
+        "I like it. I think it's beautiful.",
+        "Personally, I love winter in New York."
+      ]
+    },
+    {
+      "prompt_fr": "Quelqu'un dit que le métro est très bruyant. Tu es tout à fait d'accord.",
+      "accepted_en": [
+        "I totally agree.",
+        "I completely agree.",
+        "I agree with you.",
+        "You're right. It's really loud.",
+        "Exactly!"
+      ]
+    },
+    {
+      "prompt_fr": "Un collègue dit : « Working from home is always better. » Tu vois son point, mais tu n'es pas d'accord.",
+      "accepted_en": [
+        "I see your point, but I'm not sure about that.",
+        "I see your point, but I don't really agree.",
+        "I see your point, but I think communication is easier at the office.",
+        "I see what you mean, but I'm not sure.",
+        "I see your point, but remote work isn't for everyone."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux demander l'avis d'Oliver sur le nouveau parc.",
+      "accepted_en": [
+        "What do you think about the new park?",
+        "What do you think, Oliver?",
+        "What's your opinion?",
+        "How do you feel about the new park?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu n'as pas d'avis tranché : tu vois les deux côtés.",
+      "accepted_en": [
+        "I can see both sides.",
+        "I can see both points of view.",
+        "I'm not sure. I can see both sides.",
+        "It depends."
+      ]
+    },
+    {
+      "prompt_fr": "Priya donne un argument auquel tu n'avais pas pensé.",
+      "accepted_en": [
+        "That's a good point.",
+        "That's a really good point.",
+        "Good point!",
+        "That's a fair point.",
+        "I hadn't thought about that."
+      ]
+    },
+    {
+      "prompt_fr": "Un ami dit : « Baseball is easy to play. » Tu doutes.",
+      "accepted_en": [
+        "I'm not sure about that.",
+        "I'm not so sure about that.",
+        "Really? I'm not sure about that.",
+        "I don't think so."
+      ]
+    },
+    {
+      "prompt_fr": "Un ami dit : « Baseball is boring. » Tu trouves que c'est une déclaration très forte.",
+      "accepted_en": [
+        "That's a strong statement.",
+        "That's quite a statement.",
+        "That's a bold statement.",
+        "That's a strong statement. I'm not sure about that."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux proposer de lister les avantages et les inconvénients.",
+      "accepted_en": [
+        "Let's list the pros and cons.",
+        "Why don't we list the pros and cons?",
+        "Let's write down the pros and cons.",
+        "Let's go over the pros and cons."
+      ]
+    },
+    {
+      "prompt_fr": "Tu donnes ton avis sur Greenwich Village : tu trouves que le quartier a beaucoup de charme.",
+      "accepted_en": [
+        "I think Greenwich Village has a lot of charm.",
+        "In my opinion, Greenwich Village has a lot of charm.",
+        "Greenwich Village has so much charm.",
+        "I feel like Greenwich Village has a lot of charm."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux dire que chacun comprend la fin de la série à sa façon.",
+      "accepted_en": [
+        "Everyone interprets the ending differently.",
+        "People interpret the ending in different ways.",
+        "Everybody interprets the ending in their own way.",
+        "Everyone has their own interpretation of the ending."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir, sur une échelle de un à dix, combien Oliver aime le baseball.",
+      "accepted_en": [
+        "On a scale of one to ten, how much do you like baseball?",
+        "On a scale from one to ten, how much do you like baseball?",
+        "How much do you like baseball, on a scale of one to ten?",
+        "From one to ten, how much do you like baseball?"
+      ]
+    }
+  ],
+  "dictation": [
+    "What do you think about the new bike lane?",
+    "In my opinion, a city should be built for people.",
+    "I see your point, but the traffic is terrible.",
+    "I take the subway, so the traffic doesn't affect me.",
+    "That's a good point. I hadn't thought about that.",
+    "I'm not sure about that, to be honest.",
+    "Everyone interprets the ending of that series differently.",
+    "I completely agree with you on this one.",
+    "I don't really agree, but I understand your opinion.",
+    "She writes for the student newspaper.",
+    "I'm not a fan of big crowds.",
+    "Let's agree to disagree and go get a coffee."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "priya",
+      "text_en": "Hey {name}, Priya here. My article about the bike lane is almost done! The student committee wants one more opinion about a new idea: no cars downtown on Sundays. It's a sensitive topic, so be honest but polite. On a scale of one to ten, how much do you like it? Tell me what you think, and give me a reason!",
+      "text_fr": "Salut {name}, c'est Priya. Mon article sur la piste cyclable est presque fini ! Le comité étudiant veut encore un avis sur une nouvelle idée : pas de voitures au centre-ville le dimanche. C'est un sujet sensible, alors sois honnête mais {poli|polie}. Sur une échelle de un à dix, ça te plaît à quel point ? Dis-moi ce que tu en penses, et donne-moi une raison !",
+      "expected_keywords": [
+        "think",
+        "opinion",
+        "because",
+        "like",
+        "idea",
+        "good",
+        "great",
+        "ten"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}, it's Jess. Hot take: New York pizza is overrated. It's just bread, cheese and tomato sauce! Everyone in New York loves it, it's a tradition, but I just don't get it. And I stand by that statement! Do you agree or disagree? Be honest, I can take it!",
+      "text_fr": "Salut {name}, c'est Jess. Avis tranché : la pizza new-yorkaise est surfaite. C'est juste du pain, du fromage et de la sauce tomate ! Tout le monde à New York l'adore, c'est une tradition, mais moi je ne comprends pas. Et je maintiens ce que je dis ! Tu es d'accord ou pas ? Sois honnête, je peux encaisser !",
+      "expected_keywords": [
+        "agree",
+        "disagree",
+        "think",
+        "pizza",
+        "because",
+        "love",
+        "like",
+        "good"
+      ]
+    },
+    {
+      "persona_id": "oliver",
+      "text_en": "Hello mate, Oliver here. I watched the last episode of that crime series last night, and honestly, the ending was terrible. It wasn't sad, it wasn't emotional, just odd. The lead actor plays like a pro, and the special effects were fine, but they didn't impress me. Did you see it? What did you think?",
+      "text_fr": "Salut mon pote, c'est Oliver. J'ai regardé le dernier épisode de cette série policière hier soir et, franchement, la fin était nulle. Elle n'était pas triste, elle n'était pas émouvante, juste bizarre. L'acteur principal joue comme un pro, et les effets spéciaux étaient corrects, mais ils ne m'ont pas impressionné. Tu l'as vu ? Tu en as pensé quoi ?",
+      "expected_keywords": [
+        "think",
+        "ending",
+        "agree",
+        "yes",
+        "no",
+        "saw",
+        "episode",
+        "series"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "article",
+    "text_en": "From the student newspaper. Cars or bikes? The new bike lane on our street has divided the campus. Some students love it, and others describe it as a mistake. I asked two classmates for their opinion. Oliver, who studies architecture, says it is a natural step. Nowadays, electric vehicles are everywhere, and people care about environmental issues. For him, the logic is simple: more space for people means a better city, and old streets have more charm without cars. {name}, an international student, regards both ideas as valid. {He|She} takes the subway, so the traffic does not affect {him|her}, but {he|she} can see both sides. As a member of the student committee, I read some research on the topic. Bike lanes mean fewer accidents, and that is important. But our street is narrow, and the traffic is constantly stuck. Many families still need their cars, because public transportation is slow and there is always a crowd at peak hours. There is an important distinction between a good idea and a good plan. The city should mix bike lanes with better public transportation, so that each individual can choose for themselves. A wide street can have a bike lane. A narrow one may need another solution. Whatever happens, it is normal to disagree, and it is okay to change your mind. Priya",
+    "text_fr": "Tiré du journal étudiant. Voitures ou vélos ? La nouvelle piste cyclable de notre rue a divisé le campus. Certains étudiants l'adorent, et d'autres la décrivent comme une erreur. J'ai demandé leur avis à deux camarades. Oliver, qui étudie l'architecture, dit que c'est une étape naturelle. De nos jours, les véhicules électriques sont partout, et les gens se soucient des questions environnementales. Pour lui, la logique est simple : plus d'espace pour les gens, c'est une meilleure ville, et les vieilles rues ont plus de charme sans voitures. {name}, {un|une} {étudiant|étudiante} {international|internationale}, considère que les deux idées se défendent. {Il|Elle} prend le métro, donc la circulation ne {le|la} touche pas, mais {il|elle} voit les deux côtés. En tant que membre du comité étudiant, j'ai lu quelques recherches sur le sujet. Les pistes cyclables entraînent moins d'accidents, et c'est important. Mais notre rue est étroite, et la circulation est constamment bloquée. Beaucoup de familles ont encore besoin de leur voiture, parce que les transports en commun sont lents et qu'il y a toujours foule aux heures de pointe. Il y a une distinction importante entre une bonne idée et un bon plan. La ville devrait mélanger les pistes cyclables et de meilleurs transports en commun, pour que chacun puisse choisir pour lui-même. Une rue large peut avoir une piste cyclable. Une rue étroite peut demander une autre solution. Quoi qu'il arrive, il est normal de ne pas être d'accord, et on a le droit de changer d'avis. Priya",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Qu'est-ce qui divise le campus ?",
+        "choices_en": [
+          "The new subway line",
+          "The new bike lane",
+          "The new library"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Oliver thinks the bike lane is a mistake.",
+        "statement_fr": "Oliver pense que la piste cyclable est une erreur.",
+        "answer": false
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Pourquoi la rue pose-t-elle problème selon Priya ?",
+        "choices_en": [
+          "It is too wide for bikes.",
+          "It has too many trees.",
+          "It is narrow, and the traffic is stuck."
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "{name} takes the subway.",
+        "statement_fr": "{name} prend le métro.",
+        "answer": true
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "I can see both sides.",
+        "question_fr": "Que veut dire {name} ?",
+        "choices_fr": [
+          "{Il|Elle} comprend les deux points de vue.",
+          "{Il|Elle} n'a pas d'opinion.",
+          "{Il|Elle} voit mal."
+        ],
+        "answer": 0
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Priya wants to remove all the bike lanes.",
+        "statement_fr": "Priya veut supprimer toutes les pistes cyclables.",
+        "answer": false
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Donne ton avis sur la piste cyclable de la rue.",
+        "accepted_en": [
+          "I think the bike lane is a good idea, because it's safer.",
+          "In my opinion, the bike lane is a good idea, because it's safer.",
+          "I think the bike lane is a bad idea, because the street is narrow.",
+          "In my opinion, the bike lane is a bad idea, because the traffic is worse.",
+          "I feel like the bike lane is a good idea, because it's safer.",
+          "I feel like the bike lane is a bad idea, because the street is narrow.",
+          "I think it's a good idea.",
+          "I think it's a bad idea.",
+          "In my opinion, it's a good idea.",
+          "In my opinion, it's a bad idea.",
+          "I feel like it's a good idea.",
+          "I feel like it's a bad idea."
+        ]
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "It is normal to disagree, and it is okay to change your mind.",
+        "text_fr": "Il est normal de ne pas être d'accord, et on a le droit de changer d'avis."
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "oliver",
+    "scenario_en": "You are Oliver, a friendly British architecture student in New York. You love strong opinions and friendly debates. You are in a café with {name} after class. Ask for {his|her} opinion on three topics: the new bike lane on your street, whether New York pizza is overrated, and working from home. Share your own opinion each time. Disagree with {name} politely at least once, so {he|she} has to answer with I see your point, but... or I'm not sure about that. Agree with {him|her} at least once too. Use words like mate and brilliant sometimes. Speak at a natural pace and rephrase if {name} does not understand.",
+    "tutor_goal_en": "Help {name} practice giving opinions and agreeing or disagreeing politely. Ask What do you think? about each topic, ask for a reason, disagree once so {he|she} can use I see your point, but..., agree once so {he|she} can use I totally agree, and close with Let's agree to disagree if you still disagree. Correct {him|her} gently, one thing at a time.",
+    "learner_goal_fr": "Tu débats avec Oliver : tu donnes ton avis avec une raison, tu dis que tu es d'accord, tu n'es pas d'accord poliment avec I see your point, but..., puis tu termines sans te fâcher.",
+    "success_criteria": [
+      "{name} gave an opinion with a reason",
+      "{name} asked Oliver for his opinion",
+      "{name} agreed with something Oliver said",
+      "{name} disagreed politely, for example with I see your point, but",
+      "{name} ended the discussion in a friendly way"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hey {name}! Quick question. What do you think about the new bike lane on our street?",
+        "tutor_fr": "Salut {name} ! Petite question. Que penses-tu de la nouvelle piste cyclable de notre rue ?",
+        "learner_en": "In my opinion, it's a good idea, because it's safer for cyclists.",
+        "learner_fr": "À mon avis, c'est une bonne idée, parce que c'est plus sûr pour les cyclistes.",
+        "accepted_en": [
+          "In my opinion, it's a good idea, because it's safer for cyclists.",
+          "I think it's a good idea, because it's safer.",
+          "I think it's a great idea. It's safer for cyclists.",
+          "In my opinion, it's good, because it's safer.",
+          "I feel like it's a good idea, because it's safer."
+        ]
+      },
+      {
+        "tutor_en": "Brilliant, I totally agree! Now a harder one. I think New York pizza is overrated. It's just bread with cheese and tomato sauce.",
+        "tutor_fr": "Génial, je suis tout à fait d'accord ! Maintenant, une question plus difficile. Je trouve que la pizza new-yorkaise est surfaite. Ce n'est que du pain avec du fromage et de la sauce tomate.",
+        "learner_en": "I see your point, but I'm not sure about that. I think it's delicious.",
+        "learner_fr": "Je vois ce que tu veux dire, mais je n'en suis pas {sûr|sûre}. Je la trouve délicieuse.",
+        "accepted_en": [
+          "I see your point, but I'm not sure about that. I think it's delicious.",
+          "I see your point, but I think it's delicious.",
+          "I'm not sure about that. I think it's delicious.",
+          "I don't really agree. I think it's delicious.",
+          "I see what you mean, but I really like it."
+        ]
+      },
+      {
+        "tutor_en": "Delicious? Come on, mate! It's heavy and greasy. What's so special about it?",
+        "tutor_fr": "Délicieuse ? Allez, mon pote ! C'est lourd et gras. Qu'est-ce qu'elle a de si spécial ?",
+        "learner_en": "It's a tradition here, and it's perfect in winter. It's warm and comforting.",
+        "learner_fr": "C'est une tradition ici, et c'est parfait en hiver. C'est chaud et réconfortant.",
+        "accepted_en": [
+          "It's a tradition here, and it's perfect in winter. It's warm and comforting.",
+          "It's a tradition here, and it's perfect in winter.",
+          "In my opinion, it's perfect in winter. It's warm.",
+          "I feel like it's perfect when it's cold.",
+          "It's a tradition here. It's perfect in winter."
+        ]
+      },
+      {
+        "tutor_en": "Fair enough, winter food is different. Next topic: working from home. I think it's terrible. Communication is so much harder. What do you think?",
+        "tutor_fr": "Pas faux, la nourriture d'hiver, c'est autre chose. Sujet suivant : travailler à la maison. Je trouve ça nul. La communication est beaucoup plus difficile. Et toi, qu'en penses-tu ?",
+        "learner_en": "I can see both sides. I work from home, and I like it, but I understand you.",
+        "learner_fr": "Je vois les deux côtés. Je travaille à la maison et j'aime ça, mais je te comprends.",
+        "accepted_en": [
+          "I can see both sides. I work from home, and I like it, but I understand you.",
+          "I can see both sides. I like working from home, but I understand you.",
+          "I see your point, but I like working from home.",
+          "I can see both sides, but I prefer working from home.",
+          "I see your point, but I'm more productive at home."
+        ]
+      },
+      {
+        "tutor_en": "You work from home? Doesn't it feel lonely?",
+        "tutor_fr": "Tu travailles à la maison ? Tu ne te sens pas {seul|seule} ?",
+        "learner_en": "Sometimes, yes. I feel like a mix of home and office would be perfect.",
+        "learner_fr": "Parfois, oui. J'ai l'impression qu'un mélange de maison et de bureau serait parfait.",
+        "accepted_en": [
+          "Sometimes, yes. I feel like a mix of home and office would be perfect.",
+          "Sometimes, yes. I think a mix of home and office is best.",
+          "Sometimes. In my opinion, a mix of both is perfect.",
+          "Yes, sometimes. I think a mix is the best option.",
+          "A bit, yes. I feel like a mix would be perfect."
+        ]
+      },
+      {
+        "tutor_en": "A mix! That's a good point. I totally agree with that. Is there anything you disagree with me about?",
+        "tutor_fr": "Un mélange ! C'est un bon argument. Je suis tout à fait d'accord. Y a-t-il un point sur lequel tu n'es pas d'accord avec moi ?",
+        "learner_en": "Yes! I really don't agree about pizza. Let's agree to disagree!",
+        "learner_fr": "Oui ! Je ne suis vraiment pas d'accord pour la pizza. Restons chacun sur notre avis !",
+        "accepted_en": [
+          "Yes! I really don't agree about pizza. Let's agree to disagree!",
+          "Yes, pizza! Let's agree to disagree.",
+          "Pizza! I don't agree. Let's agree to disagree.",
+          "Only about pizza. Let's agree to disagree!",
+          "Pizza, for sure. Let's agree to disagree."
+        ]
+      },
+      {
+        "tutor_en": "Ha! Fair enough. We'll never agree on pizza. Let's get a slice anyway!",
+        "tutor_fr": "Ha ! Pas faux. On ne sera jamais d'accord sur la pizza. Allez, on en prend une part quand même !",
+        "learner_en": "Good idea! My treat.",
+        "learner_fr": "Bonne idée ! C'est moi qui invite.",
+        "accepted_en": [
+          "Good idea! My treat.",
+          "Good idea! I'll pay.",
+          "Sounds good! My treat.",
+          "Great idea! I'll buy.",
+          "Sure! My treat."
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hey {name}! Quick question. What do you think about the new bike lane on our street?",
+        "tutor_fr": "Salut {name} ! Petite question. Que penses-tu de la nouvelle piste cyclable de notre rue ?",
+        "hint_fr": "Donne ton avis sur la piste cyclable avec In my opinion, et ajoute une raison avec because.",
+        "accepted_en": [
+          "In my opinion, it's a good idea, because it's safer for cyclists.",
+          "I think it's a good idea, because it's safer.",
+          "I think it's a great idea. It's safer for cyclists.",
+          "In my opinion, it's good, because it's safer.",
+          "I feel like it's a good idea, because it's safer."
+        ]
+      },
+      {
+        "tutor_en": "Brilliant, I totally agree! Now a harder one. I think New York pizza is overrated. It's just bread with cheese and tomato sauce.",
+        "tutor_fr": "Génial, je suis tout à fait d'accord ! Maintenant, une question plus difficile. Je trouve que la pizza new-yorkaise est surfaite. Ce n'est que du pain avec du fromage et de la sauce tomate.",
+        "hint_fr": "Dis que tu vois son point, puis que tu n'es pas {sûr|sûre} : toi, tu trouves la pizza délicieuse.",
+        "accepted_en": [
+          "I see your point, but I'm not sure about that. I think it's delicious.",
+          "I see your point, but I think it's delicious.",
+          "I'm not sure about that. I think it's delicious.",
+          "I don't really agree. I think it's delicious.",
+          "I see what you mean, but I really like it."
+        ]
+      },
+      {
+        "tutor_en": "Delicious? Come on, mate! It's heavy and greasy. What's so special about it?",
+        "tutor_fr": "Délicieuse ? Allez, mon pote ! C'est lourd et gras. Qu'est-ce qu'elle a de si spécial ?",
+        "hint_fr": "Défends la pizza : c'est une tradition d'ici et c'est parfait en hiver.",
+        "accepted_en": [
+          "It's a tradition here, and it's perfect in winter. It's warm and comforting.",
+          "It's a tradition here, and it's perfect in winter.",
+          "In my opinion, it's perfect in winter. It's warm.",
+          "I feel like it's perfect when it's cold.",
+          "It's a tradition here. It's perfect in winter."
+        ]
+      },
+      {
+        "tutor_en": "Fair enough, winter food is different. Next topic: working from home. I think it's terrible. Communication is so much harder. What do you think?",
+        "tutor_fr": "Pas faux, la nourriture d'hiver, c'est autre chose. Sujet suivant : travailler à la maison. Je trouve ça nul. La communication est beaucoup plus difficile. Et toi, qu'en penses-tu ?",
+        "hint_fr": "Dis que tu vois les deux côtés : toi, tu travailles à la maison et tu aimes ça.",
+        "accepted_en": [
+          "I can see both sides. I work from home, and I like it, but I understand you.",
+          "I can see both sides. I like working from home, but I understand you.",
+          "I see your point, but I like working from home.",
+          "I can see both sides, but I prefer working from home.",
+          "I see your point, but I'm more productive at home."
+        ]
+      },
+      {
+        "tutor_en": "You work from home? Doesn't it feel lonely?",
+        "tutor_fr": "Tu travailles à la maison ? Tu ne te sens pas {seul|seule} ?",
+        "hint_fr": "Réponds que parfois oui, et qu'un mélange maison-bureau serait parfait.",
+        "accepted_en": [
+          "Sometimes, yes. I feel like a mix of home and office would be perfect.",
+          "Sometimes, yes. I think a mix of home and office is best.",
+          "Sometimes. In my opinion, a mix of both is perfect.",
+          "Yes, sometimes. I think a mix is the best option.",
+          "A bit, yes. I feel like a mix would be perfect."
+        ]
+      },
+      {
+        "tutor_en": "A mix! That's a good point. I totally agree with that. Is there anything you disagree with me about?",
+        "tutor_fr": "Un mélange ! C'est un bon argument. Je suis tout à fait d'accord. Y a-t-il un point sur lequel tu n'es pas d'accord avec moi ?",
+        "hint_fr": "Dis que tu n'es pas d'accord pour la pizza et termine avec Let's agree to disagree.",
+        "accepted_en": [
+          "Yes! I really don't agree about pizza. Let's agree to disagree!",
+          "Yes, pizza! Let's agree to disagree.",
+          "Pizza! I don't agree. Let's agree to disagree.",
+          "Only about pizza. Let's agree to disagree!",
+          "Pizza, for sure. Let's agree to disagree."
+        ]
+      },
+      {
+        "tutor_en": "Ha! Fair enough. We'll never agree on pizza. Let's get a slice anyway!",
+        "tutor_fr": "Ha ! Pas faux. On ne sera jamais d'accord sur la pizza. Allez, on en prend une part quand même !",
+        "hint_fr": "Accepte et propose d'offrir la pizza.",
+        "accepted_en": [
+          "Good idea! My treat.",
+          "Good idea! I'll pay.",
+          "Sounds good! My treat.",
+          "Great idea! I'll buy.",
+          "Sure! My treat."
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "I am agree with you.",
+      "right": "I agree with you.",
+      "explain_fr": "Agree est un verbe, pas un adjectif. On dit I agree, sans am."
+    },
+    {
+      "wrong": "According to me, it's a good idea.",
+      "right": "In my opinion, it's a good idea.",
+      "explain_fr": "« Selon moi » ne se dit pas according to me. Dis in my opinion, ou simplement I think."
+    },
+    {
+      "wrong": "It depends of the person.",
+      "right": "It depends on the person.",
+      "explain_fr": "On dit depend on, jamais depend of."
+    },
+    {
+      "wrong": "We have the same opinion than you.",
+      "right": "We have the same opinion as you.",
+      "explain_fr": "Après same, on dit as, pas than."
+    },
+    {
+      "wrong": "Careful with Tom, he's very sensible.",
+      "right": "Careful with Tom, he's very sensitive.",
+      "explain_fr": "Sensible veut dire « raisonnable » en anglais. Pour « sensible », dis sensitive."
+    },
+    {
+      "wrong": "I have a good argument for this idea.",
+      "right": "I have a good reason for this idea.",
+      "explain_fr": "Argument veut surtout dire « dispute » en anglais. Pour « un argument », dis a reason ou a point."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I am agree with you.",
+      "choices_en": [
+        "I do agree me with you.",
+        "I agree with you.",
+        "I am agreed with you."
+      ],
+      "answer": 1,
+      "explain_fr": "Agree est un verbe : I agree, sans am."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "sensible",
+      "choices_fr": [
+        "sensible, émotif",
+        "sensationnel",
+        "raisonnable"
+      ],
+      "answer": 2,
+      "explain_fr": "Sensible veut dire « raisonnable ». Pour « sensible », dis sensitive."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Selon moi, la rue est trop étroite.",
+      "choices_en": [
+        "In my opinion, the street is too narrow.",
+        "According to me, the street is too narrow.",
+        "For me opinion, the street is too narrow."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "It depends of the person.",
+      "choices_en": [
+        "It depends from the person.",
+        "It depends on the person.",
+        "It depends to the person."
+      ],
+      "answer": 1,
+      "explain_fr": "On dit depend on, jamais depend of."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "argument",
+      "choices_fr": [
+        "un argument, une raison",
+        "une preuve",
+        "une dispute"
+      ],
+      "answer": 2,
+      "explain_fr": "Argument veut surtout dire « dispute » en anglais. Pour « un argument », dis a reason ou a point."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "On a la même opinion que toi.",
+      "choices_en": [
+        "We have the same opinion as you.",
+        "We have the same opinion than you.",
+        "We have the same opinion like you."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I have a good argument for this idea.",
+      "choices_en": [
+        "I have a good reason for this idea.",
+        "I have a good fight for this idea.",
+        "I have a good dispute for this idea."
+      ],
+      "answer": 0,
+      "explain_fr": "Argument veut surtout dire « dispute ». Pour « un argument », dis a reason ou a point."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "sympathetic",
+      "choices_fr": [
+        "sympathique, agréable",
+        "compatissant, qui comprend",
+        "antipathique"
+      ],
+      "answer": 1,
+      "explain_fr": "Sympathetic veut dire « compatissant ». Pour « sympathique », dis nice ou friendly."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je ne suis pas d'accord.",
+      "choices_en": [
+        "I'm not agree.",
+        "I'm not agreed.",
+        "I don't agree."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Careful with Tom, he's very sensible.",
+      "choices_en": [
+        "Careful with Tom, he's very sensitiveness.",
+        "Careful with Tom, he's very sensing.",
+        "Careful with Tom, he's very sensitive."
+      ],
+      "answer": 2,
+      "explain_fr": "Sensible veut dire « raisonnable » en anglais. Pour « sensible », dis sensitive."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ça dépend de la personne.",
+      "choices_en": [
+        "It depends of the person.",
+        "It depends on the person.",
+        "It's depending to the person."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je ne pense pas que ce soit une bonne idée.",
+      "choices_en": [
+        "I don't think it's a good idea.",
+        "I don't think it's not a good idea.",
+        "I not think it's a good idea."
+      ],
+      "answer": 0
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte la discussion sur la piste cyclable : ce que pense chacun, et ce que toi tu en penses.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "What do you think about the new bike lane?",
+      "question_fr": "Que demande Priya ?",
+      "choices_fr": [
+        "Où est la piste cyclable",
+        "Ce qu'ils pensent de la piste cyclable",
+        "Qui a construit la piste cyclable"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "I see your point, but I'm not sure.",
+      "question_fr": "Que dit Priya ?",
+      "choices_fr": [
+        "Elle comprend l'idée, mais elle a un doute.",
+        "Elle refuse d'écouter.",
+        "Elle est complètement d'accord."
+      ],
+      "answer": 0
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Oliver thinks a city should be built for people.",
+      "statement_fr": "Oliver pense qu'une ville devrait être construite pour les gens.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "{name} disagrees completely with both Priya and Oliver.",
+      "statement_fr": "{name} n'est pas du tout d'accord avec Priya ni avec Oliver.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "I see your point, but I'm not sure about that."
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Let's agree to disagree."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "I don't really agree with you.",
+      "gap": "agree",
+      "choices_en": [
+        "argue",
+        "agent",
+        "agree"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "intonation",
+      "heard": "Really.",
+      "other": "Really?"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Donne ton avis sur la nouvelle piste cyclable, avec une raison.",
+      "accepted_en": [
+        "I think the bike lane is a good idea, because it's safer.",
+        "In my opinion, the bike lane is a good idea, because it's safer.",
+        "I think the bike lane is a bad idea, because the street is narrow.",
+        "In my opinion, the bike lane is a bad idea, because the traffic is worse.",
+        "I feel like the bike lane is a good idea, because it's safer.",
+        "I feel like the bike lane is a bad idea, because the street is narrow.",
+        "I think it's a good idea.",
+        "I think it's a bad idea.",
+        "In my opinion, it's a good idea.",
+        "In my opinion, it's a bad idea.",
+        "I feel like it's a good idea.",
+        "I feel like it's a bad idea."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis poliment que tu vois son point, mais que tu n'es pas d'accord.",
+      "accepted_en": [
+        "I see your point, but I'm not sure about that.",
+        "I see your point, but I don't really agree.",
+        "I see what you mean, but I'm not sure.",
+        "I see your point, but I think it's a bad idea."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "I can see both sides.",
+      "text_fr": "Je vois les deux côtés."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Un ami dit : « Winter is the best season. » Tu n'es pas {sûr|sûre}.",
+      "accepted_en": [
+        "I'm not sure about that.",
+        "I'm not so sure about that.",
+        "Really? I'm not sure about that.",
+        "I don't think so."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu es tout à fait d'accord avec ce que vient de dire Priya.",
+      "accepted_en": [
+        "I totally agree.",
+        "I completely agree.",
+        "I totally agree with you.",
+        "I agree with you.",
+        "I couldn't agree more."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Let's agree to disagree.",
+      "text_fr": "Restons chacun sur notre avis."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu veux demander son avis à un ami.",
+      "accepted_en": [
+        "What do you think?",
+        "What do you think, Oliver?",
+        "What's your opinion?",
+        "What's your opinion, Oliver?",
+        "How do you feel about it?"
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "an opinion",
+          "fr": "un avis"
+        },
+        {
+          "en": "a point",
+          "fr": "un argument"
+        },
+        {
+          "en": "to agree",
+          "fr": "être d'accord"
+        },
+        {
+          "en": "traffic",
+          "fr": "la circulation"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "étroit",
+      "choices_en": [
+        "wide",
+        "narrate",
+        "narrow"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "sensible",
+      "choices_fr": [
+        "raisonnable",
+        "sensible, émotif",
+        "sensationnel"
+      ],
+      "answer": 0,
+      "explain_fr": "Sensible veut dire « raisonnable ». Pour « sensible », dis sensitive."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "de nos jours",
+      "choices_en": [
+        "nowhere",
+        "nobody",
+        "nowadays"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "terrible",
+          "fr": "affreux"
+        },
+        {
+          "en": "odd",
+          "fr": "bizarre"
+        },
+        {
+          "en": "sad",
+          "fr": "triste"
+        },
+        {
+          "en": "a crowd",
+          "fr": "une foule"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "argument",
+      "choices_fr": [
+        "un argument, une raison",
+        "une dispute",
+        "une preuve"
+      ],
+      "answer": 1,
+      "explain_fr": "Argument veut surtout dire « dispute » en anglais. Pour « un argument », dis a reason ou a point."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "la circulation",
+      "choices_en": [
+        "transport",
+        "traffic",
+        "trade"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "À mon avis, c'est une bonne idée.",
+      "answer_en": "In my opinion, it's a good idea."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Je vois ce que tu veux dire, mais je ne suis pas {sûr|sûre}.",
+      "answer_en": "I see your point, but I'm not sure."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "I feel like it's a bad idea.",
+      "gap": "feel",
+      "choices_en": [
+        "feel",
+        "fell",
+        "fill"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I am agree with you.",
+      "choices_en": [
+        "I agree with you.",
+        "I am agreed with you.",
+        "I do agree me with you."
+      ],
+      "answer": 0,
+      "explain_fr": "Agree est un verbe : I agree, sans am."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "According to me, it's too expensive.",
+      "choices_en": [
+        "For my opinion, it's too expensive.",
+        "On my opinion, it's too expensive.",
+        "In my opinion, it's too expensive."
+      ],
+      "answer": 2,
+      "explain_fr": "« Selon moi » ne se dit pas according to me. Dis in my opinion."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "It depends of the person.",
+      "choices_en": [
+        "It depends from the person.",
+        "It depends to the person.",
+        "It depends on the person."
+      ],
+      "answer": 2,
+      "explain_fr": "On dit depend on, jamais depend of."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "On a la même opinion que toi.",
+      "choices_en": [
+        "We have the same opinion as you.",
+        "We have the same opinion than you.",
+        "We have the same opinion like you."
+      ],
+      "answer": 0
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je ne pense pas que ce soit une bonne idée.",
+      "choices_en": [
+        "I don't think it's not a good idea.",
+        "I don't think it's a good idea.",
+        "I not think it's a good idea."
+      ],
+      "answer": 1
+    }
+  ],
+  "culture_fr": "Aux États-Unis, on donne volontiers son avis, mais avec des gants. On commence souvent par reconnaître l'idée de l'autre (That's a good point, but...) ou par un doute (I'm not sure about that) avant de dire non. Un I disagree tout court peut sembler sec. Let's agree to disagree sert à finir une discussion qui tourne en rond sans vexer personne. Et à New York, tout le monde a un avis sur la pizza.",
+  "tip_ids": [
+    "tip-be-agree-1",
+    "tip-depends-of-3",
+    "tip-have-right-51",
+    "tip-despite-of-99",
+    "tip-discuss-about-100",
+    "tip-intonation-q-142",
+    "tip-fair-enough-259",
+    "tip-good-point-260"
+  ],
+  "mission_ids": [
+    "mission-opinion-group-61"
+  ]
+}

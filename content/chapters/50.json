@@ -1,0 +1,1764 @@
+{
+  "number": 50,
+  "level": "B2",
+  "title_fr": "Les appels vidéo",
+  "title_en": "Video calls",
+  "can_do_fr": "Je sais gérer un appel vidéo client du début à la fin",
+  "vocab": [
+    "monitor",
+    "connect",
+    "stream",
+    "log",
+    "shot",
+    "copy",
+    "version",
+    "sample",
+    "export",
+    "application",
+    "hint",
+    "bright",
+    "atmosphere",
+    "format",
+    "location",
+    "channel",
+    "functional",
+    "attractive",
+    "secret",
+    "delight",
+    "reputation",
+    "discount",
+    "expand",
+    "adventure",
+    "truly",
+    "mostly",
+    "highly",
+    "suddenly",
+    "global",
+    "overseas",
+    "fortunate",
+    "reality",
+    "knock",
+    "breathe",
+    "beat",
+    "bunch",
+    "tour",
+    "afford",
+    "ourselves",
+    "wire"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      },
+      {
+        "name": "Sarah",
+        "persona_id": "sarah",
+        "voice": "af_sarah"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "{name}",
+        "en": "Hi Sarah! Can you hear me okay?",
+        "fr": "Salut Sarah ! Tu m'entends bien ?"
+      },
+      {
+        "speaker": "Sarah",
+        "en": "Hi {name}! I can see you, but can you hear me? Something's off.",
+        "fr": "Salut {name} ! Je te vois, mais est-ce que tu m'entends ? Il y a un souci."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Sarah? I can see your lips moving, but there's no sound. I think you're on mute. Try clicking the microphone icon.",
+        "fr": "Sarah ? Je vois tes lèvres bouger, mais il n'y a pas de son. Je crois que ton micro est coupé. Essaie de cliquer sur l'icône du micro."
+      },
+      {
+        "speaker": "Sarah",
+        "en": "Oh, there it is. Sorry about that! How about now?",
+        "fr": "Ah, voilà. Désolée ! Et maintenant ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Loud and clear. I'd like to walk you through the final version. Can you see my screen?",
+        "fr": "Je t'entends parfaitement. Je voudrais te guider dans la version finale. Tu vois mon écran ?"
+      },
+      {
+        "speaker": "Sarah",
+        "en": "Yes, I can. Could you zoom in a bit? The text is tiny on my monitor.",
+        "fr": "Oui, je le vois. Tu peux zoomer un peu ? Le texte est minuscule sur mon écran."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Sure. This is the homepage, with your new photos and the shop button.",
+        "fr": "Bien sûr. Voici la page d'accueil, avec tes nouvelles photos et le bouton de la boutique."
+      },
+      {
+        "speaker": "Sarah",
+        "en": "It looks amazing! The button is hard to see, though. Could you make it brighter?",
+        "fr": "Ça rend super bien ! Le bouton est difficile à repérer, par contre. Tu peux le rendre plus lumineux ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Good catch. I'll fix it tonight. Anything else?",
+        "fr": "Bien vu. Je corrige ça ce soir. Autre chose ?"
+      },
+      {
+        "speaker": "Sarah",
+        "en": "That's it. You've made this so easy. And your English is great, by the way!",
+        "fr": "C'est tout. Tu m'as rendu les choses si faciles. Et ton anglais est super, au fait !"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Thanks, Sarah. A year ago, I couldn't have done this call.",
+        "fr": "Merci, Sarah. Il y a un an, je n'aurais pas pu faire cet appel."
+      },
+      {
+        "speaker": "Sarah",
+        "en": "You'd never know! Let's launch on Wednesday. Does that work?",
+        "fr": "Ça ne se voit pas du tout ! Lançons mercredi. Ça te va ?"
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I think you're on mute.",
+      "question_fr": "Que dit {name} ?",
+      "choices_fr": [
+        "Je crois que tu es en retard.",
+        "Je crois que ton micro est coupé.",
+        "Je crois que tu es déconnectée."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "At first, {name} can't hear Sarah.",
+      "statement_fr": "Au début, {name} n'entend pas Sarah.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Can you see my screen?",
+      "question_fr": "Que demande {name} ?",
+      "choices_fr": [
+        "Tu entends mon micro ?",
+        "Tu vois mon visage ?",
+        "Tu vois mon écran ?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The text is too big for Sarah.",
+      "statement_fr": "Le texte est trop grand pour Sarah.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Could you make it brighter?",
+      "question_fr": "Que demande Sarah ?",
+      "choices_fr": [
+        "Le déplacer en bas",
+        "Le supprimer",
+        "Le rendre plus lumineux"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Sarah suggests launching on Wednesday.",
+      "statement_fr": "Sarah propose de lancer le site mercredi.",
+      "answer": true
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} starts by asking if Sarah can hear {him|her}.",
+      "statement_fr": "{name} commence par demander à Sarah si elle l'entend.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Sarah's microphone is on at the start.",
+      "statement_fr": "Le micro de Sarah est allumé au début.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Try clicking the microphone icon.",
+      "question_fr": "Que conseille {name} ?",
+      "choices_fr": [
+        "Redémarrer l'ordinateur",
+        "Changer de casque",
+        "Cliquer sur l'icône du micro"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Sarah can see {name}'s screen.",
+      "statement_fr": "Sarah voit l'écran de {name}.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "The text is tiny on my monitor.",
+      "question_fr": "Quel est le problème de Sarah ?",
+      "choices_fr": [
+        "Le texte est trop long.",
+        "Le texte est minuscule sur son écran.",
+        "L'écran est cassé."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The homepage shows Sarah's new photos.",
+      "statement_fr": "La page d'accueil montre les nouvelles photos de Sarah.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Sarah thinks the button is easy to see.",
+      "statement_fr": "Sarah trouve le bouton facile à repérer.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Good catch. I'll fix it tonight.",
+      "question_fr": "Que promet {name} ?",
+      "choices_fr": [
+        "Corriger ça ce soir",
+        "Corriger ça le mois prochain",
+        "Ne rien changer"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "A year ago, I couldn't have done this call.",
+      "question_fr": "Que veut dire {name} ?",
+      "choices_fr": [
+        "{Il|Elle} fait cet appel depuis un an.",
+        "{Il|Elle} n'a jamais fait d'appel.",
+        "Il y a un an, {il|elle} n'aurait pas pu faire cet appel."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Sarah wants to launch on Friday.",
+      "statement_fr": "Sarah veut lancer le site vendredi.",
+      "answer": false
+    }
+  ],
+  "chunks": [
+    {
+      "en": "Can you hear me okay?",
+      "fr": "Tu m'entends bien ?",
+      "note_fr": "Okay à la fin adoucit la question. C'est la première phrase de presque tous les appels."
+    },
+    {
+      "en": "You're on mute.",
+      "fr": "Ton micro est coupé.",
+      "note_fr": "Mute, c'est le micro coupé. On dit on mute, comme on dit on hold."
+    },
+    {
+      "en": "Can you see my screen?",
+      "fr": "Tu vois mon écran ?",
+      "note_fr": "À dire juste après avoir partagé l'écran, pour ne pas parler dans le vide."
+    },
+    {
+      "en": "Sorry, you're breaking up.",
+      "fr": "{Désolé|Désolée}, ça coupe.",
+      "note_fr": "Break up : le son ou l'image se coupe. Tu peux aussi dire You froze."
+    },
+    {
+      "en": "My connection is acting up.",
+      "fr": "Ma connexion fait des siennes.",
+      "note_fr": "Act up veut dire « ne pas marcher normalement ». Ça excuse sans faire de drame."
+    },
+    {
+      "en": "Let me share my screen.",
+      "fr": "Je partage mon écran.",
+      "note_fr": "Let me + verbe : tu annonces ce que tu fais, poliment."
+    },
+    {
+      "en": "Let me walk you through it.",
+      "fr": "Je te guide pas à pas.",
+      "note_fr": "Walk someone through : expliquer étape par étape. Parfait pour une démo."
+    },
+    {
+      "en": "I'll drop the link in the chat.",
+      "fr": "Je mets le lien dans le chat.",
+      "note_fr": "Drop, c'est « déposer vite ». Très naturel à l'oral. On dit in the chat."
+    },
+    {
+      "en": "Thanks for hopping on.",
+      "fr": "Merci de t'être connecté.",
+      "note_fr": "Hop on a call : rejoindre un appel, de façon décontractée. Thanks for joining marche aussi."
+    },
+    {
+      "en": "Let's schedule a follow-up.",
+      "fr": "Prévoyons un appel de suivi.",
+      "note_fr": "Schedule se dit « skèdjoul » en anglais américain. Follow-up veut dire « suivi »."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "Can you hear me okay?",
+      "text_fr": "Tu m'entends bien ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "You're on mute.",
+      "choices_fr": [
+        "Tu es en retard.",
+        "Tu parles trop fort.",
+        "Ton micro est coupé."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Vérifie que Sarah t'entend.",
+      "accepted_en": [
+        "Can you hear me okay?",
+        "Can you hear me?",
+        "Can you hear me okay, Sarah?",
+        "Can you hear me alright?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu vois mon écran ?",
+      "choices_en": [
+        "Do you look my screen?",
+        "Can you see my screen?",
+        "Can you watch my screen?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Sorry, you're breaking up.",
+      "text_fr": "{Désolé|Désolée}, ça coupe."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "My connection is acting up.",
+      "choices_fr": [
+        "Je n'ai plus de forfait.",
+        "Ma connexion fait des siennes.",
+        "Ma connexion est excellente."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Annonce que tu partages ton écran.",
+      "accepted_en": [
+        "Let me share my screen.",
+        "Let me share my screen. Can you see it?",
+        "I'm going to share my screen.",
+        "I'll share my screen."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je te guide pas à pas.",
+      "choices_en": [
+        "I walk you by it.",
+        "Let me guide you in step.",
+        "Let me walk you through it."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'll drop the link in the chat.",
+      "choices_fr": [
+        "Je mets le lien dans le chat.",
+        "Je laisse tomber le chat.",
+        "Je supprime le lien."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Let me walk you through it.",
+      "text_fr": "Je te guide pas à pas."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu mets le lien dans le chat.",
+      "accepted_en": [
+        "I'll drop the link in the chat.",
+        "I'll put the link in the chat.",
+        "I'll send the link in the chat.",
+        "Let me drop the link in the chat."
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "You're on mute.",
+          "fr": "Ton micro est coupé."
+        },
+        {
+          "en": "Sorry, you're breaking up.",
+          "fr": "{Désolé|Désolée}, ça coupe."
+        },
+        {
+          "en": "Can you see my screen?",
+          "fr": "Tu vois mon écran ?"
+        },
+        {
+          "en": "Thanks for hopping on.",
+          "fr": "Merci de t'être connecté."
+        }
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "{Désolé|Désolée}, ça coupe.",
+      "choices_en": [
+        "Sorry, you're cutting.",
+        "Sorry, you're breaking up.",
+        "Sorry, it breaks."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Thanks for hopping on.",
+      "choices_fr": [
+        "Merci d'avoir sauté l'appel.",
+        "Merci de sauter dans le train.",
+        "Merci de t'être connecté."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Let's schedule a follow-up.",
+      "text_fr": "Prévoyons un appel de suivi."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Remercie Sarah d'avoir rejoint l'appel.",
+      "accepted_en": [
+        "Thanks for hopping on.",
+        "Thanks for joining.",
+        "Thanks for joining the call.",
+        "Thanks for hopping on the call."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Let's schedule a follow-up.",
+      "choices_fr": [
+        "Prévoyons un appel de suivi.",
+        "Planifions des vacances.",
+        "Annulons l'appel."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Prévoyons un appel de suivi.",
+      "choices_en": [
+        "Let's cancel the follow-up.",
+        "Let's schedule a follow-up.",
+        "Let's follow a schedule up."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Let me share my screen.",
+          "fr": "Je partage mon écran."
+        },
+        {
+          "en": "Let me walk you through it.",
+          "fr": "Je te guide pas à pas."
+        },
+        {
+          "en": "My connection is acting up.",
+          "fr": "Ma connexion fait des siennes."
+        }
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis à Sarah que tu lui montres la nouvelle page d'accueil.",
+      "accepted_en": [
+        "Let me walk you through the homepage.",
+        "Let me show you the homepage.",
+        "Let me show you the new homepage.",
+        "This is the new homepage."
+      ]
+    }
+  ],
+  "pattern": {
+    "title_fr": "Gérer l'appel : Can you...? / Let me... / You're...",
+    "explain_fr": "Pour vérifier que tout marche, pose une question avec Can you... ? : Can you hear me? Can you see my screen? Pour annoncer ce que tu fais, dis Let me + verbe (Let me share my screen), et pour signaler un souci à l'autre, utilise You're + état : You're on mute, You're breaking up.",
+    "examples": [
+      {
+        "en": "Can you hear me okay?",
+        "fr": "Tu m'entends bien ?"
+      },
+      {
+        "en": "Can you see my screen?",
+        "fr": "Tu vois mon écran ?"
+      },
+      {
+        "en": "Let me share my screen.",
+        "fr": "Je partage mon écran."
+      },
+      {
+        "en": "Let me walk you through the new homepage.",
+        "fr": "Je te guide dans la nouvelle page d'accueil."
+      },
+      {
+        "en": "Let me export the file as a PDF.",
+        "fr": "Je vais exporter le fichier en PDF."
+      },
+      {
+        "en": "Let me add you to the channel.",
+        "fr": "Je t'ajoute au canal."
+      },
+      {
+        "en": "Let me give you a quick tour of the dashboard.",
+        "fr": "Je te fais un petit tour du tableau de bord."
+      },
+      {
+        "en": "You're on mute.",
+        "fr": "Ton micro est coupé."
+      },
+      {
+        "en": "Sorry, you're breaking up.",
+        "fr": "{Désolé|Désolée}, ça coupe."
+      },
+      {
+        "en": "Could you zoom in a bit?",
+        "fr": "Tu peux zoomer un peu ?"
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Tu m'entends bien ?",
+      "answer_en": "Can you hear me okay?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Can you see my screen?",
+      "gap": "screen",
+      "choices_en": [
+        "scream",
+        "screen",
+        "green"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande à Sarah si elle voit ton écran.",
+      "accepted_en": [
+        "Can you see my screen?",
+        "Can you see my screen, Sarah?",
+        "Can you see my screen okay?",
+        "Do you see my screen?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je partage mon écran.",
+      "choices_en": [
+        "I share you my screen.",
+        "Let me to share my screen.",
+        "Let me share my screen."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Let me to share my screen.",
+      "choices_en": [
+        "Let me share my screen.",
+        "Let me sharing my screen.",
+        "Let I share my screen."
+      ],
+      "answer": 0,
+      "explain_fr": "Après let me, le verbe reste seul : Let me share."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Ton micro est coupé.",
+      "answer_en": "You're on mute."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "You're on mute.",
+      "gap": "mute",
+      "choices_en": [
+        "mood",
+        "mute",
+        "move"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis à Sarah que son micro est coupé.",
+      "accepted_en": [
+        "You're on mute.",
+        "I think you're on mute.",
+        "Sorry, you're on mute.",
+        "Sarah, you're on mute."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "{Désolé|Désolée}, ça coupe, je t'entends mal.",
+      "choices_en": [
+        "Sorry, you are breaked.",
+        "Sorry, you're breaking up.",
+        "Sorry, you cut yourself."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "You're in mute.",
+      "choices_en": [
+        "You're on mute.",
+        "You're at mute.",
+        "You have mute."
+      ],
+      "answer": 0,
+      "explain_fr": "On dit on mute, comme on dit on hold."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je te guide pas à pas.",
+      "answer_en": "Let me walk you through it."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Let me walk you through it.",
+      "gap": "walk",
+      "choices_en": [
+        "work",
+        "walk",
+        "wake"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Annonce que tu vas montrer la nouvelle page d'accueil pas à pas.",
+      "accepted_en": [
+        "Let me walk you through the new homepage.",
+        "Let me walk you through the homepage.",
+        "Let me show you the new homepage.",
+        "Let me walk you through it."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Laisse-moi t'envoyer une copie.",
+      "choices_en": [
+        "Let me send you a copy.",
+        "Let me sending you a copy.",
+        "Let me to send you a copy."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'll drop the link on the chat.",
+      "choices_en": [
+        "I'll drop the link in the chat.",
+        "I'll drop the link at the chat.",
+        "I'll drop the link to the chat."
+      ],
+      "answer": 0,
+      "explain_fr": "Dans un chat, on dit in the chat."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je mets le lien dans le chat.",
+      "answer_en": "I'll drop the link in the chat."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis à Sarah que sa vidéo s'est figée.",
+      "accepted_en": [
+        "You froze for a second.",
+        "Sorry, you froze for a second.",
+        "Sorry, you froze.",
+        "Sorry, you're frozen."
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Sorry, my connection is acting up.",
+      "gap": "acting",
+      "choices_en": [
+        "actor",
+        "acted",
+        "acting"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ma connexion fait des siennes.",
+      "choices_en": [
+        "My connection does the clown.",
+        "My connection makes itself.",
+        "My connection is acting up."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Excuse-toi : ta connexion est instable.",
+      "accepted_en": [
+        "Sorry, my connection is acting up.",
+        "Sorry, my connection is bad.",
+        "Sorry, my connection is unstable.",
+        "Sorry, my internet is acting up."
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Tu peux zoomer un peu ?",
+      "answer_en": "Could you zoom in a bit?"
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Can you to see my screen?",
+      "choices_en": [
+        "Can you see my screen?",
+        "Can you seeing my screen?",
+        "Can you saw my screen?"
+      ],
+      "answer": 0,
+      "explain_fr": "Après can, le verbe reste seul, sans to : Can you see."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Merci de t'être connecté.",
+      "choices_en": [
+        "Thanks to connect you.",
+        "Thanks for connecting you.",
+        "Thanks for hopping on."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Propose de fixer un appel de suivi mercredi.",
+      "accepted_en": [
+        "Let's schedule a follow-up for Wednesday.",
+        "Let's schedule a follow-up call for Wednesday.",
+        "Let's schedule a follow-up on Wednesday."
+      ]
+    }
+  ],
+  "sound": {
+    "contrast_id": "tricky-words",
+    "tip_fr": "Certains mots ne se disent pas comme ils s'écrivent. Wednesday se dit « wenz-day » : le premier d est muet. Comfortable se dit « komf-ter-bol », en trois syllabes seulement. Schedule se dit « skèdjoul » en anglais américain. Business se dit « biz-ness » et answer se dit sans w. Fais confiance à ton oreille.",
+    "words": [
+      "Wednesday",
+      "comfortable",
+      "schedule",
+      "business",
+      "answer",
+      "calendar",
+      "receipt"
+    ],
+    "sentences": [
+      "Let's schedule the launch for Wednesday.",
+      "Are you comfortable with that plan?",
+      "I'll check my calendar and give you an answer.",
+      "Please send me the receipt for my business."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "Let me share my screen.",
+      "natural": "Lemme share my screen.",
+      "tip_fr": "Let me se colle en « lemme ». C'est la forme que tu entendras tout le temps en appel."
+    },
+    {
+      "careful": "Give me a second.",
+      "natural": "Gimme a sec.",
+      "tip_fr": "Give me devient « gimme » et second se raccourcit en « sec »."
+    },
+    {
+      "careful": "I'm going to drop the link in the chat.",
+      "natural": "I'm gonna drop the link in the chat.",
+      "tip_fr": "Going to devient « gonna » dans presque toutes les phrases parlées."
+    },
+    {
+      "careful": "Do you see my screen?",
+      "natural": "D'ya see my screen?",
+      "tip_fr": "Do you se réduit à « d'ya », presque un seul son."
+    },
+    {
+      "careful": "What do you think?",
+      "natural": "Whaddaya think?",
+      "tip_fr": "What do you se colle en « whaddaya ». Tu l'entendras à la fin d'une démo."
+    },
+    {
+      "careful": "I have to jump off in five minutes.",
+      "natural": "I hafta jump off in five minutes.",
+      "tip_fr": "Have to se prononce « hafta », avec un f à la place du v."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "L'appel commence. Tu veux vérifier que Sarah t'entend.",
+      "accepted_en": [
+        "Can you hear me okay?",
+        "Can you hear me?",
+        "Hi Sarah! Can you hear me okay?",
+        "Can you hear me alright?"
+      ]
+    },
+    {
+      "prompt_fr": "Sarah parle, mais on n'entend rien. Son micro est coupé.",
+      "accepted_en": [
+        "You're on mute.",
+        "I think you're on mute.",
+        "Sorry, you're on mute.",
+        "Sarah, you're on mute."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux montrer le site. Tu partages ton écran et tu vérifies qu'elle le voit.",
+      "accepted_en": [
+        "Let me share my screen. Can you see it?",
+        "Let me share my screen. Can you see my screen?",
+        "I'll share my screen. Can you see it?",
+        "Can you see my screen?"
+      ]
+    },
+    {
+      "prompt_fr": "Sarah dit que le texte est trop petit. Tu proposes de zoomer.",
+      "accepted_en": [
+        "Let me zoom in. Is that better?",
+        "Sure, let me zoom in.",
+        "Sure! I'll zoom in. Is that better?",
+        "Of course. Let me zoom in."
+      ]
+    },
+    {
+      "prompt_fr": "L'image de Sarah se fige pendant quelques secondes.",
+      "accepted_en": [
+        "Sorry, you froze for a second.",
+        "Sorry, you froze.",
+        "Sorry, you're breaking up.",
+        "You froze for a second. Could you say that again?"
+      ]
+    },
+    {
+      "prompt_fr": "Ta connexion fait des siennes. Tu t'excuses.",
+      "accepted_en": [
+        "Sorry, my connection is acting up.",
+        "Sorry, my connection is bad today.",
+        "Sorry about that, my internet is acting up.",
+        "Sorry, my connection is slow."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux donner un lien à Sarah pendant l'appel.",
+      "accepted_en": [
+        "I'll drop the link in the chat.",
+        "Let me drop the link in the chat.",
+        "I'll put the link in the chat.",
+        "I'm dropping the link in the chat."
+      ]
+    },
+    {
+      "prompt_fr": "Sarah veut voir un exemple de rapport. Tu promets de l'envoyer après l'appel.",
+      "accepted_en": [
+        "I'll send you a sample after the call.",
+        "I'll send you a sample right after the call.",
+        "Sure, I'll email you a sample after the call.",
+        "Of course. I'll send you a sample today."
+      ]
+    },
+    {
+      "prompt_fr": "Sarah demande dans quel format tu envoies le document. Tu proposes un PDF.",
+      "accepted_en": [
+        "I'll send it in PDF format.",
+        "I'll export it as a PDF.",
+        "PDF works. I'll export it today.",
+        "I can send a PDF."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux montrer le tableau de bord de la boutique en deux minutes.",
+      "accepted_en": [
+        "Let me give you a quick tour of the dashboard.",
+        "Let me give you a quick tour.",
+        "Let me show you around the dashboard.",
+        "Let me walk you through the dashboard."
+      ]
+    },
+    {
+      "prompt_fr": "Tu proposes de fixer un appel de suivi mercredi.",
+      "accepted_en": [
+        "Let's schedule a follow-up for Wednesday.",
+        "Let's schedule a follow-up call for Wednesday.",
+        "Let's schedule a follow-up on Wednesday.",
+        "How about a follow-up on Wednesday?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu termines l'appel : tu remercies Sarah et tu promets un résumé par e-mail.",
+      "accepted_en": [
+        "Thanks for hopping on. I'll send you a recap by email.",
+        "Thanks for joining. I'll send a recap by email.",
+        "Thanks for hopping on, Sarah. Talk soon!",
+        "Thanks again! I'll email you a summary today."
+      ]
+    }
+  ],
+  "dictation": [
+    "Can you hear me okay?",
+    "I think you're on mute.",
+    "Let me share my screen. Can you see it?",
+    "Sorry, my connection is acting up.",
+    "Could you zoom in? The text is tiny on my monitor.",
+    "I'll drop the link in the chat.",
+    "Let's schedule the launch for Wednesday.",
+    "Are you comfortable with that plan?",
+    "I'll send you a copy of the new version.",
+    "Sorry, someone's knocking at the door.",
+    "Suddenly, the screen went black.",
+    "A year ago, I couldn't have done this call."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "sarah",
+      "text_en": "Hi {name}, it's Sarah. Our call is at ten tomorrow, but I'm traveling and the wifi at my hotel is terrible. Should I join from my phone, or should we give ourselves more time and move the call to the afternoon? Just let me know what's easier for you.",
+      "text_fr": "Bonjour {name}, c'est Sarah. Notre appel est demain à dix heures, mais je suis en voyage et le wifi de mon hôtel est épouvantable. Je dois me connecter depuis mon téléphone, ou on se laisse plus de temps et on décale l'appel à l'après-midi ? Dis-moi simplement ce qui t'arrange le plus.",
+      "expected_keywords": [
+        "call",
+        "phone",
+        "afternoon",
+        "move",
+        "better",
+        "prefer",
+        "later",
+        "time"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}, it's Jess. Big call with Sarah tomorrow, right? Don't stress. Log in five minutes early, test your mic, and don't stream anything else, it kills your wifi. Nothing beats a quiet room. You can't afford a bad first minute, and the secret is simple: breathe and smile. What are you going to say first when the call starts?",
+      "text_fr": "Salut {name}, c'est Jess. Gros appel avec Sarah demain, non ? Ne stresse pas. Connecte-toi cinq minutes en avance, teste ton micro, et ne diffuse rien d'autre, ça tue ton wifi. Rien ne vaut une pièce calme. Tu ne peux pas te permettre un mauvais début, et le secret est simple : respire et souris. Qu'est-ce que tu vas dire en premier au début de l'appel ?",
+      "expected_keywords": [
+        "hear",
+        "hello",
+        "hi",
+        "morning",
+        "thank",
+        "thanks",
+        "welcome",
+        "introduce"
+      ]
+    },
+    {
+      "persona_id": "mike",
+      "text_en": "{name}, it's Mike. I watched the recording of your demo, and it was solid. One tip: before you share your screen, tell the client what you're about to show. Give them a hint of what's coming. And in reality, nobody minds a short silence while you look for a file. Give it another shot, and call me back with one example.",
+      "text_fr": "{name}, c'est Mike. J'ai regardé l'enregistrement de ta démo, et elle était solide. Un conseil : avant de partager ton écran, dis au client ce que tu vas montrer. Donne-lui un aperçu de ce qui arrive. Et en réalité, personne ne s'inquiète d'un petit silence pendant que tu cherches un fichier. Retente ta chance, et rappelle-moi avec un exemple.",
+      "expected_keywords": [
+        "share",
+        "screen",
+        "show",
+        "example",
+        "file",
+        "client",
+        "demo",
+        "tell"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "email",
+    "text_en": "Subject: We're live! Hi {name}, I just wanted to say thank you. The site went live on Wednesday, and I'm truly delighted. Fourteen orders came in during the first three days, mostly from my newsletter readers. The new design is attractive and fully functional, and it has the same warm atmosphere as my candles. A bunch of people have asked who built it! I'm highly impressed with how the whole project went, and I feel fortunate to have found you for my business. Next year, I'd love to expand the shop, maybe with a mobile application and a global audience. I also gave your name to my friend Dana, who runs a bakery in Boston, and to my cousin overseas, who sells soap online. They both want a quote, and I told them you'd offer a small discount to friends of mine. Can you call them next week? I'll pay your last invoice by wire transfer on Friday. By the way, your English has improved so much since our first call! Your reputation is going to grow fast. This has been quite an adventure. I know your year in New York ends soon, so enjoy every minute, and keep in touch from France! Thanks again for everything. Sarah",
+    "text_fr": "Objet : C'est en ligne ! Salut {name}, je voulais simplement te dire merci. Le site est en ligne depuis mercredi, et je suis vraiment ravie. Quatorze commandes sont arrivées pendant les trois premiers jours, surtout des abonnés de ma newsletter. Le nouveau design est séduisant et parfaitement fonctionnel, et il a la même ambiance chaleureuse que mes bougies. Plein de gens ont demandé qui l'avait fait ! Je suis très impressionnée par la façon dont le projet s'est passé, et j'ai de la chance de t'avoir {trouvé|trouvée} pour mon entreprise. L'an prochain, j'aimerais agrandir la boutique, peut-être avec une application mobile et un public mondial. J'ai aussi donné ton nom à mon amie Dana, qui tient une boulangerie à Boston, et à mon cousin à l'étranger, qui vend du savon en ligne. Ils veulent tous les deux un devis, et je leur ai dit que tu ferais une petite réduction à mes amis. Tu peux les appeler la semaine prochaine ? Je paierai ta dernière facture par virement vendredi. Au fait, ton anglais a fait tellement de progrès depuis notre premier appel ! Ta réputation va grandir vite. Ça a été une belle aventure. Je sais que ton année à New York se termine bientôt : profite de chaque minute, et donne-moi des nouvelles depuis la France ! Merci encore pour tout. Sarah",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Quand le site est-il en ligne ?",
+        "choices_en": [
+          "On Friday",
+          "On Monday",
+          "On Wednesday"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Sarah got fourteen orders in the first three days.",
+        "statement_fr": "Sarah a reçu quatorze commandes pendant les trois premiers jours.",
+        "answer": true
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "A bunch of people have asked who built it!",
+        "question_fr": "Que dit Sarah ?",
+        "choices_fr": [
+          "Elle veut changer de prestataire.",
+          "Beaucoup de gens demandent qui a fait le site.",
+          "Personne ne connaît le site."
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Dana runs a restaurant in Boston.",
+        "statement_fr": "Dana tient un restaurant à Boston.",
+        "answer": false
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Qui vit à l'étranger ?",
+        "choices_en": [
+          "Dana",
+          "Sarah's cousin",
+          "Sarah's sister"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Sarah thinks {name}'s English got worse.",
+        "statement_fr": "Sarah pense que l'anglais de {name} a empiré.",
+        "answer": false
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Remercie Sarah pour son message.",
+        "accepted_en": [
+          "Thank you, Sarah! That means a lot.",
+          "Thanks, Sarah! That's great news.",
+          "Thank you so much, Sarah!",
+          "Thanks, Sarah! I'm so happy for you."
+        ]
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "Thanks again for everything.",
+        "text_fr": "Merci encore pour tout."
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "sarah",
+    "scenario_en": "You are Sarah, an American client from Boston who sells handmade candles online. {name} works at Bluebird Studio, a small web agency in Brooklyn, and built your new online store. You are on a video call to review the final version. Start by saying that you can see {him|her} but cannot hear {him|her}, because {he|she} is on mute. Then let {him|her} share {his|her} screen, tell {him|her} the text is tiny, and notice that {he|she} freezes for a moment and you missed the last part. Ask for the button to be a bit brighter. Agree on a launch on Wednesday. At the end, say once that {his|her} English is great. Be warm, relaxed and natural, like a happy client at the end of a project.",
+    "tutor_goal_en": "Help {name} run a whole client video call, from the audio check to the goodbye: handle the mute problem, share {his|her} screen and check that Sarah can see it, react calmly to a connection problem, agree on next steps and close the call politely. Correct {him|her} gently if {his|her} phrases sound unnatural.",
+    "learner_goal_fr": "Tu mènes un appel vidéo du début à la fin avec Sarah : tu règles le problème de micro, tu partages ton écran, tu gères la connexion qui coupe, tu fixes les prochaines étapes et tu fais tes adieux.",
+    "success_criteria": [
+      "{name} checked the audio and handled the mute problem",
+      "{name} shared {his|her} screen and checked that Sarah could see it",
+      "{name} reacted calmly to a connection problem",
+      "{name} agreed on the next steps and the launch date",
+      "{name} closed the call politely"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hi {name}! I can see you, but I can't hear you. Hello?",
+        "tutor_fr": "Salut {name} ! Je te vois, mais je ne t'entends pas. Allô ?",
+        "learner_en": "Sorry, I was on mute! Can you hear me now?",
+        "learner_fr": "{Désolé|Désolée}, mon micro était coupé ! Tu m'entends maintenant ?",
+        "accepted_en": [
+          "Sorry, I was on mute! Can you hear me now?",
+          "Oops, I was on mute! Can you hear me now?",
+          "Sorry, I was on mute. Can you hear me?",
+          "Sorry about that, I was on mute! How about now?"
+        ]
+      },
+      {
+        "tutor_en": "Yes, much better! So, are you going to show me the site?",
+        "tutor_fr": "Oui, beaucoup mieux ! Alors, tu vas me montrer le site ?",
+        "learner_en": "Yes. Let me share my screen. Can you see it?",
+        "learner_fr": "Oui. Je partage mon écran. Tu le vois ?",
+        "accepted_en": [
+          "Yes. Let me share my screen. Can you see it?",
+          "Sure! Let me share my screen. Can you see it?",
+          "Yes. Let me share my screen. Can you see my screen?",
+          "I'll share my screen. Can you see it?"
+        ]
+      },
+      {
+        "tutor_en": "I see it now. It looks great, but the text is tiny on my screen.",
+        "tutor_fr": "Je le vois maintenant. Ça rend très bien, mais le texte est minuscule sur mon écran.",
+        "learner_en": "Sure, let me zoom in. Is that better?",
+        "learner_fr": "Bien sûr, je zoome. C'est mieux ?",
+        "accepted_en": [
+          "Sure, let me zoom in. Is that better?",
+          "Let me zoom in. Is that better?",
+          "Sure! Let me zoom in. Is that better?",
+          "Of course. I'll zoom in. Better?"
+        ]
+      },
+      {
+        "tutor_en": "Much better. Sorry, you froze for a second. I missed the last part.",
+        "tutor_fr": "Beaucoup mieux. Désolée, tu t'es {figé|figée} une seconde. J'ai raté la fin.",
+        "learner_en": "Sorry, my connection is acting up. Let me say that again.",
+        "learner_fr": "{Désolé|Désolée}, ma connexion fait des siennes. Je le redis.",
+        "accepted_en": [
+          "Sorry, my connection is acting up. Let me say that again.",
+          "Sorry about that, my connection is acting up. I'll repeat it.",
+          "Sorry, my connection is bad today. Let me repeat that.",
+          "Sorry! My connection is acting up. Let me say it again."
+        ]
+      },
+      {
+        "tutor_en": "No problem. One request: could we make the button a bit brighter?",
+        "tutor_fr": "Pas de souci. Une demande : on pourrait rendre le bouton un peu plus lumineux ?",
+        "learner_en": "Good idea. I'll make it brighter and send you a new link tonight.",
+        "learner_fr": "Bonne idée. Je le rends plus lumineux et je t'envoie un nouveau lien ce soir.",
+        "accepted_en": [
+          "Good idea. I'll make it brighter and send you a new link tonight.",
+          "Sure. I'll make the button brighter and send you a new link tonight.",
+          "Good catch. I'll fix it tonight and send you the link.",
+          "No problem. I'll make it brighter tonight."
+        ]
+      },
+      {
+        "tutor_en": "Perfect. So what are the next steps?",
+        "tutor_fr": "Parfait. Alors, quelles sont les prochaines étapes ?",
+        "learner_en": "I'll fix the button tonight, and we can launch on Wednesday. I'll send a recap by email.",
+        "learner_fr": "Je corrige le bouton ce soir, et on peut lancer mercredi. J'envoie un récapitulatif par e-mail.",
+        "accepted_en": [
+          "I'll fix the button tonight, and we can launch on Wednesday. I'll send a recap by email.",
+          "I'll fix the button tonight. Then we can launch on Wednesday.",
+          "We can launch on Wednesday. I'll fix the button tonight and send a recap by email.",
+          "The next step is the button. Then we launch on Wednesday. I'll send a recap."
+        ]
+      },
+      {
+        "tutor_en": "Sounds great. Wednesday works for me. Anything else?",
+        "tutor_fr": "Super. Mercredi me va. Autre chose ?",
+        "learner_en": "That's it from my side. Thanks for hopping on, Sarah!",
+        "learner_fr": "C'est tout de mon côté. Merci de t'être connectée, Sarah !",
+        "accepted_en": [
+          "That's it from my side. Thanks for hopping on, Sarah!",
+          "That's all from me. Thanks for joining, Sarah!",
+          "Nothing else. Thanks for hopping on!",
+          "That's it. Thanks for joining, Sarah!"
+        ]
+      },
+      {
+        "tutor_en": "Thank you, {name}. Honestly, you made this so easy. And your English is great, by the way!",
+        "tutor_fr": "Merci, {name}. Franchement, tu as tout rendu facile. Et ton anglais est super, au fait !",
+        "learner_en": "Thanks, Sarah! A year ago, I couldn't have done this call. Talk soon!",
+        "learner_fr": "Merci, Sarah ! Il y a un an, je n'aurais pas pu faire cet appel. À bientôt !",
+        "accepted_en": [
+          "Thanks, Sarah! A year ago, I couldn't have done this call. Talk soon!",
+          "Thank you, Sarah! A year ago, I couldn't have done this call.",
+          "Thanks, Sarah! A year ago, I couldn't have done this. Talk soon!",
+          "Thank you so much, Sarah! It was a pleasure. Talk soon!"
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hi {name}! I can see you, but I can't hear you. Hello?",
+        "tutor_fr": "Salut {name} ! Je te vois, mais je ne t'entends pas. Allô ?",
+        "hint_fr": "Excuse-toi : ton micro était coupé. Demande si elle t'entend maintenant.",
+        "accepted_en": [
+          "Sorry, I was on mute! Can you hear me now?",
+          "Oops, I was on mute! Can you hear me now?",
+          "Sorry, I was on mute. Can you hear me?",
+          "Sorry about that, I was on mute! How about now?"
+        ]
+      },
+      {
+        "tutor_en": "Yes, much better! So, are you going to show me the site?",
+        "tutor_fr": "Oui, beaucoup mieux ! Alors, tu vas me montrer le site ?",
+        "hint_fr": "Dis que tu partages ton écran et demande si elle le voit.",
+        "accepted_en": [
+          "Yes. Let me share my screen. Can you see it?",
+          "Sure! Let me share my screen. Can you see it?",
+          "Yes. Let me share my screen. Can you see my screen?",
+          "I'll share my screen. Can you see it?"
+        ]
+      },
+      {
+        "tutor_en": "I see it now. It looks great, but the text is tiny on my screen.",
+        "tutor_fr": "Je le vois maintenant. Ça rend très bien, mais le texte est minuscule sur mon écran.",
+        "hint_fr": "Propose de zoomer, puis demande si c'est mieux.",
+        "accepted_en": [
+          "Sure, let me zoom in. Is that better?",
+          "Let me zoom in. Is that better?",
+          "Sure! Let me zoom in. Is that better?",
+          "Of course. I'll zoom in. Better?"
+        ]
+      },
+      {
+        "tutor_en": "Much better. Sorry, you froze for a second. I missed the last part.",
+        "tutor_fr": "Beaucoup mieux. Désolée, tu t'es {figé|figée} une seconde. J'ai raté la fin.",
+        "hint_fr": "Excuse-toi : ta connexion fait des siennes. Propose de répéter.",
+        "accepted_en": [
+          "Sorry, my connection is acting up. Let me say that again.",
+          "Sorry about that, my connection is acting up. I'll repeat it.",
+          "Sorry, my connection is bad today. Let me repeat that.",
+          "Sorry! My connection is acting up. Let me say it again."
+        ]
+      },
+      {
+        "tutor_en": "No problem. One request: could we make the button a bit brighter?",
+        "tutor_fr": "Pas de souci. Une demande : on pourrait rendre le bouton un peu plus lumineux ?",
+        "hint_fr": "Accepte, et promets un nouveau lien ce soir.",
+        "accepted_en": [
+          "Good idea. I'll make it brighter and send you a new link tonight.",
+          "Sure. I'll make the button brighter and send you a new link tonight.",
+          "Good catch. I'll fix it tonight and send you the link.",
+          "No problem. I'll make it brighter tonight."
+        ]
+      },
+      {
+        "tutor_en": "Perfect. So what are the next steps?",
+        "tutor_fr": "Parfait. Alors, quelles sont les prochaines étapes ?",
+        "hint_fr": "Dis ce que tu fais ce soir, le jour du lancement, et promets un récapitulatif.",
+        "accepted_en": [
+          "I'll fix the button tonight, and we can launch on Wednesday. I'll send a recap by email.",
+          "I'll fix the button tonight. Then we can launch on Wednesday.",
+          "We can launch on Wednesday. I'll fix the button tonight and send a recap by email.",
+          "The next step is the button. Then we launch on Wednesday. I'll send a recap."
+        ]
+      },
+      {
+        "tutor_en": "Sounds great. Wednesday works for me. Anything else?",
+        "tutor_fr": "Super. Mercredi me va. Autre chose ?",
+        "hint_fr": "Dis que c'est tout et remercie-la d'avoir rejoint l'appel.",
+        "accepted_en": [
+          "That's it from my side. Thanks for hopping on, Sarah!",
+          "That's all from me. Thanks for joining, Sarah!",
+          "Nothing else. Thanks for hopping on!",
+          "That's it. Thanks for joining, Sarah!"
+        ]
+      },
+      {
+        "tutor_en": "Thank you, {name}. Honestly, you made this so easy. And your English is great, by the way!",
+        "tutor_fr": "Merci, {name}. Franchement, tu as tout rendu facile. Et ton anglais est super, au fait !",
+        "hint_fr": "Remercie-la, dis qu'il y a un an tu n'aurais pas pu faire cet appel, et dis à bientôt.",
+        "accepted_en": [
+          "Thanks, Sarah! A year ago, I couldn't have done this call. Talk soon!",
+          "Thank you, Sarah! A year ago, I couldn't have done this call.",
+          "Thanks, Sarah! A year ago, I couldn't have done this. Talk soon!",
+          "Thank you so much, Sarah! It was a pleasure. Talk soon!"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "Your micro is closed.",
+      "right": "You're on mute.",
+      "explain_fr": "« Micro coupé » se dit on mute. On dit aussi mic, pas micro, et jamais closed."
+    },
+    {
+      "wrong": "I share you my screen.",
+      "right": "Let me share my screen.",
+      "explain_fr": "En anglais, on partage son écran sans « te » devant. Let me share my screen est la formule naturelle."
+    },
+    {
+      "wrong": "I'm connected from my phone.",
+      "right": "I'm joining from my phone.",
+      "explain_fr": "Pour rejoindre un appel, on dit join. Connected décrit seulement l'état du réseau."
+    },
+    {
+      "wrong": "We make a call tomorrow.",
+      "right": "We have a call tomorrow.",
+      "explain_fr": "En anglais, un appel, on l'a (have) ou on le prend, on ne le « fait » pas."
+    },
+    {
+      "wrong": "Can you repeat me that?",
+      "right": "Can you say that again?",
+      "explain_fr": "Repeat n'a pas de « me » devant. Le plus naturel : Can you say that again?"
+    },
+    {
+      "wrong": "I'll make you a demo.",
+      "right": "I'll give you a demo.",
+      "explain_fr": "« Faire une démo à quelqu'un » se dit give someone a demo. Make you a demo sonne faux."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Your micro is closed.",
+      "choices_en": [
+        "Your mic is shut.",
+        "You're on mute.",
+        "You have mute."
+      ],
+      "answer": 1,
+      "explain_fr": "« Micro coupé » se dit on mute."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je partage mon écran avec toi.",
+      "choices_en": [
+        "I share you my screen.",
+        "Let me share my screen.",
+        "I divide my screen."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I share you my screen.",
+      "choices_en": [
+        "I'm sharing my screen.",
+        "I share to you my screen.",
+        "I give you my screen."
+      ],
+      "answer": 0,
+      "explain_fr": "On partage son écran, sans « te » devant : I'm sharing my screen."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "location",
+      "choices_fr": [
+        "un lieu, un emplacement",
+        "une location (à louer)",
+        "une situation"
+      ],
+      "answer": 0,
+      "explain_fr": "Location veut dire « emplacement » ou « lieu ». Pour une location de voiture, on dit a rental."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm connected from my phone.",
+      "choices_en": [
+        "I'm connect from my phone.",
+        "I'm joining from my phone.",
+        "I'm connecting on my phone."
+      ],
+      "answer": 1,
+      "explain_fr": "Pour rejoindre un appel, on dit join."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "On a un appel demain.",
+      "choices_en": [
+        "We make a call tomorrow.",
+        "We have a call tomorrow.",
+        "We do a call tomorrow."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "false_friend",
+      "word_en": "eventually",
+      "choices_fr": [
+        "éventuellement",
+        "finalement, à la fin",
+        "immédiatement"
+      ],
+      "answer": 1,
+      "explain_fr": "Eventually veut dire « finalement ». Pour « éventuellement », on dit possibly ou if needed."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Can you repeat me that?",
+      "choices_en": [
+        "Can you say that again?",
+        "Can you repeat to me that?",
+        "Can you say me again?"
+      ],
+      "answer": 0,
+      "explain_fr": "Repeat n'a pas de « me » devant. Dis Can you say that again?"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je vais te faire une démo.",
+      "choices_en": [
+        "I'll make you a demo.",
+        "I'll give you a demo.",
+        "I'll do to you a demo."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "false_friend",
+      "word_en": "journey",
+      "choices_fr": [
+        "une journée",
+        "un trajet, un parcours",
+        "un journal"
+      ],
+      "answer": 1,
+      "explain_fr": "Journey veut dire « trajet » ou « parcours ». Pour « une journée », dis a day."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I wait for your link.",
+      "choices_en": [
+        "I wait your link.",
+        "I'm waiting your link.",
+        "I'm waiting for your link."
+      ],
+      "answer": 2,
+      "explain_fr": "Wait for + quelque chose, et on parle de ce qui se passe maintenant : I'm waiting for your link."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Merci d'avoir rejoint l'appel.",
+      "choices_en": [
+        "Thanks to have joined the call.",
+        "Thanks for joining the call.",
+        "Thanks for join the call."
+      ],
+      "answer": 1
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte ton appel avec Sarah du début à la fin, et dis ce qui a changé pour toi depuis ton arrivée à New York.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Can you hear me okay?",
+      "question_fr": "Que demande-t-on ?",
+      "choices_fr": [
+        "Tu me vois bien ?",
+        "Tu m'entends bien ?",
+        "Tu viens demain ?"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "You're on mute.",
+      "choices_fr": [
+        "Ta caméra est éteinte.",
+        "Tu parles trop bas.",
+        "Ton micro est coupé."
+      ],
+      "answer": 2
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Sarah wants to launch on Wednesday.",
+      "statement_fr": "Sarah veut lancer le site mercredi.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "The text is too big on Sarah's monitor.",
+      "statement_fr": "Le texte est trop grand sur l'écran de Sarah.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Can you see my screen?"
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Sorry, you're breaking up."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "Let me walk you through it.",
+      "gap": "walk",
+      "choices_en": [
+        "work",
+        "walk",
+        "wake"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "tricky-words",
+      "heard": "receipt",
+      "other": "recipe"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Au début de l'appel, vérifie que Sarah t'entend.",
+      "accepted_en": [
+        "Can you hear me okay?",
+        "Can you hear me?",
+        "Hi Sarah! Can you hear me okay?",
+        "Can you hear me alright?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Thanks for hopping on.",
+      "text_fr": "Merci de t'être connecté."
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Let me walk you through the new homepage.",
+      "text_fr": "Je te guide dans la nouvelle page d'accueil."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Sarah n'entend rien : tu as oublié d'activer ton micro. Tu t'excuses et tu vérifies.",
+      "accepted_en": [
+        "Sorry, I was on mute! Can you hear me now?",
+        "Oops, I was on mute! Can you hear me now?",
+        "Sorry about that, I was on mute. How about now?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu veux partager ton écran et vérifier que Sarah le voit.",
+      "accepted_en": [
+        "Let me share my screen. Can you see it?",
+        "Let me share my screen. Can you see my screen?",
+        "I'll share my screen. Can you see it?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "L'image de Sarah se fige pendant quelques secondes.",
+      "accepted_en": [
+        "Sorry, you froze for a second.",
+        "Sorry, you froze.",
+        "Sorry, you're breaking up."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Ta connexion fait des siennes. Tu t'excuses.",
+      "accepted_en": [
+        "Sorry, my connection is acting up.",
+        "Sorry, my connection is bad today.",
+        "Sorry about that, my internet is acting up."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu termines l'appel : tu remercies Sarah et tu promets un résumé par e-mail.",
+      "accepted_en": [
+        "Thanks for hopping on. I'll send you a recap by email.",
+        "Thanks for joining. I'll send a recap by email.",
+        "Thanks again! I'll email you a summary today."
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "monitor",
+          "fr": "écran"
+        },
+        {
+          "en": "sample",
+          "fr": "échantillon"
+        },
+        {
+          "en": "discount",
+          "fr": "réduction"
+        },
+        {
+          "en": "reputation",
+          "fr": "réputation"
+        },
+        {
+          "en": "channel",
+          "fr": "chaîne"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "location",
+      "choices_fr": [
+        "un lieu, un emplacement",
+        "une location (à louer)",
+        "une situation"
+      ],
+      "answer": 0,
+      "explain_fr": "Location veut dire « emplacement » ou « lieu ». Pour une location de voiture, on dit a rental."
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "eventually",
+      "choices_fr": [
+        "éventuellement",
+        "finalement, à la fin",
+        "immédiatement"
+      ],
+      "answer": 1,
+      "explain_fr": "Eventually veut dire « finalement »."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "une réduction",
+      "choices_en": [
+        "a deposit",
+        "a diploma",
+        "a discount"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Wednesday",
+          "fr": "mercredi"
+        },
+        {
+          "en": "receipt",
+          "fr": "reçu"
+        },
+        {
+          "en": "schedule",
+          "fr": "planning, horaire"
+        },
+        {
+          "en": "calendar",
+          "fr": "calendrier"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "un écran d'ordinateur",
+      "choices_en": [
+        "a monitor",
+        "a mentor",
+        "a motor"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "journey",
+      "choices_fr": [
+        "une journée",
+        "un trajet, un parcours",
+        "un journal"
+      ],
+      "answer": 1,
+      "explain_fr": "Journey veut dire « trajet » ou « parcours »."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Je partage mon écran.",
+      "answer_en": "Let me share my screen."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "{Désolé|Désolée}, ma connexion fait des siennes.",
+      "answer_en": "Sorry, my connection is acting up."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "Let me to share my screen.",
+      "choices_en": [
+        "Let me share my screen.",
+        "Let me sharing my screen.",
+        "Let I share my screen."
+      ],
+      "answer": 0,
+      "explain_fr": "Après let me, le verbe reste seul : Let me share."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "We make a call tomorrow.",
+      "choices_en": [
+        "We do a call tomorrow.",
+        "We have a call tomorrow.",
+        "We put a call tomorrow."
+      ],
+      "answer": 1,
+      "explain_fr": "Un appel, on l'a (have), on ne le « fait » pas."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu m'entends bien ?",
+      "choices_en": [
+        "Do you hear me well?",
+        "Can you hear me okay?",
+        "Are you hearing me good?"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "You're on mute.",
+      "gap": "mute",
+      "choices_en": [
+        "mute",
+        "mood",
+        "moot"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Fixons un appel de suivi mercredi.",
+      "choices_en": [
+        "Let's schedule a follow-up at Wednesday.",
+        "Let's scheduling a follow-up on Wednesday.",
+        "Let's schedule a follow-up for Wednesday."
+      ],
+      "answer": 2
+    }
+  ],
+  "culture_fr": "Aux États-Unis, on rejoint un appel client une ou deux minutes en avance, on teste son micro et on allume sa caméra. Le premier réflexe est de demander Can you hear me okay? New York et Boston sont à l'heure de l'Est (ET) : vérifie toujours le fuseau horaire de ton client avant de fixer un rendez-vous. Une fois {rentré|rentrée} en France, tu auras six heures d'avance sur New York. C'est ton dernier chapitre avant l'examen final. Un an à New York, un appel entier mené en anglais du début à la fin : tu as fait un sacré chemin.",
+  "tip_ids": [
+    "tip-you-are-muted-277"
+  ],
+  "mission_ids": [
+    "mission-video-call-67"
+  ]
+}

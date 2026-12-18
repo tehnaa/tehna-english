@@ -1,0 +1,2845 @@
+[
+  {
+    "id": "tip-be-agree-1",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      15,
+      35
+    ],
+    "text_fr": "On ne dit pas « I am agree. » mais « I agree. » Agree est déjà un verbe : pas de « am » devant.",
+    "wrong_en": "I am agree.",
+    "right_en": "I agree.",
+    "error_pattern": "be_agree"
+  },
+  {
+    "id": "tip-have-age-2",
+    "kind": "mistake",
+    "level": "A0",
+    "chapters": [
+      7
+    ],
+    "text_fr": "On ne dit pas « I have 20 years. » mais « I'm 20. » L'âge se dit avec « être », pas avec « avoir ».",
+    "wrong_en": "I have 20 years.",
+    "right_en": "I'm 20.",
+    "error_pattern": "have_age"
+  },
+  {
+    "id": "tip-depends-of-3",
+    "kind": "mistake",
+    "level": "A2",
+    "chapters": [
+      26,
+      35
+    ],
+    "text_fr": "On ne dit pas « It depends of the price. » mais « It depends on the price. » Après depend, la préposition est toujours « on ».",
+    "wrong_en": "It depends of the price.",
+    "right_en": "It depends on the price.",
+    "error_pattern": "depends_of"
+  },
+  {
+    "id": "tip-explain-me-4",
+    "kind": "mistake",
+    "level": "A2",
+    "chapters": [
+      24,
+      41
+    ],
+    "text_fr": "On ne dit pas « Explain me the rules. » mais « Explain the rules to me. » Avec explain, la personne arrive après « to ».",
+    "wrong_en": "Explain me the rules.",
+    "right_en": "Explain the rules to me.",
+    "error_pattern": "explain_me"
+  },
+  {
+    "id": "tip-since-duration-5",
+    "kind": "mistake",
+    "level": "A2",
+    "chapters": [
+      16,
+      27
+    ],
+    "text_fr": "On ne dit pas « I'm here since three months. » mais « I've been here for three months. » « For » = durée.",
+    "wrong_en": "I'm here since three months.",
+    "right_en": "I've been here for three months.",
+    "error_pattern": "since_duration"
+  },
+  {
+    "id": "tip-what-means-6",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      7,
+      13
+    ],
+    "text_fr": "On ne dit pas « What means this word? » mais « What does this word mean? » La question prend « does », et mean reste sans -s.",
+    "wrong_en": "What means this word?",
+    "right_en": "What does this word mean?",
+    "error_pattern": "what_means"
+  },
+  {
+    "id": "tip-uncountable-plural-7",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      12,
+      13
+    ],
+    "text_fr": "On ne dit pas « I need informations. » mais « I need information. » Information ne prend jamais de -s.",
+    "wrong_en": "I need informations.",
+    "right_en": "I need information.",
+    "error_pattern": "uncountable_plural"
+  },
+  {
+    "id": "tip-uncountable-plural-8",
+    "kind": "mistake",
+    "level": "A2",
+    "chapters": [
+      36
+    ],
+    "text_fr": "On ne dit pas « Can you give me some advices? » mais « Can you give me some advice? » Advice n'a pas de -s.",
+    "wrong_en": "Can you give me some advices?",
+    "right_en": "Can you give me some advice?",
+    "error_pattern": "uncountable_plural"
+  },
+  {
+    "id": "tip-uncountable-plural-9",
+    "kind": "mistake",
+    "level": "A2",
+    "chapters": [
+      22
+    ],
+    "text_fr": "On ne dit pas « I have a lot of homeworks. » mais « I have a lot of homework. » Homework n'a jamais de -s.",
+    "wrong_en": "I have a lot of homeworks.",
+    "right_en": "I have a lot of homework.",
+    "error_pattern": "uncountable_plural"
+  },
+  {
+    "id": "tip-make-photo-10",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      15,
+      17
+    ],
+    "text_fr": "On ne dit pas « Can I make a photo? » mais « Can I take a photo? » Une photo, on la « prend » : take a photo.",
+    "wrong_en": "Can I make a photo?",
+    "right_en": "Can I take a photo?",
+    "error_pattern": "make_photo"
+  },
+  {
+    "id": "tip-said-me-11",
+    "kind": "mistake",
+    "level": "A2",
+    "chapters": [
+      24,
+      30
+    ],
+    "text_fr": "On ne dit pas « He said me to wait. » mais « He told me to wait. » Avec une personne juste derrière, on utilise tell.",
+    "wrong_en": "He said me to wait.",
+    "right_en": "He told me to wait.",
+    "error_pattern": "said_me"
+  },
+  {
+    "id": "tip-boring-bored-12",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      15,
+      40
+    ],
+    "text_fr": "On ne dit pas « I'm boring. » mais « I'm bored. » « Boring » = ennuyeux. « Bored » = qui s'ennuie. Attention au sens !",
+    "wrong_en": "I'm boring.",
+    "right_en": "I'm bored.",
+    "error_pattern": "boring_bored"
+  },
+  {
+    "id": "tip-missing-s-third-person-13",
+    "kind": "mistake",
+    "level": "A0",
+    "chapters": [
+      8
+    ],
+    "text_fr": "On ne dit pas « He work at a cafe. » mais « He works at a cafe. » À he, she, it : un -s au verbe.",
+    "wrong_en": "He work at a cafe.",
+    "right_en": "He works at a cafe.",
+    "error_pattern": "missing_s_third_person"
+  },
+  {
+    "id": "tip-missing-s-third-person-14",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      15
+    ],
+    "text_fr": "On ne dit pas « She like football. » mais « She likes football. » Encore le -s !",
+    "wrong_en": "She like football.",
+    "right_en": "She likes football.",
+    "error_pattern": "missing_s_third_person"
+  },
+  {
+    "id": "tip-dont-third-15",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      8
+    ],
+    "text_fr": "On ne dit pas « She don't like coffee. » mais « She doesn't like coffee. » Avec she, he et it, on utilise doesn't.",
+    "wrong_en": "She don't like coffee.",
+    "right_en": "She doesn't like coffee.",
+    "error_pattern": "dont_third"
+  },
+  {
+    "id": "tip-go-to-home-16",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      9,
+      10
+    ],
+    "text_fr": "On ne dit pas « I go to home. » mais « I go home. » Home se passe de « to » : go home, come home.",
+    "wrong_en": "I go to home.",
+    "right_en": "I go home.",
+    "error_pattern": "go_to_home"
+  },
+  {
+    "id": "tip-do-you-can-17",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      11,
+      24
+    ],
+    "text_fr": "On ne dit pas « Do you can help me? » mais « Can you help me? » Can se place seul devant le sujet, sans « do ».",
+    "wrong_en": "Do you can help me?",
+    "right_en": "Can you help me?",
+    "error_pattern": "do_you_can"
+  },
+  {
+    "id": "tip-no-understand-18",
+    "kind": "mistake",
+    "level": "A0",
+    "chapters": [
+      2
+    ],
+    "text_fr": "On ne dit pas « I no understand. » mais « I don't understand. » Pour nier un verbe, on met « don't » devant.",
+    "wrong_en": "I no understand.",
+    "right_en": "I don't understand.",
+    "error_pattern": "no_understand"
+  },
+  {
+    "id": "tip-coming-from-19",
+    "kind": "mistake",
+    "level": "A0",
+    "chapters": [
+      7
+    ],
+    "text_fr": "On ne dit pas « I am coming from France. » mais « I'm from France. » Pour dire ton pays, « I'm from » suffit.",
+    "wrong_en": "I am coming from France.",
+    "right_en": "I'm from France.",
+    "error_pattern": "coming_from"
+  },
+  {
+    "id": "tip-plural-agreement-20",
+    "kind": "mistake",
+    "level": "A0",
+    "chapters": [
+      5
+    ],
+    "text_fr": "On ne dit pas « Where is the toilets? » mais « Where are the restrooms? » Un pluriel appelle « are ». Aux États-Unis, on dit restroom.",
+    "wrong_en": "Where is the toilets?",
+    "right_en": "Where are the restrooms?",
+    "error_pattern": "plural_agreement"
+  },
+  {
+    "id": "tip-double-comparative-21",
+    "kind": "mistake",
+    "level": "A2",
+    "chapters": [
+      28
+    ],
+    "text_fr": "On ne dit pas « She is more taller than me. » mais « She is taller than me. » Un seul comparatif : taller.",
+    "wrong_en": "She is more taller than me.",
+    "right_en": "She is taller than me.",
+    "error_pattern": "double_comparative"
+  },
+  {
+    "id": "tip-more-good-22",
+    "kind": "mistake",
+    "level": "A2",
+    "chapters": [
+      28
+    ],
+    "text_fr": "On ne dit pas « This café is more good. » mais « This café is better. » Good devient better, pas « more good ».",
+    "wrong_en": "This café is more good.",
+    "right_en": "This café is better.",
+    "error_pattern": "more_good"
+  },
+  {
+    "id": "tip-married-with-23",
+    "kind": "mistake",
+    "level": "A2",
+    "chapters": [
+      26
+    ],
+    "text_fr": "On ne dit pas « He is married with Sam. » mais « He is married to Sam. » On est married to quelqu'un, pas « with ».",
+    "wrong_en": "He is married with Sam.",
+    "right_en": "He is married to Sam.",
+    "error_pattern": "married_with"
+  },
+  {
+    "id": "tip-want-that-24",
+    "kind": "mistake",
+    "level": "B1",
+    "chapters": [
+      36,
+      41
+    ],
+    "text_fr": "On ne dit pas « I want that you come. » mais « I want you to come. » Après want : la personne, « to », le verbe.",
+    "wrong_en": "I want that you come.",
+    "right_en": "I want you to come.",
+    "error_pattern": "want_that"
+  },
+  {
+    "id": "tip-will-after-when-25",
+    "kind": "mistake",
+    "level": "A2",
+    "chapters": [
+      17,
+      31
+    ],
+    "text_fr": "On ne dit pas « Call me when I will arrive. » mais « Call me when I arrive. » Après when, on reste au présent, même pour le futur.",
+    "wrong_en": "Call me when I will arrive.",
+    "right_en": "Call me when I arrive.",
+    "error_pattern": "will_after_when"
+  },
+  {
+    "id": "tip-if-will-26",
+    "kind": "mistake",
+    "level": "B1",
+    "chapters": [
+      37
+    ],
+    "text_fr": "On ne dit pas « If I will have time, I come. » mais « If I have time, I will come. » Pas de will après if.",
+    "wrong_en": "If I will have time, I come.",
+    "right_en": "If I have time, I will come.",
+    "error_pattern": "if_will"
+  },
+  {
+    "id": "tip-did-past-27",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      16
+    ],
+    "text_fr": "On ne dit pas « I didn't went there. » mais « I didn't go there. » Après didn't, le verbe reste à la forme de base.",
+    "wrong_en": "I didn't went there.",
+    "right_en": "I didn't go there.",
+    "error_pattern": "did_past"
+  },
+  {
+    "id": "tip-interesting-interested-28",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      15
+    ],
+    "text_fr": "On ne dit pas « I'm interesting in sports. » mais « I'm interested in sports. » Interested = toi. Interesting = la chose.",
+    "wrong_en": "I'm interesting in sports.",
+    "right_en": "I'm interested in sports.",
+    "error_pattern": "interesting_interested"
+  },
+  {
+    "id": "tip-excited-exciting-29",
+    "kind": "mistake",
+    "level": "B1",
+    "chapters": [
+      40
+    ],
+    "text_fr": "On ne dit pas « I'm exciting for the weekend. » mais « I'm excited for the weekend. » Même piège : excited = enthousiaste, exciting = passionnant.",
+    "wrong_en": "I'm exciting for the weekend.",
+    "right_en": "I'm excited for the weekend.",
+    "error_pattern": "excited_exciting"
+  },
+  {
+    "id": "tip-open-light-30",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      13
+    ],
+    "text_fr": "On ne dit pas « Open the light, please. » mais « Turn on the light, please. » La lumière, la télé : on les allume avec turn on.",
+    "wrong_en": "Open the light, please.",
+    "right_en": "Turn on the light, please.",
+    "error_pattern": "open_light"
+  },
+  {
+    "id": "tip-close-tv-31",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      13
+    ],
+    "text_fr": "On ne dit pas « Can you close the TV? » mais « Can you turn off the TV? » On éteint avec turn off. Close, c'est pour une porte.",
+    "wrong_en": "Can you close the TV?",
+    "right_en": "Can you turn off the TV?",
+    "error_pattern": "close_tv"
+  },
+  {
+    "id": "tip-look-watch-32",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      15
+    ],
+    "text_fr": "On ne dit pas « I look TV at night. » mais « I watch TV at night. » On regarde un écran avec watch, pas look.",
+    "wrong_en": "I look TV at night.",
+    "right_en": "I watch TV at night.",
+    "error_pattern": "look_watch"
+  },
+  {
+    "id": "tip-hear-listen-33",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      15
+    ],
+    "text_fr": "On ne dit pas « I hear music on the subway. » mais « I listen to music on the subway. » Listen to = écouter volontairement. Hear = entendre.",
+    "wrong_en": "I hear music on the subway.",
+    "right_en": "I listen to music on the subway.",
+    "error_pattern": "hear_listen"
+  },
+  {
+    "id": "tip-go-at-34",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      17
+    ],
+    "text_fr": "On ne dit pas « I want to go at the movies. » mais « I want to go to the movies. » Pour aller quelque part : go to.",
+    "wrong_en": "I want to go at the movies.",
+    "right_en": "I want to go to the movies.",
+    "error_pattern": "go_at"
+  },
+  {
+    "id": "tip-assist-attend-35",
+    "kind": "mistake",
+    "level": "A2",
+    "chapters": [
+      29
+    ],
+    "text_fr": "On ne dit pas « I assisted to a concert. » mais « I went to a concert. » Assist veut dire « aider ».",
+    "wrong_en": "I assisted to a concert.",
+    "right_en": "I went to a concert.",
+    "error_pattern": "assist_attend"
+  },
+  {
+    "id": "tip-wait-for-36",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      5
+    ],
+    "text_fr": "On ne dit pas « I'm waiting you. » mais « I'm waiting for you. » Wait se construit avec « for » devant la personne.",
+    "wrong_en": "I'm waiting you.",
+    "right_en": "I'm waiting for you.",
+    "error_pattern": "wait_for"
+  },
+  {
+    "id": "tip-listen-to-37",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      22
+    ],
+    "text_fr": "On ne dit pas « Listen the teacher. » mais « Listen to the teacher. » Listen est toujours suivi de « to ».",
+    "wrong_en": "Listen the teacher.",
+    "right_en": "Listen to the teacher.",
+    "error_pattern": "listen_to"
+  },
+  {
+    "id": "tip-use-to-38",
+    "kind": "mistake",
+    "level": "A2",
+    "chapters": [
+      16
+    ],
+    "text_fr": "On ne dit pas « I use to play football. » mais « I used to play football. » Le passé habituel s'écrit used to, avec un -d.",
+    "wrong_en": "I use to play football.",
+    "right_en": "I used to play football.",
+    "error_pattern": "use_to"
+  },
+  {
+    "id": "tip-actually-currently-39",
+    "kind": "mistake",
+    "level": "A2",
+    "chapters": [
+      28
+    ],
+    "text_fr": "On ne dit pas « Actually I live in Paris. » mais « Currently I live in Paris. » Actually = « en fait ». Actuellement = currently.",
+    "wrong_en": "Actually I live in Paris.",
+    "right_en": "Currently I live in Paris.",
+    "error_pattern": "actually_currently"
+  },
+  {
+    "id": "tip-sympathetic-nice-40",
+    "kind": "mistake",
+    "level": "A2",
+    "chapters": [
+      26
+    ],
+    "text_fr": "On ne dit pas « He is very sympathetic. » mais « He is very nice. » Sympathetic veut dire « compatissant ». Pour « sympa », dis nice.",
+    "wrong_en": "He is very sympathetic.",
+    "right_en": "He is very nice.",
+    "error_pattern": "sympathetic_nice"
+  },
+  {
+    "id": "tip-library-bookstore-41",
+    "kind": "mistake",
+    "level": "A2",
+    "chapters": [
+      12
+    ],
+    "text_fr": "On ne dit pas « I bought a book at the library. » mais « I bought a book at the bookstore. » Library = bibliothèque.",
+    "wrong_en": "I bought a book at the library.",
+    "right_en": "I bought a book at the bookstore.",
+    "error_pattern": "library_bookstore"
+  },
+  {
+    "id": "tip-sensible-sensitive-42",
+    "kind": "mistake",
+    "level": "B1",
+    "chapters": [
+      40
+    ],
+    "text_fr": "On ne dit pas « She is very sensible. » mais « She is very sensitive. » Sensible veut dire « raisonnable ». Pour « sensible », dis sensitive.",
+    "wrong_en": "She is very sensible.",
+    "right_en": "She is very sensitive.",
+    "error_pattern": "sensible_sensitive"
+  },
+  {
+    "id": "tip-chance-luck-43",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      18
+    ],
+    "text_fr": "On ne dit pas « Good chance for your exam! » mais « Good luck for your exam! » Pour souhaiter bonne chance, on dit good luck.",
+    "wrong_en": "Good chance for your exam!",
+    "right_en": "Good luck for your exam!",
+    "error_pattern": "chance_luck"
+  },
+  {
+    "id": "tip-travel-trip-44",
+    "kind": "mistake",
+    "level": "A2",
+    "chapters": [
+      31
+    ],
+    "text_fr": "On ne dit pas « I make a travel to Boston. » mais « I take a trip to Boston. » Un voyage précis = a trip.",
+    "wrong_en": "I make a travel to Boston.",
+    "right_en": "I take a trip to Boston.",
+    "error_pattern": "travel_trip"
+  },
+  {
+    "id": "tip-want-rude-45",
+    "kind": "mistake",
+    "level": "A0",
+    "chapters": [
+      6
+    ],
+    "text_fr": "On ne dit pas « I want a coffee. » mais « Can I have a coffee, please? » Le « I want » sonne sec. Demande poliment.",
+    "wrong_en": "I want a coffee.",
+    "right_en": "Can I have a coffee, please?",
+    "error_pattern": "want_rude"
+  },
+  {
+    "id": "tip-pass-spend-46",
+    "kind": "mistake",
+    "level": "A2",
+    "chapters": [
+      16
+    ],
+    "text_fr": "On ne dit pas « I passed the weekend at home. » mais « I spent the weekend at home. » Le temps se « dépense » : spend.",
+    "wrong_en": "I passed the weekend at home.",
+    "right_en": "I spent the weekend at home.",
+    "error_pattern": "pass_spend"
+  },
+  {
+    "id": "tip-decimal-point-47",
+    "kind": "mistake",
+    "level": "A0",
+    "chapters": [
+      4
+    ],
+    "text_fr": "On ne dit pas « It costs 3,50 dollars. » mais « It costs 3.50 dollars. » En anglais, on écrit un point pour les décimales.",
+    "wrong_en": "It costs 3,50 dollars.",
+    "right_en": "It costs 3.50 dollars.",
+    "error_pattern": "decimal_point"
+  },
+  {
+    "id": "tip-time-h-48",
+    "kind": "mistake",
+    "level": "A0",
+    "chapters": [
+      4
+    ],
+    "text_fr": "On ne dit pas « It's 8h30. » mais « It's 8:30. » L'heure s'écrit avec deux points, pas avec un « h ».",
+    "wrong_en": "It's 8h30.",
+    "right_en": "It's 8:30.",
+    "error_pattern": "time_h"
+  },
+  {
+    "id": "tip-have-hungry-49",
+    "kind": "mistake",
+    "level": "A0",
+    "chapters": [
+      11
+    ],
+    "text_fr": "On ne dit pas « I have hunger. » mais « I'm hungry. » La faim, la soif, le froid : on « est », on n'« a » pas.",
+    "wrong_en": "I have hunger.",
+    "right_en": "I'm hungry.",
+    "error_pattern": "have_hungry"
+  },
+  {
+    "id": "tip-have-cold-50",
+    "kind": "mistake",
+    "level": "A0",
+    "chapters": [
+      14
+    ],
+    "text_fr": "On ne dit pas « I have cold. » mais « I'm cold. » Pour le froid, utilise « I'm cold ».",
+    "wrong_en": "I have cold.",
+    "right_en": "I'm cold.",
+    "error_pattern": "have_cold"
+  },
+  {
+    "id": "tip-have-right-51",
+    "kind": "mistake",
+    "level": "A2",
+    "chapters": [
+      35
+    ],
+    "text_fr": "On ne dit pas « I have right. » mais « I'm right. » Avoir raison se dit be right.",
+    "wrong_en": "I have right.",
+    "right_en": "I'm right.",
+    "error_pattern": "have_right"
+  },
+  {
+    "id": "tip-very-much-position-52",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      15
+    ],
+    "text_fr": "On ne dit pas « I like very much football. » mais « I like football a lot. » Mets « a lot » à la fin.",
+    "wrong_en": "I like very much football.",
+    "right_en": "I like football a lot.",
+    "error_pattern": "very_much_position"
+  },
+  {
+    "id": "tip-very-like-53",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      15
+    ],
+    "text_fr": "On ne dit pas « I very like this series. » mais « I really like this series. » Very ne va pas devant un verbe. Dis really.",
+    "wrong_en": "I very like this series.",
+    "right_en": "I really like this series.",
+    "error_pattern": "very_like"
+  },
+  {
+    "id": "tip-the-school-54",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      22
+    ],
+    "text_fr": "On ne dit pas « I go to the school every day. » mais « I go to school every day. » Pas de « the ».",
+    "wrong_en": "I go to the school every day.",
+    "right_en": "I go to school every day.",
+    "error_pattern": "the_school"
+  },
+  {
+    "id": "tip-the-general-55",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      15
+    ],
+    "text_fr": "On ne dit pas « I like the music. » mais « I like music. » Pour parler de quelque chose en général, pas de « the ».",
+    "wrong_en": "I like the music.",
+    "right_en": "I like music.",
+    "error_pattern": "the_general"
+  },
+  {
+    "id": "tip-the-general-56",
+    "kind": "mistake",
+    "level": "A2",
+    "chapters": [
+      22
+    ],
+    "text_fr": "On ne dit pas « I study the marketing. » mais « I study marketing. » Même règle : pas de « the » pour une matière en général.",
+    "wrong_en": "I study the marketing.",
+    "right_en": "I study marketing.",
+    "error_pattern": "the_general"
+  },
+  {
+    "id": "tip-everybody-are-57",
+    "kind": "mistake",
+    "level": "A2",
+    "chapters": [
+      26
+    ],
+    "text_fr": "On ne dit pas « Everybody are happy. » mais « Everybody is happy. » Everybody est singulier : is.",
+    "wrong_en": "Everybody are happy.",
+    "right_en": "Everybody is happy.",
+    "error_pattern": "everybody_are"
+  },
+  {
+    "id": "tip-people-is-58",
+    "kind": "mistake",
+    "level": "A2",
+    "chapters": [
+      26
+    ],
+    "text_fr": "On ne dit pas « People is very nice here. » mais « People are very nice here. » People est pluriel : are.",
+    "wrong_en": "People is very nice here.",
+    "right_en": "People are very nice here.",
+    "error_pattern": "people_is"
+  },
+  {
+    "id": "tip-a-news-59",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      38
+    ],
+    "text_fr": "On ne dit pas « I have a good news. » mais « I have good news. » News est incomptable : pas de « a » ni de -s.",
+    "wrong_en": "I have a good news.",
+    "right_en": "I have good news.",
+    "error_pattern": "a_news"
+  },
+  {
+    "id": "tip-can-to-60",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      15
+    ],
+    "text_fr": "On ne dit pas « I can to swim. » mais « I can swim. » Après can, le verbe suit directement, sans « to ».",
+    "wrong_en": "I can to swim.",
+    "right_en": "I can swim.",
+    "error_pattern": "can_to"
+  },
+  {
+    "id": "tip-short-answer-61",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      15
+    ],
+    "text_fr": "On ne dit pas « Do you like it? Yes, I like. » mais « Do you like it? Yes, I do. » Pour répondre court, reprends do/does.",
+    "wrong_en": "Do you like it? Yes, I like.",
+    "right_en": "Do you like it? Yes, I do.",
+    "error_pattern": "short_answer"
+  },
+  {
+    "id": "tip-question-inversion-62",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      18
+    ],
+    "text_fr": "On ne dit pas « How you say this? » mais « How do you say this? » Dans une question, ajoute do devant le sujet.",
+    "wrong_en": "How you say this?",
+    "right_en": "How do you say this?",
+    "error_pattern": "question_inversion"
+  },
+  {
+    "id": "tip-where-you-go-63",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      17
+    ],
+    "text_fr": "On ne dit pas « Where you go tonight? » mais « Where are you going tonight? » Une question demande le verbe « be » devant le sujet.",
+    "wrong_en": "Where you go tonight?",
+    "right_en": "Where are you going tonight?",
+    "error_pattern": "where_you_go"
+  },
+  {
+    "id": "tip-hour-time-64",
+    "kind": "mistake",
+    "level": "A0",
+    "chapters": [
+      4
+    ],
+    "text_fr": "On ne dit pas « What hour is it? » mais « What time is it? » Pour demander l'heure, dis time.",
+    "wrong_en": "What hour is it?",
+    "right_en": "What time is it?",
+    "error_pattern": "hour_time"
+  },
+  {
+    "id": "tip-missing-subject-it-65",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      14
+    ],
+    "text_fr": "On ne dit pas « Is cold today. » mais « It's cold today. » Il faut toujours un sujet : « it » pour la météo.",
+    "wrong_en": "Is cold today.",
+    "right_en": "It's cold today.",
+    "error_pattern": "missing_subject_it"
+  },
+  {
+    "id": "tip-there-is-plural-66",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      14
+    ],
+    "text_fr": "On ne dit pas « There is many people. » mais « There are many people. » Avec un pluriel, on dit there are.",
+    "wrong_en": "There is many people.",
+    "right_en": "There are many people.",
+    "error_pattern": "there_is_plural"
+  },
+  {
+    "id": "tip-have-see-67",
+    "kind": "mistake",
+    "level": "A2",
+    "chapters": [
+      27
+    ],
+    "text_fr": "On ne dit pas « I have see this series. » mais « I've seen this series. » Après have, le participe passé est seen, pas see.",
+    "wrong_en": "I have see this series.",
+    "right_en": "I've seen this series.",
+    "error_pattern": "have_see"
+  },
+  {
+    "id": "tip-born-was-68",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      7
+    ],
+    "text_fr": "On ne dit pas « I'm born in 2005. » mais « I was born in 2005. » Born se met toujours avec was/were.",
+    "wrong_en": "I'm born in 2005.",
+    "right_en": "I was born in 2005.",
+    "error_pattern": "born_was"
+  },
+  {
+    "id": "tip-missing-article-job-69",
+    "kind": "mistake",
+    "level": "A0",
+    "chapters": [
+      7
+    ],
+    "text_fr": "On ne dit pas « I'm student. » mais « I'm a student. » Devant un métier, il faut « a ».",
+    "wrong_en": "I'm student.",
+    "right_en": "I'm a student.",
+    "error_pattern": "missing_article_job"
+  },
+  {
+    "id": "tip-prep-day-70",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      17
+    ],
+    "text_fr": "On ne dit pas « I'll see you in Monday. » mais « I'll see you on Monday. » Les jours prennent « on ».",
+    "wrong_en": "I'll see you in Monday.",
+    "right_en": "I'll see you on Monday.",
+    "error_pattern": "prep_day"
+  },
+  {
+    "id": "tip-at-morning-71",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      8
+    ],
+    "text_fr": "On ne dit pas « I run at the morning. » mais « I run in the morning. » Le matin : in the morning.",
+    "wrong_en": "I run at the morning.",
+    "right_en": "I run in the morning.",
+    "error_pattern": "at_morning"
+  },
+  {
+    "id": "tip-make-shower-72",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      8
+    ],
+    "text_fr": "On ne dit pas « I make a shower at 7. » mais « I take a shower at 7. » Une douche se « prend ».",
+    "wrong_en": "I make a shower at 7.",
+    "right_en": "I take a shower at 7.",
+    "error_pattern": "make_shower"
+  },
+  {
+    "id": "tip-do-mistake-73",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      16
+    ],
+    "text_fr": "On ne dit pas « I did a mistake. » mais « I made a mistake. » Une erreur, on la « fait » avec make.",
+    "wrong_en": "I did a mistake.",
+    "right_en": "I made a mistake.",
+    "error_pattern": "do_mistake"
+  },
+  {
+    "id": "tip-make-sport-74",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      15
+    ],
+    "text_fr": "On ne dit pas « I make sport on Sunday. » mais « I play sports on Sunday. » Un sport se play. Ou dis work out.",
+    "wrong_en": "I make sport on Sunday.",
+    "right_en": "I play sports on Sunday.",
+    "error_pattern": "make_sport"
+  },
+  {
+    "id": "tip-play-the-football-75",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      15
+    ],
+    "text_fr": "On ne dit pas « I play the football. » mais « I play football. » Pas de « the » devant un sport.",
+    "wrong_en": "I play the football.",
+    "right_en": "I play football.",
+    "error_pattern": "play_the_football"
+  },
+  {
+    "id": "tip-borrow-lend-76",
+    "kind": "mistake",
+    "level": "A2",
+    "chapters": [
+      12
+    ],
+    "text_fr": "On ne dit pas « Can you borrow me ten dollars? » mais « Can you lend me ten dollars? » Borrow = emprunter. Lend = prêter.",
+    "wrong_en": "Can you borrow me ten dollars?",
+    "right_en": "Can you lend me ten dollars?",
+    "error_pattern": "borrow_lend"
+  },
+  {
+    "id": "tip-make-exam-77",
+    "kind": "mistake",
+    "level": "A2",
+    "chapters": [
+      22
+    ],
+    "text_fr": "On ne dit pas « I make an exam on Friday. » mais « I take an exam on Friday. » Un examen, on le « passe » avec take.",
+    "wrong_en": "I make an exam on Friday.",
+    "right_en": "I take an exam on Friday.",
+    "error_pattern": "make_exam"
+  },
+  {
+    "id": "tip-make-question-78",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      22
+    ],
+    "text_fr": "On ne dit pas « Can I make a question? » mais « Can I ask a question? » Une question, on la « pose » : ask a question.",
+    "wrong_en": "Can I make a question?",
+    "right_en": "Can I ask a question?",
+    "error_pattern": "make_question"
+  },
+  {
+    "id": "tip-win-money-79",
+    "kind": "mistake",
+    "level": "A2",
+    "chapters": [
+      23
+    ],
+    "text_fr": "On ne dit pas « I win 15 dollars an hour. » mais « I make 15 dollars an hour. » Gagner sa vie : make ou earn.",
+    "wrong_en": "I win 15 dollars an hour.",
+    "right_en": "I make 15 dollars an hour.",
+    "error_pattern": "win_money"
+  },
+  {
+    "id": "tip-search-look-for-80",
+    "kind": "mistake",
+    "level": "A0",
+    "chapters": [
+      5
+    ],
+    "text_fr": "On ne dit pas « I search the station. » mais « I'm looking for the station. » Pour chercher, dis look for.",
+    "wrong_en": "I search the station.",
+    "right_en": "I'm looking for the station.",
+    "error_pattern": "search_look_for"
+  },
+  {
+    "id": "tip-noun-order-81",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      13
+    ],
+    "text_fr": "On ne dit pas « Can I have your number phone? » mais « Can I have your phone number? » L'ordre est inversé : phone number.",
+    "wrong_en": "Can I have your number phone?",
+    "right_en": "Can I have your phone number?",
+    "error_pattern": "noun_order"
+  },
+  {
+    "id": "tip-adjective-order-82",
+    "kind": "mistake",
+    "level": "A0",
+    "chapters": [
+      6
+    ],
+    "text_fr": "On ne dit pas « I have a car red. » mais « I have a red car. » L'adjectif passe avant le nom.",
+    "wrong_en": "I have a car red.",
+    "right_en": "I have a red car.",
+    "error_pattern": "adjective_order"
+  },
+  {
+    "id": "tip-friend-of-mine-83",
+    "kind": "mistake",
+    "level": "A2",
+    "chapters": [
+      26
+    ],
+    "text_fr": "On ne dit pas « He is a friend of me. » mais « He is a friend of mine. » Dis « of mine ».",
+    "wrong_en": "He is a friend of me.",
+    "right_en": "He is a friend of mine.",
+    "error_pattern": "friend_of_mine"
+  },
+  {
+    "id": "tip-enchanted-84",
+    "kind": "mistake",
+    "level": "A0",
+    "chapters": [
+      1
+    ],
+    "text_fr": "On ne dit pas « Enchanted! » mais « Nice to meet you! » « Enchanted » existe, mais pas pour se présenter.",
+    "wrong_en": "Enchanted!",
+    "right_en": "Nice to meet you!",
+    "error_pattern": "enchanted"
+  },
+  {
+    "id": "tip-bon-appetit-85",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      11
+    ],
+    "text_fr": "On ne dit pas « Good appetite! » mais « Enjoy your meal! » Pas de traduction mot à mot pour « bon appétit ».",
+    "wrong_en": "Good appetite!",
+    "right_en": "Enjoy your meal!",
+    "error_pattern": "bon_appetit"
+  },
+  {
+    "id": "tip-good-night-86",
+    "kind": "mistake",
+    "level": "A0",
+    "chapters": [
+      1
+    ],
+    "text_fr": "On ne dit pas « Good night! » mais « Good evening! » « Good night » est pour dire au revoir avant de dormir.",
+    "wrong_en": "Good night!",
+    "right_en": "Good evening!",
+    "error_pattern": "good_night"
+  },
+  {
+    "id": "tip-bill-check-87",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      11
+    ],
+    "text_fr": "On ne dit pas « The bill, please. » mais « Can we get the check, please? » Aux États-Unis, on dit the check.",
+    "wrong_en": "The bill, please.",
+    "right_en": "Can we get the check, please?",
+    "error_pattern": "bill_check"
+  },
+  {
+    "id": "tip-thanks-you-88",
+    "kind": "mistake",
+    "level": "A0",
+    "chapters": [
+      3
+    ],
+    "text_fr": "On ne dit pas « Thanks you! » mais « Thank you! » Thank you ou thanks, pas les deux mélangés.",
+    "wrong_en": "Thanks you!",
+    "right_en": "Thank you!",
+    "error_pattern": "thanks_you"
+  },
+  {
+    "id": "tip-sorry-late-89",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      16,
+      25
+    ],
+    "text_fr": "On ne dit pas « I'm sorry for the late. » mais « I'm sorry I'm late. » Late est un adjectif. Dis I'm late.",
+    "wrong_en": "I'm sorry for the late.",
+    "right_en": "I'm sorry I'm late.",
+    "error_pattern": "sorry_late"
+  },
+  {
+    "id": "tip-adverb-order-90",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      8
+    ],
+    "text_fr": "On ne dit pas « Always I eat here. » mais « I always eat here. » Always, never, often se placent devant le verbe.",
+    "wrong_en": "Always I eat here.",
+    "right_en": "I always eat here.",
+    "error_pattern": "adverb_order"
+  },
+  {
+    "id": "tip-double-negative-91",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      18
+    ],
+    "text_fr": "On ne dit pas « I don't have nothing. » mais « I don't have anything. » Une seule négation par phrase.",
+    "wrong_en": "I don't have nothing.",
+    "right_en": "I don't have anything.",
+    "error_pattern": "double_negative"
+  },
+  {
+    "id": "tip-peoples-92",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      18
+    ],
+    "text_fr": "On ne dit pas « There are many peoples here. » mais « There are many people here. » People ne prend pas de -s.",
+    "wrong_en": "There are many peoples here.",
+    "right_en": "There are many people here.",
+    "error_pattern": "peoples"
+  },
+  {
+    "id": "tip-much-many-93",
+    "kind": "mistake",
+    "level": "A1",
+    "chapters": [
+      18
+    ],
+    "text_fr": "On ne dit pas « There are much people. » mais « There are many people. » Many pour ce qu'on compte. Much pour le reste.",
+    "wrong_en": "There are much people.",
+    "right_en": "There are many people.",
+    "error_pattern": "much_many"
+  },
+  {
+    "id": "tip-in-holidays-94",
+    "kind": "mistake",
+    "level": "A2",
+    "chapters": [
+      31
+    ],
+    "text_fr": "On ne dit pas « I'm in holidays. » mais « I'm on vacation. » Aux États-Unis : on vacation. « Holiday » est un jour férié.",
+    "wrong_en": "I'm in holidays.",
+    "right_en": "I'm on vacation.",
+    "error_pattern": "in_holidays"
+  },
+  {
+    "id": "tip-live-at-95",
+    "kind": "mistake",
+    "level": "A0",
+    "chapters": [
+      7
+    ],
+    "text_fr": "On ne dit pas « I live at Paris. » mais « I live in Paris. » Pour une ville, utilise in.",
+    "wrong_en": "I live at Paris.",
+    "right_en": "I live in Paris.",
+    "error_pattern": "live_at"
+  },
+  {
+    "id": "tip-the-country-96",
+    "kind": "mistake",
+    "level": "A0",
+    "chapters": [
+      7
+    ],
+    "text_fr": "On ne dit pas « I'm from the France. » mais « I'm from France. » Pas de « the » devant la plupart des pays.",
+    "wrong_en": "I'm from the France.",
+    "right_en": "I'm from France.",
+    "error_pattern": "the_country"
+  },
+  {
+    "id": "tip-look-forward-ing-97",
+    "kind": "mistake",
+    "level": "B1",
+    "chapters": [
+      41
+    ],
+    "text_fr": "On ne dit pas « I look forward to see you. » mais « I look forward to seeing you. » Après « look forward to » : -ing.",
+    "wrong_en": "I look forward to see you.",
+    "right_en": "I look forward to seeing you.",
+    "error_pattern": "look_forward_ing"
+  },
+  {
+    "id": "tip-used-to-ing-98",
+    "kind": "mistake",
+    "level": "B1",
+    "chapters": [
+      33,
+      43
+    ],
+    "text_fr": "On ne dit pas « I'm used to work late. » mais « I'm used to working late. » Be used to + -ing veut dire « être habitué ».",
+    "wrong_en": "I'm used to work late.",
+    "right_en": "I'm used to working late.",
+    "error_pattern": "used_to_ing"
+  },
+  {
+    "id": "tip-despite-of-99",
+    "kind": "mistake",
+    "level": "B1",
+    "chapters": [
+      35
+    ],
+    "text_fr": "On ne dit pas « Despite of the rain, we went. » mais « Despite the rain, we went. » Despite se passe de « of ».",
+    "wrong_en": "Despite of the rain, we went.",
+    "right_en": "Despite the rain, we went.",
+    "error_pattern": "despite_of"
+  },
+  {
+    "id": "tip-discuss-about-100",
+    "kind": "mistake",
+    "level": "B1",
+    "chapters": [
+      35,
+      44
+    ],
+    "text_fr": "On ne dit pas « Let's discuss about the plan. » mais « Let's discuss the plan. » Discuss est direct, sans « about ».",
+    "wrong_en": "Let's discuss about the plan.",
+    "right_en": "Let's discuss the plan.",
+    "error_pattern": "discuss_about"
+  },
+  {
+    "id": "tip-enter-in-101",
+    "kind": "mistake",
+    "level": "B1",
+    "chapters": [
+      49
+    ],
+    "text_fr": "On ne dit pas « He entered in the room. » mais « He entered the room. » Enter se passe de « in ».",
+    "wrong_en": "He entered in the room.",
+    "right_en": "He entered the room.",
+    "error_pattern": "enter_in"
+  },
+  {
+    "id": "tip-suggest-me-102",
+    "kind": "mistake",
+    "level": "B1",
+    "chapters": [
+      36
+    ],
+    "text_fr": "On ne dit pas « He suggested me to call. » mais « He suggested that I call. » Après suggest, on ne met pas « me to ».",
+    "wrong_en": "He suggested me to call.",
+    "right_en": "He suggested that I call.",
+    "error_pattern": "suggest_me"
+  },
+  {
+    "id": "tip-precise-specify-103",
+    "kind": "mistake",
+    "level": "B1",
+    "chapters": [
+      32,
+      34
+    ],
+    "text_fr": "On ne dit pas « Could you precise the price? » mais « Could you be more specific? » Precise est un adjectif. Dis be specific.",
+    "wrong_en": "Could you precise the price?",
+    "right_en": "Could you be more specific?",
+    "error_pattern": "precise_specify"
+  },
+  {
+    "id": "tip-participate-to-104",
+    "kind": "mistake",
+    "level": "B2",
+    "chapters": [
+      44
+    ],
+    "text_fr": "On ne dit pas « I participate to the meeting. » mais « I take part in the meeting. » On participate in, jamais « to ».",
+    "wrong_en": "I participate to the meeting.",
+    "right_en": "I take part in the meeting.",
+    "error_pattern": "participate_to"
+  },
+  {
+    "id": "tip-take-decision-105",
+    "kind": "mistake",
+    "level": "B1",
+    "chapters": [
+      34
+    ],
+    "text_fr": "On ne dit pas « We took a decision. » mais « We made a decision. » Une décision, on la « fait » : make a decision.",
+    "wrong_en": "We took a decision.",
+    "right_en": "We made a decision.",
+    "error_pattern": "take_decision"
+  },
+  {
+    "id": "tip-realize-do-106",
+    "kind": "mistake",
+    "level": "B1",
+    "chapters": [
+      33
+    ],
+    "text_fr": "On ne dit pas « We realize websites. » mais « We build websites. » Realize veut dire « se rendre compte ». Pour réaliser, dis build.",
+    "wrong_en": "We realize websites.",
+    "right_en": "We build websites.",
+    "error_pattern": "realize_do"
+  },
+  {
+    "id": "tip-actual-current-107",
+    "kind": "mistake",
+    "level": "B1",
+    "chapters": [
+      32,
+      33
+    ],
+    "text_fr": "On ne dit pas « Our actual clients are happy. » mais « Our current clients are happy. » Actual = réel. Pour « actuel », dis current.",
+    "wrong_en": "Our actual clients are happy.",
+    "right_en": "Our current clients are happy.",
+    "error_pattern": "actual_current"
+  },
+  {
+    "id": "tip-formation-training-108",
+    "kind": "mistake",
+    "level": "A2",
+    "chapters": [
+      23
+    ],
+    "text_fr": "On ne dit pas « I did a formation last month. » mais « I did a training course last month. » Formation se traduit par training ou course.",
+    "wrong_en": "I did a formation last month.",
+    "right_en": "I did a training course last month.",
+    "error_pattern": "formation_training"
+  },
+  {
+    "id": "tip-control-check-109",
+    "kind": "mistake",
+    "level": "A2",
+    "chapters": [
+      41
+    ],
+    "text_fr": "On ne dit pas « I control my emails every hour. » mais « I check my emails every hour. » Pour vérifier, dis check.",
+    "wrong_en": "I control my emails every hour.",
+    "right_en": "I check my emails every hour.",
+    "error_pattern": "control_check"
+  },
+  {
+    "id": "tip-eventually-maybe-110",
+    "kind": "mistake",
+    "level": "B2",
+    "chapters": [
+      47
+    ],
+    "text_fr": "On ne dit pas « Eventually, I will come tomorrow. » mais « Maybe I will come tomorrow. » Eventually = « à la fin ».",
+    "wrong_en": "Eventually, I will come tomorrow.",
+    "right_en": "Maybe I will come tomorrow.",
+    "error_pattern": "eventually_maybe"
+  },
+  {
+    "id": "tip-hello-h-111",
+    "kind": "pronunciation",
+    "level": "A0",
+    "chapters": [
+      1
+    ],
+    "text_fr": "Le « h » de hello se souffle : un petit souffle d'air, comme en soufflant sur une vitre. Ne le saute pas."
+  },
+  {
+    "id": "tip-th-tongue-112",
+    "kind": "pronunciation",
+    "level": "A0",
+    "chapters": [
+      2
+    ],
+    "text_fr": "Pour le « th » de thank you, mets le bout de ta langue entre les dents et souffle. Pas de « s » ni de « z »."
+  },
+  {
+    "id": "tip-th-voiced-113",
+    "kind": "pronunciation",
+    "level": "A0",
+    "chapters": [
+      3
+    ],
+    "text_fr": "Le « th » de this et that vibre. Pose les doigts sur ta gorge : tu dois sentir la vibration."
+  },
+  {
+    "id": "tip-name-stress-114",
+    "kind": "pronunciation",
+    "level": "A0",
+    "chapters": [
+      1
+    ],
+    "text_fr": "En anglais, chaque mot a une syllabe forte. Les Américains vont donc peut-être dire ton prénom à leur façon. C'est normal : redis « I'm {name} » lentement, avec le sourire."
+  },
+  {
+    "id": "tip-teen-ty-115",
+    "kind": "pronunciation",
+    "level": "A0",
+    "chapters": [
+      4
+    ],
+    "text_fr": "Thirteen finit fort, thirty commence fort. Écoute bien la syllabe insistée pour ne pas confondre 13 et 30."
+  },
+  {
+    "id": "tip-fifteen-fifty-116",
+    "kind": "pronunciation",
+    "level": "A0",
+    "chapters": [
+      4
+    ],
+    "text_fr": "Pour 15 contre 50 : fifTEEN a le « teen » appuyé, FIFty non. Tes prix en dépendent !"
+  },
+  {
+    "id": "tip-schwa-basic-117",
+    "kind": "pronunciation",
+    "level": "A0",
+    "chapters": [
+      2
+    ],
+    "text_fr": "Le son le plus courant en anglais est faible : le schwa. Dans about, la première lettre sonne « euh »."
+  },
+  {
+    "id": "tip-ship-sheep-118",
+    "kind": "pronunciation",
+    "level": "A0",
+    "chapters": [
+      3
+    ],
+    "text_fr": "Ship est bref, sheep est long. Raccourcis ship et étire sheep pour ne pas dire l'un à la place de l'autre."
+  },
+  {
+    "id": "tip-where-th-119",
+    "kind": "pronunciation",
+    "level": "A0",
+    "chapters": [
+      5
+    ],
+    "text_fr": "Dans where, le « wh » sonne comme un « w ». Arrondis les lèvres avant de parler."
+  },
+  {
+    "id": "tip-coffee-stress-120",
+    "kind": "pronunciation",
+    "level": "A0",
+    "chapters": [
+      6
+    ],
+    "text_fr": "Dans coffee, appuie sur la première syllabe : COF-fee. L'accent se met presque toujours tôt."
+  },
+  {
+    "id": "tip-water-flap-121",
+    "kind": "pronunciation",
+    "level": "A0",
+    "chapters": [
+      6
+    ],
+    "text_fr": "Aux États-Unis, le « t » de water sonne presque comme un « d ». Dis « wah-der », c'est naturel."
+  },
+  {
+    "id": "tip-ed-endings-122",
+    "kind": "pronunciation",
+    "level": "A1",
+    "chapters": [
+      8
+    ],
+    "text_fr": "Le -ed final se prononce de trois façons : /t/ pour walked, /d/ pour played, /id/ pour wanted."
+  },
+  {
+    "id": "tip-s-endings-123",
+    "kind": "pronunciation",
+    "level": "A1",
+    "chapters": [
+      8
+    ],
+    "text_fr": "Le -s final peut sonner « s », « z » ou « iz ». Cats = s, dogs = z, buses = iz."
+  },
+  {
+    "id": "tip-airport-stress-124",
+    "kind": "pronunciation",
+    "level": "A1",
+    "chapters": [
+      9
+    ],
+    "text_fr": "AIRport a l'accent sur la première syllabe. Passport aussi : PASS-port."
+  },
+  {
+    "id": "tip-manhattan-125",
+    "kind": "pronunciation",
+    "level": "A1",
+    "chapters": [
+      10
+    ],
+    "text_fr": "Manhattan se dit « man-HAT-n ». Appuie sur le milieu. Le « t » de la fin s'avale presque."
+  },
+  {
+    "id": "tip-greenwich-126",
+    "kind": "pronunciation",
+    "level": "A1",
+    "chapters": [
+      10
+    ],
+    "text_fr": "À New York, Greenwich Village se dit « GREN-itch ». Le « w » ne se prononce pas."
+  },
+  {
+    "id": "tip-vegetable-127",
+    "kind": "pronunciation",
+    "level": "A1",
+    "chapters": [
+      11
+    ],
+    "text_fr": "Vegetable se dit en trois syllabes : « VEJ-tuh-bul ». Le « e » du milieu disparaît."
+  },
+  {
+    "id": "tip-chocolate-syll-128",
+    "kind": "pronunciation",
+    "level": "A1",
+    "chapters": [
+      11
+    ],
+    "text_fr": "Chocolate perd une syllabe : « CHOCK-lit ». Ne dis pas le « o » du milieu."
+  },
+  {
+    "id": "tip-can-cant-129",
+    "kind": "pronunciation",
+    "level": "A1",
+    "chapters": [
+      12
+    ],
+    "text_fr": "Can est faible : « kn ». Can't est fort : « kant ». Dans une phrase, la différence se fait sur la voyelle."
+  },
+  {
+    "id": "tip-phone-ow-130",
+    "kind": "pronunciation",
+    "level": "A1",
+    "chapters": [
+      13
+    ],
+    "text_fr": "Phone sonne « fone ». Le son long « o » finit en petit « ou » : pas un « o » français."
+  },
+  {
+    "id": "tip-winter-nt-131",
+    "kind": "pronunciation",
+    "level": "A1",
+    "chapters": [
+      14
+    ],
+    "text_fr": "Chez les Américains, le « t » de winter disparaît souvent : « wi-ner ». C'est normal."
+  },
+  {
+    "id": "tip-sports-str-132",
+    "kind": "pronunciation",
+    "level": "A1",
+    "chapters": [
+      15
+    ],
+    "text_fr": "Pour sports, ne rajoute pas de « e » au début. Enchaîne « sp » : « sports », pas « esports »."
+  },
+  {
+    "id": "tip-beach-long-i-133",
+    "kind": "pronunciation",
+    "level": "A1",
+    "chapters": [
+      15
+    ],
+    "text_fr": "Dans beach, le « i » est long : « biitch ». Un « i » trop court change le mot et peut gêner. Allonge-le."
+  },
+  {
+    "id": "tip-wednesday-134",
+    "kind": "pronunciation",
+    "level": "A1",
+    "chapters": [
+      16
+    ],
+    "text_fr": "Wednesday se dit « WENZ-day ». Le premier « d » est muet."
+  },
+  {
+    "id": "tip-comfortable-135",
+    "kind": "pronunciation",
+    "level": "A1",
+    "chapters": [
+      17
+    ],
+    "text_fr": "Comfortable se dit « KUMF-ter-bul ». On saute presque une syllabe."
+  },
+  {
+    "id": "tip-schedule-na-136",
+    "kind": "pronunciation",
+    "level": "A1",
+    "chapters": [
+      18
+    ],
+    "text_fr": "Aux États-Unis, schedule se dit « SKEJ-ool » avec un « k ». Pas « sh » comme en Angleterre."
+  },
+  {
+    "id": "tip-h-silent-137",
+    "kind": "pronunciation",
+    "level": "A2",
+    "chapters": [
+      20
+    ],
+    "text_fr": "Le « h » de hour et honest ne se dit pas. Dis « our » et « on-est »."
+  },
+  {
+    "id": "tip-ng-sound-138",
+    "kind": "pronunciation",
+    "level": "A2",
+    "chapters": [
+      21
+    ],
+    "text_fr": "Dans sing, le « ng » ne fait qu'un son. Ne lâche pas un « g » à la fin."
+  },
+  {
+    "id": "tip-r-sound-139",
+    "kind": "pronunciation",
+    "level": "A2",
+    "chapters": [
+      26
+    ],
+    "text_fr": "Le « r » anglais est mou, la langue ne touche rien. Ne le roule pas comme en français."
+  },
+  {
+    "id": "tip-v-vs-w-140",
+    "kind": "pronunciation",
+    "level": "A2",
+    "chapters": [
+      28
+    ],
+    "text_fr": "Pour very, mets ta lèvre inférieure contre les dents du haut. Pour west, arrondis juste les lèvres."
+  },
+  {
+    "id": "tip-linking-141",
+    "kind": "pronunciation",
+    "level": "A2",
+    "chapters": [
+      30
+    ],
+    "text_fr": "À l'oral, les mots se collent : « pick it up » devient « pi-ki-tup ». Écoute les liaisons."
+  },
+  {
+    "id": "tip-intonation-q-142",
+    "kind": "pronunciation",
+    "level": "B1",
+    "chapters": [
+      35
+    ],
+    "text_fr": "Dans une question oui/non, la voix monte à la fin. Dans une question avec who/what, elle redescend."
+  },
+  {
+    "id": "tip-gonna-wanna-143",
+    "kind": "pronunciation",
+    "level": "B1",
+    "chapters": [
+      39
+    ],
+    "text_fr": "Dans les séries, going to devient « gonna », want to devient « wanna ». Tu les entends tout le temps."
+  },
+  {
+    "id": "tip-weak-forms-144",
+    "kind": "pronunciation",
+    "level": "B1",
+    "chapters": [
+      47
+    ],
+    "text_fr": "Les petits mots (to, for, and) sont faibles à l'oral. Écoute les mots importants, pas ceux-là."
+  },
+  {
+    "id": "tip-accents-uk-145",
+    "kind": "pronunciation",
+    "level": "B2",
+    "chapters": [
+      47
+    ],
+    "text_fr": "En anglais britannique, le « r » final tombe : car sonne « cah ». Écoute les deux accents."
+  },
+  {
+    "id": "tip-stress-timing-146",
+    "kind": "pronunciation",
+    "level": "B2",
+    "chapters": [
+      47
+    ],
+    "text_fr": "L'anglais marque un rythme fort sur certains mots. Écouter ce rythme t'aide à comprendre vite."
+  },
+  {
+    "id": "tip-ask-slowly-147",
+    "kind": "pronunciation",
+    "level": "A0",
+    "chapters": [
+      2
+    ],
+    "text_fr": "Si tu ne comprends pas, dis « Slowly, please ». Un « please » sonne mieux qu'un « what? » sec."
+  },
+  {
+    "id": "tip-tipping-148",
+    "kind": "culture",
+    "level": "A1",
+    "chapters": [
+      11
+    ],
+    "text_fr": "Aux États-Unis, le pourboire est attendu : 18 à 20 % au restaurant. Il n'est pas compris dans le prix, tu l'ajoutes au total."
+  },
+  {
+    "id": "tip-taxes-149",
+    "kind": "culture",
+    "level": "A1",
+    "chapters": [
+      12
+    ],
+    "text_fr": "Aux États-Unis, le prix affiché n'inclut pas les taxes. À New York, prévois environ 9 % de plus à la caisse."
+  },
+  {
+    "id": "tip-how-are-you-150",
+    "kind": "culture",
+    "level": "A0",
+    "chapters": [
+      1
+    ],
+    "text_fr": "À New York, on te dit souvent « Hi, how are you? » en passant. Ce n'est pas une vraie question : réponds « Good, thanks! You? »."
+  },
+  {
+    "id": "tip-polite-151",
+    "kind": "culture",
+    "level": "A0",
+    "chapters": [
+      3
+    ],
+    "text_fr": "À New York, on parle vite, mais on dit souvent « sorry », « excuse me » et « thanks ». Fais pareil, tu paraîtras {poli|polie}."
+  },
+  {
+    "id": "tip-regular-coffee-152",
+    "kind": "culture",
+    "level": "A0",
+    "chapters": [
+      6
+    ],
+    "text_fr": "Dans un deli de New York, un « regular coffee » vient souvent avec du lait et du sucre. Tu le veux sans rien ? Dis « black coffee »."
+  },
+  {
+    "id": "tip-liquor-store-153",
+    "kind": "culture",
+    "level": "A1",
+    "chapters": [
+      12
+    ],
+    "text_fr": "Aux États-Unis, il faut avoir 21 ans pour acheter de l'alcool. Au « liquor store », on te dira « Can I see your ID? » : montre ton passeport."
+  },
+  {
+    "id": "tip-bodega-154",
+    "kind": "culture",
+    "level": "A1",
+    "chapters": [
+      12
+    ],
+    "text_fr": "La « bodega », c'est le petit magasin du coin à New York. Il vend un peu de tout, souvent tard le soir. Certaines ont même un chat !"
+  },
+  {
+    "id": "tip-checking-account-155",
+    "kind": "culture",
+    "level": "A2",
+    "chapters": [
+      20
+    ],
+    "text_fr": "Pour ouvrir un compte, dis « I'd like to open a checking account ». Le checking account, c'est le compte courant de tous les jours."
+  },
+  {
+    "id": "tip-winter-layers-156",
+    "kind": "culture",
+    "level": "A1",
+    "chapters": [
+      14
+    ],
+    "text_fr": "Pour l'hiver à New York, il faut des couches : sous-vêtement chaud, pull, gros manteau, bottes. Le vent entre les immeubles pique."
+  },
+  {
+    "id": "tip-beanie-157",
+    "kind": "culture",
+    "level": "A1",
+    "chapters": [
+      14
+    ],
+    "text_fr": "Aux États-Unis, le bonnet d'hiver se dit « beanie » ou « winter hat ». À New York, tu le portes de décembre à mars."
+  },
+  {
+    "id": "tip-restroom-158",
+    "kind": "culture",
+    "level": "A0",
+    "chapters": [
+      3
+    ],
+    "text_fr": "Aux États-Unis, on dit « restroom » ou « bathroom » plutôt que « toilet ». C'est plus poli et plus courant."
+  },
+  {
+    "id": "tip-quarter-dime-159",
+    "kind": "culture",
+    "level": "A0",
+    "chapters": [
+      4
+    ],
+    "text_fr": "Aux États-Unis, la pièce de 25 cents se dit « a quarter ». 10 cents, c'est « a dime ». 5 cents, « a nickel »."
+  },
+  {
+    "id": "tip-metrocard-160",
+    "kind": "culture",
+    "level": "A1",
+    "chapters": [
+      10
+    ],
+    "text_fr": "À New York, le métro se dit « subway ». Tu paies au tourniquet avec ta carte sans contact ou une MetroCard. Le bus marche pareil."
+  },
+  {
+    "id": "tip-pizza-slice-161",
+    "kind": "culture",
+    "level": "A1",
+    "chapters": [
+      11
+    ],
+    "text_fr": "À New York, la pizza se vend à la part : « a slice ». Plie-la en deux pour la manger, comme les locaux."
+  },
+  {
+    "id": "tip-celsius-162",
+    "kind": "culture",
+    "level": "A0",
+    "chapters": [
+      4
+    ],
+    "text_fr": "Aux États-Unis, la température se dit en Fahrenheit. 32 °F, c'est 0 °C. 70 °F, environ 21 °C."
+  },
+  {
+    "id": "tip-feet-pounds-163",
+    "kind": "culture",
+    "level": "A1",
+    "chapters": [
+      7
+    ],
+    "text_fr": "Aux États-Unis, la taille et le poids se disent en feet et en pounds. Pense : 5'9\" pour 1,75 m."
+  },
+  {
+    "id": "tip-security-deposit-164",
+    "kind": "culture",
+    "level": "A2",
+    "chapters": [
+      19
+    ],
+    "text_fr": "À New York, on te demande souvent le premier mois de loyer et une caution, le « security deposit ». Demande « How much is the deposit? » avant de signer."
+  },
+  {
+    "id": "tip-weather-chat-165",
+    "kind": "culture",
+    "level": "A1",
+    "chapters": [
+      18
+    ],
+    "text_fr": "Parler de la météo est le meilleur début de conversation : « Cold today, huh ? » marche toujours."
+  },
+  {
+    "id": "tip-debit-card-166",
+    "kind": "culture",
+    "level": "A2",
+    "chapters": [
+      20
+    ],
+    "text_fr": "Ta banque te donne une « debit card ». Ton code secret se dit « PIN ». Ne le donne jamais, même si on te le demande au téléphone."
+  },
+  {
+    "id": "tip-bar-tipping-167",
+    "kind": "culture",
+    "level": "A2",
+    "chapters": [
+      29
+    ],
+    "text_fr": "Au bar, laisse 1 ou 2 $ par boisson, ou 18 à 20 % sur la note. Dis « Keep the change » pour laisser la monnaie."
+  },
+  {
+    "id": "tip-airport-signs-168",
+    "kind": "culture",
+    "level": "A1",
+    "chapters": [
+      9
+    ],
+    "text_fr": "À l'aéroport, suis les panneaux : « Baggage Claim » pour tes valises, « Ground Transportation » pour les taxis et l'AirTrain."
+  },
+  {
+    "id": "tip-sports-team-169",
+    "kind": "culture",
+    "level": "A2",
+    "chapters": [
+      29
+    ],
+    "text_fr": "À New York, le sport est une passion : baseball, basket, football américain. Demande « Who's your team? » et la conversation démarre."
+  },
+  {
+    "id": "tip-campus-life-170",
+    "kind": "culture",
+    "level": "A2",
+    "chapters": [
+      22
+    ],
+    "text_fr": "Dans les universités, les profs s'appellent par leur prénom. Dis « Hi, Sam », pas « Professeur » à chaque fois."
+  },
+  {
+    "id": "tip-first-names-171",
+    "kind": "culture",
+    "level": "A2",
+    "chapters": [
+      26
+    ],
+    "text_fr": "En anglais, un seul « you » : pas de tu ni de vous. La politesse passe par « please » et « could »."
+  },
+  {
+    "id": "tip-right-tag-172",
+    "kind": "culture",
+    "level": "A1",
+    "chapters": [
+      18
+    ],
+    "text_fr": "Les Américains finissent souvent leurs phrases par « right? » ou « you know? ». Tu peux les imiter, sans trop en faire."
+  },
+  {
+    "id": "tip-drinking-age-173",
+    "kind": "culture",
+    "level": "A2",
+    "chapters": [
+      29
+    ],
+    "text_fr": "Aux États-Unis, l'âge légal pour boire est de 21 ans. Garde ta pièce d'identité sur toi : on te la demande souvent à l'entrée des bars."
+  },
+  {
+    "id": "tip-thanksgiving-174",
+    "kind": "culture",
+    "level": "B1",
+    "chapters": [
+      43
+    ],
+    "text_fr": "Thanksgiving tombe le quatrième jeudi de novembre aux États-Unis. On mange de la dinde en famille, et beaucoup de magasins ferment."
+  },
+  {
+    "id": "tip-phone-area-175",
+    "kind": "culture",
+    "level": "B1",
+    "chapters": [
+      43
+    ],
+    "text_fr": "212, 646 et 917 sont des indicatifs de New York. Quand on te donne un numéro, il commence souvent par l'un d'eux."
+  },
+  {
+    "id": "tip-contactless-176",
+    "kind": "culture",
+    "level": "A2",
+    "chapters": [
+      20
+    ],
+    "text_fr": "Le sans-contact est partout, même pour un café à 2 $. Garde ta carte à portée, c'est plus rapide que le cash."
+  },
+  {
+    "id": "tip-direct-polite-177",
+    "kind": "culture",
+    "level": "B1",
+    "chapters": [
+      42
+    ],
+    "text_fr": "Dans le monde pro aux États-Unis, on reste positif et poli : « Could we maybe...? » vaut mieux que « Do this »."
+  },
+  {
+    "id": "tip-client-tone-178",
+    "kind": "culture",
+    "level": "B1",
+    "chapters": [
+      32
+    ],
+    "text_fr": "Avec un client anglophone, un ton cordial paie : un « Thanks for your time » fait plus d'effet qu'un long mail sec."
+  },
+  {
+    "id": "tip-landlord-talk-179",
+    "kind": "culture",
+    "level": "A2",
+    "chapters": [
+      19
+    ],
+    "text_fr": "À New York, le propriétaire se dit « landlord » et le bail « lease ». N'hésite pas à poser tes questions avant de signer."
+  },
+  {
+    "id": "tip-dates-format-180",
+    "kind": "culture",
+    "level": "B1",
+    "chapters": [
+      43
+    ],
+    "text_fr": "Aux États-Unis, le mois vient en premier : 03/04, c'est le 4 mars. En cas de doute, écris le mois en lettres : March 4."
+  },
+  {
+    "id": "tip-subway-181",
+    "kind": "culture",
+    "level": "A1",
+    "chapters": [
+      9
+    ],
+    "text_fr": "Dans le subway, regarde « Uptown » (vers le nord) ou « Downtown » (vers le sud) avant de passer le tourniquet. Tu évites de partir dans le mauvais sens."
+  },
+  {
+    "id": "tip-festivals-182",
+    "kind": "culture",
+    "level": "A2",
+    "chapters": [
+      30
+    ],
+    "text_fr": "À New York, il y a des concerts et des spectacles gratuits tout l'été, comme dans Central Park. Y aller, c'est une bonne pratique d'anglais."
+  },
+  {
+    "id": "tip-boarding-pass-183",
+    "kind": "travel",
+    "level": "A1",
+    "chapters": [
+      9
+    ],
+    "text_fr": "Garde ta boarding pass et ton passeport à portée. Le personnel du gate te les demande plusieurs fois."
+  },
+  {
+    "id": "tip-carry-on-184",
+    "kind": "travel",
+    "level": "A1",
+    "chapters": [
+      9
+    ],
+    "text_fr": "Ton sac à main en cabine se dit « carry-on ». Celui qu'on enregistre, c'est « checked baggage »."
+  },
+  {
+    "id": "tip-airtrain-185",
+    "kind": "travel",
+    "level": "A1",
+    "chapters": [
+      9
+    ],
+    "text_fr": "À JFK, l'AirTrain relie les terminaux au métro. Demande « Where's the AirTrain? » et suis les panneaux."
+  },
+  {
+    "id": "tip-taxi-line-186",
+    "kind": "travel",
+    "level": "A1",
+    "chapters": [
+      9
+    ],
+    "text_fr": "À la sortie de l'aéroport, fais la queue à la « taxi line ». Donne ton adresse au chauffeur et demande « How long to Manhattan? »."
+  },
+  {
+    "id": "tip-school-letter-187",
+    "kind": "travel",
+    "level": "A1",
+    "chapters": [
+      9
+    ],
+    "text_fr": "Garde la lettre de ton école et la réservation de ton logement sur ton téléphone, même hors ligne. À l'arrivée, tu les retrouves en deux secondes."
+  },
+  {
+    "id": "tip-address-ready-188",
+    "kind": "travel",
+    "level": "A1",
+    "chapters": [
+      9
+    ],
+    "text_fr": "Note l'adresse de ton logement sur ton téléphone. Le chauffeur de taxi va te demander « Where to? » : tu n'as plus qu'à la lire."
+  },
+  {
+    "id": "tip-layover-189",
+    "kind": "travel",
+    "level": "A1",
+    "chapters": [
+      9
+    ],
+    "text_fr": "Une escale se dit « layover ». Si tu as un vol de correspondance, demande « Where is my gate ? »"
+  },
+  {
+    "id": "tip-ask-station-190",
+    "kind": "travel",
+    "level": "A1",
+    "chapters": [
+      10
+    ],
+    "text_fr": "{Perdu|Perdue} ? Dis simplement « Excuse me, where's the subway? » Presque tout le monde t'aidera avec plaisir."
+  },
+  {
+    "id": "tip-uber-taxi-191",
+    "kind": "travel",
+    "level": "A1",
+    "chapters": [
+      10
+    ],
+    "text_fr": "Pour un Uber ou un taxi, dis ton adresse deux fois, lentement. Montre-la aussi sur ton téléphone."
+  },
+  {
+    "id": "tip-ticket-transit-192",
+    "kind": "travel",
+    "level": "A1",
+    "chapters": [
+      10
+    ],
+    "text_fr": "Dans le bus, tu paies en montant : carte sans contact, MetroCard ou pièces. Pas de billets, et le chauffeur ne rend pas la monnaie."
+  },
+  {
+    "id": "tip-airport-wifi-193",
+    "kind": "travel",
+    "level": "A1",
+    "chapters": [
+      10
+    ],
+    "text_fr": "À l'aéroport, demande « Is there free Wi-Fi ? ». Ça te sert à prévenir ton logement de ton arrivée."
+  },
+  {
+    "id": "tip-pharmacy-travel-194",
+    "kind": "travel",
+    "level": "A2",
+    "chapters": [
+      21
+    ],
+    "text_fr": "En cas de souci, dis « I need a pharmacy » ou « I need a doctor ». Le 911 est le numéro d'urgence."
+  },
+  {
+    "id": "tip-jet-lag-195",
+    "kind": "travel",
+    "level": "A1",
+    "chapters": [
+      9
+    ],
+    "text_fr": "Le décalage horaire se dit « jet lag ». Dis « I have jet lag » pour expliquer ta fatigue le premier jour."
+  },
+  {
+    "id": "tip-sim-card-196",
+    "kind": "travel",
+    "level": "A1",
+    "chapters": [
+      12
+    ],
+    "text_fr": "Pour une carte SIM américaine, dis « I need a prepaid SIM card, please ». Sans contrat, c'est plus simple pour un séjour d'un an."
+  },
+  {
+    "id": "tip-currency-exchange-197",
+    "kind": "travel",
+    "level": "A1",
+    "chapters": [
+      12
+    ],
+    "text_fr": "Pour changer de l'argent : « Where can I exchange money ? ». Compare avec le retrait en carte, souvent plus simple."
+  },
+  {
+    "id": "tip-lost-phrases-198",
+    "kind": "travel",
+    "level": "A0",
+    "chapters": [
+      5
+    ],
+    "text_fr": "Quand tu es {perdu|perdue}, trois phrases suffisent : « Excuse me », « Where is...? » et « Thank you ». Rien de plus."
+  },
+  {
+    "id": "tip-hostel-booking-199",
+    "kind": "travel",
+    "level": "A2",
+    "chapters": [
+      31
+    ],
+    "text_fr": "Pour réserver, dis « Do you have a room for two nights ? ». Précise les dates avec on et from... to..."
+  },
+  {
+    "id": "tip-train-trip-200",
+    "kind": "travel",
+    "level": "A2",
+    "chapters": [
+      31
+    ],
+    "text_fr": "Tu veux visiter Boston ou Washington ? Demande « One ticket to Boston, please ». Précise « one way » ou « round trip »."
+  },
+  {
+    "id": "tip-dont-speak-201",
+    "kind": "travel",
+    "level": "A0",
+    "chapters": [
+      2
+    ],
+    "text_fr": "Au lieu de « I don't speak English », dis « Could you speak slowly, please ? ». C'est plus utile et plus poli."
+  },
+  {
+    "id": "tip-luggage-lost-202",
+    "kind": "travel",
+    "level": "A1",
+    "chapters": [
+      9
+    ],
+    "text_fr": "Si ta valise est perdue : « My bag is missing ». Donne ton nom, le numéro de vol et l'adresse de livraison."
+  },
+  {
+    "id": "tip-tourist-spots-203",
+    "kind": "travel",
+    "level": "A2",
+    "chapters": [
+      31
+    ],
+    "text_fr": "Dans un office de tourisme, demande « What do you recommend ? ». Les gens adorent conseiller les visiteurs."
+  },
+  {
+    "id": "tip-listen-vo-204",
+    "kind": "method",
+    "level": "A0",
+    "chapters": [],
+    "text_fr": "Regarde tes séries en VO. Au début, mets des sous-titres français, puis passe aux sous-titres anglais. Ton oreille progresse vite."
+  },
+  {
+    "id": "tip-repeat-aloud-205",
+    "kind": "method",
+    "level": "A0",
+    "chapters": [],
+    "text_fr": "Répète à voix haute, toujours. Ton cerveau retient mieux ce que ta bouche a dit que ce que tes yeux ont lu."
+  },
+  {
+    "id": "tip-no-fear-206",
+    "kind": "method",
+    "level": "A0",
+    "chapters": [],
+    "text_fr": "N'aie pas peur des erreurs. Les New-Yorkais préfèrent un anglais imparfait mais osé à un silence."
+  },
+  {
+    "id": "tip-ten-minutes-207",
+    "kind": "method",
+    "level": "A0",
+    "chapters": [],
+    "text_fr": "Dix minutes chaque jour valent mieux qu'une heure le dimanche. La régularité fait tout."
+  },
+  {
+    "id": "tip-shadowing-208",
+    "kind": "method",
+    "level": "A0",
+    "chapters": [],
+    "text_fr": "Mets une réplique d'une série et répète-la en même temps que l'acteur. C'est du shadowing, très efficace."
+  },
+  {
+    "id": "tip-walk-listen-209",
+    "kind": "method",
+    "level": "A0",
+    "chapters": [],
+    "text_fr": "Écoute de l'anglais en marchant : un podcast, une vidéo. Tu apprends sans t'asseoir."
+  },
+  {
+    "id": "tip-phone-english-210",
+    "kind": "method",
+    "level": "A0",
+    "chapters": [],
+    "text_fr": "Passe ton téléphone en anglais. Tu verras des dizaines de mots utiles chaque jour sans effort."
+  },
+  {
+    "id": "tip-notes-sentences-211",
+    "kind": "method",
+    "level": "A0",
+    "chapters": [],
+    "text_fr": "Note trois phrases par jour dans tes notes. Pas plus. Relis-les le soir."
+  },
+  {
+    "id": "tip-talk-yourself-212",
+    "kind": "method",
+    "level": "A0",
+    "chapters": [],
+    "text_fr": "Parle tout seul en anglais en cuisinant ou en marchant. Personne ne t'écoute, alors ose."
+  },
+  {
+    "id": "tip-chunks-not-words-213",
+    "kind": "method",
+    "level": "A0",
+    "chapters": [],
+    "text_fr": "Apprends des phrases entières, pas des mots isolés. « Can I have...? » sert dix fois plus que « have »."
+  },
+  {
+    "id": "tip-no-word-for-word-214",
+    "kind": "method",
+    "level": "A0",
+    "chapters": [],
+    "text_fr": "Ne traduis pas mot à mot. Cherche plutôt la phrase que dirait un anglophone dans la même situation."
+  },
+  {
+    "id": "tip-record-voice-215",
+    "kind": "method",
+    "level": "A0",
+    "chapters": [],
+    "text_fr": "Enregistre ta voix et réécoute. C'est gênant la première fois, mais tu entends tes progrès vite."
+  },
+  {
+    "id": "tip-small-wins-216",
+    "kind": "method",
+    "level": "A0",
+    "chapters": [],
+    "text_fr": "Fête les petites victoires : un mot compris, une phrase dite. Chaque pas compte, même minuscule."
+  },
+  {
+    "id": "tip-review-evening-217",
+    "kind": "method",
+    "level": "A1",
+    "chapters": [],
+    "text_fr": "Relis ce que tu as appris juste avant de dormir. Le sommeil aide ton cerveau à garder les mots."
+  },
+  {
+    "id": "tip-sports-commentary-218",
+    "kind": "method",
+    "level": "A1",
+    "chapters": [],
+    "text_fr": "Regarde un match en anglais. Les commentateurs répètent beaucoup, parfait pour l'oreille."
+  },
+  {
+    "id": "tip-english-subtitles-219",
+    "kind": "method",
+    "level": "A1",
+    "chapters": [],
+    "text_fr": "Quand tu te sens {prêt|prête}, mets les sous-titres en anglais. Tu verras l'écrit en même temps que le son."
+  },
+  {
+    "id": "tip-ask-help-220",
+    "kind": "method",
+    "level": "A1",
+    "chapters": [],
+    "text_fr": "Dis « Could you repeat that? » sans honte. Même les anglophones demandent de répéter."
+  },
+  {
+    "id": "tip-one-topic-221",
+    "kind": "method",
+    "level": "A1",
+    "chapters": [],
+    "text_fr": "Choisis un thème par semaine : la météo, le sport, une série. Tu vas apprendre les mots autour de lui."
+  },
+  {
+    "id": "tip-mistakes-log-222",
+    "kind": "method",
+    "level": "A1",
+    "chapters": [],
+    "text_fr": "Garde une liste de tes erreurs. Quand tu en reconnais une, tu ne la refais plus."
+  },
+  {
+    "id": "tip-daily-diary-223",
+    "kind": "method",
+    "level": "A2",
+    "chapters": [],
+    "text_fr": "Tiens un petit journal en anglais : trois lignes par jour suffisent. Écris comme tu parles."
+  },
+  {
+    "id": "tip-podcast-habit-224",
+    "kind": "method",
+    "level": "A2",
+    "chapters": [],
+    "text_fr": "Prends un podcast de 10 minutes sur un sujet que tu aimes. Tu retrouves les mêmes mots en boucle."
+  },
+  {
+    "id": "tip-speak-first-225",
+    "kind": "method",
+    "level": "A2",
+    "chapters": [],
+    "text_fr": "Parle d'abord, corrige après. Un anglais imparfait mais fluide est plus utile qu'un silence parfait."
+  },
+  {
+    "id": "tip-work-in-english-226",
+    "kind": "method",
+    "level": "B1",
+    "chapters": [],
+    "text_fr": "Mets tes notes de Bluebird Studio en anglais : titres, réponses de clients, idées. Tu t'entraînes sans y penser."
+  },
+  {
+    "id": "tip-listen-accents-227",
+    "kind": "method",
+    "level": "B1",
+    "chapters": [],
+    "text_fr": "Écoute plusieurs accents : new-yorkais, californien, britannique, indien. Tu seras moins {surpris|surprise} dans la vraie vie."
+  },
+  {
+    "id": "tip-think-in-english-228",
+    "kind": "method",
+    "level": "B2",
+    "chapters": [],
+    "text_fr": "Essaie de penser en anglais pendant dix minutes par jour. Tes phrases viennent plus vite ensuite."
+  },
+  {
+    "id": "tip-native-content-229",
+    "kind": "method",
+    "level": "B2",
+    "chapters": [],
+    "text_fr": "Passe aux contenus pour anglophones, pas pour apprenants : séries, YouTube, news. Ça dépasse les manuels."
+  },
+  {
+    "id": "tip-no-worries-230",
+    "kind": "expression",
+    "level": "A0",
+    "chapters": [
+      3
+    ],
+    "text_fr": "« No worries » veut dire « pas de souci ». Parfait pour répondre à un merci ou à des excuses."
+  },
+  {
+    "id": "tip-youre-welcome-231",
+    "kind": "expression",
+    "level": "A0",
+    "chapters": [
+      3
+    ],
+    "text_fr": "Pour répondre à thank you : « You're welcome », « No problem » ou « Sure ». Trois options, une seule règle : sois {chaleureux|chaleureuse}."
+  },
+  {
+    "id": "tip-sorry-what-232",
+    "kind": "expression",
+    "level": "A0",
+    "chapters": [
+      2
+    ],
+    "text_fr": "« Sorry, what? » est une façon polie de demander de répéter. Utilise-la sans gêne dès le jour 1."
+  },
+  {
+    "id": "tip-say-again-233",
+    "kind": "expression",
+    "level": "A0",
+    "chapters": [
+      2
+    ],
+    "text_fr": "« Can you say that again, please? » est l'une des phrases les plus utiles pour toi."
+  },
+  {
+    "id": "tip-slow-down-234",
+    "kind": "expression",
+    "level": "A0",
+    "chapters": [
+      2
+    ],
+    "text_fr": "« Slow down, please » te sauve quand quelqu'un parle trop vite. Dis-le avec un sourire."
+  },
+  {
+    "id": "tip-dont-understand-235",
+    "kind": "expression",
+    "level": "A0",
+    "chapters": [
+      2
+    ],
+    "text_fr": "Dis « I don't understand » franchement. On t'expliquera mieux, c'est la meilleure façon d'avancer."
+  },
+  {
+    "id": "tip-how-goes-236",
+    "kind": "expression",
+    "level": "A0",
+    "chapters": [
+      1
+    ],
+    "text_fr": "« How's it going? » veut dire « ça va ? ». On répond « Good, you? ». Pas besoin de raconter sa vie."
+  },
+  {
+    "id": "tip-whats-up-237",
+    "kind": "expression",
+    "level": "A0",
+    "chapters": [
+      1
+    ],
+    "text_fr": "« What's up? » est un salut familier. La réponse courante : « Not much », « Nothing much » ou « Hey »."
+  },
+  {
+    "id": "tip-see-you-238",
+    "kind": "expression",
+    "level": "A0",
+    "chapters": [
+      1
+    ],
+    "text_fr": "Pour dire au revoir, essaie « See you ! » ou « Take care ! ». Plus naturels que « Goodbye »."
+  },
+  {
+    "id": "tip-sounds-good-239",
+    "kind": "expression",
+    "level": "A0",
+    "chapters": [
+      6
+    ],
+    "text_fr": "« Sounds good » veut dire « ça marche ». À dire dès qu'on te propose quelque chose."
+  },
+  {
+    "id": "tip-for-here-240",
+    "kind": "expression",
+    "level": "A0",
+    "chapters": [
+      6
+    ],
+    "text_fr": "Dans un café, on te demande « For here or to go? ». « To go » veut dire à emporter."
+  },
+  {
+    "id": "tip-on-my-way-241",
+    "kind": "expression",
+    "level": "A1",
+    "chapters": [
+      8
+    ],
+    "text_fr": "« I'm on my way » veut dire « j'arrive ». Utile pour prévenir de ton retard."
+  },
+  {
+    "id": "tip-excuse-me-242",
+    "kind": "expression",
+    "level": "A1",
+    "chapters": [
+      9
+    ],
+    "text_fr": "« Excuse me » sert à attirer l'attention. « Sorry » sert à t'excuser. Ne les mélange pas."
+  },
+  {
+    "id": "tip-im-good-243",
+    "kind": "expression",
+    "level": "A1",
+    "chapters": [
+      11
+    ],
+    "text_fr": "« I'm good » veut dire « ça va, merci » ou « non merci ». Un mot, deux sens, selon le contexte."
+  },
+  {
+    "id": "tip-ill-have-244",
+    "kind": "expression",
+    "level": "A1",
+    "chapters": [
+      11
+    ],
+    "text_fr": "« I'll have... » est la phrase du restaurant. « I'll have the burger, please. » Court, poli, naturel."
+  },
+  {
+    "id": "tip-im-into-245",
+    "kind": "expression",
+    "level": "A1",
+    "chapters": [
+      15
+    ],
+    "text_fr": "« I'm into football » veut dire « j'adore le foot ». Plus naturel que « I like » à la longue."
+  },
+  {
+    "id": "tip-hang-out-246",
+    "kind": "expression",
+    "level": "A1",
+    "chapters": [
+      16
+    ],
+    "text_fr": "« Hang out » veut dire « traîner ensemble ». Dis « Want to hang out? » pour inviter un ami."
+  },
+  {
+    "id": "tip-im-down-247",
+    "kind": "expression",
+    "level": "A1",
+    "chapters": [
+      17
+    ],
+    "text_fr": "« I'm down » veut dire « je suis {partant|partante} ». C'est très courant chez les jeunes."
+  },
+  {
+    "id": "tip-grab-coffee-248",
+    "kind": "expression",
+    "level": "A1",
+    "chapters": [
+      17
+    ],
+    "text_fr": "« Let's grab a coffee » veut dire « allons prendre un café ». Le verbe grab est plus détendu que take."
+  },
+  {
+    "id": "tip-for-sure-249",
+    "kind": "expression",
+    "level": "A1",
+    "chapters": [
+      18
+    ],
+    "text_fr": "« For sure » veut dire « bien sûr » ou « carrément ». Beaucoup d'Américains l'utilisent à chaque phrase."
+  },
+  {
+    "id": "tip-my-bad-250",
+    "kind": "expression",
+    "level": "A1",
+    "chapters": [
+      18
+    ],
+    "text_fr": "« My bad » signifie « pardon, c'est ma faute ». Familier, parfait entre amis."
+  },
+  {
+    "id": "tip-no-big-deal-251",
+    "kind": "expression",
+    "level": "A1",
+    "chapters": [
+      18
+    ],
+    "text_fr": "« No big deal » veut dire « ce n'est pas grave ». Rassure la personne qui s'excuse."
+  },
+  {
+    "id": "tip-what-do-you-mean-252",
+    "kind": "expression",
+    "level": "A1",
+    "chapters": [
+      18
+    ],
+    "text_fr": "« What do you mean? » veut dire « que veux-tu dire ? ». Dis-le calmement, ce n'est pas agressif."
+  },
+  {
+    "id": "tip-could-repeat-253",
+    "kind": "expression",
+    "level": "A2",
+    "chapters": [
+      24
+    ],
+    "text_fr": "« Could you repeat that? » est plus poli que « What? ». Utile au téléphone."
+  },
+  {
+    "id": "tip-hold-on-254",
+    "kind": "expression",
+    "level": "A2",
+    "chapters": [
+      24
+    ],
+    "text_fr": "« Hold on » veut dire « attends un instant ». Utile au téléphone ou en discussion."
+  },
+  {
+    "id": "tip-im-not-sure-255",
+    "kind": "expression",
+    "level": "A2",
+    "chapters": [
+      24
+    ],
+    "text_fr": "« I'm not sure » te laisse le temps de réfléchir. Mieux que d'inventer une réponse."
+  },
+  {
+    "id": "tip-let-me-think-256",
+    "kind": "expression",
+    "level": "A2",
+    "chapters": [
+      28
+    ],
+    "text_fr": "« Let me think » est parfait pour gagner du temps. Dis-le et réfléchis tranquillement."
+  },
+  {
+    "id": "tip-catch-later-257",
+    "kind": "expression",
+    "level": "A2",
+    "chapters": [
+      29
+    ],
+    "text_fr": "« Catch you later » veut dire « à plus tard ». Familier, à dire entre amis."
+  },
+  {
+    "id": "tip-long-story-short-258",
+    "kind": "expression",
+    "level": "A2",
+    "chapters": [
+      30
+    ],
+    "text_fr": "« Long story short » veut dire « bref ». Ça te permet de conclure une histoire sans te perdre."
+  },
+  {
+    "id": "tip-fair-enough-259",
+    "kind": "expression",
+    "level": "A2",
+    "chapters": [
+      35
+    ],
+    "text_fr": "« Fair enough » veut dire « soit, c'est juste ». Utile pour accepter un avis sans être d'accord."
+  },
+  {
+    "id": "tip-good-point-260",
+    "kind": "expression",
+    "level": "A2",
+    "chapters": [
+      35
+    ],
+    "text_fr": "« Good point » ou « That makes sense » montrent que tu suis la discussion. Très utiles en classe."
+  },
+  {
+    "id": "tip-get-back-261",
+    "kind": "expression",
+    "level": "B1",
+    "chapters": [
+      32
+    ],
+    "text_fr": "« I'll get back to you » veut dire « je reviens vers vous ». Phrase clé avec un client."
+  },
+  {
+    "id": "tip-keep-posted-262",
+    "kind": "expression",
+    "level": "B1",
+    "chapters": [
+      32
+    ],
+    "text_fr": "« Keep me posted » veut dire « tiens-moi au courant ». Ça marche en pro comme entre amis."
+  },
+  {
+    "id": "tip-heads-up-263",
+    "kind": "expression",
+    "level": "B1",
+    "chapters": [
+      33
+    ],
+    "text_fr": "« Just a heads up » prévient d'une info : « Just a heads up, the site will be down tonight. »"
+  },
+  {
+    "id": "tip-its-a-deal-264",
+    "kind": "expression",
+    "level": "B1",
+    "chapters": [
+      34
+    ],
+    "text_fr": "« It's a deal » conclut une négociation. Simple, clair, professionnel."
+  },
+  {
+    "id": "tip-ballpark-265",
+    "kind": "expression",
+    "level": "B1",
+    "chapters": [
+      34
+    ],
+    "text_fr": "« A ballpark figure » est un prix approximatif. Pratique pour un devis : « What's the ballpark? »"
+  },
+  {
+    "id": "tip-touch-base-266",
+    "kind": "expression",
+    "level": "B1",
+    "chapters": [
+      41
+    ],
+    "text_fr": "« Let's touch base » veut dire « faisons le point ». Très fréquent dans les mails pro."
+  },
+  {
+    "id": "tip-looking-forward-267",
+    "kind": "expression",
+    "level": "B1",
+    "chapters": [
+      41
+    ],
+    "text_fr": "« I look forward to hearing from you » clôt un e-mail pro. Courtois et standard."
+  },
+  {
+    "id": "tip-to-sum-up-268",
+    "kind": "expression",
+    "level": "B1",
+    "chapters": [
+      42
+    ],
+    "text_fr": "« To sum up » prépare la conclusion d'une présentation. Les gens apprécient les phrases de transition."
+  },
+  {
+    "id": "tip-swamped-269",
+    "kind": "expression",
+    "level": "B1",
+    "chapters": [
+      39
+    ],
+    "text_fr": "« I'm swamped » veut dire « je suis {débordé|débordée} ». Tu l'entends dans plein de séries."
+  },
+  {
+    "id": "tip-beat-270",
+    "kind": "expression",
+    "level": "B1",
+    "chapters": [
+      39
+    ],
+    "text_fr": "« I'm beat » veut dire « je suis {crevé|crevée} ». Familier, très courant aux États-Unis."
+  },
+  {
+    "id": "tip-stoked-271",
+    "kind": "expression",
+    "level": "B1",
+    "chapters": [
+      40
+    ],
+    "text_fr": "« I'm stoked » veut dire « je suis hyper {content|contente} ». Très utilisé entre sportifs."
+  },
+  {
+    "id": "tip-couldnt-agree-272",
+    "kind": "expression",
+    "level": "B1",
+    "chapters": [
+      44
+    ],
+    "text_fr": "« I couldn't agree more » veut dire « je suis tout à fait d'accord ». Idéal dans un débat."
+  },
+  {
+    "id": "tip-break-leg-273",
+    "kind": "expression",
+    "level": "B2",
+    "chapters": [
+      48
+    ],
+    "text_fr": "« Break a leg » veut dire « bonne chance ». Dis-le avant un exposé ou un entretien."
+  },
+  {
+    "id": "tip-piece-cake-274",
+    "kind": "expression",
+    "level": "B2",
+    "chapters": [
+      48
+    ],
+    "text_fr": "« It's a piece of cake » veut dire « c'est facile comme tout ». Les idiomes rendent ton anglais plus vivant."
+  },
+  {
+    "id": "tip-tell-me-about-275",
+    "kind": "expression",
+    "level": "B2",
+    "chapters": [
+      45
+    ],
+    "text_fr": "« Tell me about yourself » ouvre presque tous les entretiens. Prépare une réponse de trente secondes."
+  },
+  {
+    "id": "tip-on-the-same-page-276",
+    "kind": "expression",
+    "level": "B2",
+    "chapters": [
+      49
+    ],
+    "text_fr": "« Let's get on the same page » veut dire « mettons-nous d'accord ». Très courant en réunion."
+  },
+  {
+    "id": "tip-you-are-muted-277",
+    "kind": "expression",
+    "level": "B2",
+    "chapters": [
+      50
+    ],
+    "text_fr": "« You're on mute » : à retenir pour les appels vidéo. Tout le monde l'a dit ou entendu un jour."
+  },
+  {
+    "id": "tip-once-upon-278",
+    "kind": "expression",
+    "level": "B2",
+    "chapters": [
+      46
+    ],
+    "text_fr": "Pour raconter, commence par « So, picture this... » ou « So there I was... ». Ça captive tout de suite."
+  },
+  {
+    "id": "tip-circle-back-279",
+    "kind": "expression",
+    "level": "B2",
+    "chapters": [
+      49
+    ],
+    "text_fr": "« Let's circle back to this » veut dire « on y revient plus tard ». Phrase classique en réunion."
+  },
+  {
+    "id": "tip-nice-meet-280",
+    "kind": "expression",
+    "level": "A0",
+    "chapters": [
+      1
+    ],
+    "text_fr": "« Nice to meet you » se dit en rencontrant quelqu'un. Ajoute « I'm {name} » juste après."
+  },
+  {
+    "id": "tip-can-i-have-281",
+    "kind": "expression",
+    "level": "A0",
+    "chapters": [
+      6
+    ],
+    "text_fr": "« Can I have a coffee, please? » est la phrase magique en café. Court, poli, efficace."
+  },
+  {
+    "id": "tip-excuse-pardon-282",
+    "kind": "expression",
+    "level": "A0",
+    "chapters": [
+      3
+    ],
+    "text_fr": "Pour dire « pardon » dans la foule, dis « Excuse me ». Pour t'excuser d'une bêtise : « Sorry »."
+  },
+  {
+    "id": "tip-how-much-283",
+    "kind": "expression",
+    "level": "A0",
+    "chapters": [
+      4
+    ],
+    "text_fr": "« How much is it? » veut dire « c'est combien ? ». Tu t'en serviras tous les jours."
+  }
+]

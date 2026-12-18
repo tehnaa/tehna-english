@@ -1,0 +1,1683 @@
+{
+  "number": 1,
+  "level": "A0",
+  "title_fr": "Salut !",
+  "title_en": "Hello!",
+  "can_do_fr": "Je sais me présenter",
+  "vocab": [
+    "be",
+    "I",
+    "you",
+    "to",
+    "from",
+    "where",
+    "how",
+    "good",
+    "nice",
+    "meet",
+    "too",
+    "name",
+    "here",
+    "cool",
+    "come",
+    "welcome",
+    "party",
+    "house",
+    "new",
+    "friend",
+    "and",
+    "at",
+    "year"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Jess",
+        "persona_id": "jess",
+        "voice": "af_heart"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Jess",
+        "en": "Hi! I'm Jess.",
+        "fr": "Salut ! Moi, c'est Jess."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Hi, I'm {name}. Nice to meet you.",
+        "fr": "Salut, moi c'est {name}. {Enchanté|Enchantée}."
+      },
+      {
+        "speaker": "Jess",
+        "en": "Nice to meet you too! Where are you from?",
+        "fr": "Enchantée aussi ! Tu viens d'où ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "I'm from France. I'm here for a year.",
+        "fr": "Je viens de France. Je suis là pour un an."
+      },
+      {
+        "speaker": "Jess",
+        "en": "Cool! Welcome to New York!",
+        "fr": "Cool ! Bienvenue à New York !"
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} is from France.",
+      "statement_fr": "{name} vient de France.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Nice to meet you too!",
+      "question_fr": "Que dit Jess ?",
+      "choices_fr": [
+        "Au revoir !",
+        "Merci beaucoup !",
+        "Enchantée aussi !"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} is here for a month.",
+      "statement_fr": "{name} est là pour un mois.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Where are you from?",
+      "question_fr": "Que demande Jess ?",
+      "choices_fr": [
+        "Tu viens d'où ?",
+        "Tu t'appelles comment ?",
+        "Tu as quel âge ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess says, Welcome to New York!",
+      "statement_fr": "Jess dit : Bienvenue à New York !",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm here for a year.",
+      "choices_fr": [
+        "Je viens de New York.",
+        "Je suis là pour un an.",
+        "Je suis là pour un jour."
+      ],
+      "answer": 1
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "Her name is Jess.",
+      "statement_fr": "Elle s'appelle Jess.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Hi, I'm {name}. Nice to meet you.",
+      "question_fr": "Que dit {name} ?",
+      "choices_fr": [
+        "Salut, moi c'est Jess. Enchantée.",
+        "Salut, moi c'est {name}. {Enchanté|Enchantée}.",
+        "Bonjour, je viens de France."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} is from Spain.",
+      "statement_fr": "{name} vient d'Espagne.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} is here for a year.",
+      "statement_fr": "{name} est là pour un an.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Nice to meet you too! Where are you from?",
+      "question_fr": "Que dit Jess ?",
+      "choices_fr": [
+        "Salut ! Tu vas bien ?",
+        "Enchantée ! Tu t'appelles comment ?",
+        "Enchantée aussi ! Tu viens d'où ?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} says hi first.",
+      "statement_fr": "{name} dit salut en premier.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess asks, Where are you from?",
+      "statement_fr": "Jess demande : Tu viens d'où ?",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} is from New York.",
+      "statement_fr": "{name} vient de New York.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Welcome to New York!",
+      "question_fr": "Que dit Jess à la fin ?",
+      "choices_fr": [
+        "Bienvenue à New York !",
+        "Tu viens de New York ?",
+        "Tu aimes New York ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess says hi first.",
+      "statement_fr": "Jess dit salut en premier.",
+      "answer": true
+    }
+  ],
+  "chunks": [
+    {
+      "en": "Hello, my name is {name}.",
+      "fr": "Bonjour, je m'appelle {name}.",
+      "note_fr": "Tu la connais déjà ! C'est ton point de départ."
+    },
+    {
+      "en": "Hi, I'm {name}.",
+      "fr": "Salut, moi c'est {name}.",
+      "note_fr": "I'm veut dire « je suis ». C'est la version courte, celle qu'on entend partout."
+    },
+    {
+      "en": "Nice to meet you.",
+      "fr": "{Enchanté|Enchantée}.",
+      "note_fr": "À la lettre : agréable de te rencontrer. Ça marche pour un garçon comme pour une fille."
+    },
+    {
+      "en": "Nice to meet you too.",
+      "fr": "{Enchanté|Enchantée} aussi.",
+      "note_fr": "On te dit Nice to meet you? Ajoute too (aussi) et c'est réglé."
+    },
+    {
+      "en": "Where are you from?",
+      "fr": "Tu viens d'où ?",
+      "note_fr": "À New York, on te posera cette question souvent. Prépare ta réponse !"
+    },
+    {
+      "en": "I'm from France.",
+      "fr": "Je viens de France.",
+      "note_fr": "Tu peux remplacer France par ton pays ou ta ville."
+    },
+    {
+      "en": "I'm here for a year.",
+      "fr": "Je suis là pour un an.",
+      "note_fr": "Tu passes un an à New York ? Cette phrase le dit. For a year, c'est « pour un an »."
+    },
+    {
+      "en": "Welcome to New York!",
+      "fr": "Bienvenue à New York !",
+      "note_fr": "Tu vas l'entendre souvent. Souris, c'est gentil."
+    },
+    {
+      "en": "How are you?",
+      "fr": "Comment ça va ?",
+      "note_fr": "Personne n'attend une longue réponse. Un petit I'm good suffit."
+    },
+    {
+      "en": "I'm good.",
+      "fr": "Ça va bien.",
+      "note_fr": "Pour renvoyer la question, ajoute And you? (et toi ?)."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Hello, my name is {name}.",
+          "fr": "Bonjour, je m'appelle {name}."
+        },
+        {
+          "en": "Hi, I'm {name}.",
+          "fr": "Salut, moi c'est {name}."
+        },
+        {
+          "en": "Nice to meet you.",
+          "fr": "{Enchanté|Enchantée}."
+        },
+        {
+          "en": "Where are you from?",
+          "fr": "Tu viens d'où ?"
+        }
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Hello, my name is {name}.",
+      "choices_fr": [
+        "Bonjour, je viens de France.",
+        "Bonjour, comment ça va ?",
+        "Bonjour, je m'appelle {name}."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Hi, I'm {name}.",
+      "text_fr": "Salut, moi c'est {name}."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "{Enchanté|Enchantée}.",
+      "choices_en": [
+        "Welcome to New York!",
+        "How are you?",
+        "Nice to meet you."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : salut, moi c'est {name}.",
+      "accepted_en": [
+        "Hi, I'm {name}.",
+        "Hi, I am {name}.",
+        "Hello, I'm {name}.",
+        "Hi! I'm {name}.",
+        "Hello, my name is {name}.",
+        "Hi, my name is {name}.",
+        "I'm {name}."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Where are you from?",
+      "question_fr": "Que te demande Jess ?",
+      "choices_fr": [
+        "Comment ça va ?",
+        "Tu viens d'où ?",
+        "Tu t'appelles comment ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Nice to meet you.",
+      "text_fr": "{Enchanté|Enchantée}."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Jess te dit Nice to meet you. Réponds : {enchanté|enchantée} aussi.",
+      "accepted_en": [
+        "Nice to meet you too.",
+        "Nice to meet you too!",
+        "Nice to meet you.",
+        "Nice to meet you!",
+        "You too."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je viens de France.",
+      "choices_en": [
+        "I'm from France.",
+        "I'm of France.",
+        "I'm in France."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I'm from France.",
+      "text_fr": "Je viens de France."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm here for a year.",
+      "choices_fr": [
+        "Je suis là pour un an.",
+        "Je viens de New York.",
+        "Je suis là pour un mois."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je viens de France.",
+      "accepted_en": [
+        "I'm from France.",
+        "I am from France.",
+        "From France."
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je suis là pour un an.",
+      "accepted_en": [
+        "I'm here for a year.",
+        "I am here for a year.",
+        "I'm here for one year."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Bienvenue à New York !",
+      "choices_en": [
+        "Where is New York?",
+        "Welcome to New York!",
+        "A year in New York!"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "How are you?",
+      "choices_fr": [
+        "Tu viens d'où ?",
+        "Comment tu t'appelles ?",
+        "Comment ça va ?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Jess te demande How are you? Réponds : ça va bien.",
+      "accepted_en": [
+        "I'm good.",
+        "I am good.",
+        "I'm good!",
+        "Good.",
+        "Good!",
+        "I'm good, and you?",
+        "I'm good. And you?"
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "How are you?",
+      "text_fr": "Comment ça va ?"
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "I'm from France.",
+          "fr": "Je viens de France."
+        },
+        {
+          "en": "I'm here for a year.",
+          "fr": "Je suis là pour un an."
+        },
+        {
+          "en": "Welcome to New York!",
+          "fr": "Bienvenue à New York !"
+        },
+        {
+          "en": "How are you?",
+          "fr": "Comment ça va ?"
+        },
+        {
+          "en": "I'm good.",
+          "fr": "Ça va bien."
+        }
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ça va bien.",
+      "choices_en": [
+        "I'm good.",
+        "I'm {name}.",
+        "Nice to meet you too."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : {enchanté|enchantée}.",
+      "accepted_en": [
+        "Nice to meet you.",
+        "Nice to meet you!",
+        "Nice to meet you too."
+      ]
+    }
+  ],
+  "pattern": {
+    "title_fr": "Parler de toi avec I'm",
+    "explain_fr": "I'm veut dire « je suis ». Tu peux le suivre de ton prénom (I'm {name}), de from + un pays (I'm from France) ou d'un petit mot comme good (I'm good).",
+    "examples": [
+      {
+        "en": "I'm {name}.",
+        "fr": "Moi, c'est {name}."
+      },
+      {
+        "en": "I'm from France.",
+        "fr": "Je viens de France."
+      },
+      {
+        "en": "I'm from Belgium.",
+        "fr": "Je viens de Belgique."
+      },
+      {
+        "en": "I'm here for a year.",
+        "fr": "Je suis là pour un an."
+      },
+      {
+        "en": "I'm good.",
+        "fr": "Ça va bien."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Moi, c'est {name}.",
+      "answer_en": "I'm {name}."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I'm from France.",
+      "gap": "from",
+      "choices_en": [
+        "from",
+        "to",
+        "in"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : moi, c'est {name}.",
+      "accepted_en": [
+        "I'm {name}.",
+        "I am {name}.",
+        "Hi, I'm {name}.",
+        "My name is {name}."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je viens de Belgique.",
+      "choices_en": [
+        "I'm Belgium.",
+        "I'm from Belgium.",
+        "I'm to Belgium."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je viens de France.",
+      "answer_en": "I'm from France."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I from France.",
+      "choices_en": [
+        "I'm from France.",
+        "I'm France.",
+        "I is from France."
+      ],
+      "answer": 0,
+      "explain_fr": "Il manque le petit verbe : I'm, c'est « je suis ». Sans lui, la phrase est cassée."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Hi, I'm {name}.",
+      "gap": "I'm",
+      "choices_en": [
+        "my",
+        "me",
+        "I'm"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je viens d'Espagne.",
+      "accepted_en": [
+        "I'm from Spain.",
+        "I am from Spain."
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je suis là pour un an.",
+      "answer_en": "I'm here for a year."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis là pour un an.",
+      "choices_en": [
+        "I'm here for a year.",
+        "I'm here during one year.",
+        "I'm here to a year."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I'm here for a year.",
+      "gap": "for",
+      "choices_en": [
+        "to",
+        "from",
+        "for"
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Hi, my {name}.",
+      "choices_en": [
+        "Hi, me {name}.",
+        "Hi, I'm {name}.",
+        "Hi, I {name}."
+      ],
+      "answer": 1,
+      "explain_fr": "My veut dire « mon, ma ». Pour dire « moi, c'est… », il faut I'm."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu viens de Belgique.",
+      "accepted_en": [
+        "I'm from Belgium.",
+        "I am from Belgium."
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Salut, moi c'est Jess.",
+      "answer_en": "Hi, I'm Jess."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Salut, moi c'est Jess.",
+      "choices_en": [
+        "Hi, I'm Jess.",
+        "Hi, I'm from Jess.",
+        "Hi, you're Jess."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Nice to meet you.",
+      "gap": "meet",
+      "choices_en": [
+        "see",
+        "meet",
+        "make"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Imagine que tu es Jess. Dis : moi, c'est Jess.",
+      "accepted_en": [
+        "I'm Jess.",
+        "I am Jess.",
+        "Hi, I'm Jess.",
+        "My name is Jess."
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je viens de Belgique.",
+      "answer_en": "I'm from Belgium."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm at New York.",
+      "choices_en": [
+        "I'm in New York.",
+        "I'm on New York.",
+        "I in New York."
+      ],
+      "answer": 0,
+      "explain_fr": "Pour une ville, on dit in : in New York, in Paris. At ne marche pas ici."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je viens d'Italie.",
+      "choices_en": [
+        "I'm Italy.",
+        "I'm from Italy.",
+        "I'm in Italy."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Where are you from?",
+      "gap": "Where",
+      "choices_en": [
+        "Who",
+        "How",
+        "Where"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que ça va bien.",
+      "accepted_en": [
+        "I'm good.",
+        "I am good.",
+        "Good."
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm from the France.",
+      "choices_en": [
+        "I'm from of France.",
+        "I'm of the France.",
+        "I'm from France."
+      ],
+      "answer": 2,
+      "explain_fr": "Devant un nom de pays, on n'ajoute pas the. On dit juste from France."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Ça va bien.",
+      "answer_en": "I'm good."
+    }
+  ],
+  "sound": {
+    "contrast_id": "h",
+    "tip_fr": "En anglais, le h se prononce : c'est un petit souffle, comme quand tu fais de la buée sur une vitre. Sans souffle, hi devient « aïe » et hello devient « ello ».",
+    "words": [
+      "hello",
+      "hi",
+      "hey",
+      "how",
+      "house",
+      "here"
+    ],
+    "sentences": [
+      "Hello! How are you?",
+      "Hi, I'm {name}.",
+      "Hello, my name is {name}.",
+      "Party at my house Saturday!"
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "Nice to meet you.",
+      "natural": "Nice to meetcha.",
+      "tip_fr": "Meet et you se collent : ça donne « mi-tcha ». C'est comme ça que tu l'entendras."
+    },
+    {
+      "careful": "How are you?",
+      "natural": "Howarya?",
+      "tip_fr": "Tout est collé en un seul mot : « haou-eur-ya ». Réponds simplement I'm good."
+    },
+    {
+      "careful": "Where are you from?",
+      "natural": "Where ya from?",
+      "tip_fr": "Are you devient ya, très vite. Ne te laisse pas surprendre."
+    },
+    {
+      "careful": "I'm here for a year.",
+      "natural": "I'm here fer a year.",
+      "tip_fr": "Le petit mot for devient faible : on entend « feur », collé à a. C'est normal, tout le monde parle comme ça."
+    },
+    {
+      "careful": "I'm good, and you?",
+      "natural": "Good, you?",
+      "tip_fr": "En vrai, on raccourcit : plus de I'm, plus de and. Good, you? suffit."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Quelqu'un te dit Hi! Tu réponds quoi ?",
+      "accepted_en": [
+        "Hi!",
+        "Hello!",
+        "Hey!",
+        "Hi, how are you?",
+        "Hello, how are you?"
+      ]
+    },
+    {
+      "prompt_fr": "Jess te dit Hi, I'm Jess. Présente-toi à ton tour.",
+      "accepted_en": [
+        "Hi, I'm {name}.",
+        "Hello, I'm {name}.",
+        "Hi! I'm {name}.",
+        "Hello, my name is {name}.",
+        "Hi, my name is {name}.",
+        "I'm {name}."
+      ]
+    },
+    {
+      "prompt_fr": "Jess te dit Nice to meet you. Réponds-lui.",
+      "accepted_en": [
+        "Nice to meet you too.",
+        "Nice to meet you too!",
+        "Nice to meet you.",
+        "Nice to meet you!",
+        "You too."
+      ]
+    },
+    {
+      "prompt_fr": "Jess te demande Where are you from? Réponds.",
+      "accepted_en": [
+        "I'm from France.",
+        "I am from France.",
+        "From France.",
+        "France."
+      ]
+    },
+    {
+      "prompt_fr": "Jess te demande How are you? Tu vas bien.",
+      "accepted_en": [
+        "I'm good.",
+        "I'm good!",
+        "Good!",
+        "Good.",
+        "I'm good, and you?",
+        "Good, and you?",
+        "I'm fine.",
+        "I'm great."
+      ]
+    },
+    {
+      "prompt_fr": "Dis à Jess que tu es là pour un an.",
+      "accepted_en": [
+        "I'm here for a year.",
+        "I am here for a year.",
+        "I'm here for a year!",
+        "I'm here for one year.",
+        "A year in New York!"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir d'où vient Jess. Pose-lui la question.",
+      "accepted_en": [
+        "Where are you from?",
+        "Where are you from, Jess?",
+        "And you? Where are you from?",
+        "Where're you from?",
+        "Where you from?"
+      ]
+    },
+    {
+      "prompt_fr": "Jess te dit Welcome to New York! Remercie-la (thank you).",
+      "accepted_en": [
+        "Thank you!",
+        "Thanks!",
+        "Thanks a lot!",
+        "Thank you, Jess!",
+        "Thank you."
+      ]
+    },
+    {
+      "prompt_fr": "Jess te demande How are you? Réponds et renvoie-lui la question.",
+      "accepted_en": [
+        "I'm good, and you?",
+        "Good, and you?",
+        "I'm good. And you?",
+        "Good, you?",
+        "I'm good! And you?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu rencontres quelqu'un. Dis ton prénom, puis que tu es {content|contente} de le rencontrer.",
+      "accepted_en": [
+        "Hi, I'm {name}. Nice to meet you.",
+        "Hello, I'm {name}. Nice to meet you.",
+        "Hi! I'm {name}. Nice to meet you!",
+        "I'm {name}. Nice to meet you.",
+        "Hello, my name is {name}. Nice to meet you."
+      ]
+    },
+    {
+      "prompt_fr": "Dis ton prénom avec la phrase que tu connais déjà.",
+      "accepted_en": [
+        "Hello, my name is {name}.",
+        "Hi, my name is {name}.",
+        "Hello, I'm {name}.",
+        "Hi, I'm {name}."
+      ]
+    },
+    {
+      "prompt_fr": "Jess te dit Are you new here? (Tu es {nouveau|nouvelle} ici ?) Dis oui, et que tu es là pour un an.",
+      "accepted_en": [
+        "Yes! I'm here for a year.",
+        "Yes, I'm here for a year.",
+        "I'm here for a year.",
+        "Yes! For a year.",
+        "Yes! A year in New York!",
+        "Yes, I'm new here."
+      ]
+    }
+  ],
+  "dictation": [
+    "Hello, my name is {name}.",
+    "Hi, I'm {name}.",
+    "Nice to meet you.",
+    "Nice to meet you too.",
+    "Where are you from?",
+    "I'm from France.",
+    "I'm here for a year.",
+    "Welcome to New York!",
+    "How are you?",
+    "I'm good, and you?",
+    "Hi! I'm Jess.",
+    "Party at my house Saturday!"
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "jess",
+      "text_en": "Hi {name}! It's Jess. Welcome to New York! I'm good. How are you?",
+      "text_fr": "Salut {name} ! C'est Jess. Bienvenue à New York ! Moi, ça va bien. Et toi, comment ça va ?",
+      "expected_keywords": [
+        "good",
+        "fine",
+        "great",
+        "okay",
+        "well",
+        "thanks",
+        "happy"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}! Jess again. My friends say hi! Where are you from?",
+      "text_fr": "Hé {name} ! C'est encore Jess. Mes amis te disent salut ! Tu viens d'où ?",
+      "expected_keywords": [
+        "from",
+        "France",
+        "Paris",
+        "Algeria",
+        "Morocco",
+        "Tunisia",
+        "french"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hello {name}! It's Jess. Are you here for a year? Yes or no?",
+      "text_fr": "Salut {name} ! C'est Jess. Tu es là pour un an ? Oui ou non ?",
+      "expected_keywords": [
+        "yes",
+        "no",
+        "year",
+        "York",
+        "study",
+        "live",
+        "work"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "message",
+    "text_en": "Hi {name}! It's Jess.\nHow are you? I'm good!\nParty at my house Saturday!\n8 pm. Can you come?\nWelcome to New York!",
+    "text_fr": "Salut {name} ! C'est Jess.\nComment ça va ? Moi, ça va bien !\nFête chez moi samedi !\n20 h. Tu peux venir ?\nBienvenue à New York !",
+    "questions": [
+      {
+        "type": "true_false_audio",
+        "statement_en": "The message is from Jess.",
+        "statement_fr": "Le message vient de Jess.",
+        "answer": true
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "Party at my house Saturday!",
+        "question_fr": "C'est où, la fête ?",
+        "choices_fr": [
+          "Au café",
+          "Chez Jess",
+          "À l'école"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The party is on Saturday.",
+        "statement_fr": "La fête est samedi.",
+        "answer": true
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "8 pm.",
+        "question_fr": "À quelle heure est la fête ?",
+        "choices_fr": [
+          "À 8 h du matin",
+          "À 18 h",
+          "À 20 h"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Jess says, Welcome to Paris.",
+        "statement_fr": "Jess dit : Bienvenue à Paris.",
+        "answer": false
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Tu peux venir ?",
+        "choices_en": [
+          "Where are you from?",
+          "Can you come?",
+          "How are you?"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Jess is good.",
+        "statement_fr": "Jess va bien.",
+        "answer": true
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "How are you?",
+        "question_fr": "Que demande Jess dans son message ?",
+        "choices_fr": [
+          "Comment ça va ?",
+          "Tu viens d'où ?",
+          "Tu es {nouveau|nouvelle} ici ?"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "jess",
+    "scenario_en": "It's a student party in New York. Jess is a friendly student. {name} is new in town and is spending a year in New York. They meet for the first time.",
+    "tutor_goal_en": "Play Jess, a friendly student. Use very short sentences. Six words or less. Say hi first. Then ask where {name} is from. Praise every try. Repeat slowly if {name} is stuck.",
+    "learner_goal_fr": "Présente-toi à Jess : ton prénom, ton pays, et dis que tu es là pour un an.",
+    "success_criteria": [
+      "{name} said {his|her} name.",
+      "{name} said {he|she} is from France.",
+      "{name} said {he|she} is here for a year.",
+      "{name} answered How are you."
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hi! I'm Jess.",
+        "tutor_fr": "Salut ! Moi, c'est Jess.",
+        "learner_en": "Hi, I'm {name}.",
+        "learner_fr": "Salut, moi c'est {name}.",
+        "accepted_en": [
+          "Hi, I'm {name}.",
+          "Hi, I am {name}.",
+          "Hello, I'm {name}.",
+          "Hi! I'm {name}.",
+          "Hello, my name is {name}.",
+          "Hi, my name is {name}.",
+          "I'm {name}."
+        ]
+      },
+      {
+        "tutor_en": "Nice to meet you!",
+        "tutor_fr": "Enchantée !",
+        "learner_en": "Nice to meet you too.",
+        "learner_fr": "{Enchanté|Enchantée} aussi.",
+        "accepted_en": [
+          "Nice to meet you too.",
+          "Nice to meet you too!",
+          "Nice to meet you.",
+          "Nice to meet you!",
+          "You too."
+        ]
+      },
+      {
+        "tutor_en": "Where are you from?",
+        "tutor_fr": "Tu viens d'où ?",
+        "learner_en": "I'm from France.",
+        "learner_fr": "Je viens de France.",
+        "accepted_en": [
+          "I'm from France.",
+          "I am from France.",
+          "From France.",
+          "France."
+        ]
+      },
+      {
+        "tutor_en": "Cool! Are you new here?",
+        "tutor_fr": "Cool ! Tu es {nouveau|nouvelle} ici ?",
+        "learner_en": "Yes! I'm here for a year.",
+        "learner_fr": "Oui ! Je suis là pour un an.",
+        "accepted_en": [
+          "Yes! I'm here for a year.",
+          "Yes, I'm here for a year.",
+          "I'm here for a year.",
+          "I am here for a year.",
+          "Yes! For a year."
+        ]
+      },
+      {
+        "tutor_en": "Welcome to New York! How are you?",
+        "tutor_fr": "Bienvenue à New York ! Comment ça va ?",
+        "learner_en": "I'm good, and you?",
+        "learner_fr": "Ça va bien, et toi ?",
+        "accepted_en": [
+          "I'm good, and you?",
+          "I'm good. And you?",
+          "Good, and you?",
+          "Good, you?",
+          "I'm good!",
+          "I'm good."
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hey! How are you?",
+        "tutor_fr": "Hé ! Comment ça va ?",
+        "hint_fr": "Dis que ça va bien. Tu peux renvoyer la question.",
+        "accepted_en": [
+          "I'm good.",
+          "I'm good!",
+          "I'm good, and you?",
+          "Good, and you?",
+          "Good, you?",
+          "Good!"
+        ]
+      },
+      {
+        "tutor_en": "I'm good! I'm Jess.",
+        "tutor_fr": "Ça va ! Moi, c'est Jess.",
+        "hint_fr": "Dis salut et ton prénom.",
+        "accepted_en": [
+          "Hi, I'm {name}.",
+          "Hello, I'm {name}.",
+          "Hi! I'm {name}.",
+          "I'm {name}.",
+          "Hello, my name is {name}.",
+          "Hi, my name is {name}."
+        ]
+      },
+      {
+        "tutor_en": "Nice to meet you, {name}!",
+        "tutor_fr": "Enchantée, {name} !",
+        "hint_fr": "Dis {enchanté|enchantée} aussi.",
+        "accepted_en": [
+          "Nice to meet you too.",
+          "Nice to meet you too!",
+          "Nice to meet you.",
+          "Nice to meet you!",
+          "You too."
+        ]
+      },
+      {
+        "tutor_en": "Where are you from?",
+        "tutor_fr": "Tu viens d'où ?",
+        "hint_fr": "Dis que tu viens de France.",
+        "accepted_en": [
+          "I'm from France.",
+          "I am from France.",
+          "From France.",
+          "France."
+        ]
+      },
+      {
+        "tutor_en": "Cool! Are you new here?",
+        "tutor_fr": "Cool ! Tu es {nouveau|nouvelle} ici ?",
+        "hint_fr": "Dis oui, et que tu es là pour un an.",
+        "accepted_en": [
+          "Yes! I'm here for a year.",
+          "Yes, I'm here for a year.",
+          "I'm here for a year.",
+          "I am here for a year.",
+          "Yes! For a year."
+        ]
+      },
+      {
+        "tutor_en": "Welcome to New York!",
+        "tutor_fr": "Bienvenue à New York !",
+        "hint_fr": "Remercie Jess. Tu connais sûrement ce mot : merci.",
+        "accepted_en": [
+          "Thank you!",
+          "Thanks!",
+          "Thanks a lot!",
+          "Thank you.",
+          "Thanks."
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "I call me {name}.",
+      "right": "My name is {name}.",
+      "explain_fr": "En français, on dit « je m'appelle ». Copié mot à mot, ça donne « j'appelle moi ». En anglais, dis My name is… ou plus court : I'm {name}."
+    },
+    {
+      "wrong": "I am of France.",
+      "right": "I'm from France.",
+      "explain_fr": "Pour dire d'où tu viens, « de » devient from, pas of."
+    },
+    {
+      "wrong": "I'm here during one year.",
+      "right": "I'm here for a year.",
+      "explain_fr": "Pour dire combien de temps, on dit for : for a year. During one year, c'est du mot à mot de « pendant un an »."
+    },
+    {
+      "wrong": "Where you are from?",
+      "right": "Where are you from?",
+      "explain_fr": "La question suit toujours le même ordre : Where, are, you, from. Ne mets pas you avant are."
+    },
+    {
+      "wrong": "Enchanted to meet you.",
+      "right": "Nice to meet you.",
+      "explain_fr": "Enchanted existe, mais ça fait conte de fées. Pour dire « enchanté », on dit Nice to meet you."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I call me {name}.",
+      "choices_en": [
+        "My name is {name}.",
+        "I call {name} me.",
+        "Me call {name}."
+      ],
+      "answer": 0,
+      "explain_fr": "On ne copie pas « je m'appelle ». Dis My name is {name} ou I'm {name}."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je m'appelle {name}.",
+      "choices_en": [
+        "I call me {name}.",
+        "I'm called me {name}.",
+        "My name is {name}."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I am of France.",
+      "choices_en": [
+        "I'm of France.",
+        "I from France.",
+        "I'm from France."
+      ],
+      "answer": 2,
+      "explain_fr": "Pour l'origine, on utilise from. Of ne marche pas ici."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "nice",
+      "choices_fr": [
+        "la ville de Nice",
+        "sympa, agréable",
+        "méchant"
+      ],
+      "answer": 1,
+      "explain_fr": "Nice se dit « naïce » et veut dire sympa, agréable. Rien à voir avec la ville de Nice !"
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm here during one year.",
+      "choices_en": [
+        "I'm here for a year.",
+        "I'm here on one year.",
+        "I here for a year."
+      ],
+      "answer": 0,
+      "explain_fr": "Pour une durée, c'est for : for a year. Pas during."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu viens d'où ?",
+      "choices_en": [
+        "Where you are from?",
+        "Where are you from?",
+        "From where you are?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Where you are from?",
+      "choices_en": [
+        "Where you from are?",
+        "Where from are you?",
+        "Where are you from?"
+      ],
+      "answer": 2,
+      "explain_fr": "L'ordre est Where, are, you, from. Retiens-le comme une petite chanson."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "party",
+      "choices_fr": [
+        "un parti politique",
+        "un départ",
+        "une fête"
+      ],
+      "answer": 2,
+      "explain_fr": "Dans Party at my house, party veut dire fête. Pas de politique ici, juste de la musique !"
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Enchanted to meet you.",
+      "choices_en": [
+        "Enchant to meet you.",
+        "Nice to meet you.",
+        "Nice meet you."
+      ],
+      "answer": 1,
+      "explain_fr": "Pour dire « enchanté », la phrase toute faite est Nice to meet you."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "{Enchanté|Enchantée}.",
+      "choices_en": [
+        "Nice to meet you.",
+        "Enchanted.",
+        "Enchant."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je viens de France.",
+      "choices_en": [
+        "I'm of France.",
+        "I'm from France.",
+        "I'm France."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "My name {name}.",
+      "choices_en": [
+        "My name is {name}.",
+        "My name are {name}.",
+        "My names is {name}."
+      ],
+      "answer": 0,
+      "explain_fr": "Il faut le petit verbe is entre My name et {name}."
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Présente-toi à Jess : ton prénom, ton pays, New York.",
+    "durations_s": [
+      45,
+      30,
+      20
+    ],
+    "sentences": [
+      "Hi, I'm {name}.",
+      "Hi, I'm {name}. I'm from France.",
+      "I'm from France. I'm here for a year.",
+      "Hi, I'm {name}. I'm from France. I'm here for a year.",
+      "Hi, I'm {name}. Nice to meet you. I'm from France. I'm here for a year."
+    ]
+  },
+  "boss": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Nice to meet you too.",
+      "choices_fr": [
+        "À demain !",
+        "Bienvenue !",
+        "{Enchanté|Enchantée} aussi."
+      ],
+      "answer": 2,
+      "part": "listening"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : salut, moi c'est {name}.",
+      "accepted_en": [
+        "Hi, I'm {name}.",
+        "Hi, I am {name}.",
+        "Hello, I'm {name}.",
+        "Hi! I'm {name}.",
+        "Hello, my name is {name}.",
+        "Hi, my name is {name}.",
+        "I'm {name}."
+      ],
+      "part": "speaking"
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Hello",
+          "fr": "Bonjour"
+        },
+        {
+          "en": "Hi",
+          "fr": "Salut"
+        },
+        {
+          "en": "Where",
+          "fr": "Où"
+        },
+        {
+          "en": "How",
+          "fr": "Comment"
+        },
+        {
+          "en": "Welcome",
+          "fr": "Bienvenue"
+        }
+      ],
+      "part": "words"
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je viens de France.",
+      "answer_en": "I'm from France.",
+      "part": "structures"
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} says, I'm from Spain.",
+      "statement_fr": "{name} dit : Je viens d'Espagne.",
+      "answer": false,
+      "part": "listening"
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Hello, my name is {name}.",
+      "text_fr": "Bonjour, je m'appelle {name}.",
+      "part": "speaking"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Comment ça va ?",
+      "choices_en": [
+        "Who are you?",
+        "How are you?",
+        "Where are you?"
+      ],
+      "answer": 1,
+      "part": "words"
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je suis là pour un an.",
+      "answer_en": "I'm here for a year.",
+      "part": "structures"
+    },
+    {
+      "type": "type_what_you_hear",
+      "audio_en": "I'm here for a year.",
+      "part": "listening"
+    },
+    {
+      "type": "situation_response",
+      "situation_fr": "Jess te dit Nice to meet you. Réponds-lui.",
+      "accepted_en": [
+        "Nice to meet you too.",
+        "Nice to meet you too!",
+        "Nice to meet you.",
+        "Nice to meet you!",
+        "You too."
+      ],
+      "part": "speaking"
+    },
+    {
+      "type": "false_friend",
+      "word_en": "nice",
+      "choices_fr": [
+        "méchant",
+        "sympa, agréable",
+        "la ville de Nice"
+      ],
+      "answer": 1,
+      "explain_fr": "Nice se dit « naïce » et veut dire sympa, agréable. Rien à voir avec la ville de Nice !",
+      "part": "words"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I'm from France.",
+      "gap": "from",
+      "choices_en": [
+        "from",
+        "to",
+        "in"
+      ],
+      "part": "structures"
+    },
+    {
+      "type": "minimal_pair",
+      "contrast_id": "h",
+      "heard": "hat",
+      "other": "at",
+      "part": "listening"
+    },
+    {
+      "type": "situation_response",
+      "situation_fr": "Jess te demande Where are you from? Réponds.",
+      "accepted_en": [
+        "I'm from France.",
+        "I am from France.",
+        "From France.",
+        "France."
+      ],
+      "part": "speaking"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Cool!",
+      "choices_fr": [
+        "Super !",
+        "Merci !",
+        "Bonjour !"
+      ],
+      "answer": 0,
+      "part": "words"
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I from France.",
+      "choices_en": [
+        "I'm France.",
+        "I is from France.",
+        "I'm from France."
+      ],
+      "answer": 2,
+      "explain_fr": "Il manque I'm devant from France.",
+      "part": "structures"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "How are you?",
+      "gap": "How",
+      "choices_en": [
+        "Now",
+        "How",
+        "Who"
+      ],
+      "part": "listening"
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I'm here for a year.",
+      "text_fr": "Je suis là pour un an.",
+      "part": "speaking"
+    },
+    {
+      "type": "false_friend",
+      "word_en": "party",
+      "choices_fr": [
+        "une fête",
+        "un parti politique",
+        "un départ"
+      ],
+      "answer": 0,
+      "explain_fr": "Party veut dire fête. Comme dans Party at my house !",
+      "part": "words"
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Where you are from?",
+      "choices_en": [
+        "Where you from are?",
+        "Where are you from?",
+        "Where from are you?"
+      ],
+      "answer": 1,
+      "explain_fr": "Dans la question, are passe avant you : Where are you from?",
+      "part": "structures"
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess says, Nice to meet you.",
+      "statement_fr": "Jess dit : Enchantée.",
+      "answer": true,
+      "part": "listening"
+    },
+    {
+      "type": "situation_response",
+      "situation_fr": "Jess te dit How are you? Réponds et renvoie-lui la question.",
+      "accepted_en": [
+        "I'm good, and you?",
+        "Good, and you?",
+        "I'm good. And you?",
+        "Good, you?",
+        "I'm good! And you?"
+      ],
+      "part": "speaking"
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "house",
+          "fr": "maison"
+        },
+        {
+          "en": "good",
+          "fr": "bien, bon"
+        },
+        {
+          "en": "name",
+          "fr": "prénom, nom"
+        },
+        {
+          "en": "from",
+          "fr": "de, d'où"
+        }
+      ],
+      "part": "words"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Moi, c'est {name}.",
+      "choices_en": [
+        "I'm from {name}.",
+        "Me {name}.",
+        "I'm {name}."
+      ],
+      "answer": 2,
+      "part": "structures"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm good.",
+      "choices_fr": [
+        "Ça va bien.",
+        "Je suis Jess.",
+        "Je viens de France."
+      ],
+      "answer": 0,
+      "part": "listening"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je viens de France.",
+      "accepted_en": [
+        "I'm from France.",
+        "I am from France.",
+        "From France."
+      ],
+      "part": "speaking"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Où ?",
+      "choices_en": [
+        "Who?",
+        "When?",
+        "Where?"
+      ],
+      "answer": 2,
+      "part": "words"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I'm here for a year.",
+      "gap": "for",
+      "choices_en": [
+        "for",
+        "to",
+        "from"
+      ],
+      "part": "structures"
+    },
+    {
+      "type": "minimal_pair",
+      "contrast_id": "h",
+      "heard": "his",
+      "other": "is",
+      "part": "listening"
+    },
+    {
+      "type": "situation_response",
+      "situation_fr": "Jess te dit Hi, I'm Jess. Présente-toi à ton tour.",
+      "accepted_en": [
+        "Hi, I'm {name}.",
+        "Hello, I'm {name}.",
+        "Hi! I'm {name}.",
+        "Hello, my name is {name}.",
+        "Hi, my name is {name}.",
+        "I'm {name}."
+      ],
+      "part": "speaking"
+    }
+  ],
+  "culture_fr": "Aux États-Unis, How are you? veut souvent juste dire bonjour. Personne n'attend ta vie entière : réponds Good, you? avec un sourire. Et à New York, la moitié des gens viennent d'ailleurs, alors ton accent ne surprendra personne.",
+  "tip_ids": [
+    "tip-enchanted-84",
+    "tip-good-night-86",
+    "tip-hello-h-111",
+    "tip-name-stress-114",
+    "tip-how-are-you-150",
+    "tip-how-goes-236",
+    "tip-whats-up-237",
+    "tip-see-you-238",
+    "tip-nice-meet-280"
+  ],
+  "mission_ids": [
+    "mission-phone-1",
+    "mission-series-vo-2",
+    "mission-podcast-walk-3",
+    "mission-kitchen-4",
+    "mission-notes-5",
+    "mission-mirror-6",
+    "mission-spell-8",
+    "mission-voice-14",
+    "mission-tell-name-37"
+  ]
+}

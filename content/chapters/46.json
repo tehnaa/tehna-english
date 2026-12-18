@@ -1,0 +1,1755 @@
+{
+  "number": 46,
+  "level": "B2",
+  "title_fr": "Raconter une histoire drôle",
+  "title_en": "Storytelling",
+  "can_do_fr": "Je sais raconter une histoire drôle et garder le suspense jusqu'à la chute",
+  "vocab": [
+    "situation",
+    "clock",
+    "quickly",
+    "twice",
+    "wave",
+    "traffic",
+    "ticket",
+    "package",
+    "bottle",
+    "smell",
+    "nose",
+    "mouth",
+    "gesture",
+    "grab",
+    "regret",
+    "afraid",
+    "angry",
+    "anxious",
+    "enormous",
+    "row",
+    "entrance",
+    "sweep",
+    "tire",
+    "brown",
+    "dry",
+    "roll",
+    "reveal",
+    "admit",
+    "recall",
+    "gather",
+    "stage",
+    "guitar",
+    "fool",
+    "pleasant",
+    "slightly",
+    "somehow",
+    "plenty",
+    "emergency",
+    "borrow",
+    "hill"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Jess",
+        "persona_id": "jess",
+        "voice": "af_heart"
+      },
+      {
+        "name": "Priya",
+        "persona_id": "priya",
+        "voice": "af_bella"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Jess",
+        "en": "Okay, you won't believe what happened to me today.",
+        "fr": "Bon, vous n'allez pas en revenir de ce qui m'est arrivé aujourd'hui."
+      },
+      {
+        "speaker": "Priya",
+        "en": "Uh-oh. Is this a good story or a bad story?",
+        "fr": "Aïe. C'est une bonne histoire ou une mauvaise ?"
+      },
+      {
+        "speaker": "Jess",
+        "en": "Both. So there I was on the bus, holding an enormous birthday cake for my roommate's party. We were stuck in traffic, and some guy kept hitting my box with his guitar.",
+        "fr": "Les deux. Alors voilà, j'étais dans le bus avec un énorme gâteau d'anniversaire pour la fête de ma colocataire. On était bloqués dans les embouteillages, et un type n'arrêtait pas de cogner ma boîte avec sa guitare."
+      },
+      {
+        "speaker": "{name}",
+        "en": "No way. Did the cake survive?",
+        "fr": "Pas possible. Le gâteau a survécu ?"
+      },
+      {
+        "speaker": "Jess",
+        "en": "Somehow, yes! I grabbed the box, ran the last two blocks, and walked into the first apartment with music and balloons. Everybody was singing, so I joined in.",
+        "fr": "Je ne sais pas comment, mais oui ! J'ai attrapé la boîte, j'ai couru les deux derniers pâtés de maisons et je suis entrée dans le premier appartement où il y avait de la musique et des ballons. Tout le monde chantait, alors je me suis mise à chanter aussi."
+      },
+      {
+        "speaker": "Priya",
+        "en": "Wait. Was that the wrong party?",
+        "fr": "Attends. C'était la mauvaise fête ?"
+      },
+      {
+        "speaker": "Jess",
+        "en": "Totally the wrong party. A guy in a suit was crying with joy. It was Gerald's retirement party!",
+        "fr": "Complètement la mauvaise ! Un type en costume pleurait de joie. C'était la fête de départ à la retraite de Gerald !"
+      },
+      {
+        "speaker": "{name}",
+        "en": "And you didn't say anything?",
+        "fr": "Et tu n'as rien dit ?"
+      },
+      {
+        "speaker": "Jess",
+        "en": "Are you kidding? He was crying! I didn't have the heart to tell him. I cut the cake and said, 'Enjoy, Gerald!'",
+        "fr": "Tu rigoles ? Il pleurait ! Je n'ai pas eu le cœur de lui dire. J'ai coupé le gâteau et j'ai dit : « Bon appétit, Gerald ! »"
+      },
+      {
+        "speaker": "Priya",
+        "en": "I'm dying! Okay, then what?",
+        "fr": "Je suis morte de rire ! Bon, et ensuite ?"
+      },
+      {
+        "speaker": "Jess",
+        "en": "Then I found the right apartment, ten minutes late. My roommate looked at my empty hands and said, 'Where's the cake?' And I said, 'Gerald has it.'",
+        "fr": "Ensuite, j'ai trouvé le bon appartement, avec dix minutes de retard. Ma colocataire a regardé mes mains vides et a demandé : « Il est où, le gâteau ? » Et j'ai répondu : « C'est Gerald qui l'a. »"
+      },
+      {
+        "speaker": "{name}",
+        "en": "The look on Gerald's face! I wish I'd been there.",
+        "fr": "La tête de Gerald ! J'aurais aimé être là."
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Okay, you won't believe what happened to me today.",
+      "question_fr": "Que fait Jess avec cette phrase ?",
+      "choices_fr": [
+        "Elle lance son histoire.",
+        "Elle pose une question.",
+        "Elle dit au revoir."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess was carrying a cake on the bus.",
+      "statement_fr": "Jess portait un gâteau dans le bus.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Some guy kept hitting my box with his guitar.",
+      "question_fr": "Qu'est-ce qui embête Jess dans le bus ?",
+      "choices_fr": [
+        "Le chauffeur freine trop fort.",
+        "Un enfant crie dans le bus.",
+        "Un type cogne sa boîte avec une guitare."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The cake was completely ruined.",
+      "statement_fr": "Le gâteau était complètement abîmé.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I didn't have the heart to tell him.",
+      "question_fr": "Pourquoi Jess ne dit rien à Gerald ?",
+      "choices_fr": [
+        "Il pleurait de joie, et elle n'a pas voulu lui faire de peine.",
+        "Elle avait peur de lui.",
+        "Elle voulait garder le gâteau pour elle."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Gerald has it.",
+      "question_fr": "Où est le gâteau à la fin ?",
+      "choices_fr": [
+        "Il est tombé dans le bus.",
+        "Il est resté à la fête de Gerald.",
+        "Il est dans la cuisine de sa colocataire."
+      ],
+      "answer": 1
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "The cake was for Jess's cousin.",
+      "statement_fr": "Le gâteau était pour la cousine de Jess.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The bus was stuck in traffic.",
+      "statement_fr": "Le bus était bloqué dans la circulation.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "A man hit the cake box with a guitar.",
+      "statement_fr": "Un homme a cogné la boîte du gâteau avec une guitare.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess went to the right party first.",
+      "statement_fr": "Jess est d'abord allée à la bonne fête.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Gerald was angry when he saw Jess.",
+      "statement_fr": "Gerald était en colère en voyant Jess.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "It was Gerald's retirement party.",
+      "statement_fr": "C'était la fête de départ à la retraite de Gerald.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess told Gerald the truth.",
+      "statement_fr": "Jess a dit la vérité à Gerald.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess cut the cake for the guests.",
+      "statement_fr": "Jess a coupé le gâteau pour les invités.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Are you kidding?",
+      "question_fr": "Que veut dire Jess ?",
+      "choices_fr": [
+        "Tu rigoles ?",
+        "Tu es {fâché|fâchée} ?",
+        "Tu es {sûr|sûre} de toi ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I ran the last two blocks.",
+      "question_fr": "Qu'a fait Jess à la fin du trajet ?",
+      "choices_fr": [
+        "Elle a pris un taxi.",
+        "Elle a couru deux pâtés de maisons.",
+        "Elle a pris le métro."
+      ],
+      "answer": 1
+    }
+  ],
+  "chunks": [
+    {
+      "en": "You won't believe what happened.",
+      "fr": "Tu ne vas pas en revenir de ce qui s'est passé.",
+      "note_fr": "C'est l'accroche classique pour lancer une histoire. Après what, pas de it : what happened."
+    },
+    {
+      "en": "Okay, get this.",
+      "fr": "Écoute-moi ça.",
+      "note_fr": "Get this attire l'attention juste avant le détail le plus fou."
+    },
+    {
+      "en": "So there I was, holding a cake.",
+      "fr": "Et là, je me retrouve avec un gâteau dans les bras.",
+      "note_fr": "So there I was plante le décor. Tu finis la phrase comme tu veux : standing in line, on the bus, in my pajamas."
+    },
+    {
+      "en": "I swear, I'm not making this up.",
+      "fr": "Je te jure, je n'invente rien.",
+      "note_fr": "Make up veut dire « inventer ». Tu le dis quand l'histoire est trop folle pour être vraie."
+    },
+    {
+      "en": "Wait, it gets worse.",
+      "fr": "Attends, ça empire.",
+      "note_fr": "Parfait pour relancer le suspense au milieu de l'histoire."
+    },
+    {
+      "en": "And here's the best part.",
+      "fr": "Et voici le meilleur moment.",
+      "note_fr": "Tu l'annonces, tu fais une petite pause, puis tu lâches la chute."
+    },
+    {
+      "en": "To top it all off, it started to rain.",
+      "fr": "Pour couronner le tout, il s'est mis à pleuvoir.",
+      "note_fr": "To top it all off ajoute le dernier malheur d'une liste de galères."
+    },
+    {
+      "en": "The look on his face!",
+      "fr": "Si tu avais vu sa tête !",
+      "note_fr": "La phrase n'a pas de verbe. Ta voix descend sur face."
+    },
+    {
+      "en": "I wanted the ground to swallow me up.",
+      "fr": "J'aurais voulu disparaître sous terre.",
+      "note_fr": "Swallow veut dire « avaler » : l'image, c'est le sol qui t'avale. On le dit quand on a eu très honte."
+    },
+    {
+      "en": "You had to be there.",
+      "fr": "Il fallait être là.",
+      "note_fr": "Tu l'ajoutes quand l'histoire était drôle sur le moment, mais qu'elle perd de sa force une fois racontée."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "You won't believe what happened.",
+      "text_fr": "Tu ne vas pas en revenir de ce qui s'est passé."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Wait, it gets worse.",
+      "choices_fr": [
+        "Attends, ça empire.",
+        "Attends, ça s'arrange.",
+        "Attends, c'est fini."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Lance ton histoire : dis à l'autre qu'il ne va pas en revenir.",
+      "accepted_en": [
+        "You won't believe what happened.",
+        "You won't believe what happened to me.",
+        "You won't believe what happened to me today.",
+        "You're not going to believe what happened."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je te jure, je n'invente rien.",
+      "choices_en": [
+        "I swear, I'm not doing this up.",
+        "I swear, I'm not making this up.",
+        "I swear, I don't invent this."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "So there I was, holding a cake.",
+      "text_fr": "Et là, je me retrouve avec un gâteau dans les bras."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "The look on his face!",
+      "choices_fr": [
+        "Regarde où il va !",
+        "Si tu avais vu sa tête !",
+        "Il a changé de visage."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu aurais voulu disparaître sous terre.",
+      "accepted_en": [
+        "I wanted the ground to swallow me up.",
+        "I wanted the ground to swallow me.",
+        "I just wanted the ground to swallow me up.",
+        "I wanted to disappear."
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Okay, get this.",
+          "fr": "Écoute-moi ça."
+        },
+        {
+          "en": "Wait, it gets worse.",
+          "fr": "Attends, ça empire."
+        },
+        {
+          "en": "You had to be there.",
+          "fr": "Il fallait être là."
+        },
+        {
+          "en": "The look on his face!",
+          "fr": "Si tu avais vu sa tête !"
+        }
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Pour couronner le tout, il s'est mis à pleuvoir.",
+      "choices_en": [
+        "To top it all off, it started to rain.",
+        "To crown it all, it started raining.",
+        "For crowning everything, it started to rain."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "And here's the best part.",
+      "text_fr": "Et voici le meilleur moment."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Annonce que le meilleur moment de l'histoire arrive.",
+      "accepted_en": [
+        "And here's the best part.",
+        "Here's the best part.",
+        "And now, the best part."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I swear, I'm not making this up.",
+      "question_fr": "Pourquoi dire ça ?",
+      "choices_fr": [
+        "Pour changer de sujet.",
+        "Pour s'excuser d'un retard.",
+        "Pour jurer que l'histoire est vraie."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis qu'il fallait être là pour comprendre.",
+      "accepted_en": [
+        "You had to be there.",
+        "I guess you had to be there.",
+        "Honestly, you had to be there.",
+        "You really had to be there."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Écoute-moi ça.",
+      "choices_en": [
+        "Okay, get this.",
+        "Okay, give this.",
+        "Okay, get it this."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I wanted the ground to swallow me up.",
+      "text_fr": "J'aurais voulu disparaître sous terre."
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "I swear",
+          "fr": "je te jure"
+        },
+        {
+          "en": "it gets worse",
+          "fr": "ça empire"
+        },
+        {
+          "en": "the best part",
+          "fr": "le meilleur moment"
+        },
+        {
+          "en": "to top it all off",
+          "fr": "pour couronner le tout"
+        },
+        {
+          "en": "making this up",
+          "fr": "inventer cette histoire"
+        }
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : attends, ça empire.",
+      "accepted_en": [
+        "Wait, it gets worse.",
+        "Wait, it gets even worse.",
+        "Hold on, it gets worse.",
+        "Wait, it gets worse!"
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "To top it all off, it started to rain.",
+      "choices_fr": [
+        "Après, il a cessé de pleuvoir.",
+        "Il pleuvait depuis le matin.",
+        "Pour couronner le tout, il s'est mis à pleuvoir."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "The look on his face!",
+      "text_fr": "Si tu avais vu sa tête !"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Plante le décor : tu es dans le bus avec un gâteau dans les bras.",
+      "accepted_en": [
+        "So there I was, holding a cake.",
+        "So there I was on the bus, holding a cake.",
+        "So there I was, holding an enormous cake."
+      ]
+    }
+  ],
+  "pattern": {
+    "title_fr": "Faire vivre l'histoire : le présent et « she's like »",
+    "explain_fr": "Entre amis, on raconte souvent une anecdote au présent, comme si elle se passait sous les yeux de l'autre : So I'm standing there, and this guy walks up. Pour rapporter une réplique, on dit she's like... ou he goes... à la place de she said... C'est familier : parfait entre amis, trop décontracté pour un e-mail pro.",
+    "examples": [
+      {
+        "en": "So I'm standing there with a cake, and the bus just stops.",
+        "fr": "Et là, je suis debout avec un gâteau, et le bus s'arrête net."
+      },
+      {
+        "en": "This guy walks up, and he goes, 'Nice cake.'",
+        "fr": "Un type s'approche et me fait : « Beau gâteau. »"
+      },
+      {
+        "en": "And I'm like, 'Thanks, but it's not for you.'",
+        "fr": "Et moi, je fais : « Merci, mais ce n'est pas pour toi. »"
+      },
+      {
+        "en": "I open the door, and everybody just stops talking.",
+        "fr": "J'ouvre la porte, et tout le monde se tait d'un coup."
+      },
+      {
+        "en": "Then my boss walks in, and she's like, 'Is that my chair?'",
+        "fr": "Puis ma patronne entre et fait : « C'est ma chaise, ça ? »"
+      },
+      {
+        "en": "I come back to my car, and there's a parking ticket on the windshield.",
+        "fr": "Je reviens à ma voiture, et il y a une contravention sur le pare-brise."
+      },
+      {
+        "en": "The bottle rolls under the seat, and nobody moves.",
+        "fr": "La bouteille roule sous le siège, et personne ne bouge."
+      },
+      {
+        "en": "So he turns around, and it's my old teacher.",
+        "fr": "Alors il se retourne, et c'est mon ancien prof."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Et là, je suis debout dans la file, et le bus s'arrête.",
+      "answer_en": "So I'm standing in line, and the bus stops."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "So I'm walking home, and this guy follows me.",
+      "gap": "walking",
+      "choices_en": [
+        "walked",
+        "walk",
+        "walking"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Alors il se retourne, et c'est mon ancien prof.",
+      "choices_en": [
+        "So he turn around, and it's my old teacher.",
+        "So he turns around, and is my old teacher.",
+        "So he turns around, and it's my old teacher."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : et moi, je fais « sérieusement ? ».",
+      "accepted_en": [
+        "And I'm like, 'Seriously?'",
+        "And I'm like, seriously?",
+        "I'm like, 'Seriously?'",
+        "I'm like, seriously?"
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "So I standing there, and the lights go out.",
+      "choices_en": [
+        "So I'm standing there, and the lights go out.",
+        "So I stand there, and the lights going out.",
+        "So I'm stand there, and the lights go out."
+      ],
+      "answer": 0,
+      "explain_fr": "Une action en cours dans ton histoire se dit avec I'm + verbe en -ing : I'm standing. Ici, il manque le « 'm »."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Un type s'approche, et il me regarde.",
+      "answer_en": "This guy walks up, and he looks at me."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "He turns around, and he goes, Seriously?",
+      "gap": "goes",
+      "choices_en": [
+        "goes",
+        "gone",
+        "going"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Elle me fait : « Tu rigoles ? »",
+      "choices_en": [
+        "She goes me, 'Are you kidding?'",
+        "She is going, 'Are you kidding?'",
+        "She goes, 'Are you kidding?'"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : un type s'approche, et il me fait « salut ».",
+      "accepted_en": [
+        "This guy walks up, and he goes, 'Hi.'",
+        "This guy walks up and he goes, 'Hi.'",
+        "This guy walks up, and he's like, 'Hi.'",
+        "This guy walks up, and he says, 'Hi.'",
+        "This guy walks up and says hi."
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Then arrives my boss.",
+      "choices_en": [
+        "Then arrives my boss in.",
+        "Then it arrives my boss.",
+        "Then my boss walks in."
+      ],
+      "answer": 2,
+      "explain_fr": "En anglais, le sujet passe avant le verbe : my boss walks in. L'inversion « puis arrive mon patron » n'existe pas."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "J'ouvre la porte, et tout le monde se tait.",
+      "answer_en": "I open the door, and everybody stops talking."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "And I'm like, no way!",
+      "gap": "like",
+      "choices_en": [
+        "liked",
+        "like",
+        "likes"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je baisse les yeux, et mon téléphone est dans la soupe.",
+      "choices_en": [
+        "I look down, and my phone are in the soup.",
+        "I look down, and my phone is in the soup.",
+        "I look down, and my phone is on the soup."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Raconte au présent : tu es dans l'ascenseur, et les lumières s'éteignent.",
+      "accepted_en": [
+        "So I'm in the elevator, and the lights go out.",
+        "I'm in the elevator, and the lights go out.",
+        "So I'm standing in the elevator, and the lights go out.",
+        "So I'm in the elevator, and the lights go off."
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "She goes me, 'Are you serious?'",
+      "choices_en": [
+        "She goes, 'Are you serious?'",
+        "She goes that, 'Are you serious?'",
+        "She go, 'Are you serious?'"
+      ],
+      "answer": 0,
+      "explain_fr": "Après goes, la réplique vient directement : she goes, 'Are you serious?'. On n'ajoute pas me."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Puis mon patron entre, et il est furieux.",
+      "answer_en": "Then my boss walks in, and he's furious."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Then my phone rings, and it's my mother.",
+      "gap": "rings",
+      "choices_en": [
+        "rings",
+        "rang",
+        "ringing"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "On monte la colline, et le bus s'arrête net.",
+      "choices_en": [
+        "So we go up the hill, and the bus just stopping.",
+        "So we're going up the hill, and the bus just stops.",
+        "So we're going up the hill, and the bus just stop."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que ta mère entre et fait : « C'est quoi, cette odeur ? »",
+      "accepted_en": [
+        "My mom walks in, and she goes, 'What's that smell?'",
+        "My mom walks in, and she's like, 'What's that smell?'",
+        "My mom walks in and says, 'What's that smell?'",
+        "Then my mom walks in and says, 'What's that smell?'"
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "He is like to me, 'Nice hat.'",
+      "choices_en": [
+        "He's like, 'Nice hat.'",
+        "He likes, 'Nice hat.'",
+        "He's liking, 'Nice hat.'"
+      ],
+      "answer": 0,
+      "explain_fr": "Dans he's like, 'Nice hat.', like veut dire « il fait ». La réplique suit directement, sans to me."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "This woman sits down next to me and starts to cry.",
+      "gap": "This",
+      "choices_en": [
+        "That",
+        "This",
+        "These"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Et moi, je suis là : « Quoi ? »",
+      "choices_en": [
+        "And I'm liking, 'What?'",
+        "And I'm like, 'What?'",
+        "And me, I am, 'What?'"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'ouvre la porte, et tout le monde crie « Surprise ! ».",
+      "accepted_en": [
+        "I open the door, and everybody goes, 'Surprise!'",
+        "I open the door, and everybody yells, 'Surprise!'",
+        "I open the door, and everybody screams, 'Surprise!'",
+        "I open the door, and everybody is like, 'Surprise!'"
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Et moi, je fais : sérieusement ?",
+      "answer_en": "And I'm like, seriously?"
+    }
+  ],
+  "sound": {
+    "contrast_id": "intonation",
+    "tip_fr": "Dans une histoire, ta voix travaille autant que tes mots. Elle monte quand tu laisses le suspense en l'air (And then...?) et elle descend nettement sur la chute (Gone.). Fais une petite pause juste avant le moment drôle. Si ta voix reste plate, la blague tombe à l'eau.",
+    "words": [
+      "believe",
+      "happened",
+      "seriously",
+      "kidding",
+      "really",
+      "worse"
+    ],
+    "sentences": [
+      "You won't believe what happened.",
+      "Are you serious?",
+      "Wait, it gets worse.",
+      "And then? Nothing.",
+      "And the cake? Gone."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "You're not going to believe this.",
+      "natural": "Ya not gonna believe this.",
+      "tip_fr": "You're devient « ya » et going to devient « gonna » : c'est ainsi que presque toutes les histoires démarrent."
+    },
+    {
+      "careful": "Out of nowhere, a goat showed up.",
+      "natural": "Outta nowhere, a goat showed up.",
+      "tip_fr": "Out of se dit « outta ». Out of nowhere est l'expression préférée des conteurs."
+    },
+    {
+      "careful": "I've got to tell you something.",
+      "natural": "I gotta tell ya somethin'.",
+      "tip_fr": "Gotta remplace have got to, you devient « ya » et le g de something tombe."
+    },
+    {
+      "careful": "She had to leave.",
+      "natural": "She hadda leave.",
+      "tip_fr": "Had to se dit « hadda » : le to devient un petit « a » et les deux mots se collent."
+    },
+    {
+      "careful": "I was supposed to bring the cake.",
+      "natural": "I was s'posta bring the cake.",
+      "tip_fr": "Supposed to se réduit à « s'posta » : on avale la première syllabe et le to se colle au mot."
+    },
+    {
+      "careful": "What do you mean?",
+      "natural": "Whaddaya mean?",
+      "tip_fr": "What do you se colle en « whaddaya ». C'est la réaction de ton ami quand ton histoire devient trop folle."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Tu veux lancer une histoire drôle devant tes amis. Accroche-les.",
+      "accepted_en": [
+        "You won't believe what happened to me.",
+        "You won't believe what happened today.",
+        "Okay, get this.",
+        "You're not going to believe this.",
+        "You're not gonna believe this."
+      ]
+    },
+    {
+      "prompt_fr": "Ton ami te dit : « You won't believe what happened! » Tu veux la suite.",
+      "accepted_en": [
+        "What happened?",
+        "Okay, what happened?",
+        "Go on, I'm listening.",
+        "Tell me everything!",
+        "Tell me!"
+      ]
+    },
+    {
+      "prompt_fr": "Tu plantes le décor : tu es dans le bus avec un énorme gâteau.",
+      "accepted_en": [
+        "So there I was on the bus, holding an enormous cake.",
+        "So there I was, on the bus with an enormous cake.",
+        "So there I was, holding an enormous cake on the bus.",
+        "So there I was on the bus with a huge cake."
+      ]
+    },
+    {
+      "prompt_fr": "Ton ami doute de ton histoire. Jure que tu n'inventes rien.",
+      "accepted_en": [
+        "I swear, I'm not making this up.",
+        "I swear I'm not making this up!",
+        "I'm not making this up.",
+        "I swear it's true."
+      ]
+    },
+    {
+      "prompt_fr": "Tu racontes une catastrophe et tu annonces que ça va encore empirer.",
+      "accepted_en": [
+        "Wait, it gets worse.",
+        "And it gets worse.",
+        "It gets worse.",
+        "Wait, it gets even worse."
+      ]
+    },
+    {
+      "prompt_fr": "Tu annonces le meilleur moment de ton histoire.",
+      "accepted_en": [
+        "And here's the best part.",
+        "Here's the best part.",
+        "And now, the best part.",
+        "Okay, here's the best part."
+      ]
+    },
+    {
+      "prompt_fr": "Tu ajoutes un dernier malheur à ton récit : il s'est mis à pleuvoir.",
+      "accepted_en": [
+        "To top it all off, it started to rain.",
+        "To top it all off, it started raining.",
+        "And to top it all off, it started to rain.",
+        "On top of that, it started to rain."
+      ]
+    },
+    {
+      "prompt_fr": "Tu as eu honte devant tout le monde. Dis que tu voulais disparaître.",
+      "accepted_en": [
+        "I wanted the ground to swallow me up.",
+        "I wanted the ground to swallow me.",
+        "I wanted to disappear.",
+        "I just wanted to disappear."
+      ]
+    },
+    {
+      "prompt_fr": "Ton ami finit une histoire incroyable. Tu n'en crois pas tes oreilles.",
+      "accepted_en": [
+        "No way!",
+        "Are you serious?",
+        "You're kidding!",
+        "Seriously?",
+        "Get out of here!"
+      ]
+    },
+    {
+      "prompt_fr": "Tu as ri aux larmes en écoutant l'histoire de ton ami.",
+      "accepted_en": [
+        "I'm dying!",
+        "I'm crying!",
+        "That's hilarious!",
+        "I'm cracking up!",
+        "I can't breathe!"
+      ]
+    },
+    {
+      "prompt_fr": "Tu dis qu'il fallait être là pour comprendre pourquoi c'était drôle.",
+      "accepted_en": [
+        "You had to be there.",
+        "I guess you had to be there.",
+        "You really had to be there.",
+        "Honestly, you had to be there."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux connaître la fin : demande à ton ami ce qui s'est passé ensuite.",
+      "accepted_en": [
+        "Then what happened?",
+        "What happened next?",
+        "And then what?",
+        "So what happened next?",
+        "Okay, then what?"
+      ]
+    }
+  ],
+  "dictation": [
+    "You won't believe what happened to me today.",
+    "We were stuck in traffic, and some guy kept hitting my box with his guitar.",
+    "I grabbed the box and ran the last two blocks.",
+    "Somehow, the cake was only slightly crooked.",
+    "There was a row of balloons and a big package at the entrance.",
+    "I didn't have the heart to tell him the truth.",
+    "I have to admit, it was the funniest day of the month.",
+    "My roommate was angry for a minute, then she laughed.",
+    "I was so anxious that I checked the clock twice.",
+    "It was a cake emergency, so I borrowed a friend's car.",
+    "I'm still sweeping crumbs off the floor.",
+    "There was plenty of cake for everybody."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "jess",
+      "text_en": "{name}, it's Jess! I need a story for Saturday night, and you owe me one. Tell me about the funniest thing that happened to you since you arrived in New York. Where were you, who was there, and what went wrong? And please, no spoilers in the first sentence!",
+      "text_fr": "{name}, c'est Jess ! Il me faut une histoire pour samedi soir, et tu m'en dois une. Raconte-moi la chose la plus drôle qui t'est arrivée depuis ton arrivée à New York. Où étais-tu, qui était là, et qu'est-ce qui a mal tourné ? Et surtout, pas de spoiler dès la première phrase !",
+      "expected_keywords": [
+        "happened",
+        "funny",
+        "friend",
+        "then",
+        "wrong",
+        "story",
+        "city"
+      ]
+    },
+    {
+      "persona_id": "marc",
+      "text_en": "Hey {name}, it's Marc from the café. You won't believe my morning! A man ordered twelve coffees and a cinnamon roll, paid with a gift card, and the card was empty. He was so embarrassed that he left his brown paper bag on the counter, and the whole line waved goodbye to him. Anyway, I need a good laugh. What's the funniest story from your week?",
+      "text_fr": "Salut {name}, c'est Marc du café. Tu ne vas pas en revenir de ma matinée ! Un homme a commandé douze cafés et une brioche à la cannelle, a payé avec une carte-cadeau, et la carte était vide. Il était tellement gêné qu'il a oublié son sac en papier brun sur le comptoir, et toute la file lui a fait coucou pour lui dire au revoir. Bref, j'ai besoin de rire un bon coup. C'est quoi, l'histoire la plus drôle de ta semaine ?",
+      "expected_keywords": [
+        "week",
+        "funny",
+        "story",
+        "happened",
+        "friend",
+        "then",
+        "laughed",
+        "yesterday"
+      ]
+    },
+    {
+      "persona_id": "priya",
+      "text_en": "Hi {name}, it's Priya. I'm so tired today, but I told my sister about Jess and the cake, and now she wants to hear the whole story from you. Start with a hook, set the scene, and keep the suspense until the end. And try not to laugh before the punchline!",
+      "text_fr": "Salut {name}, c'est Priya. Je suis épuisée aujourd'hui, mais j'ai raconté à ma sœur l'histoire de Jess et du gâteau, et maintenant elle veut l'entendre en entier de ta bouche. Commence par une accroche, plante le décor et garde le suspense jusqu'à la fin. Et essaie de ne pas rire avant la chute !",
+      "expected_keywords": [
+        "cake",
+        "Jess",
+        "bus",
+        "party",
+        "wrong",
+        "roommate",
+        "guitar",
+        "story"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "article",
+    "text_en": "Five rules for telling a funny story. Rule one: start with a hook. A line like 'You won't believe what happened' makes everybody lean in. Rule two: set the stage fast. Say where you were and who was there, then move on. Rule three: gather only the details that matter. Nobody needs the color of the bus, but everybody wants to hear about the enormous cake. Don't be afraid to exaggerate slightly. A ten-minute wait can become half an hour, as long as the main facts stay true. Rule four: reveal the best detail last. Speak quickly when things go wrong, then slow down just before the best part. Use one gesture, such as a raised eyebrow or a wrinkled nose, and keep your mouth straight until the punchline. Dry humor works well: say the craziest thing in the calmest voice. Rule five: be the fool in your own story. People laugh with someone who admits a mistake. If you always look good in the situation, nobody laughs, and you will regret it. When the laughter comes, let the wave pass before you speak again. The next day, try to recall the story and cut anything that dragged. A pleasant, relaxed voice beats a perfect plot.",
+    "text_fr": "Cinq règles pour raconter une histoire drôle. Règle numéro un : commence par une accroche. Une phrase comme « You won't believe what happened » donne envie à tout le monde de se pencher vers toi. Règle numéro deux : plante le décor vite. Dis où tu étais et qui était là, puis avance. Règle numéro trois : ne garde que les détails qui comptent. Personne n'a besoin de la couleur du bus, mais tout le monde veut entendre parler du gâteau énorme. N'aie pas peur d'exagérer un peu. Une attente de dix minutes peut devenir une demi-heure, tant que les faits principaux restent vrais. Règle numéro quatre : révèle le meilleur détail en dernier. Parle vite quand les choses tournent mal, puis ralentis juste avant le meilleur moment. Utilise un seul geste, comme un sourcil levé ou un nez qui se plisse, et garde la bouche droite jusqu'à la chute. L'humour pince-sans-rire marche bien : dis la chose la plus folle de la voix la plus calme. Règle numéro cinq : sois le dindon de ta propre histoire. Les gens rient avec quelqu'un qui reconnaît une erreur. Si tu as toujours le beau rôle dans la situation, personne ne rit, et tu le regretteras. Quand les rires arrivent, laisse la vague passer avant de reprendre la parole. Le lendemain, essaie de te rappeler l'histoire et coupe tout ce qui traînait. Une voix agréable et détendue vaut mieux qu'une intrigue parfaite.",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Que faut-il faire en premier, selon le texte ?",
+        "choices_en": [
+          "Explain the ending.",
+          "Describe every detail.",
+          "Start with a hook."
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Nobody needs to know the color of the bus.",
+        "statement_fr": "Personne n'a besoin de connaître la couleur du bus.",
+        "answer": true
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "Reveal the best detail last.",
+        "question_fr": "Quand faut-il révéler le meilleur détail ?",
+        "choices_fr": [
+          "En dernier.",
+          "Au tout début.",
+          "Au milieu."
+        ],
+        "answer": 0
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "You should always look good in your own story.",
+        "statement_fr": "Tu dois toujours avoir le beau rôle dans ta propre histoire.",
+        "answer": false
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Que faire quand le public rit ?",
+        "choices_en": [
+          "Wait until the laughter passes.",
+          "Keep talking louder.",
+          "Start a new story."
+        ],
+        "answer": 0
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Dis : tout le monde veut entendre parler du gâteau énorme.",
+        "accepted_en": [
+          "Everybody wants to hear about the enormous cake.",
+          "Everyone wants to hear about the enormous cake.",
+          "Everybody wants to hear about the huge cake."
+        ]
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "People laugh with someone who admits a mistake.",
+        "text_fr": "Les gens rient avec quelqu'un qui reconnaît une erreur."
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "Slow down just before the best part.",
+        "question_fr": "Quand faut-il ralentir ?",
+        "choices_fr": [
+          "Tout au début.",
+          "Juste avant le meilleur moment.",
+          "Après la chute."
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "jess",
+    "scenario_en": "You are Jess, a funny friend of {name}'s. It is Friday evening in a café in Brooklyn, New York. You love good stories, and {name} looks like {he|she} has something to tell you. React like a real friend: ask short questions, laugh, and push {him|her} for details, but never finish {his|her} sentences. Keep your own lines short and natural.",
+    "tutor_goal_en": "Help {name} tell a funny story about something that happened to {him|her}. {He|She} should start with a hook, set the scene with 'So there I was', tell the action in the present tense, quote people with 'I'm like' or 'she goes', and finish with a punchline. Correct one thing per turn, gently.",
+    "learner_goal_fr": "Tu racontes à Jess une histoire drôle qui t'est arrivée : tu lances l'accroche, tu plantes le décor, tu fais monter le suspense, tu cites les réactions avec like ou goes, et tu finis par une chute.",
+    "success_criteria": [
+      "{name} started with a hook like 'You won't believe what happened'",
+      "{name} set the scene with 'So there I was'",
+      "{name} told part of the story in the present tense",
+      "{name} quoted someone with 'I'm like' or 'she goes'",
+      "{name} ended with a punchline or a final twist"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hey {name}! You look like you have a story. What happened?",
+        "tutor_fr": "Salut {name} ! Tu as l'air d'avoir une histoire. Qu'est-ce qui s'est passé ?",
+        "learner_en": "You won't believe what happened to me this morning.",
+        "learner_fr": "Tu ne vas pas en revenir de ce qui m'est arrivé ce matin.",
+        "accepted_en": [
+          "You won't believe what happened to me this morning.",
+          "You won't believe what happened this morning.",
+          "You won't believe what happened to me.",
+          "You're not going to believe what happened to me this morning.",
+          "Okay, get this. You won't believe what happened."
+        ]
+      },
+      {
+        "tutor_en": "Ooh, I love it. Go on. Where were you?",
+        "tutor_fr": "Oh, j'adore. Vas-y. Tu étais où ?",
+        "learner_en": "So there I was, on my balcony, in my socks. It was freezing.",
+        "learner_fr": "Et là, j'étais sur mon balcon, en chaussettes. Il faisait un froid glacial.",
+        "accepted_en": [
+          "So there I was, on my balcony, in my socks. It was freezing.",
+          "So there I was on my balcony, in my socks.",
+          "So there I was, on my balcony in my socks. It was freezing!",
+          "I was on my balcony, in my socks. It was freezing.",
+          "So there I was, standing on my balcony in my socks."
+        ]
+      },
+      {
+        "tutor_en": "In your socks? Why were you on the balcony?",
+        "tutor_fr": "En chaussettes ? Pourquoi tu étais sur le balcon ?",
+        "learner_en": "I wanted a photo of the snow. Then the door closed behind me.",
+        "learner_fr": "Je voulais prendre la neige en photo. Puis la porte s'est refermée derrière moi.",
+        "accepted_en": [
+          "I wanted a photo of the snow. Then the door closed behind me.",
+          "I wanted to take a photo of the snow. Then the door closed behind me.",
+          "I wanted a picture of the snow, and the door closed behind me.",
+          "I wanted a photo of the snow. And then the door closed behind me.",
+          "The door closed behind me."
+        ]
+      },
+      {
+        "tutor_en": "No way! What did you do?",
+        "tutor_fr": "Pas possible ! Tu as fait quoi ?",
+        "learner_en": "I'm pushing the door and banging on the window. My neighbor just waves at me.",
+        "learner_fr": "Je pousse la porte et je tape contre la vitre. Ma voisine me fait juste coucou.",
+        "accepted_en": [
+          "I'm pushing the door and banging on the window. My neighbor just waves at me.",
+          "I push the door and bang on the window. My neighbor just waves at me.",
+          "I'm banging on the window, and my neighbor just waves at me.",
+          "I'm pushing the door, and my neighbor just waves at me.",
+          "My neighbor just waves at me."
+        ]
+      },
+      {
+        "tutor_en": "She waved?! Did she help you?",
+        "tutor_fr": "Elle t'a fait coucou ?! Elle t'a {aidé|aidée} ?",
+        "learner_en": "She's like, 'Nice weather!' And she goes back inside.",
+        "learner_fr": "Elle fait : « Beau temps ! » Et elle rentre chez elle.",
+        "accepted_en": [
+          "She's like, 'Nice weather!' And she goes back inside.",
+          "She goes, 'Nice weather!' And she goes back inside.",
+          "She's like, 'Nice weather!' Then she goes back inside.",
+          "She goes, 'Nice weather!' Then she goes inside.",
+          "She says, 'Nice weather!' and goes back inside."
+        ]
+      },
+      {
+        "tutor_en": "That's so mean! So how did it end?",
+        "tutor_fr": "C'est trop méchant ! Alors, ça s'est fini comment ?",
+        "learner_en": "Forty minutes later, I pull the door. And it opens! It was never locked.",
+        "learner_fr": "Quarante minutes plus tard, je tire la porte. Et elle s'ouvre ! Elle n'avait jamais été verrouillée.",
+        "accepted_en": [
+          "Forty minutes later, I pull the door. And it opens! It was never locked.",
+          "Forty minutes later, I pull the door, and it opens. It was never locked.",
+          "Forty minutes later, I pull the door. It opens! It was never locked.",
+          "After forty minutes, I pull the door. And it opens!",
+          "Forty minutes later, I pull the door, and it opens!"
+        ]
+      },
+      {
+        "tutor_en": "Stop, I'm crying! Did you at least get your photo?",
+        "tutor_fr": "Arrête, je pleure de rire ! Tu as au moins eu ta photo ?",
+        "learner_en": "No. I just wanted the ground to swallow me up.",
+        "learner_fr": "Non. J'aurais juste voulu disparaître sous terre.",
+        "accepted_en": [
+          "No. I just wanted the ground to swallow me up.",
+          "No. I wanted the ground to swallow me up.",
+          "No. I just wanted to disappear.",
+          "No, I wanted the ground to swallow me up.",
+          "No photo. I just wanted the ground to swallow me up."
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hey {name}! You look like you have a story. What happened?",
+        "tutor_fr": "Salut {name} ! Tu as l'air d'avoir une histoire. Qu'est-ce qui s'est passé ?",
+        "hint_fr": "Lance ton histoire avec l'accroche : dis à Jess qu'elle ne va pas en revenir de ce qui t'est arrivé ce matin.",
+        "accepted_en": [
+          "You won't believe what happened to me this morning.",
+          "You won't believe what happened this morning.",
+          "You won't believe what happened to me.",
+          "You're not going to believe what happened to me this morning.",
+          "Okay, get this. You won't believe what happened."
+        ]
+      },
+      {
+        "tutor_en": "Ooh, I love it. Go on. Where were you?",
+        "tutor_fr": "Oh, j'adore. Vas-y. Tu étais où ?",
+        "hint_fr": "Plante le décor : tu étais sur ton balcon, en chaussettes, par un froid glacial.",
+        "accepted_en": [
+          "So there I was, on my balcony, in my socks. It was freezing.",
+          "So there I was on my balcony, in my socks.",
+          "So there I was, on my balcony in my socks. It was freezing!",
+          "I was on my balcony, in my socks. It was freezing.",
+          "So there I was, standing on my balcony in my socks."
+        ]
+      },
+      {
+        "tutor_en": "In your socks? Why were you on the balcony?",
+        "tutor_fr": "En chaussettes ? Pourquoi tu étais sur le balcon ?",
+        "hint_fr": "Explique pourquoi tu étais sur le balcon : une photo de la neige, puis la porte s'est refermée.",
+        "accepted_en": [
+          "I wanted a photo of the snow. Then the door closed behind me.",
+          "I wanted to take a photo of the snow. Then the door closed behind me.",
+          "I wanted a picture of the snow, and the door closed behind me.",
+          "I wanted a photo of the snow. And then the door closed behind me.",
+          "The door closed behind me."
+        ]
+      },
+      {
+        "tutor_en": "No way! What did you do?",
+        "tutor_fr": "Pas possible ! Tu as fait quoi ?",
+        "hint_fr": "Raconte au présent : tu pousses la porte, tu tapes à la vitre, et ta voisine te fait coucou.",
+        "accepted_en": [
+          "I'm pushing the door and banging on the window. My neighbor just waves at me.",
+          "I push the door and bang on the window. My neighbor just waves at me.",
+          "I'm banging on the window, and my neighbor just waves at me.",
+          "I'm pushing the door, and my neighbor just waves at me.",
+          "My neighbor just waves at me."
+        ]
+      },
+      {
+        "tutor_en": "She waved?! Did she help you?",
+        "tutor_fr": "Elle t'a fait coucou ?! Elle t'a {aidé|aidée} ?",
+        "hint_fr": "Cite ta voisine avec she's like : elle dit « Beau temps ! » et elle rentre chez elle.",
+        "accepted_en": [
+          "She's like, 'Nice weather!' And she goes back inside.",
+          "She goes, 'Nice weather!' And she goes back inside.",
+          "She's like, 'Nice weather!' Then she goes back inside.",
+          "She goes, 'Nice weather!' Then she goes inside.",
+          "She says, 'Nice weather!' and goes back inside."
+        ]
+      },
+      {
+        "tutor_en": "That's so mean! So how did it end?",
+        "tutor_fr": "C'est trop méchant ! Alors, ça s'est fini comment ?",
+        "hint_fr": "Donne la chute : quarante minutes plus tard, tu tires la porte et elle s'ouvre. Elle n'avait jamais été verrouillée.",
+        "accepted_en": [
+          "Forty minutes later, I pull the door. And it opens! It was never locked.",
+          "Forty minutes later, I pull the door, and it opens. It was never locked.",
+          "Forty minutes later, I pull the door. It opens! It was never locked.",
+          "After forty minutes, I pull the door. And it opens!",
+          "Forty minutes later, I pull the door, and it opens!"
+        ]
+      },
+      {
+        "tutor_en": "Stop, I'm crying! Did you at least get your photo?",
+        "tutor_fr": "Arrête, je pleure de rire ! Tu as au moins eu ta photo ?",
+        "hint_fr": "Dis que tu n'as pas eu ta photo et que tu aurais voulu disparaître sous terre.",
+        "accepted_en": [
+          "No. I just wanted the ground to swallow me up.",
+          "No. I wanted the ground to swallow me up.",
+          "No. I just wanted to disappear.",
+          "No, I wanted the ground to swallow me up.",
+          "No photo. I just wanted the ground to swallow me up."
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "You won't believe what it happened.",
+      "right": "You won't believe what happened.",
+      "explain_fr": "What est déjà le sujet du verbe : what happened. On n'ajoute pas it devant happened."
+    },
+    {
+      "wrong": "He said me that he was late.",
+      "right": "He told me that he was late.",
+      "explain_fr": "Say ne se construit pas avec une personne juste derrière : he said that..., he said to me. Quand tu nommes la personne, utilise tell : he told me."
+    },
+    {
+      "wrong": "What arrived to you?",
+      "right": "What happened to you?",
+      "explain_fr": "Arrive sert pour arriver quelque part (the bus arrives). Pour « qu'est-ce qui t'est arrivé ? », dis what happened to you."
+    },
+    {
+      "wrong": "It was a very fun story.",
+      "right": "It was a really funny story.",
+      "explain_fr": "Fun veut dire « amusant » (une soirée, un jeu). Pour une histoire qui fait rire, dis funny. Et « histoire » se dit story : history, c'est l'Histoire avec un grand H."
+    },
+    {
+      "wrong": "I had so much chance!",
+      "right": "I was so lucky!",
+      "explain_fr": "Chance veut dire « occasion » ou « possibilité ». Pour dire que tu as eu de la chance, dis I was lucky."
+    },
+    {
+      "wrong": "I lost the last bus.",
+      "right": "I missed the last bus.",
+      "explain_fr": "Un bus ou un train qu'on rate, c'est miss. Lose veut dire « perdre » : ses clés, un match."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "You won't believe what it happened.",
+      "choices_en": [
+        "You won't believe what it did happen.",
+        "You won't believe what happened.",
+        "You won't believe what happening."
+      ],
+      "answer": 1,
+      "explain_fr": "What est déjà le sujet du verbe : what happened. On n'ajoute pas it."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Il m'a dit qu'il était en retard.",
+      "choices_en": [
+        "He said me that he was late.",
+        "He told me that he was late.",
+        "He told to me that he was late."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "What arrived to you?",
+      "choices_en": [
+        "What did arrive you?",
+        "What is arrived to you?",
+        "What happened to you?"
+      ],
+      "answer": 2,
+      "explain_fr": "Pour « qu'est-ce qui t'est arrivé ? », dis what happened to you. Arrive sert pour arriver quelque part."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "chance",
+      "choices_fr": [
+        "bonne fortune, veine",
+        "malchance",
+        "occasion, possibilité"
+      ],
+      "answer": 2,
+      "explain_fr": "Chance veut dire « occasion » ou « possibilité ». Pour « avoir de la chance », dis be lucky."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai eu de la chance !",
+      "choices_en": [
+        "I was so lucky!",
+        "I had so much chance!",
+        "I did chance!"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I lost the last bus.",
+      "choices_en": [
+        "I failed the last bus.",
+        "I passed the last bus.",
+        "I missed the last bus."
+      ],
+      "answer": 2,
+      "explain_fr": "Un bus qu'on rate, c'est miss. Lose veut dire « perdre » : ses clés, un match."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Il faisait semblant de dormir.",
+      "choices_en": [
+        "He was pretending sleeping.",
+        "He was pretending to sleep.",
+        "He pretended sleeps."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "It was a very fun story.",
+      "choices_en": [
+        "It was a really funny story.",
+        "It was a really funny history.",
+        "It was a very funnies story."
+      ],
+      "answer": 0,
+      "explain_fr": "Fun veut dire « amusant » (une soirée, un jeu). Pour une histoire qui fait rire, dis funny. Et une histoire se dit story : history, c'est l'Histoire."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "pretend",
+      "choices_fr": [
+        "prétendre, affirmer",
+        "faire semblant",
+        "prévoir"
+      ],
+      "answer": 1,
+      "explain_fr": "Pretend veut dire « faire semblant ». Pour « prétendre », dis claim."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "embarrassed",
+      "choices_fr": [
+        "embarrassé, encombré",
+        "ennuyé, lassé",
+        "gêné, qui a honte"
+      ],
+      "answer": 2,
+      "explain_fr": "Embarrassed veut dire « gêné ». Pour « encombré », dis in the way ou cluttered."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tout le monde riait de moi.",
+      "choices_en": [
+        "Everybody was laughing at me.",
+        "Everybody was laughing of me.",
+        "Everybody was laughing me."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "He laughed of my story.",
+      "choices_en": [
+        "He laughed at my story.",
+        "He laughed to my story.",
+        "He laughed on my story."
+      ],
+      "answer": 0,
+      "explain_fr": "Pour rire de quelqu'un ou de quelque chose, on dit laugh at."
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte une histoire drôle qui t'est arrivée : l'accroche, le décor, ce qui se passe, le meilleur moment et la chute.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Okay, get this.",
+      "question_fr": "Que fait la personne qui dit ça ?",
+      "choices_fr": [
+        "Elle pose une question simple.",
+        "Elle termine son histoire.",
+        "Elle attire l'attention avant un détail fou."
+      ],
+      "answer": 2
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Wait, it gets worse.",
+      "choices_fr": [
+        "Attends, ça empire.",
+        "Attends, c'est fini.",
+        "Attends, je reviens."
+      ],
+      "answer": 0
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "The bus was stuck in traffic.",
+      "statement_fr": "Le bus était bloqué dans la circulation.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Jess told Gerald the truth.",
+      "statement_fr": "Jess a dit la vérité à Gerald.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "You won't believe what happened."
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "I didn't have the heart to tell him."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "So there I was, holding an enormous cake.",
+      "gap": "enormous",
+      "choices_en": [
+        "enormous",
+        "anonymous",
+        "enough"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "intonation",
+      "heard": "Really.",
+      "other": "Really?"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Lance ton histoire : dis à l'autre qu'il ne va pas en revenir.",
+      "accepted_en": [
+        "You won't believe what happened.",
+        "You won't believe what happened to me.",
+        "You're not going to believe this.",
+        "Okay, get this."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Jure que tu n'inventes rien.",
+      "accepted_en": [
+        "I swear, I'm not making this up.",
+        "I'm not making this up.",
+        "I swear it's true."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Wait, it gets worse.",
+      "text_fr": "Attends, ça empire."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu plantes le décor : tu es dans le bus avec un énorme gâteau.",
+      "accepted_en": [
+        "So there I was on the bus, holding an enormous cake.",
+        "So there I was, on the bus with an enormous cake.",
+        "So there I was, holding an enormous cake on the bus."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Ton ami finit une histoire folle. Tu réagis.",
+      "accepted_en": [
+        "No way!",
+        "Are you serious?",
+        "You're kidding!",
+        "Seriously?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "I wanted the ground to swallow me up.",
+      "text_fr": "J'aurais voulu disparaître sous terre."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu annonces le meilleur moment de l'histoire.",
+      "accepted_en": [
+        "And here's the best part.",
+        "Here's the best part.",
+        "Okay, here's the best part."
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "hook",
+          "fr": "accroche"
+        },
+        {
+          "en": "punchline",
+          "fr": "chute"
+        },
+        {
+          "en": "roommate",
+          "fr": "colocataire"
+        },
+        {
+          "en": "retirement",
+          "fr": "départ à la retraite"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "la chute d'une histoire drôle",
+      "choices_en": [
+        "the ending fall",
+        "the punchline",
+        "the final drop"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "chance",
+      "choices_fr": [
+        "bonne fortune, veine",
+        "occasion, possibilité",
+        "malchance"
+      ],
+      "answer": 1,
+      "explain_fr": "Chance veut dire « occasion » ou « possibilité ». Pour « avoir de la chance », dis be lucky."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "rater le dernier bus",
+      "choices_en": [
+        "to lose the last bus",
+        "to fail the last bus",
+        "to miss the last bus"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "afraid",
+          "fr": "qui a peur"
+        },
+        {
+          "en": "angry",
+          "fr": "en colère"
+        },
+        {
+          "en": "anxious",
+          "fr": "inquiet, anxieux"
+        },
+        {
+          "en": "enormous",
+          "fr": "énorme"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "pretend",
+      "choices_fr": [
+        "faire semblant",
+        "prétendre, affirmer",
+        "prévoir"
+      ],
+      "answer": 0,
+      "explain_fr": "Pretend veut dire « faire semblant ». Pour « prétendre », dis claim."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "rire de quelqu'un",
+      "choices_en": [
+        "to laugh of someone",
+        "to laugh to someone",
+        "to laugh at someone"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Et là, je suis dans l'ascenseur, et les lumières s'éteignent.",
+      "answer_en": "So I'm in the elevator, and the lights go out."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Puis ma patronne entre, et elle est furieuse.",
+      "answer_en": "Then my boss walks in, and she's furious."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "This guy walks up, and he goes, Nice hat.",
+      "gap": "goes",
+      "choices_en": [
+        "gone",
+        "goes",
+        "going"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "Then arrives my boss.",
+      "choices_en": [
+        "Then arrives my boss in.",
+        "Then my boss walks in.",
+        "Then it arrives my boss."
+      ],
+      "answer": 1,
+      "explain_fr": "En anglais, le sujet passe avant le verbe : my boss walks in."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "He said me that he was tired.",
+      "choices_en": [
+        "He told to me that he was tired.",
+        "He said to me that he tired.",
+        "He told me that he was tired."
+      ],
+      "answer": 2,
+      "explain_fr": "Avec une personne juste derrière, on utilise tell : he told me."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Et moi, je fais : « Quoi ? »",
+      "choices_en": [
+        "And I'm like, 'What?'",
+        "And I'm liking, 'What?'",
+        "And me, I am, 'What?'"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I laughed of the story.",
+      "choices_en": [
+        "I laughed at the story.",
+        "I laughed to the story.",
+        "I laughed on the story."
+      ],
+      "answer": 0,
+      "explain_fr": "Pour rire de quelque chose, on dit laugh at."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Qu'est-ce qui t'est arrivé ?",
+      "choices_en": [
+        "What arrived to you?",
+        "What happened to you?",
+        "What did happen you?"
+      ],
+      "answer": 1
+    }
+  ],
+  "culture_fr": "À New York, tout le monde a une histoire de métro : un concert improvisé dans le wagon, un pigeon qui monte à Times Square, un voisin de siège qui raconte sa vie. Les comedy clubs de Greenwich Village sont célèbres, et les Américains adorent les anecdotes. On rit volontiers de soi-même : c'est ce qui fait les meilleures histoires.",
+  "tip_ids": [
+    "tip-once-upon-278"
+  ],
+  "mission_ids": []
+}

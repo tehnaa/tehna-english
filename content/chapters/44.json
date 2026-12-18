@@ -1,0 +1,1757 @@
+{
+  "number": 44,
+  "level": "B2",
+  "title_fr": "Le débat",
+  "title_en": "Debate",
+  "can_do_fr": "Je sais défendre une idée et la nuancer : That's a fair point, but... / On the other hand...",
+  "vocab": [
+    "firstly",
+    "secondly",
+    "fund",
+    "significantly",
+    "concern",
+    "issue",
+    "persuade",
+    "protect",
+    "true",
+    "expert",
+    "efficient",
+    "survey",
+    "massive",
+    "amount",
+    "complex",
+    "principle",
+    "regardless",
+    "numerous",
+    "strain",
+    "respect",
+    "contrast",
+    "broad",
+    "range",
+    "option",
+    "sum",
+    "definition",
+    "demand",
+    "particular",
+    "strategy",
+    "topic",
+    "case",
+    "critical",
+    "value",
+    "require",
+    "social",
+    "compare",
+    "represent",
+    "judge",
+    "reflect",
+    "identify",
+    "radical",
+    "anticipate",
+    "approval",
+    "ought"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Priya",
+        "persona_id": "priya",
+        "voice": "af_bella"
+      },
+      {
+        "name": "Oliver",
+        "persona_id": "oliver",
+        "voice": "bm_george"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Priya",
+        "en": "Alright, everyone. Today's motion is: in New York, bikes are better than the subway. {name}, you're speaking in favor. Go ahead.",
+        "fr": "Bon, tout le monde. La motion du jour : à New York, le vélo vaut mieux que le métro. {name}, tu défends le pour. Vas-y."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Thanks, Priya. Firstly, a bike is cheap: no fare, no line, just your legs. Secondly, it's good for your health, and you never wait on a hot platform.",
+        "fr": "Merci, Priya. Premièrement, un vélo ne coûte pas cher : pas de ticket, pas de file d'attente, juste tes jambes. Deuxièmement, c'est bon pour la santé, et tu n'attends jamais sur un quai étouffant."
+      },
+      {
+        "speaker": "Oliver",
+        "en": "That's a fair point, {name}, and I do see the appeal. On the other hand, nothing is really free. You have to buy a bike, a lock and a helmet, and someone has to fix it when it breaks.",
+        "fr": "C'est un argument valable, {name}, et je vois l'attrait. En revanche, rien n'est vraiment gratuit. Il faut acheter un vélo, un antivol et un casque, et quelqu'un doit le réparer quand il casse."
+      },
+      {
+        "speaker": "{name}",
+        "en": "True, but the city already funds roads for drivers. Why shouldn't it fund more bike lanes? In some cities that tried it, cycling went up significantly.",
+        "fr": "C'est vrai, mais la ville finance déjà les routes pour les automobilistes. Pourquoi ne pas financer plus de pistes cyclables ? Dans certaines villes qui ont essayé, le vélo a nettement progressé."
+      },
+      {
+        "speaker": "Oliver",
+        "en": "I'd push back on that. New York is huge. If you live in Queens and work in Manhattan, biking an hour each way isn't realistic, and in January it's even worse.",
+        "fr": "Là, je ne suis pas d'accord. New York est immense. Si tu habites dans le Queens et que tu travailles à Manhattan, une heure de vélo à l'aller et au retour, ce n'est pas réaliste, et en janvier c'est encore pire."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Fair enough, but it depends on how you use it. You could bike for short trips and take the subway for long ones. That way, you'd still save some money and stay in shape.",
+        "fr": "Ça se tient, mais ça dépend de la façon dont on l'utilise. Tu pourrais prendre le vélo pour les petits trajets et le métro pour les longs. Comme ça, tu économiserais quand même un peu d'argent et tu resterais en forme."
+      },
+      {
+        "speaker": "Oliver",
+        "en": "Hmm, that's an interesting compromise. I'm still not convinced, though. Bikes or not, the real issue is safety. People will bike when the streets feel safe, and not before.",
+        "fr": "Hmm, c'est un compromis intéressant. Je ne suis toujours pas convaincu, cela dit. Vélo ou pas, le vrai problème, c'est la sécurité. Les gens feront du vélo quand les rues leur sembleront sûres, et pas avant."
+      },
+      {
+        "speaker": "Priya",
+        "en": "Good points from both sides. {name}, can you respond to Oliver's concern about safety?",
+        "fr": "Bons arguments des deux côtés. {name}, tu peux répondre à l'inquiétude d'Oliver sur la sécurité ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Of course. I'd say the two go together. If the city puts the money into protected bike lanes, biking can actually work. Without that, you're right, it would be a mess.",
+        "fr": "Bien sûr. Pour moi, les deux vont ensemble. Si la ville investit dans des pistes cyclables protégées, le vélo peut vraiment fonctionner. Sans ça, tu as raison, ce serait le chaos."
+      },
+      {
+        "speaker": "Oliver",
+        "en": "Alright, I'll give you that. But who's going to persuade people to bike in the snow?",
+        "fr": "D'accord, je te l'accorde. Mais qui va convaincre les gens de pédaler sous la neige ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "That's a fair question. Honestly, I think most people would try it once they see the benefits. Look at how popular the new bike lanes became.",
+        "fr": "Bonne question. Franchement, je pense que la plupart des gens essaieraient une fois qu'ils verraient les bénéfices. Regarde à quel point les nouvelles pistes cyclables sont devenues populaires."
+      },
+      {
+        "speaker": "Priya",
+        "en": "Thank you both. That was a respectful debate. Let's open the floor to questions from the class.",
+        "fr": "Merci à vous deux. C'était un débat respectueux. Ouvrons le débat aux questions de la classe."
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "In New York, bikes are better than the subway.",
+      "question_fr": "Quelle est la motion du débat ?",
+      "choices_fr": [
+        "Il faut construire plus de routes à New York.",
+        "Le métro de New York devrait coûter plus cher.",
+        "À New York, le vélo vaut mieux que le métro."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} speaks against the motion.",
+      "statement_fr": "{name} s'oppose à la motion.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Nothing is really free. You have to buy a bike.",
+      "question_fr": "Quel est l'argument d'Oliver ?",
+      "choices_fr": [
+        "Un vélo coûte aussi de l'argent : rien n'est vraiment gratuit.",
+        "Le métro est déjà trop cher.",
+        "Les vélos roulent trop vite."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Oliver thinks the real issue is safety on the streets.",
+      "statement_fr": "Oliver pense que le vrai problème est la sécurité dans les rues.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "You could bike for short trips and take the subway for long ones.",
+      "question_fr": "Quel compromis propose {name} ?",
+      "choices_fr": [
+        "Le vélo seulement le dimanche",
+        "Le vélo pour tout, sans exception",
+        "Le vélo pour les petits trajets, le métro pour les longs"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "At the end, Oliver agrees with everything {name} says.",
+      "statement_fr": "À la fin, Oliver est d'accord avec tout ce que dit {name}.",
+      "answer": false
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya is the moderator of the debate.",
+      "statement_fr": "Priya anime le débat.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name}'s first reason is that a bike is cheap.",
+      "statement_fr": "La première raison de {name} est qu'un vélo ne coûte pas cher.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Oliver says a bike, a lock and a helmet cost money.",
+      "statement_fr": "Oliver dit qu'un vélo, un antivol et un casque coûtent de l'argent.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} says the city already funds roads for drivers.",
+      "statement_fr": "{name} dit que la ville finance déjà les routes pour les automobilistes.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Oliver says biking from Queens to Manhattan is easy.",
+      "statement_fr": "Oliver dit qu'aller du Queens à Manhattan à vélo, c'est facile.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} suggests the subway for short trips.",
+      "statement_fr": "{name} propose le métro pour les petits trajets.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Oliver is still not fully convinced after {name}'s compromise.",
+      "statement_fr": "Oliver n'est toujours pas tout à fait convaincu après le compromis de {name}.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Oliver says people will bike even if the streets feel dangerous.",
+      "statement_fr": "Oliver dit que les gens feront du vélo même si les rues semblent dangereuses.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Without that, you're right, it would be a mess.",
+      "question_fr": "Que reconnaît {name} ?",
+      "choices_fr": [
+        "Que sans pistes cyclables protégées, ce serait le chaos",
+        "Que le métro est déjà parfait",
+        "Que les vélos doivent coûter moins cher"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Who's going to persuade people to bike in the snow?",
+      "question_fr": "Que demande Oliver ?",
+      "choices_fr": [
+        "Qui va construire de nouvelles pistes cyclables",
+        "Qui va convaincre les gens de pédaler sous la neige",
+        "Qui va conduire les rames"
+      ],
+      "answer": 1
+    }
+  ],
+  "chunks": [
+    {
+      "en": "That's a fair point.",
+      "fr": "C'est un argument valable.",
+      "note_fr": "Pour reconnaître un bon argument avant de répondre. Fair veut dire « juste, raisonnable »."
+    },
+    {
+      "en": "On the other hand, someone has to pay.",
+      "fr": "En revanche, quelqu'un doit payer.",
+      "note_fr": "On the other hand introduit l'autre côté de la balance. Ne la confonds pas avec On the contrary, qui veut dire « au contraire »."
+    },
+    {
+      "en": "I'd push back on that.",
+      "fr": "Là, je ne suis pas d'accord.",
+      "note_fr": "Push back veut dire « contester, résister ». C'est plus doux que I disagree."
+    },
+    {
+      "en": "Fair enough, but it depends on the funding.",
+      "fr": "Ça se tient, mais ça dépend du financement.",
+      "note_fr": "Fair enough veut dire « d'accord, ça se défend ». Tu cèdes un peu, puis tu réponds avec but."
+    },
+    {
+      "en": "I'm still not convinced, though.",
+      "fr": "Je ne suis toujours pas {convaincu|convaincue}, cela dit.",
+      "note_fr": "Though à la fin de la phrase adoucit le ton. Tu peux aussi dire I'm not totally convinced."
+    },
+    {
+      "en": "I'll give you that.",
+      "fr": "Je te l'accorde.",
+      "note_fr": "Tu admets un point sans changer d'avis sur le reste du débat."
+    },
+    {
+      "en": "Let me play devil's advocate.",
+      "fr": "Laisse-moi jouer l'avocat du diable.",
+      "note_fr": "Tu défends l'idée contraire pour tester un argument, même si tu n'y crois pas."
+    },
+    {
+      "en": "The way I see it, it's a question of fairness.",
+      "fr": "Comme je vois les choses, c'est une question d'équité.",
+      "note_fr": "C'est la façon naturelle de dire « selon moi ». According to me sonne bizarre en anglais."
+    },
+    {
+      "en": "Let's meet in the middle.",
+      "fr": "Trouvons un compromis.",
+      "note_fr": "Meet in the middle veut dire que chacun fait un pas vers l'autre. Très courant pour un prix, un horaire ou un avis."
+    },
+    {
+      "en": "To sum up, we need better trains.",
+      "fr": "Pour résumer, il nous faut de meilleurs trains.",
+      "note_fr": "À dire au début de ta conclusion. Sum up veut dire « résumer »."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "That's a fair point.",
+      "text_fr": "C'est un argument valable."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "That's a fair point.",
+      "choices_fr": [
+        "C'est un point faible.",
+        "Je ne suis pas d'accord avec ce point.",
+        "C'est un argument valable."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Reconnais l'argument de l'autre : c'est un argument valable.",
+      "accepted_en": [
+        "That's a fair point.",
+        "That's a fair point!",
+        "Fair point.",
+        "That's a good point.",
+        "You've got a point."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "En revanche, quelqu'un doit payer.",
+      "choices_en": [
+        "On the contrary, someone has to pay.",
+        "On the other hand, someone has to pay.",
+        "In the other hand, someone has to pay."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "On the other hand, someone has to pay.",
+      "text_fr": "En revanche, quelqu'un doit payer."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'd push back on that.",
+      "choices_fr": [
+        "Là, je ne suis pas d'accord.",
+        "Je vais pousser cette porte.",
+        "Je te donne raison."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis poliment que tu contestes ce point.",
+      "accepted_en": [
+        "I'd push back on that.",
+        "I'd push back on that a little.",
+        "I'm going to push back on that.",
+        "I'd like to push back on that."
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "On the other hand",
+          "fr": "En revanche"
+        },
+        {
+          "en": "Fair enough",
+          "fr": "Ça se tient"
+        },
+        {
+          "en": "I'll give you that",
+          "fr": "Je te l'accorde"
+        },
+        {
+          "en": "The way I see it",
+          "fr": "Comme je vois les choses"
+        }
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je ne suis toujours pas {convaincu|convaincue}.",
+      "choices_en": [
+        "I'm still not convinced.",
+        "I'm still not convincing.",
+        "I'm still not convince."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I'm still not convinced, though.",
+      "text_fr": "Je ne suis toujours pas {convaincu|convaincue}, cela dit."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu n'es pas {convaincu|convaincue}.",
+      "accepted_en": [
+        "I'm still not convinced.",
+        "I'm not convinced.",
+        "I'm still not convinced, though.",
+        "I'm not totally convinced."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'll give you that.",
+      "choices_fr": [
+        "Je vais te le donner demain.",
+        "Je te l'offre.",
+        "Je te l'accorde."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu admets ce point : je te l'accorde.",
+      "accepted_en": [
+        "I'll give you that.",
+        "I'll give you that one.",
+        "OK, I'll give you that.",
+        "I'll give you that point."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Laisse-moi jouer l'avocat du diable.",
+      "choices_en": [
+        "Let me play the devil's lawyer.",
+        "Let me play devil's advocate.",
+        "Let me play advocate of the devil."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Let me play devil's advocate.",
+      "text_fr": "Laisse-moi jouer l'avocat du diable."
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Fair enough, but it depends on the funding.",
+          "fr": "Ça se tient, mais ça dépend du financement."
+        },
+        {
+          "en": "Let's meet in the middle.",
+          "fr": "Trouvons un compromis."
+        },
+        {
+          "en": "To sum up, we need better trains.",
+          "fr": "Pour résumer, il nous faut de meilleurs trains."
+        },
+        {
+          "en": "The way I see it, it's a question of fairness.",
+          "fr": "Comme je vois les choses, c'est une question d'équité."
+        }
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Let's meet in the middle.",
+      "choices_fr": [
+        "Retrouvons-nous au milieu de la ville.",
+        "Trouvons un compromis.",
+        "Arrêtons la discussion."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Propose un compromis : faisons chacun un pas.",
+      "accepted_en": [
+        "Let's meet in the middle.",
+        "Why don't we meet in the middle?",
+        "How about we meet in the middle?",
+        "Can we meet in the middle?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Pour résumer, le vélo est plus rapide.",
+      "choices_en": [
+        "To sum up, biking is faster.",
+        "To resume, biking is faster.",
+        "To summarize up, biking is faster."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : pour résumer, on a besoin de meilleurs trains.",
+      "accepted_en": [
+        "To sum up, we need better trains.",
+        "To sum up, we need more frequent trains.",
+        "To sum up, we need better service.",
+        "In summary, we need better trains."
+      ]
+    }
+  ],
+  "pattern": {
+    "title_fr": "Concéder puis nuancer : That's a fair point, but...",
+    "explain_fr": "Pour défendre ton idée sans braquer l'autre, fais deux temps : reconnais d'abord son point (That's a fair point, True, Fair enough), puis réponds avec but, however ou on the other hand. Pour nuancer, évite always et never, et préfère often, in most cases, tend to ou up to a point.",
+    "examples": [
+      {
+        "en": "That's a fair point, but it's not the whole story.",
+        "fr": "C'est un argument valable, mais ce n'est pas toute l'histoire."
+      },
+      {
+        "en": "True, a bike costs money. On the other hand, so does a subway pass.",
+        "fr": "C'est vrai, un vélo coûte de l'argent. En revanche, un abonnement de métro aussi."
+      },
+      {
+        "en": "I see what you mean, but I'm not sure that's always the case.",
+        "fr": "Je vois ce que tu veux dire, mais je ne suis pas {sûr|sûre} que ce soit toujours le cas."
+      },
+      {
+        "en": "Fair enough. However, most people tend to drive when service is slow.",
+        "fr": "Ça se tient. Cela dit, la plupart des gens ont tendance à prendre la voiture quand le service est lent."
+      },
+      {
+        "en": "Up to a point, you're right.",
+        "fr": "Jusqu'à un certain point, tu as raison."
+      },
+      {
+        "en": "That works in some cities, but not necessarily in New York.",
+        "fr": "Ça marche dans certaines villes, mais pas forcément à New York."
+      },
+      {
+        "en": "I'll give you that, but it depends on the funding.",
+        "fr": "Je te l'accorde, mais ça dépend du financement."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "C'est un argument valable, mais ce n'est pas toute l'histoire.",
+      "answer_en": "That's a fair point, but it's not the whole story."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "That's a fair point, but it's not the whole story.",
+      "gap": "but",
+      "choices_en": [
+        "so",
+        "because",
+        "but"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : c'est vrai, mais ça dépend du financement.",
+      "accepted_en": [
+        "True, but it depends on the funding.",
+        "That's true, but it depends on the funding.",
+        "True, but it depends on how it's funded.",
+        "Fair enough, but it depends on the funding."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "En revanche, les embouteillages coûtent aussi de l'argent.",
+      "choices_en": [
+        "On the contrary, traffic jams cost money too.",
+        "On the other hand, traffic jams cost money too.",
+        "In the other hand, traffic jams cost money too."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I see your point but I am not agree.",
+      "choices_en": [
+        "I see your point, but I'm not agree.",
+        "I see your point, but I not agree.",
+        "I see your point, but I don't agree."
+      ],
+      "answer": 2,
+      "explain_fr": "Agree est un verbe, pas un adjectif : on dit I don't agree, jamais I am not agree."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Jusqu'à un certain point, tu as raison.",
+      "answer_en": "Up to a point, you're right."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Fair enough. However, most people drive when service is slow.",
+      "gap": "However",
+      "choices_en": [
+        "However",
+        "Because",
+        "Therefore"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je vois ce que tu veux dire, mais je ne suis pas {sûr|sûre} que ce soit toujours vrai.",
+      "accepted_en": [
+        "I see what you mean, but I'm not sure that's always true.",
+        "I see what you mean, but I'm not sure that's always the case.",
+        "I see your point, but I'm not sure that's always true.",
+        "I get what you mean, but I'm not sure that's always true."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ça marche dans certaines villes, mais pas forcément à New York.",
+      "choices_en": [
+        "That works in some cities, but not necessary in New York.",
+        "That works in some cities, but no necessarily in New York.",
+        "That works in some cities, but not necessarily in New York."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Most people tend driving when the service is slow.",
+      "choices_en": [
+        "Most people tend to drive when the service is slow.",
+        "Most people tend to driving when the service is slow.",
+        "Most people tends to drive when the service is slow."
+      ],
+      "answer": 0,
+      "explain_fr": "Tend s'utilise avec to + verbe simple : tend to drive. Et most people est pluriel, donc tend sans s."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je te l'accorde, mais ça dépend du financement.",
+      "answer_en": "I'll give you that, but it depends on the funding."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I'll give you that, but it depends on the funding.",
+      "gap": "depends",
+      "choices_en": [
+        "depend",
+        "depends",
+        "depending"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : c'est un argument valable, mais ce n'est pas toujours vrai.",
+      "accepted_en": [
+        "That's a fair point, but it's not always true.",
+        "That's a fair point, but that's not always true.",
+        "Fair point, but it's not always true.",
+        "That's fair, but it's not always true."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ça dépend de la façon dont on le conçoit.",
+      "choices_en": [
+        "It depends of how you design it.",
+        "It depends from how you design it.",
+        "It depends on how you design it."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Dans la plupart des cas, les gens ont tendance à conduire.",
+      "answer_en": "In most cases, people tend to drive."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "In my opinion, it depends of the funding.",
+      "choices_en": [
+        "In my opinion, it depends from the funding.",
+        "In my opinion, it depends on the funding.",
+        "In my opinion, it depends about the funding."
+      ],
+      "answer": 1,
+      "explain_fr": "Depend va toujours avec on : it depends on."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : jusqu'à un certain point, c'est vrai.",
+      "accepted_en": [
+        "Up to a point, that's true.",
+        "Up to a point, it's true.",
+        "That's true up to a point.",
+        "It's true up to a point."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis d'accord avec toi, mais seulement en partie.",
+      "choices_en": [
+        "I agree with you, but only partly.",
+        "I am agree with you, but only partly.",
+        "I agree to you, but only partly."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "D'un côté c'est pratique, mais de l'autre ça coûte cher.",
+      "answer_en": "On one hand it's convenient, but on the other hand it's expensive."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "On the one hand, it saves time. On the other hand, it costs more.",
+      "gap": "other",
+      "choices_en": [
+        "other",
+        "another",
+        "opposite"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : d'un côté c'est rapide, de l'autre c'est cher.",
+      "accepted_en": [
+        "On the one hand, it's fast. On the other hand, it's expensive.",
+        "On one hand, it's fast, but on the other hand, it's expensive.",
+        "On the one hand it's fast, but on the other hand it's expensive.",
+        "On one hand, it's fast. On the other hand, it's expensive."
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I agree, but however I have a concern.",
+      "choices_en": [
+        "I agree, but although I have a concern.",
+        "I agree, but still however I have a concern.",
+        "I agree, but I have a concern."
+      ],
+      "answer": 2,
+      "explain_fr": "Ne mets pas but et however ensemble : l'un ou l'autre suffit, comme en français on ne dit pas « mais cependant »."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Certes, c'est cher, mais ça en vaut la peine.",
+      "choices_en": [
+        "True, it's expensive, but it worth it.",
+        "True, it's expensive, but it's worth it.",
+        "True, it's expensive, but it's worth of it."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je ne suis pas totalement {convaincu|convaincue}, mais je vois ton point.",
+      "accepted_en": [
+        "I'm not totally convinced, but I see your point.",
+        "I'm not completely convinced, but I see your point.",
+        "I'm not fully convinced, but I see your point.",
+        "I'm not totally convinced, but I get your point."
+      ]
+    }
+  ],
+  "sound": {
+    "contrast_id": "stress",
+    "tip_fr": "En français, l'accent tombe sur la dernière syllabe. En anglais, il est souvent plus tôt : PRINciple, STRATegy, parTICular, reGARDless. Les mots en -ion et -ic ont leur accent juste avant la fin : oPINion, ecoNOMic. Certains mots changent d'accent selon leur rôle : un CONtrast (nom) mais to conTRAST (verbe), un SURvey mais to surVEY.",
+    "words": [
+      "principle",
+      "strategy",
+      "particular",
+      "regardless",
+      "contrast",
+      "survey",
+      "efficient",
+      "significantly"
+    ],
+    "sentences": [
+      "The main principle is that getting around should be cheap.",
+      "In contrast, a particular strategy can be very efficient.",
+      "Regardless of income, everyone needs a fair option.",
+      "The survey shows that cycling increased significantly."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "Let me finish my point.",
+      "natural": "Lemme finish my point.",
+      "tip_fr": "Let me se colle en « lemme ». Très utile quand on t'interrompt."
+    },
+    {
+      "careful": "What do you mean by that?",
+      "natural": "Whaddaya mean by that?",
+      "tip_fr": "What do you se réduit en « whaddaya »."
+    },
+    {
+      "careful": "I don't know if that's true.",
+      "natural": "I dunno if that's true.",
+      "tip_fr": "I don't know devient « I dunno » dans une discussion rapide."
+    },
+    {
+      "careful": "I kind of agree with you.",
+      "natural": "I kinda agree with you.",
+      "tip_fr": "Kind of se dit « kinda » : ce petit mot adoucit ton accord."
+    },
+    {
+      "careful": "You've got a point there.",
+      "natural": "Ya got a point there.",
+      "tip_fr": "You've got se réduit en « ya got »."
+    },
+    {
+      "careful": "I would have said the same thing.",
+      "natural": "I woulda said the same thing.",
+      "tip_fr": "Would have devient « woulda » à l'oral. À l'écrit, garde toujours would have."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Quelqu'un fait une bonne remarque. Reconnais-le avant de répondre.",
+      "accepted_en": [
+        "That's a fair point.",
+        "Fair point.",
+        "That's a good point.",
+        "You've got a point.",
+        "That's fair."
+      ]
+    },
+    {
+      "prompt_fr": "Ton ami dit que le vélo est écologique. Tu es d'accord, mais tu veux rappeler que c'est dur en hiver. Commence par On the other hand.",
+      "accepted_en": [
+        "On the other hand, it's hard to bike in winter.",
+        "On the other hand, biking in winter is difficult.",
+        "On the other hand, it's really hard to cycle in the winter.",
+        "On the other hand, winter makes it difficult."
+      ]
+    },
+    {
+      "prompt_fr": "Tu n'es pas d'accord, mais tu veux rester {poli|polie}. Dis que tu vas contester.",
+      "accepted_en": [
+        "I'd push back on that.",
+        "I'd push back on that a little.",
+        "I'm going to push back on that.",
+        "I'd like to push back on that."
+      ]
+    },
+    {
+      "prompt_fr": "Tu es d'accord sur un seul point. Dis-le.",
+      "accepted_en": [
+        "I'll give you that.",
+        "I'll give you that one.",
+        "OK, I'll give you that.",
+        "I'll give you that point."
+      ]
+    },
+    {
+      "prompt_fr": "Tu as encore des doutes. Dis que tu n'es pas {convaincu|convaincue}.",
+      "accepted_en": [
+        "I'm still not convinced.",
+        "I'm not convinced.",
+        "I'm still not convinced, though.",
+        "I'm not totally convinced."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux défendre l'idée contraire pour tester un argument. Annonce-le.",
+      "accepted_en": [
+        "Let me play devil's advocate.",
+        "I'll play devil's advocate.",
+        "Let me play devil's advocate for a second.",
+        "Can I play devil's advocate?"
+      ]
+    },
+    {
+      "prompt_fr": "Vous n'arrivez pas à vous mettre d'accord. Propose un compromis.",
+      "accepted_en": [
+        "Let's meet in the middle.",
+        "Why don't we meet in the middle?",
+        "Can we meet in the middle?",
+        "How about we meet in the middle?"
+      ]
+    },
+    {
+      "prompt_fr": "Dis « selon moi, c'est une question d'équité » en commençant par The way I see it.",
+      "accepted_en": [
+        "The way I see it, it's a question of fairness.",
+        "The way I see it, it's a matter of fairness.",
+        "The way I see it, it's about fairness.",
+        "The way I see it, fairness is the main issue."
+      ]
+    },
+    {
+      "prompt_fr": "On t'interrompt. Demande poliment de finir ton idée.",
+      "accepted_en": [
+        "Let me finish my point.",
+        "Can I finish my point?",
+        "Sorry, can I just finish my point?",
+        "Hold on, let me finish my point."
+      ]
+    },
+    {
+      "prompt_fr": "Tu termines ton intervention. Résume : le vélo aiderait les étudiants à économiser. Commence par To sum up.",
+      "accepted_en": [
+        "To sum up, biking would help students save money.",
+        "To sum up, biking would really help students save money.",
+        "To sum up, a bike would help students save money.",
+        "To sum up, it would help students save money."
+      ]
+    },
+    {
+      "prompt_fr": "Tu sais que l'autre va dire que rien n'est gratuit. Annonce que tu anticipes cette objection.",
+      "accepted_en": [
+        "I can anticipate your objection: nothing is free.",
+        "I anticipate your objection: nothing is free.",
+        "I can anticipate your objection. Nothing is free.",
+        "I can anticipate the objection that nothing is free.",
+        "I know what you're going to say: nothing is free."
+      ]
+    },
+    {
+      "prompt_fr": "Ton adversaire dit que les rues ne sont pas « sûres ». Demande-lui sa définition du mot.",
+      "accepted_en": [
+        "What's your definition of safe?",
+        "What do you mean by safe?",
+        "How do you define safe?",
+        "Can you explain what you mean by safe?",
+        "What exactly do you mean by safe?"
+      ]
+    }
+  ],
+  "dictation": [
+    "That's a fair point, but it doesn't solve the whole problem.",
+    "More bike lanes would put a strain on the city's budget.",
+    "A survey of our class shows that most students would bike more.",
+    "Regardless of income, everyone should be able to get to work.",
+    "Numerous cities have tried this idea, and it didn't work out everywhere.",
+    "It's a complex issue, and there's no perfect solution.",
+    "Firstly, it's a matter of principle. Secondly, it's a matter of cost.",
+    "The city would need a massive amount of money to fund it.",
+    "You haven't persuaded me, but I respect your argument.",
+    "Experts disagree on whether the plan is efficient.",
+    "In contrast, driving is expensive and bad for the environment.",
+    "To sum up, we need a broad range of options."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "oliver",
+      "text_en": "Hi {name}, it's Oliver. I've been thinking about our debate, and I want to play devil's advocate for a second. You said biking would help students. That's a fair point, but what about people who live far away, in the suburbs? They can't bike two hours to class. How would you answer that? Give me your best argument.",
+      "text_fr": "Salut {name}, c'est Oliver. J'ai repensé à notre débat, et je voudrais jouer l'avocat du diable une seconde. Tu as dit que le vélo aiderait les étudiants. C'est un argument valable, mais que fais-tu des gens qui habitent loin, en banlieue ? Ils ne peuvent pas pédaler deux heures pour aller en cours. Que leur réponds-tu ? Donne-moi ton meilleur argument.",
+      "expected_keywords": [
+        "fair",
+        "subway",
+        "short",
+        "trips",
+        "train",
+        "bus",
+        "suburbs",
+        "bike"
+      ]
+    },
+    {
+      "persona_id": "priya",
+      "text_en": "Hey {name}, Priya here. The whole class loved your debate. I want to write about the social impact of bike lanes, but my cousin, who works for the city, says money is the biggest concern. Do you think the city ought to spend more on bike lanes? And how does it compare with the cost of fixing roads? Give me a reason, please!",
+      "text_fr": "Salut {name}, c'est Priya. Toute la classe a adoré ton débat. Je veux écrire sur l'impact social des pistes cyclables, mais ma cousine, qui travaille pour la ville, dit que l'argent est la plus grosse inquiétude. Tu penses que la ville devrait dépenser plus pour les pistes cyclables ? Et comment ça se compare au coût de l'entretien des routes ? Donne-moi une raison, s'il te plaît !",
+      "expected_keywords": [
+        "worth",
+        "lanes",
+        "cost",
+        "cheaper",
+        "roads",
+        "because",
+        "think",
+        "money"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hi {name}, it's Jess! I heard you won the debate. Congratulations! I know biking everywhere in New York sounds like a radical idea, but do you really believe all of that, or were you just playing a role? Tell me what you actually think, and give me one example from your daily trip to class.",
+      "text_fr": "Salut {name}, c'est Jess ! Il paraît que tu as gagné le débat. Félicitations ! Je sais que tout faire à vélo à New York, ça sonne comme une idée radicale, mais tu crois vraiment à tout ça, ou tu jouais juste un rôle ? Dis-moi ce que tu penses vraiment, et donne-moi un exemple tiré de ton trajet quotidien pour aller en cours.",
+      "expected_keywords": [
+        "think",
+        "believe",
+        "subway",
+        "bike",
+        "example",
+        "role",
+        "crowded",
+        "pass"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "article",
+    "text_en": "Bike or subway? Every September, thousands of students arrive in New York, and every September the same debate comes back: should you buy a bike or a monthly subway pass? Bike fans give two main reasons. Firstly, a bike costs less over a year, so money should not stop anyone from getting to school or work. Students represent a large share of new riders, so they would benefit the most. Secondly, every bike takes a car off the road, which means less traffic and cleaner air. Subway fans see a massive problem: distance. The city is huge, and long trips require a fast train, not tired legs. They also ask whether a bike is good value for money when locks, repairs and stolen wheels add up. Experts identify safety as the main factor: a street full of trucks is not an efficient bike route, and if riders feel unsafe, they quickly go back underground. In a quick survey of our class, most students said they would bike more if the streets were safer, but only half would bike in winter. Of course, one class does not reflect the whole city. Perhaps the best option is a middle ground. A bike for short trips and the subway for long ones would protect your budget and your legs. New bike lanes would also need the approval of the city council.",
+    "text_fr": "Vélo ou métro ? Chaque septembre, des milliers d'étudiants arrivent à New York, et chaque septembre le même débat revient : faut-il acheter un vélo ou un abonnement mensuel de métro ? Les fans du vélo avancent deux raisons principales. Premièrement, un vélo coûte moins cher sur une année : l'argent ne devrait empêcher personne d'aller à l'école ou au travail. Les étudiants représentent une grande part des nouveaux cyclistes, ce sont donc eux qui en profiteraient le plus. Deuxièmement, chaque vélo retire une voiture de la route, ce qui veut dire moins de circulation et un air plus propre. Les fans du métro voient un énorme problème : la distance. La ville est immense, et les longs trajets exigent un train rapide, pas des jambes fatiguées. Ils se demandent aussi si un vélo est un bon rapport qualité-prix quand les antivols, les réparations et les roues volées s'additionnent. Les experts identifient la sécurité comme le facteur principal : une rue pleine de camions n'est pas une piste cyclable efficace, et si les cyclistes ne se sentent pas en sécurité, ils retournent vite sous terre. Dans un petit sondage mené dans notre classe, la plupart des étudiants ont dit qu'ils prendraient davantage le vélo si les rues étaient plus sûres, mais seulement la moitié pédalerait en hiver. Bien sûr, une classe ne reflète pas toute la ville. La meilleure option est peut-être un juste milieu. Le vélo pour les petits trajets et le métro pour les longs protégeraient ton budget et tes jambes. Les nouvelles pistes cyclables auraient aussi besoin de l'approbation du conseil municipal.",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Quelles sont les deux raisons des partisans ?",
+        "choices_en": [
+          "Faster trips, and free helmets",
+          "A lower cost, and less traffic with cleaner air",
+          "Better roads, and cheaper cars"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Subway fans say long trips require a fast train.",
+        "statement_fr": "Les fans du métro disent que les longs trajets exigent un train rapide.",
+        "answer": true
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "A street full of trucks is not an efficient bike route.",
+        "question_fr": "Que disent les experts ?",
+        "choices_fr": [
+          "Une rue pleine de camions n'est pas une bonne piste cyclable.",
+          "Une rue pleine de camions est toujours rapide.",
+          "Une rue vide coûte trop cher."
+        ],
+        "answer": 0
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "In the class survey, most students would bike in winter.",
+        "statement_fr": "Dans le sondage de la classe, la plupart des étudiants pédaleraient en hiver.",
+        "answer": false
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Quel compromis le texte propose-t-il ?",
+        "choices_en": [
+          "Bikes only on weekends",
+          "The subway only for visitors",
+          "A bike for short trips, the subway for long ones"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "New bike lanes would need the city council's approval.",
+        "statement_fr": "Les nouvelles pistes cyclables auraient besoin de l'approbation du conseil municipal.",
+        "answer": true
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Dis : si les cyclistes ne se sentent pas en sécurité, ils retournent vite sous terre.",
+        "accepted_en": [
+          "If riders feel unsafe, they quickly go back underground.",
+          "If riders feel unsafe, they go back underground quickly.",
+          "If people feel unsafe, they quickly go back underground.",
+          "If riders don't feel safe, they quickly go back underground."
+        ]
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "A bike for short trips and the subway for long ones would protect your budget.",
+        "text_fr": "Le vélo pour les petits trajets et le métro pour les longs protégeraient ton budget."
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "oliver",
+    "scenario_en": "You are Oliver, an exchange student from England at a university in New York. After class, you and {name} continue the debate on this motion: in New York, bikes are better than the subway. You are against the motion, but you stay friendly and respectful. Challenge {name}'s arguments with short questions (What about long distances? What about safety? What about winter?). Use phrases like That's a fair point and I'd push back on that. If {name} proposes a fair compromise, accept it in the end. Speak at a natural pace, and rephrase if {he|she} does not understand.",
+    "tutor_goal_en": "Help {name} defend an idea and nuance it. {He|She} should state {his|her} position with two reasons, acknowledge one of your points before answering, use but, however or on the other hand, propose a compromise, and sum up. Correct {him|her} gently, one thing at a time.",
+    "learner_goal_fr": "Tu défends le vélo contre Oliver, qui préfère le métro : tu donnes deux raisons, tu reconnais un de ses arguments avant de répondre, tu nuances avec but ou on the other hand, puis tu proposes un compromis et tu conclus.",
+    "success_criteria": [
+      "{name} stated {his|her} position and gave at least one reason",
+      "{name} acknowledged one of Oliver's points (for example That's a fair point)",
+      "{name} used but, however or on the other hand to answer an objection",
+      "{name} proposed a compromise",
+      "{name} summed up {his|her} view at the end"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "So, {name}, do you really think bikes are better than the subway? Convince me.",
+        "tutor_fr": "Alors, {name}, tu penses vraiment que le vélo vaut mieux que le métro ? Convaincs-moi.",
+        "learner_en": "Yes, I do. Firstly, a bike is cheap. Secondly, it's good for your health.",
+        "learner_fr": "Oui. Premièrement, un vélo ne coûte pas cher. Deuxièmement, c'est bon pour la santé.",
+        "accepted_en": [
+          "Yes, I do. Firstly, a bike is cheap. Secondly, it's good for your health.",
+          "Yes. Firstly, it's cheap. Secondly, it's good for your health.",
+          "I do. A bike is cheap, and it's good for your health.",
+          "Yes, because a bike is cheap and it's good for your health.",
+          "Yes, I do. It's cheap, and it keeps you healthy."
+        ]
+      },
+      {
+        "tutor_en": "Hmm. But nothing is really free. You have to buy a bike, a lock and a helmet.",
+        "tutor_fr": "Hmm. Mais rien n'est vraiment gratuit. Il faut acheter un vélo, un antivol et un casque.",
+        "learner_en": "That's a fair point, but a subway pass costs money too.",
+        "learner_fr": "C'est un argument valable, mais un abonnement de métro coûte de l'argent aussi.",
+        "accepted_en": [
+          "That's a fair point, but a subway pass costs money too.",
+          "True, but the subway costs money too.",
+          "Fair enough, but a subway pass isn't free either.",
+          "That's true, but a monthly pass costs money too.",
+          "That's a fair point, but the subway isn't free either."
+        ]
+      },
+      {
+        "tutor_en": "New York is huge. Why should someone in Queens bike an hour to work?",
+        "tutor_fr": "New York est immense. Pourquoi quelqu'un qui habite dans le Queens devrait-il pédaler une heure pour aller au travail ?",
+        "learner_en": "I'd push back on that. Many trips are short, and a bike is often faster than the subway.",
+        "learner_fr": "Là, je ne suis pas d'accord. Beaucoup de trajets sont courts, et le vélo est souvent plus rapide que le métro.",
+        "accepted_en": [
+          "I'd push back on that. Many trips are short, and a bike is often faster than the subway.",
+          "I'd push back on that. Many trips are short.",
+          "I'd push back on that. A bike is often faster for short trips.",
+          "I'd push back on that. Most trips are short, and biking is faster.",
+          "I'd push back on that. For short trips, a bike is faster than the subway."
+        ]
+      },
+      {
+        "tutor_en": "Okay, I'll give you that. But my real concern is safety. Safety is critical. The streets are full of trucks and taxis.",
+        "tutor_fr": "D'accord, je te l'accorde. Mais mon vrai souci, c'est la sécurité. La sécurité, c'est essentiel. Les rues sont pleines de camions et de taxis.",
+        "learner_en": "I see what you mean. That's why the city should build more protected bike lanes.",
+        "learner_fr": "Je vois ce que tu veux dire. C'est pour ça que la ville devrait construire plus de pistes cyclables protégées.",
+        "accepted_en": [
+          "I see what you mean. That's why the city should build more protected bike lanes.",
+          "I see your point. That's why we need more protected bike lanes.",
+          "I see what you mean. We need more bike lanes.",
+          "That's a fair point. The city should build more protected bike lanes.",
+          "Fair enough. That's why we should invest in more bike lanes."
+        ]
+      },
+      {
+        "tutor_en": "That would be expensive. Can the city really afford it? It's hard to judge without real numbers.",
+        "tutor_fr": "Ce serait cher. La ville a-t-elle vraiment les moyens ? C'est difficile à juger sans chiffres précis.",
+        "learner_en": "It depends on the funding. The state and the federal government could help.",
+        "learner_fr": "Ça dépend du financement. L'État et le gouvernement fédéral pourraient aider.",
+        "accepted_en": [
+          "It depends on the funding. The state and the federal government could help.",
+          "It depends on the funding. The state could help.",
+          "It depends on the funding. Other governments could help.",
+          "It depends. The state and the federal government could help.",
+          "It depends on who funds it. The state could help."
+        ]
+      },
+      {
+        "tutor_en": "So what is your compromise, exactly?",
+        "tutor_fr": "Alors, c'est quoi ton compromis, exactement ?",
+        "learner_en": "Let's meet in the middle: a bike for short trips, the subway for long ones.",
+        "learner_fr": "Trouvons un compromis : le vélo pour les petits trajets, le métro pour les longs.",
+        "accepted_en": [
+          "Let's meet in the middle: a bike for short trips, the subway for long ones.",
+          "Let's meet in the middle. A bike for short trips and the subway for long trips.",
+          "We could meet in the middle: bike for short trips, subway for long ones.",
+          "A bike for short trips, and the subway for long ones.",
+          "How about a bike for short trips and the subway for the rest?"
+        ]
+      },
+      {
+        "tutor_en": "I could live with that. Honestly, you've almost persuaded me. Any last words?",
+        "tutor_fr": "Je pourrais m'en accommoder. Franchement, tu m'as presque convaincu. Un dernier mot ?",
+        "learner_en": "Thanks! To sum up, a bike saves money and keeps you healthy.",
+        "learner_fr": "Merci ! Pour résumer, le vélo fait économiser de l'argent et garde en forme.",
+        "accepted_en": [
+          "Thanks! To sum up, a bike saves money and keeps you healthy.",
+          "Thanks! To sum up, biking saves money and keeps you healthy.",
+          "Thanks, Oliver! To sum up, a bike saves money.",
+          "To sum up, a bike is cheap and healthy.",
+          "Thank you! To sum up, biking helps students and the city."
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "So, {name}, do you really think bikes are better than the subway? Convince me.",
+        "tutor_fr": "Alors, {name}, tu penses vraiment que le vélo vaut mieux que le métro ? Convaincs-moi.",
+        "hint_fr": "Défends ta position et donne deux raisons avec firstly et secondly.",
+        "accepted_en": [
+          "Yes, I do. Firstly, a bike is cheap. Secondly, it's good for your health.",
+          "Yes. Firstly, it's cheap. Secondly, it's good for your health.",
+          "I do. A bike is cheap, and it's good for your health.",
+          "Yes, because a bike is cheap and it's good for your health.",
+          "Yes, I do. It's cheap, and it keeps you healthy."
+        ]
+      },
+      {
+        "tutor_en": "Hmm. But nothing is really free. You have to buy a bike, a lock and a helmet.",
+        "tutor_fr": "Hmm. Mais rien n'est vraiment gratuit. Il faut acheter un vélo, un antivol et un casque.",
+        "hint_fr": "Reconnais son argument, puis réponds avec but : le métro coûte aussi de l'argent.",
+        "accepted_en": [
+          "That's a fair point, but a subway pass costs money too.",
+          "True, but the subway costs money too.",
+          "Fair enough, but a subway pass isn't free either.",
+          "That's true, but a monthly pass costs money too.",
+          "That's a fair point, but the subway isn't free either."
+        ]
+      },
+      {
+        "tutor_en": "New York is huge. Why should someone in Queens bike an hour to work?",
+        "tutor_fr": "New York est immense. Pourquoi quelqu'un qui habite dans le Queens devrait-il pédaler une heure pour aller au travail ?",
+        "hint_fr": "Conteste poliment avec I'd push back, puis dis que beaucoup de trajets sont courts.",
+        "accepted_en": [
+          "I'd push back on that. Many trips are short, and a bike is often faster than the subway.",
+          "I'd push back on that. Many trips are short.",
+          "I'd push back on that. A bike is often faster for short trips.",
+          "I'd push back on that. Most trips are short, and biking is faster.",
+          "I'd push back on that. For short trips, a bike is faster than the subway."
+        ]
+      },
+      {
+        "tutor_en": "Okay, I'll give you that. But my real concern is safety. Safety is critical. The streets are full of trucks and taxis.",
+        "tutor_fr": "D'accord, je te l'accorde. Mais mon vrai souci, c'est la sécurité. La sécurité, c'est essentiel. Les rues sont pleines de camions et de taxis.",
+        "hint_fr": "Dis que tu comprends son inquiétude et que la ville doit construire plus de pistes cyclables protégées.",
+        "accepted_en": [
+          "I see what you mean. That's why the city should build more protected bike lanes.",
+          "I see your point. That's why we need more protected bike lanes.",
+          "I see what you mean. We need more bike lanes.",
+          "That's a fair point. The city should build more protected bike lanes.",
+          "Fair enough. That's why we should invest in more bike lanes."
+        ]
+      },
+      {
+        "tutor_en": "That would be expensive. Can the city really afford it? It's hard to judge without real numbers.",
+        "tutor_fr": "Ce serait cher. La ville a-t-elle vraiment les moyens ? C'est difficile à juger sans chiffres précis.",
+        "hint_fr": "Dis que ça dépend du financement et que l'État et le gouvernement fédéral pourraient aider.",
+        "accepted_en": [
+          "It depends on the funding. The state and the federal government could help.",
+          "It depends on the funding. The state could help.",
+          "It depends on the funding. Other governments could help.",
+          "It depends. The state and the federal government could help.",
+          "It depends on who funds it. The state could help."
+        ]
+      },
+      {
+        "tutor_en": "So what is your compromise, exactly?",
+        "tutor_fr": "Alors, c'est quoi ton compromis, exactement ?",
+        "hint_fr": "Propose un compromis : le vélo pour les petits trajets, le métro pour les longs.",
+        "accepted_en": [
+          "Let's meet in the middle: a bike for short trips, the subway for long ones.",
+          "Let's meet in the middle. A bike for short trips and the subway for long trips.",
+          "We could meet in the middle: bike for short trips, subway for long ones.",
+          "A bike for short trips, and the subway for long ones.",
+          "How about a bike for short trips and the subway for the rest?"
+        ]
+      },
+      {
+        "tutor_en": "I could live with that. Honestly, you've almost persuaded me. Any last words?",
+        "tutor_fr": "Je pourrais m'en accommoder. Franchement, tu m'as presque convaincu. Un dernier mot ?",
+        "hint_fr": "Remercie Oliver et conclus avec To sum up.",
+        "accepted_en": [
+          "Thanks! To sum up, a bike saves money and keeps you healthy.",
+          "Thanks! To sum up, biking saves money and keeps you healthy.",
+          "Thanks, Oliver! To sum up, a bike saves money.",
+          "To sum up, a bike is cheap and healthy.",
+          "Thank you! To sum up, biking helps students and the city."
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "Public transports should be cheaper.",
+      "right": "Public transportation should be cheaper.",
+      "explain_fr": "Transport reste au singulier dans cette expression. Aux États-Unis, on dit public transportation (ou transit), et en Angleterre public transport, toujours sans s."
+    },
+    {
+      "wrong": "According to me, the plan is too expensive.",
+      "right": "In my opinion, the plan is too expensive.",
+      "explain_fr": "According to me sonne bizarre. Pour donner ton avis, dis in my opinion, I think ou the way I see it. According to sert à citer une source : according to the survey."
+    },
+    {
+      "wrong": "Driving is faster. On the contrary, it costs more.",
+      "right": "Driving is faster. On the other hand, it costs more.",
+      "explain_fr": "On the contrary veut dire « au contraire » : tu contredis ce qui vient d'être dit. Pour « en revanche », dis on the other hand."
+    },
+    {
+      "wrong": "I'm interested by this topic.",
+      "right": "I'm interested in this topic.",
+      "explain_fr": "Interested va avec in, pas avec by. On dit aussi I'm interested in learning more."
+    },
+    {
+      "wrong": "Despite of the cost, I support the plan.",
+      "right": "Despite the cost, I support the plan.",
+      "explain_fr": "Despite s'emploie sans of. Tu peux aussi dire in spite of the cost, avec of cette fois."
+    },
+    {
+      "wrong": "The people don't like change.",
+      "right": "People don't like change.",
+      "explain_fr": "Quand tu parles des gens en général, pas de the : people don't like change, students need support. Tu dis the people seulement pour un groupe précis."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Public transports should be cheaper.",
+      "choices_en": [
+        "Public transportations should be cheaper.",
+        "Public transportation should be cheaper.",
+        "Publics transportation should be cheaper."
+      ],
+      "answer": 1,
+      "explain_fr": "Aux États-Unis, on dit public transportation, au singulier."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Les transports en commun devraient coûter moins cher.",
+      "choices_en": [
+        "Public transports should cost less.",
+        "The public transports should cost less.",
+        "Public transportation should cost less."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "According to me, the plan is too expensive.",
+      "choices_en": [
+        "In my opinion, the plan is too expensive.",
+        "According to my, the plan is too expensive.",
+        "On my opinion, the plan is too expensive."
+      ],
+      "answer": 0,
+      "explain_fr": "Pour donner ton avis, dis in my opinion ou I think."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Selon moi, c'est une question d'équité.",
+      "choices_en": [
+        "According to me, it's a question of fairness.",
+        "For me opinion, it's a question of fairness.",
+        "In my opinion, it's a question of fairness."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Driving is faster. On the contrary, it costs more.",
+      "choices_en": [
+        "Driving is faster. On the other hand, it costs more.",
+        "Driving is faster. In the other hand, it costs more.",
+        "Driving is faster. At the contrary, it costs more."
+      ],
+      "answer": 0,
+      "explain_fr": "On the other hand veut dire « en revanche ». On the contrary veut dire « au contraire »."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Les voitures coûtent cher. En revanche, elles sont pratiques.",
+      "choices_en": [
+        "Cars are expensive. On the contrary, they are convenient.",
+        "Cars are expensive. On the other hand, they are convenient.",
+        "Cars are expensive. In the other hand, they are convenient."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm interested by this topic.",
+      "choices_en": [
+        "I'm interested on this topic.",
+        "I'm interested of this topic.",
+        "I'm interested in this topic."
+      ],
+      "answer": 2,
+      "explain_fr": "Interested va avec in."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Despite of the cost, I support the plan.",
+      "choices_en": [
+        "Despite to the cost, I support the plan.",
+        "Despite the cost, I support the plan.",
+        "Despite from the cost, I support the plan."
+      ],
+      "answer": 1,
+      "explain_fr": "Despite s'emploie sans of."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Malgré le prix, je soutiens le plan.",
+      "choices_en": [
+        "Despite the price, I support the plan.",
+        "Despite of the price, I support the plan.",
+        "Despite the price, I support to the plan."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "The people don't like change.",
+      "choices_en": [
+        "People don't like change.",
+        "Peoples don't like change.",
+        "The peoples don't like change."
+      ],
+      "answer": 0,
+      "explain_fr": "Pour les gens en général, pas de the : people don't like change."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "demand",
+      "choices_fr": [
+        "demander",
+        "dépenser",
+        "exiger, réclamer"
+      ],
+      "answer": 2,
+      "explain_fr": "Demand veut dire « exiger ». Pour « demander », dis ask : I asked a question."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "evidence",
+      "choices_fr": [
+        "évidence",
+        "preuve, éléments de preuve",
+        "témoignage"
+      ],
+      "answer": 1,
+      "explain_fr": "Evidence veut dire « preuve ». Pour « évidence », dis obvious : it is obvious."
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Défends le vélo contre le métro à New York : ta position, deux raisons, une objection de l'autre côté à laquelle tu réponds, puis ta conclusion.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "That's a fair point, but I'm not convinced.",
+      "question_fr": "Que dit cette personne ?",
+      "choices_fr": [
+        "Elle est tout à fait d'accord.",
+        "L'argument est valable, mais elle n'est pas convaincue.",
+        "Elle ne comprend pas l'argument."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "{name} speaks in favor of the motion.",
+      "statement_fr": "{name} défend la motion.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Oliver thinks that nothing is really free.",
+      "statement_fr": "Oliver pense que rien n'est vraiment gratuit.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'd push back on that.",
+      "choices_fr": [
+        "Là, je ne suis pas d'accord.",
+        "Je te donne raison.",
+        "Je vais pousser cette porte."
+      ],
+      "answer": 0
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Let's meet in the middle."
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "The way I see it, it's a question of fairness."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "On the other hand, someone has to pay.",
+      "gap": "other",
+      "choices_en": [
+        "another",
+        "opposite",
+        "other"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "stress",
+      "heard": "a survey",
+      "other": "to survey"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : c'est un argument valable.",
+      "accepted_en": [
+        "That's a fair point.",
+        "Fair point.",
+        "That's a good point.",
+        "You've got a point."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis que tu es d'accord sur un point seulement.",
+      "accepted_en": [
+        "I'll give you that.",
+        "I'll give you that one.",
+        "OK, I'll give you that."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "That's a fair point, but it depends on the funding.",
+      "text_fr": "C'est un argument valable, mais ça dépend du financement."
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "I'm still not convinced, though.",
+      "text_fr": "Je ne suis toujours pas {convaincu|convaincue}, cela dit."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu veux défendre l'idée contraire pour tester un argument.",
+      "accepted_en": [
+        "Let me play devil's advocate.",
+        "I'll play devil's advocate.",
+        "Can I play devil's advocate?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Vous ne trouvez pas de terrain d'entente. Propose un compromis.",
+      "accepted_en": [
+        "Let's meet in the middle.",
+        "Why don't we meet in the middle?",
+        "Can we meet in the middle?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu conclus ton intervention. Résume en commençant par To sum up.",
+      "accepted_en": [
+        "To sum up, biking would help students save money.",
+        "To sum up, a bike would help students save money.",
+        "To sum up, it would help students save money."
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "issue",
+          "fr": "problème, sujet"
+        },
+        {
+          "en": "concern",
+          "fr": "inquiétude"
+        },
+        {
+          "en": "survey",
+          "fr": "sondage"
+        },
+        {
+          "en": "fund",
+          "fr": "financer"
+        },
+        {
+          "en": "option",
+          "fr": "choix"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "financer",
+      "choices_en": [
+        "to find",
+        "to fund",
+        "to found"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "demand",
+      "choices_fr": [
+        "demander",
+        "dépenser",
+        "exiger, réclamer"
+      ],
+      "answer": 2,
+      "explain_fr": "Demand veut dire « exiger ». Pour « demander », dis ask : I asked a question."
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "evidence",
+      "choices_fr": [
+        "preuve, éléments de preuve",
+        "évidence",
+        "témoignage"
+      ],
+      "answer": 0,
+      "explain_fr": "Evidence veut dire « preuve ». Pour « évidence », dis obvious : it is obvious."
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "sensible",
+      "choices_fr": [
+        "sensible, émotif",
+        "sensuel",
+        "raisonnable, de bon sens"
+      ],
+      "answer": 2,
+      "explain_fr": "Sensible veut dire « raisonnable ». Pour « sensible », dis sensitive."
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "firstly",
+          "fr": "premièrement"
+        },
+        {
+          "en": "secondly",
+          "fr": "deuxièmement"
+        },
+        {
+          "en": "regardless",
+          "fr": "quoi qu'il en soit"
+        },
+        {
+          "en": "require",
+          "fr": "exiger, nécessiter"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "nombreux",
+      "choices_en": [
+        "numerous",
+        "number",
+        "numeral"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "actually",
+      "choices_fr": [
+        "actuellement",
+        "en fait",
+        "activement"
+      ],
+      "answer": 1,
+      "explain_fr": "Actually veut dire « en fait ». Pour « actuellement », dis currently."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Jusqu'à un certain point, tu as raison.",
+      "answer_en": "Up to a point, you're right."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "C'est vrai, mais ça dépend du financement.",
+      "answer_en": "True, but it depends on the funding."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "Despite the cost, I support the plan.",
+      "gap": "Despite",
+      "choices_en": [
+        "Although",
+        "However",
+        "Despite"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "According to me, the plan is too expensive.",
+      "choices_en": [
+        "According to my, the plan is too expensive.",
+        "In my opinion, the plan is too expensive.",
+        "On my opinion, the plan is too expensive."
+      ],
+      "answer": 1,
+      "explain_fr": "Pour donner ton avis, dis in my opinion ou I think."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "Driving is faster. On the contrary, it costs more.",
+      "choices_en": [
+        "Driving is faster. On the other hand, it costs more.",
+        "Driving is faster. In the other hand, it costs more.",
+        "Driving is faster. At the contrary, it costs more."
+      ],
+      "answer": 0,
+      "explain_fr": "On the other hand veut dire « en revanche ». On the contrary veut dire « au contraire »."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm interested by this topic.",
+      "choices_en": [
+        "I'm interested in this topic.",
+        "I'm interested on this topic.",
+        "I'm interested of this topic."
+      ],
+      "answer": 0,
+      "explain_fr": "Interested va avec in."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Les gens n'aiment pas le changement.",
+      "choices_en": [
+        "The people don't like change.",
+        "Peoples don't like change.",
+        "People don't like change."
+      ],
+      "answer": 2
+    }
+  ],
+  "culture_fr": "À New York, le métro roule jour et nuit, et beaucoup de gens le prennent tous les jours. Le vélo gagne du terrain grâce aux nouvelles pistes cyclables et aux vélos en libre-service. En classe comme au travail, les Américains aiment qu'on reconnaisse l'argument de l'autre avant de le contredire : un That's a fair point, but... passe mieux qu'un No, you're wrong.",
+  "tip_ids": [
+    "tip-discuss-about-100",
+    "tip-participate-to-104",
+    "tip-couldnt-agree-272"
+  ],
+  "mission_ids": [
+    "mission-debate-66"
+  ]
+}

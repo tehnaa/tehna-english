@@ -1,0 +1,12 @@
+node_modules/
+out/
+release/
+.cache/
+coverage/
+*.log
+*.tsbuildinfo
+src/public/
+*.local.md
+*.local.json
+.env
+.env.*

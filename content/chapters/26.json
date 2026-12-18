@@ -1,0 +1,1733 @@
+{
+  "number": 26,
+  "level": "A2",
+  "title_fr": "Des gens et des quartiers",
+  "title_en": "People and places",
+  "can_do_fr": "Je sais décrire quelqu'un et un quartier de New York",
+  "vocab": [
+    "personality",
+    "confident",
+    "elderly",
+    "grandmother",
+    "aunt",
+    "hair",
+    "stranger",
+    "nearby",
+    "central",
+    "community",
+    "library",
+    "hall",
+    "bridge",
+    "bread",
+    "cake",
+    "opera",
+    "tennis",
+    "cook",
+    "flower",
+    "autumn",
+    "climate",
+    "historical",
+    "unusual",
+    "ideal",
+    "senior",
+    "professor",
+    "engineer",
+    "guest",
+    "wander",
+    "jump",
+    "strip",
+    "shelf",
+    "attraction",
+    "transportation",
+    "pace",
+    "soul",
+    "particularly",
+    "similar",
+    "rural",
+    "mutual"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Jess",
+        "persona_id": "jess",
+        "voice": "af_heart"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Jess",
+        "en": "{name}, my cousin Leah is visiting me this weekend!",
+        "fr": "{name}, ma cousine Leah vient me voir ce week-end !"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Nice! What's she like?",
+        "fr": "Sympa ! Elle est comment ?"
+      },
+      {
+        "speaker": "Jess",
+        "en": "She's really outgoing, and she has a great personality. She's tall, with long dark hair.",
+        "fr": "Elle est très extravertie, et elle a une personnalité géniale. Elle est grande, avec de longs cheveux foncés."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Cool! Where do you want to take her?",
+        "fr": "Cool ! Où tu veux l'emmener ?"
+      },
+      {
+        "speaker": "Jess",
+        "en": "The Village! It's super lively, and it's a very central neighborhood.",
+        "fr": "Le Village ! C'est super animé, et c'est un quartier très central."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Is there a lot to do there?",
+        "fr": "Il y a beaucoup de choses à faire là-bas ?"
+      },
+      {
+        "speaker": "Jess",
+        "en": "Yes! There are lots of cafés and shops. It's a bit expensive, but it's beautiful.",
+        "fr": "Oui ! Il y a plein de cafés et de boutiques. C'est un peu cher, mais c'est beau."
+      },
+      {
+        "speaker": "{name}",
+        "en": "And Williamsburg? A mutual friend says it's quiet and artsy.",
+        "fr": "Et Williamsburg ? Un ami commun dit que c'est calme et artistique."
+      },
+      {
+        "speaker": "Jess",
+        "en": "It is! We can wander around, and there's a great bakery nearby.",
+        "fr": "C'est vrai ! On peut se balader, et il y a une super boulangerie tout près."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Perfect. New York is best on foot.",
+        "fr": "Parfait. New York, c'est mieux à pied."
+      },
+      {
+        "speaker": "Jess",
+        "en": "Exactly! Do you want to come with us?",
+        "fr": "Exactement ! Tu veux venir avec nous ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Of course!",
+        "fr": "Bien sûr !"
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Leah is visiting this weekend.",
+      "question_fr": "Qui vient ce week-end ?",
+      "choices_fr": [
+        "La cousine de Jess",
+        "La sœur de {name}",
+        "Une prof de Jess"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Leah is outgoing.",
+      "statement_fr": "Leah est extravertie.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "She's tall, with long dark hair.",
+      "question_fr": "Comment est Leah ?",
+      "choices_fr": [
+        "Petite, avec les cheveux blonds",
+        "Grande, avec de longs cheveux foncés",
+        "Grande, avec les cheveux courts"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The Village is quiet and boring.",
+      "statement_fr": "Le Village est calme et ennuyeux.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's a bit expensive, but it's beautiful.",
+      "question_fr": "Que dit Jess du Village ?",
+      "choices_fr": [
+        "C'est gratuit et moche.",
+        "C'est un peu cher, mais beau.",
+        "C'est très loin."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "New York is best on foot.",
+      "question_fr": "Que pense {name} ?",
+      "choices_fr": [
+        "New York, c'est mieux en métro.",
+        "New York, c'est mieux en taxi.",
+        "New York, c'est mieux à pied."
+      ],
+      "answer": 2
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "Leah is Jess's cousin.",
+      "statement_fr": "Leah est la cousine de Jess.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Leah has short blond hair.",
+      "statement_fr": "Leah a les cheveux courts et blonds.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Leah has a great personality.",
+      "statement_fr": "Leah a une personnalité géniale.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The Village is a central neighborhood.",
+      "statement_fr": "Le Village est un quartier central.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "There are lots of cafés in the Village.",
+      "statement_fr": "Il y a plein de cafés dans le Village.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The Village is cheap.",
+      "statement_fr": "Le Village n'est pas cher.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "A mutual friend says Williamsburg is quiet.",
+      "statement_fr": "Un ami commun dit que Williamsburg est calme.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "There is a great bakery near Williamsburg.",
+      "statement_fr": "Il y a une super boulangerie près de Williamsburg.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What's she like?",
+      "question_fr": "Que demande {name} ?",
+      "choices_fr": [
+        "Elle ressemble à qui ?",
+        "Elle est comment (son caractère) ?",
+        "Elle habite où ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Do you want to come with us?",
+      "question_fr": "Que demande Jess ?",
+      "choices_fr": [
+        "Tu veux venir avec nous ?",
+        "Tu veux rentrer chez toi ?",
+        "Tu veux un café ?"
+      ],
+      "answer": 0
+    }
+  ],
+  "chunks": [
+    {
+      "en": "What's she like?",
+      "fr": "Elle est comment ?",
+      "note_fr": "What's he/she like? parle du caractère. What does she look like? parle de l'apparence."
+    },
+    {
+      "en": "She's really outgoing.",
+      "fr": "Elle est vraiment extravertie.",
+      "note_fr": "Outgoing = sociable, à l'aise avec tout le monde. Really renforce, comme « très »."
+    },
+    {
+      "en": "He's tall, with short dark hair.",
+      "fr": "Il est grand, avec les cheveux courts et foncés.",
+      "note_fr": "Hair est singulier : he has brown hair, jamais hairs."
+    },
+    {
+      "en": "What does he look like?",
+      "fr": "Il ressemble à quoi ? (son apparence)",
+      "note_fr": "Ici, look like parle de l'apparence, pas du caractère."
+    },
+    {
+      "en": "She looks like her mom.",
+      "fr": "Elle ressemble à sa mère.",
+      "note_fr": "Aux États-Unis, on dit mom (mum, c'est britannique). Look like = ressembler à."
+    },
+    {
+      "en": "The Village is super lively.",
+      "fr": "Le Village est super animé.",
+      "note_fr": "Lively = plein de vie. Super devant un adjectif veut dire « très »."
+    },
+    {
+      "en": "There are lots of cafés.",
+      "fr": "Il y a plein de cafés.",
+      "note_fr": "There are + pluriel. There is + singulier : there's a park."
+    },
+    {
+      "en": "It's a bit expensive, but it's beautiful.",
+      "fr": "C'est un peu cher, mais c'est beau.",
+      "note_fr": "A bit adoucit : a bit expensive = un peu cher. But sert à contraster."
+    },
+    {
+      "en": "It's quiet and safe.",
+      "fr": "C'est calme et sûr.",
+      "note_fr": "Quiet = calme, sans bruit. Safe = sans danger. Deux adjectifs utiles pour un quartier."
+    },
+    {
+      "en": "He's kind of shy.",
+      "fr": "Il est un peu timide.",
+      "note_fr": "Kind of adoucit un adjectif. À l'oral, ça devient kinda."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "What's she like?",
+      "text_fr": "Elle est comment ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "She's really outgoing.",
+      "choices_fr": [
+        "Elle est très timide.",
+        "Elle est très extravertie.",
+        "Elle est très fatiguée."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : il est grand, avec les cheveux courts.",
+      "accepted_en": [
+        "He's tall, with short hair.",
+        "He is tall, with short hair.",
+        "He's tall with short hair.",
+        "He's tall, with short dark hair."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Elle ressemble à sa mère.",
+      "choices_en": [
+        "She looks like her mom.",
+        "She looks her mom.",
+        "She likes her mom."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "The Village is super lively.",
+      "text_fr": "Le Village est super animé."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "There are lots of cafés.",
+      "choices_fr": [
+        "Il y a peu de cafés.",
+        "Il y a plein de cafés.",
+        "Il n'y a pas de café."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : elle est vraiment extravertie.",
+      "accepted_en": [
+        "She's really outgoing.",
+        "She is really outgoing.",
+        "She's very outgoing.",
+        "She's so outgoing."
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "It's a bit expensive, but it's beautiful.",
+      "text_fr": "C'est un peu cher, mais c'est beau."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Il y a plein de cafés.",
+      "choices_en": [
+        "It has many cafés.",
+        "There is lots of cafés.",
+        "There are lots of cafés."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "outgoing",
+          "fr": "extraverti"
+        },
+        {
+          "en": "shy",
+          "fr": "timide"
+        },
+        {
+          "en": "lively",
+          "fr": "animé"
+        },
+        {
+          "en": "quiet",
+          "fr": "calme"
+        }
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande comment est Leah.",
+      "accepted_en": [
+        "What's she like?",
+        "What's Leah like?",
+        "What is she like?",
+        "What is Leah like?"
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What does he look like?",
+      "choices_fr": [
+        "Il fait quoi dans la vie ?",
+        "Il ressemble à quoi ?",
+        "Il vient d'où ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "It's quiet and safe.",
+      "text_fr": "C'est calme et sûr."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : le Village est super animé.",
+      "accepted_en": [
+        "The Village is super lively.",
+        "The Village is really lively.",
+        "The Village is very lively.",
+        "The Village is so lively."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Il est un peu timide.",
+      "choices_en": [
+        "He's a bit shyly.",
+        "He's kind shy.",
+        "He's kind of shy."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "He's kind of shy.",
+      "text_fr": "Il est un peu timide."
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "tall",
+          "fr": "grand"
+        },
+        {
+          "en": "short",
+          "fr": "petit, court"
+        },
+        {
+          "en": "dark hair",
+          "fr": "cheveux foncés"
+        },
+        {
+          "en": "nice",
+          "fr": "sympa"
+        },
+        {
+          "en": "funny",
+          "fr": "drôle"
+        }
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : c'est un peu cher, mais c'est beau.",
+      "accepted_en": [
+        "It's a bit expensive, but it's beautiful.",
+        "It's a bit expensive but beautiful.",
+        "It's a little expensive, but it's beautiful.",
+        "It's kind of expensive, but it's beautiful."
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis qu'elle ressemble à sa mère.",
+      "accepted_en": [
+        "She looks like her mom.",
+        "She looks like her mother.",
+        "She looks just like her mom.",
+        "She looks like her mom!"
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's quiet and safe.",
+      "question_fr": "Que dit-on du quartier ?",
+      "choices_fr": [
+        "Il est bruyant et sale.",
+        "Il est calme et sûr.",
+        "Il est loin et cher."
+      ],
+      "answer": 1
+    }
+  ],
+  "pattern": {
+    "title_fr": "Décrire : He's / She has / It's / There are",
+    "explain_fr": "Pour décrire une personne ou un lieu, tu utilises is (She's outgoing, It's lively), has pour les cheveux (He has dark hair) et there are pour ce qu'il y a dans le quartier. Ajoute a bit, really ou super devant l'adjectif pour doser.",
+    "examples": [
+      {
+        "en": "She's really outgoing.",
+        "fr": "Elle est vraiment extravertie."
+      },
+      {
+        "en": "He's tall, with short dark hair.",
+        "fr": "Il est grand, avec les cheveux courts et foncés."
+      },
+      {
+        "en": "She has a great personality.",
+        "fr": "Elle a une personnalité géniale."
+      },
+      {
+        "en": "The Village is super lively.",
+        "fr": "Le Village est super animé."
+      },
+      {
+        "en": "There are lots of cafés and shops.",
+        "fr": "Il y a plein de cafés et de boutiques."
+      },
+      {
+        "en": "It's a bit expensive, but it's beautiful.",
+        "fr": "C'est un peu cher, mais c'est beau."
+      },
+      {
+        "en": "She's taller than me.",
+        "fr": "Elle est plus grande que moi."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Elle est vraiment extravertie.",
+      "answer_en": "She's really outgoing."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "He's tall, with short dark hair.",
+      "gap": "with",
+      "choices_en": [
+        "by",
+        "with",
+        "for"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : il a les cheveux bruns.",
+      "accepted_en": [
+        "He has brown hair.",
+        "He's got brown hair.",
+        "He has dark brown hair."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Elle a vingt-cinq ans.",
+      "choices_en": [
+        "She has twenty-five years.",
+        "She's twenty-five.",
+        "She is twenty-five years."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "He has brown hairs.",
+      "choices_en": [
+        "He has brown hair.",
+        "He have brown hair.",
+        "He is brown hair."
+      ],
+      "answer": 0,
+      "explain_fr": "Hair est un mot au singulier : he has brown hair, sans -s."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Il y a beaucoup de cafés.",
+      "answer_en": "There are a lot of cafés."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "There are lots of cafés.",
+      "gap": "are",
+      "choices_en": [
+        "is",
+        "be",
+        "are"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : le Village est super animé.",
+      "accepted_en": [
+        "The Village is super lively.",
+        "The Village is really lively.",
+        "The Village is very lively."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est un peu cher, mais c'est beau.",
+      "choices_en": [
+        "It's few expensive, but it's beautiful.",
+        "It's a bit expensive, but it's beautifully.",
+        "It's a bit expensive, but it's beautiful."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "There is a lot of cafés.",
+      "choices_en": [
+        "There are a lot of cafés.",
+        "There be a lot of cafés.",
+        "It has a lot of cafés."
+      ],
+      "answer": 0,
+      "explain_fr": "Cafés est au pluriel : on dit there are."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Elle ressemble à sa mère.",
+      "answer_en": "She looks like her mom."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : il est grand, avec les cheveux courts.",
+      "accepted_en": [
+        "He's tall, with short hair.",
+        "He's tall with short hair.",
+        "He is tall, with short hair."
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "She looks like her mother.",
+      "gap": "like",
+      "choices_en": [
+        "same",
+        "as",
+        "like"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Il est plus grand que moi.",
+      "choices_en": [
+        "He's more tall than me.",
+        "He's taller than me.",
+        "He's tall that me."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : elle est vraiment sympa.",
+      "accepted_en": [
+        "She's really nice.",
+        "She is really nice.",
+        "She's so nice.",
+        "She's very nice."
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "She is more tall than me.",
+      "choices_en": [
+        "She is tallest than me.",
+        "She's taller than me.",
+        "She's more taller than me."
+      ],
+      "answer": 1,
+      "explain_fr": "Avec un adjectif court, on ajoute -er : taller. On ne dit pas more tall."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "C'est un très beau quartier.",
+      "answer_en": "It's a very nice neighborhood."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Il est un peu timide.",
+      "choices_en": [
+        "He's kind of shy.",
+        "He's kind shy.",
+        "He's a little shyly."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "He's really confident.",
+      "gap": "confident",
+      "choices_en": [
+        "confidence",
+        "confident",
+        "confidently"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : le quartier est calme.",
+      "accepted_en": [
+        "The neighborhood is very quiet.",
+        "The neighborhood is quiet.",
+        "It's a quiet neighborhood.",
+        "The area is quiet."
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "It's a district very nice.",
+      "choices_en": [
+        "It's a very nice neighborhood.",
+        "It's a nice very neighborhood.",
+        "It's neighborhood very nice."
+      ],
+      "answer": 0,
+      "explain_fr": "En anglais, l'adjectif vient avant le nom : a very nice neighborhood."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Elle est drôle et très gentille.",
+      "answer_en": "She's funny and very kind."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Décris ton ami : grand, cheveux foncés.",
+      "accepted_en": [
+        "He's tall, with dark hair.",
+        "He's tall with dark hair.",
+        "He is tall, with dark hair.",
+        "He's tall and has dark hair."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Il y a un parc tout près.",
+      "choices_en": [
+        "There's a park nearby.",
+        "It has park near.",
+        "There is park nearby."
+      ],
+      "answer": 0
+    }
+  ],
+  "sound": {
+    "contrast_id": "ae-e",
+    "tip_fr": "Dans man, happy et tan, le a est grand ouvert, la mâchoire baisse bien. Dans men, friend, best et ten, la bouche est plus fermée, comme le « è » de « lait ». Ne dis pas « è » partout !",
+    "words": [
+      "man",
+      "men",
+      "happy",
+      "friend",
+      "best",
+      "tan",
+      "ten",
+      "bagel"
+    ],
+    "sentences": [
+      "That man is happy, and his friend is shy.",
+      "Ten men can have a tan, but I can't.",
+      "My best friend has a bad cat.",
+      "The Village has the best bagels, and my friend is a fan."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "She's kind of shy.",
+      "natural": "She's kinda shy.",
+      "tip_fr": "Kind of devient « kinda » : on avale le of."
+    },
+    {
+      "careful": "There are a lot of cafés.",
+      "natural": "There's a lotta cafés.",
+      "tip_fr": "A lot of se dit « a lotta ». Et on entend souvent there's même avec un pluriel."
+    },
+    {
+      "careful": "What does she look like?",
+      "natural": "Whaddoes she look like?",
+      "tip_fr": "What does se colle en « whaddoes »."
+    },
+    {
+      "careful": "You know what I mean?",
+      "natural": "Y'know what I mean?",
+      "tip_fr": "You know devient « y'know » : on le dit tout le temps pour relier ses phrases."
+    },
+    {
+      "careful": "It's sort of artsy.",
+      "natural": "It's sorta artsy.",
+      "tip_fr": "Sort of devient « sorta », comme kind of devient « kinda »."
+    },
+    {
+      "careful": "I'm going to show you.",
+      "natural": "I'm gonna show ya.",
+      "tip_fr": "Going to se dit « gonna » et you devient « ya » à la fin."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Jess te demande : « What's your friend like? » Il est sympa et drôle.",
+      "accepted_en": [
+        "He's nice and funny.",
+        "He's really nice and funny.",
+        "He is nice and funny.",
+        "He's very nice and funny."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux demander comment est la cousine de Jess.",
+      "accepted_en": [
+        "What's she like?",
+        "What is she like?",
+        "What's your cousin like?",
+        "What's Leah like?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux dire qu'elle est grande, avec de longs cheveux foncés.",
+      "accepted_en": [
+        "She's tall, with long dark hair.",
+        "She's tall with long dark hair.",
+        "She is tall, with long dark hair.",
+        "She's tall and has long dark hair."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux dire que le Village est super animé.",
+      "accepted_en": [
+        "The Village is super lively.",
+        "The Village is really lively.",
+        "The Village is very lively.",
+        "It's super lively."
+      ]
+    },
+    {
+      "prompt_fr": "Jess demande : « Is it expensive? » C'est un peu cher.",
+      "accepted_en": [
+        "It's a bit expensive.",
+        "A bit.",
+        "It's a little expensive.",
+        "It's kind of expensive.",
+        "Yes, a bit."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux dire qu'il y a plein de cafés.",
+      "accepted_en": [
+        "There are lots of cafés.",
+        "There are a lot of cafés.",
+        "There are so many cafés.",
+        "There are many cafés."
+      ]
+    },
+    {
+      "prompt_fr": "Tu dis que ta sœur ressemble à ta mère.",
+      "accepted_en": [
+        "My sister looks like my mom.",
+        "My sister looks like my mother.",
+        "She looks like my mom.",
+        "She looks like my mother."
+      ]
+    },
+    {
+      "prompt_fr": "Oliver demande : « What's Williamsburg like? » C'est calme et artistique.",
+      "accepted_en": [
+        "It's quiet and artsy.",
+        "It's quiet and artistic.",
+        "It's really quiet and artsy.",
+        "It's quiet and cool."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux dire que ton ami est un peu timide.",
+      "accepted_en": [
+        "He's kind of shy.",
+        "He's a bit shy.",
+        "He's a little shy.",
+        "He's kinda shy."
+      ]
+    },
+    {
+      "prompt_fr": "Jess te demande ce que tu penses de New York. Tu adores.",
+      "accepted_en": [
+        "I love it.",
+        "I love New York.",
+        "It's amazing.",
+        "I really love it.",
+        "I love it here."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux dire qu'il y a un parc tout près.",
+      "accepted_en": [
+        "There's a park nearby.",
+        "There is a park nearby.",
+        "There's a park near here.",
+        "There's a park close by."
+      ]
+    },
+    {
+      "prompt_fr": "Tu proposes à Jess de se balader dans le quartier.",
+      "accepted_en": [
+        "Let's wander around.",
+        "Let's walk around.",
+        "Do you want to walk around?",
+        "Let's go for a walk.",
+        "Let's wander around the neighborhood."
+      ]
+    }
+  ],
+  "dictation": [
+    "My cousin is tall, with long dark hair.",
+    "She has a great personality.",
+    "My grandmother loves to cook for guests.",
+    "Her aunt is an engineer, and she is very confident.",
+    "The professor is elderly, but he's still very funny.",
+    "There's a library and a park nearby.",
+    "It's a very central and lively neighborhood.",
+    "We wandered around and ate fresh bread.",
+    "The Village has an unusual mix of old and new.",
+    "It's a bit expensive, but it's ideal for students.",
+    "In autumn, the colors are particularly beautiful.",
+    "The bookstore has old books on every shelf."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}, it's Jess! My grandmother is visiting this week. She's elderly, but she's so funny, and she loves to cook. She also loves the opera. She has short white hair and a big smile. I want to show her the Village. Tell me about your best friend. What's he like?",
+      "text_fr": "Salut {name}, c'est Jess ! Ma grand-mère vient cette semaine. Elle est âgée, mais elle est tellement drôle, et elle adore cuisiner. Elle adore aussi l'opéra. Elle a les cheveux courts et blancs et un grand sourire. Je veux lui montrer le Village. Parle-moi de ton meilleur ami. Il est comment ?",
+      "expected_keywords": [
+        "friend",
+        "funny",
+        "kind",
+        "tall",
+        "nice",
+        "smart",
+        "friendly",
+        "short"
+      ]
+    },
+    {
+      "persona_id": "oliver",
+      "text_en": "Hello {name}, it's Oliver. I'm looking for an apartment in New York. I come from a rural town, so I like quiet streets similar to my street at home, but I also love cafés and a nearby library. What's your neighborhood like? Is it lively or quiet? Tell me about it.",
+      "text_fr": "Bonjour {name}, c'est Oliver. Je cherche un appartement à New York. Je viens d'une petite ville rurale, alors j'aime les rues calmes, comme chez moi, mais j'adore aussi les cafés et une bibliothèque tout près. Ton quartier, il est comment ? Animé ou calme ? Parle-m'en.",
+      "expected_keywords": [
+        "area",
+        "neighborhood",
+        "quiet",
+        "lively",
+        "park",
+        "street",
+        "restaurants",
+        "people"
+      ]
+    },
+    {
+      "persona_id": "priya",
+      "text_en": "Hi {name}, it's Priya! My senior professor is a tall man with gray hair. He's a little shy with strangers, but he's really kind. He also plays tennis every weekend! Who is your favorite teacher? What's he or she like?",
+      "text_fr": "Salut {name}, c'est Priya ! Mon professeur titulaire est un grand monsieur aux cheveux gris. Il est un peu timide avec les inconnus, mais il est vraiment gentil. Il joue aussi au tennis tous les week-ends ! Qui est ton prof préféré ? Il ou elle est comment ?",
+      "expected_keywords": [
+        "teacher",
+        "professor",
+        "best",
+        "favorite",
+        "kind",
+        "funny",
+        "nice",
+        "strict"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "article",
+    "text_en": "Greenwich Village, or just the Village, is one of the most popular neighborhoods in New York. It's central and lively, and it's full of young people. You'll see old brick buildings with black fire escapes, and a lot of murals. Bleecker Street has cafés, bakeries with fresh bread, little shops with flowers, and a famous cake shop. There's a library, a concert hall, and a big park nearby: Washington Square Park. MacDougal Street is a long strip of restaurants and bars, and you can see some historical buildings. The park is a big attraction in every season. In autumn, the leaves turn red and orange, and the park is an ideal place for a walk. Public transportation is good, so you can jump on the subway or a bus easily. The climate is cold in winter, but the community is warm. The pace of life is relaxed, and the area has a lot of soul. It's a bit expensive, but many students love it.",
+    "text_fr": "Greenwich Village, ou juste le Village, est l'un des quartiers les plus populaires de New York. Il est central et animé, et il est plein de jeunes. Tu verras de vieux immeubles en brique avec des escaliers de secours noirs, et beaucoup de peintures murales. Bleecker Street a des cafés, des boulangeries avec du pain frais, des petites boutiques de fleurs et une célèbre pâtisserie. Il y a une bibliothèque, une salle de concert et un grand parc tout près : Washington Square Park. MacDougal Street est une longue succession de restaurants et de bars, et on y voit des bâtiments historiques. Le parc est une grande attraction en toute saison. En automne, les feuilles deviennent rouges et orange, et le parc est un endroit idéal pour une promenade. Les transports en commun sont bons, alors tu peux sauter dans le métro ou dans un bus facilement. Le climat est froid en hiver, mais la communauté est chaleureuse. Le rythme de vie est détendu, et le quartier a beaucoup d'âme. C'est un peu cher, mais beaucoup d'étudiants l'adorent.",
+    "questions": [
+      {
+        "type": "true_false_audio",
+        "statement_en": "The Village is a popular neighborhood.",
+        "statement_fr": "Le Village est un quartier populaire.",
+        "answer": true
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Qu'est-ce qu'on voit sur les immeubles ?",
+        "choices_en": [
+          "Fire escapes",
+          "Big gardens",
+          "Tall towers"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "In autumn, the leaves turn red and orange.",
+        "question_fr": "Que se passe-t-il en automne ?",
+        "choices_fr": [
+          "Les feuilles deviennent rouges et orange.",
+          "Il neige beaucoup.",
+          "Le parc ferme."
+        ],
+        "answer": 0
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Public transportation is bad in the Village.",
+        "statement_fr": "Les transports en commun sont mauvais dans le Village.",
+        "answer": false
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The community is warm.",
+        "statement_fr": "La communauté est chaleureuse.",
+        "answer": true
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Comment est le rythme de vie ?",
+        "choices_en": [
+          "Very fast",
+          "Relaxed",
+          "Stressful"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Dis : c'est un peu cher, mais beaucoup d'étudiants l'adorent.",
+        "accepted_en": [
+          "It's a bit expensive, but many students love it.",
+          "It's a bit expensive, but a lot of students love it.",
+          "It's a little expensive, but many students love it."
+        ]
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "The area has a lot of soul.",
+        "text_fr": "Le quartier a beaucoup d'âme."
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "oliver",
+    "scenario_en": "You are Oliver, a friendly English exchange student who just arrived in New York for a semester. You are meeting {name} at a café. You will meet {his|her} friend Jess tomorrow, and you are looking for a good neighborhood to live in. Speak slowly in short sentences, with a British accent. Ask {name} what Jess looks like, what she is like, and what the Village is like.",
+    "tutor_goal_en": "Help {name} describe a person and a neighborhood using is, has and there are, with adjectives like outgoing, lively, quiet and expensive. Ask about Jess's looks and personality, then about the Village. Be patient and kind.",
+    "learner_goal_fr": "Tu décris Jess à Oliver (son physique et son caractère), puis tu lui parles du Village : ce qu'il y a, comment c'est, et si tu le conseilles.",
+    "success_criteria": [
+      "{name} described what Jess looks like",
+      "{name} described Jess's personality with an adjective",
+      "{name} described the Village with at least two adjectives",
+      "{name} said what there is in the neighborhood"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hi, {name}! I'm meeting Jess tomorrow. What does she look like?",
+        "tutor_fr": "Salut, {name} ! Je rencontre Jess demain. Elle ressemble à quoi ?",
+        "learner_en": "She's tall, with long dark hair.",
+        "learner_fr": "Elle est grande, avec de longs cheveux foncés.",
+        "accepted_en": [
+          "She's tall, with long dark hair.",
+          "She's tall with long dark hair.",
+          "She is tall, with long dark hair.",
+          "She's tall and has long dark hair.",
+          "She has long dark hair."
+        ]
+      },
+      {
+        "tutor_en": "Great! And what's she like?",
+        "tutor_fr": "Super ! Et elle est comment, de caractère ?",
+        "learner_en": "She's really outgoing and funny.",
+        "learner_fr": "Elle est très extravertie et drôle.",
+        "accepted_en": [
+          "She's really outgoing and funny.",
+          "She's outgoing and funny.",
+          "She is really outgoing and funny.",
+          "She's very funny.",
+          "She's really nice and funny."
+        ]
+      },
+      {
+        "tutor_en": "Lovely. Now, I need a neighborhood. What's the Village like?",
+        "tutor_fr": "Super. Maintenant, il me faut un quartier. Le Village, c'est comment ?",
+        "learner_en": "It's super lively and very central.",
+        "learner_fr": "C'est super animé et très central.",
+        "accepted_en": [
+          "It's super lively and very central.",
+          "It's lively and central.",
+          "It's really lively.",
+          "It's super lively.",
+          "It's very lively and very central."
+        ]
+      },
+      {
+        "tutor_en": "Sounds fun. What is there in the neighborhood?",
+        "tutor_fr": "Ça a l'air sympa. Qu'est-ce qu'il y a dans le quartier ?",
+        "learner_en": "There are lots of cafés and shops.",
+        "learner_fr": "Il y a plein de cafés et de boutiques.",
+        "accepted_en": [
+          "There are lots of cafés and shops.",
+          "There are a lot of cafés and shops.",
+          "There are lots of cafés.",
+          "There's a library and a park nearby.",
+          "There are so many cafés."
+        ]
+      },
+      {
+        "tutor_en": "And is it expensive?",
+        "tutor_fr": "Et c'est cher ?",
+        "learner_en": "It's a bit expensive, but it's beautiful.",
+        "learner_fr": "C'est un peu cher, mais c'est beau.",
+        "accepted_en": [
+          "It's a bit expensive, but it's beautiful.",
+          "It's a bit expensive.",
+          "It's a little expensive, but it's beautiful.",
+          "It's kind of expensive, but it's beautiful.",
+          "A bit, but it's beautiful."
+        ]
+      },
+      {
+        "tutor_en": "I think I'd love it. Thanks, {name}!",
+        "tutor_fr": "Je crois que j'adorerais ça. Merci, {name} !",
+        "learner_en": "No problem! You'll love it.",
+        "learner_fr": "Pas de souci ! Tu vas adorer.",
+        "accepted_en": [
+          "No problem! You'll love it.",
+          "No problem!",
+          "You're welcome! You'll love it.",
+          "You'll love it!",
+          "No worries! You'll love it."
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hi, {name}! I'm meeting Jess tomorrow. What does she look like?",
+        "tutor_fr": "Salut, {name} ! Je rencontre Jess demain. Elle ressemble à quoi ?",
+        "hint_fr": "Dis qu'elle est grande, avec de longs cheveux foncés.",
+        "accepted_en": [
+          "She's tall, with long dark hair.",
+          "She's tall with long dark hair.",
+          "She is tall, with long dark hair.",
+          "She's tall and has long dark hair.",
+          "She has long dark hair."
+        ]
+      },
+      {
+        "tutor_en": "Great! And what's she like?",
+        "tutor_fr": "Super ! Et elle est comment, de caractère ?",
+        "hint_fr": "Dis qu'elle est extravertie et drôle.",
+        "accepted_en": [
+          "She's really outgoing and funny.",
+          "She's outgoing and funny.",
+          "She is really outgoing and funny.",
+          "She's very funny.",
+          "She's really nice and funny."
+        ]
+      },
+      {
+        "tutor_en": "Lovely. Now, I need a neighborhood. What's the Village like?",
+        "tutor_fr": "Super. Maintenant, il me faut un quartier. Le Village, c'est comment ?",
+        "hint_fr": "Dis que c'est super animé et très central.",
+        "accepted_en": [
+          "It's super lively and very central.",
+          "It's lively and central.",
+          "It's really lively.",
+          "It's super lively.",
+          "It's very lively and very central."
+        ]
+      },
+      {
+        "tutor_en": "Sounds fun. What is there in the neighborhood?",
+        "tutor_fr": "Ça a l'air sympa. Qu'est-ce qu'il y a dans le quartier ?",
+        "hint_fr": "Dis qu'il y a plein de cafés et de boutiques.",
+        "accepted_en": [
+          "There are lots of cafés and shops.",
+          "There are a lot of cafés and shops.",
+          "There are lots of cafés.",
+          "There's a library and a park nearby.",
+          "There are so many cafés."
+        ]
+      },
+      {
+        "tutor_en": "And is it expensive?",
+        "tutor_fr": "Et c'est cher ?",
+        "hint_fr": "Dis que c'est un peu cher, mais beau.",
+        "accepted_en": [
+          "It's a bit expensive, but it's beautiful.",
+          "It's a bit expensive.",
+          "It's a little expensive, but it's beautiful.",
+          "It's kind of expensive, but it's beautiful.",
+          "A bit, but it's beautiful."
+        ]
+      },
+      {
+        "tutor_en": "I think I'd love it. Thanks, {name}!",
+        "tutor_fr": "Je crois que j'adorerais ça. Merci, {name} !",
+        "hint_fr": "Dis « pas de souci » et qu'il va adorer.",
+        "accepted_en": [
+          "No problem! You'll love it.",
+          "No problem!",
+          "You're welcome! You'll love it.",
+          "You'll love it!",
+          "No worries! You'll love it."
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "She has 25 years.",
+      "right": "She's 25.",
+      "explain_fr": "En anglais, l'âge se dit avec be : she is 25. On n'utilise pas have."
+    },
+    {
+      "wrong": "She is sympathetic.",
+      "right": "She's nice.",
+      "explain_fr": "Sympathetic veut dire « compatissant ». Pour « sympa », dis nice ou friendly."
+    },
+    {
+      "wrong": "He has brown hairs.",
+      "right": "He has brown hair.",
+      "explain_fr": "Hair est un mot au singulier. On dit brown hair, sans -s."
+    },
+    {
+      "wrong": "There is a lot of cafés.",
+      "right": "There are a lot of cafés.",
+      "explain_fr": "Quand le mot est au pluriel (cafés), on dit there are."
+    },
+    {
+      "wrong": "It's a district very nice.",
+      "right": "It's a very nice neighborhood.",
+      "explain_fr": "L'adjectif se place avant le nom. Et district sonne administratif : pour un quartier, dis neighborhood."
+    },
+    {
+      "wrong": "She is more tall than me.",
+      "right": "She's taller than me.",
+      "explain_fr": "Avec un adjectif court, on ajoute -er : taller, older, bigger. More, c'est pour les mots plus longs."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "She has 25 years.",
+      "choices_en": [
+        "She's 25.",
+        "She is have 25.",
+        "She has 25 age."
+      ],
+      "answer": 0,
+      "explain_fr": "L'âge se dit avec be : she is 25."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "sympathetic",
+      "choices_fr": [
+        "sympa",
+        "compatissant",
+        "sportif"
+      ],
+      "answer": 1,
+      "explain_fr": "Sympathetic veut dire « compatissant ». Pour « sympa », dis nice."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Il a les cheveux bruns.",
+      "choices_en": [
+        "He has brown hairs.",
+        "He have brown hair.",
+        "He has brown hair."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "There is a lot of cafés.",
+      "choices_en": [
+        "There are a lot of cafés.",
+        "There be a lot of cafés.",
+        "It's a lot of cafés."
+      ],
+      "answer": 0,
+      "explain_fr": "Cafés est au pluriel : there are."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est un très beau quartier.",
+      "choices_en": [
+        "It's a very nice neighborhood.",
+        "It's a neighborhood very nice.",
+        "It's a district very nice."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "false_friend",
+      "word_en": "district",
+      "choices_fr": [
+        "un district officiel",
+        "un quartier",
+        "une rue"
+      ],
+      "answer": 0,
+      "explain_fr": "District sonne administratif (un district scolaire, par exemple). Pour un quartier où l'on vit, on dit neighborhood."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "She is more tall than me.",
+      "choices_en": [
+        "She is tallest than me.",
+        "She's taller than me.",
+        "She's most tall than me."
+      ],
+      "answer": 1,
+      "explain_fr": "Adjectif court = -er : taller."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Elle a trente ans.",
+      "choices_en": [
+        "She has thirty years.",
+        "She's thirty.",
+        "She is of thirty."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "He is a very sympathetic guy.",
+      "choices_en": [
+        "He's a very sympathy guy.",
+        "He's a very nice guy.",
+        "He's a very sympa guy."
+      ],
+      "answer": 1,
+      "explain_fr": "Pour dire qu'une personne est sympa, dis nice ou friendly."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Il y a plein de gens dans la rue.",
+      "choices_en": [
+        "It has a lot of people in the street.",
+        "There are a lot of people in the street.",
+        "There is a lot of peoples in the street."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "false_friend",
+      "word_en": "sensible",
+      "choices_fr": [
+        "sensible",
+        "raisonnable",
+        "sensationnel"
+      ],
+      "answer": 1,
+      "explain_fr": "Sensible veut dire « raisonnable ». Pour « sensible », dis sensitive."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "My sister is more old than me.",
+      "choices_en": [
+        "My sister is oldest than me.",
+        "My sister is more older than me.",
+        "My sister is older than me."
+      ],
+      "answer": 2,
+      "explain_fr": "Old devient older avec -er. On n'ajoute pas more devant."
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Décris une personne que tu connais et ton quartier préféré à New York.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ],
+    "sentences": [
+      "My friend is tall and outgoing.",
+      "She has long dark hair and a great personality.",
+      "She lives in the Village, and it's super lively.",
+      "There are lots of cafés, and the neighborhood is a bit expensive.",
+      "In autumn, the park is beautiful, and there's a library nearby.",
+      "My friend lives in the Village, which is a lively and central neighborhood with lots of cafés."
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "She's really outgoing.",
+      "choices_fr": [
+        "Elle est très timide.",
+        "Elle est très extravertie.",
+        "Elle est très grande."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "There are lots of cafés.",
+      "question_fr": "Que dit-on du quartier ?",
+      "choices_fr": [
+        "Il n'y a rien.",
+        "Il y a plein de cafés.",
+        "Il y a un seul café."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Leah has long dark hair.",
+      "statement_fr": "Leah a de longs cheveux foncés.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "The Village is very quiet.",
+      "statement_fr": "Le Village est très calme.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "What's she like?"
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "It's a bit expensive, but it's beautiful."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "He's tall, with short dark hair.",
+      "gap": "short",
+      "choices_en": [
+        "short",
+        "shy",
+        "sharp"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "ae-e",
+      "heard": "man",
+      "other": "men"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : elle est vraiment extravertie.",
+      "accepted_en": [
+        "She's really outgoing.",
+        "She is really outgoing.",
+        "She's very outgoing."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : il est grand, avec les cheveux courts.",
+      "accepted_en": [
+        "He's tall, with short hair.",
+        "He's tall with short hair.",
+        "He is tall, with short hair."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "The Village is super lively.",
+      "text_fr": "Le Village est super animé."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Oliver demande : « What's the Village like? » C'est animé, mais un peu cher.",
+      "accepted_en": [
+        "It's lively, but a bit expensive.",
+        "It's lively but a bit expensive.",
+        "It's lively, but it's a bit expensive.",
+        "It's super lively, but a bit expensive."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu veux demander comment est quelqu'un.",
+      "accepted_en": [
+        "What's he like?",
+        "What's she like?",
+        "What is he like?",
+        "What is she like?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "There's a park nearby.",
+      "text_fr": "Il y a un parc tout près."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu dis que ta tante ressemble à ta grand-mère.",
+      "accepted_en": [
+        "My aunt looks like my grandmother.",
+        "My aunt looks like my grandma.",
+        "She looks like my grandmother.",
+        "She looks like my grandma."
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "shy",
+          "fr": "timide"
+        },
+        {
+          "en": "lively",
+          "fr": "animé"
+        },
+        {
+          "en": "quiet",
+          "fr": "calme"
+        },
+        {
+          "en": "central",
+          "fr": "central"
+        },
+        {
+          "en": "nearby",
+          "fr": "tout près"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "les cheveux",
+      "choices_en": [
+        "hair",
+        "hairs",
+        "hear"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "sympathetic",
+      "choices_fr": [
+        "sympa",
+        "compatissant",
+        "sportif"
+      ],
+      "answer": 1,
+      "explain_fr": "Sympathetic veut dire « compatissant ». Pour « sympa », dis nice."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "une grand-mère",
+      "choices_en": [
+        "a grandmother",
+        "a big mother",
+        "a grandfather"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "aunt",
+          "fr": "tante"
+        },
+        {
+          "en": "professor",
+          "fr": "professeur"
+        },
+        {
+          "en": "bridge",
+          "fr": "pont"
+        },
+        {
+          "en": "bread",
+          "fr": "pain"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "un inconnu",
+      "choices_en": [
+        "a stranger",
+        "a foreigner man",
+        "an unknown"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "district",
+      "choices_fr": [
+        "un district officiel",
+        "un quartier",
+        "une rue"
+      ],
+      "answer": 0,
+      "explain_fr": "District sonne administratif. Pour un quartier, dis neighborhood."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "les transports en commun",
+      "choices_en": [
+        "public transportation",
+        "common transports",
+        "communal transport"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Elle est vraiment extravertie.",
+      "answer_en": "She's really outgoing."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Il y a beaucoup de cafés.",
+      "answer_en": "There are a lot of cafés."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "There are lots of cafés.",
+      "gap": "are",
+      "choices_en": [
+        "is",
+        "are",
+        "be"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "He has brown hairs.",
+      "choices_en": [
+        "He has brown hair.",
+        "He have brown hair.",
+        "He is brown hair."
+      ],
+      "answer": 0,
+      "explain_fr": "Hair est un mot au singulier : brown hair."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "She has 25 years.",
+      "choices_en": [
+        "She has 25 age.",
+        "She's 25.",
+        "She is have 25."
+      ],
+      "answer": 1,
+      "explain_fr": "L'âge se dit avec be : she is 25."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "She is more tall than me.",
+      "choices_en": [
+        "She's taller than me.",
+        "She is tallest than me.",
+        "She's more taller than me."
+      ],
+      "answer": 0,
+      "explain_fr": "Adjectif court = -er : taller."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est un très beau quartier.",
+      "choices_en": [
+        "It's a neighborhood very nice.",
+        "It's a very nice neighborhood.",
+        "It's a district very nice."
+      ],
+      "answer": 1
+    }
+  ],
+  "culture_fr": "New York est une ville de quartiers, et chacun a son ambiance. Le Village (Greenwich Village) est animé, avec ses cafés et ses vieux immeubles en brique. À Brooklyn, Williamsburg est plus artistique. Harlem a sa musique, Chinatown ses marchés, et dans le Queens on croise des gens du monde entier. Beaucoup d'étudiants s'y baladent à pied. Les New-Yorkais aiment les compliments simples, comme She's really nice ou It's a cool neighborhood.",
+  "tip_ids": [
+    "tip-depends-of-3",
+    "tip-married-with-23",
+    "tip-sympathetic-nice-40",
+    "tip-everybody-are-57",
+    "tip-people-is-58",
+    "tip-friend-of-mine-83",
+    "tip-r-sound-139",
+    "tip-first-names-171"
+  ],
+  "mission_ids": []
+}

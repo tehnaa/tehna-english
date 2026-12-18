@@ -1,0 +1,1736 @@
+{
+  "number": 12,
+  "level": "A1",
+  "title_fr": "Les magasins",
+  "title_en": "Shopping",
+  "can_do_fr": "Je sais acheter et demander une taille",
+  "vocab": [
+    "size",
+    "sale",
+    "fit",
+    "white",
+    "short",
+    "sell",
+    "pick",
+    "choose",
+    "return",
+    "store",
+    "style",
+    "beautiful",
+    "prefer",
+    "deal",
+    "quality",
+    "window",
+    "floor",
+    "room",
+    "item",
+    "paper",
+    "extra",
+    "half",
+    "hundred",
+    "try",
+    "by",
+    "light",
+    "second",
+    "less",
+    "worth",
+    "top",
+    "low",
+    "match",
+    "plus",
+    "tax",
+    "final",
+    "customer",
+    "staff",
+    "member",
+    "offer",
+    "available",
+    "product",
+    "huge"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Priya",
+        "persona_id": "priya",
+        "voice": "af_bella"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Priya",
+        "en": "Hey, {name}! Can I help you?",
+        "fr": "Salut, {name} ! Je peux t'aider ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "I'm just looking, thanks.",
+        "fr": "Je regarde seulement, merci."
+      },
+      {
+        "speaker": "Priya",
+        "en": "Sure. Take your time!",
+        "fr": "Bien sûr. Prends ton temps !"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Priya! Do you have this in medium?",
+        "fr": "Priya ! Tu l'as en taille M ?"
+      },
+      {
+        "speaker": "Priya",
+        "en": "One second. Yes, here you go.",
+        "fr": "Une seconde. Oui, tiens."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Thanks! Can I try it on?",
+        "fr": "Merci ! Je peux l'essayer ?"
+      },
+      {
+        "speaker": "Priya",
+        "en": "Sure! The fitting rooms are over there.",
+        "fr": "Bien sûr ! Les cabines d'essayage sont là-bas."
+      },
+      {
+        "speaker": "{name}",
+        "en": "It's too small. Do you have a large?",
+        "fr": "C'est trop petit. Tu as un L ?"
+      },
+      {
+        "speaker": "Priya",
+        "en": "Yes! Try this one.",
+        "fr": "Oui ! Essaie celui-là."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Perfect! I'll take it.",
+        "fr": "Parfait ! Je le prends."
+      },
+      {
+        "speaker": "Priya",
+        "en": "Great. That's forty dollars plus tax.",
+        "fr": "Super. Ça fait quarante dollars plus les taxes."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Can I pay by card?",
+        "fr": "Je peux payer par carte ?"
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm just looking, thanks.",
+      "question_fr": "Que dit {name} ?",
+      "choices_fr": [
+        "Je cherche un manteau, merci.",
+        "Je regarde seulement, merci.",
+        "Je suis {pressé|pressée}, merci."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya works in the store.",
+      "statement_fr": "Priya travaille dans le magasin.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Do you have this in medium?",
+      "question_fr": "Que demande {name} ?",
+      "choices_fr": [
+        "Si c'est en solde",
+        "Si elle a un sac",
+        "Si elle l'a en taille M"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} wants to try it on.",
+      "statement_fr": "{name} veut l'essayer.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's too small. Do you have a large?",
+      "question_fr": "Quel est le problème ?",
+      "choices_fr": [
+        "C'est trop petit",
+        "C'est trop cher",
+        "C'est trop grand"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "That's forty dollars plus tax.",
+      "question_fr": "Que veut dire « plus tax » ?",
+      "choices_fr": [
+        "Les taxes en plus",
+        "Taxes comprises",
+        "Sans taxes"
+      ],
+      "answer": 0
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya asks: can I help you?",
+      "statement_fr": "Priya demande : je peux t'aider ?",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} says: I'm just looking.",
+      "statement_fr": "{name} dit : je regarde seulement.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} asks for a small.",
+      "statement_fr": "{name} demande un S.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya says: take your time.",
+      "statement_fr": "Priya dit : prends ton temps.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya says: the fitting rooms are outside.",
+      "statement_fr": "Priya dit : les cabines d'essayage sont dehors.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} says: it's too big.",
+      "statement_fr": "{name} dit : c'est trop grand.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Yes! Try this one.",
+      "question_fr": "Que dit Priya ?",
+      "choices_fr": [
+        "Reviens demain.",
+        "Achète celui-là.",
+        "Essaie celui-là."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} says: I'll take it.",
+      "statement_fr": "{name} dit : je le prends.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "That's forty dollars plus tax.",
+      "question_fr": "Combien ça coûte, avant les taxes ?",
+      "choices_fr": [
+        "14 $",
+        "40 $",
+        "44 $"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Can I pay by card?",
+      "question_fr": "Que demande {name} ?",
+      "choices_fr": [
+        "Un sac",
+        "Un reçu",
+        "Si on peut payer par carte"
+      ],
+      "answer": 2
+    }
+  ],
+  "chunks": [
+    {
+      "en": "Can I help you?",
+      "fr": "Je peux vous aider ?",
+      "note_fr": "C'est la première phrase du vendeur. Tu l'entendras dans chaque magasin."
+    },
+    {
+      "en": "I'm just looking, thanks.",
+      "fr": "Je regarde seulement, merci.",
+      "note_fr": "La phrase magique quand tu ne veux pas encore acheter. Personne ne se vexe."
+    },
+    {
+      "en": "Do you have this in medium?",
+      "fr": "Vous l'avez en taille M ?",
+      "note_fr": "Les tailles : small, medium, large. Tu peux aussi demander une couleur : in white."
+    },
+    {
+      "en": "Do you have a large?",
+      "fr": "Vous avez un L ?",
+      "note_fr": "Pour un XL, dis an extra large."
+    },
+    {
+      "en": "Can I try it on?",
+      "fr": "Je peux l'essayer ?",
+      "note_fr": "Try on veut dire « essayer un vêtement ». Le petit on est obligatoire."
+    },
+    {
+      "en": "Where are the fitting rooms?",
+      "fr": "Où sont les cabines d'essayage ?",
+      "note_fr": "Aux États-Unis, on dit fitting room. Le mot vient de fit : « aller bien », comme un vêtement à ta taille."
+    },
+    {
+      "en": "It's too small.",
+      "fr": "C'est trop petit.",
+      "note_fr": "Too se met avant l'adjectif : too small, too big, too short."
+    },
+    {
+      "en": "Is this on sale?",
+      "fr": "C'est en solde ?",
+      "note_fr": "On sale veut dire « en solde ». For sale veut dire « à vendre »."
+    },
+    {
+      "en": "I'll take it.",
+      "fr": "Je le prends.",
+      "note_fr": "Tu as choisi ? Dis I'll take it. Pour plusieurs articles : I'll take them."
+    },
+    {
+      "en": "Can I get a paper bag, please?",
+      "fr": "Je peux avoir un sac en papier, s'il vous plaît ?",
+      "note_fr": "Parfois, le sac est payant. Demande avant."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "I'm just looking, thanks.",
+      "text_fr": "Je regarde seulement, merci."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Can I help you?",
+      "choices_fr": [
+        "Je peux vous aider ?",
+        "Je peux vous payer ?",
+        "Je peux vous suivre ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je regarde seulement, merci.",
+      "accepted_en": [
+        "I'm just looking, thanks.",
+        "I'm just looking.",
+        "Just looking, thanks.",
+        "I'm just looking, thank you."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Vous l'avez en taille M ?",
+      "choices_en": [
+        "Do you have this at medium?",
+        "Do you have this in medium?",
+        "Have you this for medium?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "small",
+          "fr": "petit"
+        },
+        {
+          "en": "medium",
+          "fr": "moyen"
+        },
+        {
+          "en": "large",
+          "fr": "grand"
+        },
+        {
+          "en": "size",
+          "fr": "la taille"
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Do you have this in medium?",
+      "text_fr": "Vous l'avez en taille M ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Can I try it on?",
+      "choices_fr": [
+        "Je peux l'essayer ?",
+        "Je peux l'acheter ?",
+        "Je peux le prendre ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande à essayer un vêtement.",
+      "accepted_en": [
+        "Can I try it on?",
+        "Can I try this on?",
+        "Can I try it on, please?",
+        "Can I try this on, please?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Où sont les cabines d'essayage ?",
+      "choices_en": [
+        "Where is the room fitting?",
+        "Where are the rooms of fitting?",
+        "Where are the fitting rooms?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Where are the fitting rooms?",
+      "text_fr": "Où sont les cabines d'essayage ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's too small.",
+      "choices_fr": [
+        "C'est trop long.",
+        "C'est trop petit.",
+        "C'est trop cher."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande un L.",
+      "accepted_en": [
+        "Do you have a large?",
+        "Do you have this in large?",
+        "Do you have this in a large?",
+        "Do you have a large, please?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est en solde ?",
+      "choices_en": [
+        "Is this in sale?",
+        "Is this on sale?",
+        "Is this at sale?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I'll take it.",
+      "text_fr": "Je le prends."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Is this on sale?",
+      "question_fr": "Que demande cette personne ?",
+      "choices_fr": [
+        "Si c'est à vendre",
+        "Si c'est neuf",
+        "Si c'est en solde"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je le prends.",
+      "accepted_en": [
+        "I'll take it.",
+        "I'll take it, please.",
+        "OK. I'll take it.",
+        "I'll take this one."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je peux avoir un sac en papier, s'il vous plaît ?",
+      "choices_en": [
+        "Can I get a paper bag, please?",
+        "I can get a paper bag, please?",
+        "Can I bag paper, please?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande un sac en papier.",
+      "accepted_en": [
+        "Can I get a paper bag, please?",
+        "Can I get a paper bag?",
+        "A paper bag, please.",
+        "Can I have a paper bag, please?"
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "I'm just looking.",
+          "fr": "Je regarde seulement."
+        },
+        {
+          "en": "Can I try it on?",
+          "fr": "Je peux l'essayer ?"
+        },
+        {
+          "en": "It's too small.",
+          "fr": "C'est trop petit."
+        },
+        {
+          "en": "I'll take it.",
+          "fr": "Je le prends."
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Can I get a paper bag, please?",
+      "text_fr": "Je peux avoir un sac en papier, s'il vous plaît ?"
+    }
+  ],
+  "pattern": {
+    "title_fr": "Demander dans un magasin : Do you have… ? et Can I… ?",
+    "explain_fr": "Pour savoir si le magasin a un article, dis Do you have… ? : Do you have this in medium? Pour demander si tu peux faire quelque chose, dis Can I… ? puis un verbe tout seul : Can I try it on? Can I pay by card?",
+    "examples": [
+      {
+        "en": "Do you have this in medium?",
+        "fr": "Vous l'avez en taille M ?"
+      },
+      {
+        "en": "Do you have a large?",
+        "fr": "Vous avez un L ?"
+      },
+      {
+        "en": "Do you have it in white?",
+        "fr": "Vous l'avez en blanc ?"
+      },
+      {
+        "en": "Can I try it on?",
+        "fr": "Je peux l'essayer ?"
+      },
+      {
+        "en": "Can I pay by card?",
+        "fr": "Je peux payer par carte ?"
+      },
+      {
+        "en": "Can I get a paper bag?",
+        "fr": "Je peux avoir un sac en papier ?"
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Vous l'avez en taille M ?",
+      "answer_en": "Do you have this in medium?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Do you have this in medium?",
+      "gap": "Do",
+      "choices_en": [
+        "Can",
+        "Do",
+        "Is"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande un manteau en taille M.",
+      "accepted_en": [
+        "Do you have this in medium?",
+        "Do you have this coat in medium?",
+        "Do you have this in a medium?",
+        "Do you have it in medium?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Vous avez un L ?",
+      "choices_en": [
+        "Do you has a large?",
+        "Do you have a large?",
+        "You have a large do?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "You have this in medium?",
+      "choices_en": [
+        "Do you have this in medium?",
+        "Have you this in medium?",
+        "You do have this medium?"
+      ],
+      "answer": 0,
+      "explain_fr": "Pour poser la question, il faut Do au début : Do you have… ?"
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je peux l'essayer ?",
+      "answer_en": "Can I try it on?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Can I try it on?",
+      "gap": "try",
+      "choices_en": [
+        "tray",
+        "try",
+        "tie"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande si tu peux essayer ce vêtement.",
+      "accepted_en": [
+        "Can I try it on?",
+        "Can I try this on?",
+        "Can I try it on, please?",
+        "Can I try this on, please?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je peux payer par carte ?",
+      "choices_en": [
+        "Can I paying by card?",
+        "I can pay by card?",
+        "Can I pay by card?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I can try it on?",
+      "choices_en": [
+        "I can try on it?",
+        "Can I try it on?",
+        "Can try I it on?"
+      ],
+      "answer": 1,
+      "explain_fr": "Pour demander si tu peux, Can passe devant : Can I… ?"
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Vous l'avez en blanc ?",
+      "answer_en": "Do you have it in white?"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande le même article en blanc.",
+      "accepted_en": [
+        "Do you have this in white?",
+        "Do you have it in white?",
+        "Do you have this one in white?"
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Do you have it in black?",
+      "gap": "black",
+      "choices_en": [
+        "black",
+        "back",
+        "block"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je peux avoir un sac ?",
+      "choices_en": [
+        "Can I get a bag?",
+        "I can get a bag?",
+        "Can I a bag get?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande si le magasin vend des bonnets.",
+      "accepted_en": [
+        "Do you sell hats?",
+        "Do you sell winter hats?",
+        "Do you sell beanies?"
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Can I to try it on?",
+      "choices_en": [
+        "Can I trying it on?",
+        "Can I tried it on?",
+        "Can I try it on?"
+      ],
+      "answer": 2,
+      "explain_fr": "Après Can I, le verbe reste tout seul, sans to : Can I try… ?"
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Vous avez un L ?",
+      "answer_en": "Do you have a large?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Can I pay by card?",
+      "gap": "pay",
+      "choices_en": [
+        "pay",
+        "play",
+        "pray"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande si tu peux rapporter l'article.",
+      "accepted_en": [
+        "Can I return it?",
+        "Can I return this?",
+        "Can I return it later?",
+        "Can I bring it back?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Vous l'avez en petit ?",
+      "choices_en": [
+        "Do you have this in small?",
+        "You do have this small?",
+        "Do you has this in small?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Do you have in medium?",
+      "choices_en": [
+        "Do you have in this medium?",
+        "Do you in medium have?",
+        "Do you have this in medium?"
+      ],
+      "answer": 2,
+      "explain_fr": "Dis toujours de quoi tu parles : this ou it. Do you have this in medium?"
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je peux avoir un sac en papier, s'il vous plaît ?",
+      "answer_en": "Can I get a paper bag, please?"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande si ce haut existe en blanc.",
+      "accepted_en": [
+        "Do you have this top in white?",
+        "Do you have this top in white, please?",
+        "Is this top available in white?",
+        "Do you have this in white?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Vous l'avez en bleu ?",
+      "choices_en": [
+        "Do you have it on blue?",
+        "Do you have it in blue?",
+        "Do you has it in blue?"
+      ],
+      "answer": 1
+    }
+  ],
+  "sound": {
+    "contrast_id": "can-cant",
+    "tip_fr": "Can est faible et rapide, presque « kn » : I can try it on. Can't est long et fort, avec un t à la fin : I can't. Pour les distinguer, écoute la fin du mot et la longueur du « a ».",
+    "words": [
+      "can",
+      "can't",
+      "jacket",
+      "black",
+      "bag",
+      "pants"
+    ],
+    "sentences": [
+      "I can try it on.",
+      "I can't find my size.",
+      "Can I get a black bag?",
+      "Yes, I can. No, I can't."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "Do you have this in medium?",
+      "natural": "D'ya have this in medium?",
+      "tip_fr": "Do you devient « d'ya » : très rapide et très léger."
+    },
+    {
+      "careful": "Let me check.",
+      "natural": "Lemme check.",
+      "tip_fr": "Let me se colle en « lemme ». Tu l'entendras tout le temps."
+    },
+    {
+      "careful": "I'm just looking.",
+      "natural": "I'm jus' lookin'.",
+      "tip_fr": "Le t de just disparaît presque, et -ing devient « -in »."
+    },
+    {
+      "careful": "Can I try it on?",
+      "natural": "Kin I try it on?",
+      "tip_fr": "Can est faible : on entend « kin »."
+    },
+    {
+      "careful": "Do you want a bag?",
+      "natural": "Ya want a bag?",
+      "tip_fr": "Do you want devient « ya want ». Les petits mots s'effacent."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "La vendeuse te dit : « Can I help you? » Tu veux juste regarder.",
+      "accepted_en": [
+        "I'm just looking, thanks.",
+        "I'm just looking.",
+        "Just looking, thanks.",
+        "No, thanks. I'm just looking."
+      ]
+    },
+    {
+      "prompt_fr": "Tu as trouvé un manteau. Demande-le en taille M.",
+      "accepted_en": [
+        "Do you have this in medium?",
+        "Do you have this coat in medium?",
+        "Do you have this in a medium?",
+        "Do you have it in medium?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux le même manteau en blanc.",
+      "accepted_en": [
+        "Do you have this in white?",
+        "Do you have it in white?",
+        "Do you have this coat in white?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux essayer le manteau.",
+      "accepted_en": [
+        "Can I try it on?",
+        "Can I try this on?",
+        "Can I try it on, please?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu cherches les cabines d'essayage.",
+      "accepted_en": [
+        "Where are the fitting rooms?",
+        "Where is the fitting room?",
+        "Where's the fitting room?",
+        "Where can I try it on?"
+      ]
+    },
+    {
+      "prompt_fr": "Le manteau est trop petit. Demande un extra large.",
+      "accepted_en": [
+        "Do you have an extra large?",
+        "Do you have this in extra large?",
+        "Do you have it in extra large?",
+        "Do you have an extra-large?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir si c'est en solde.",
+      "accepted_en": [
+        "Is this on sale?",
+        "Is it on sale?",
+        "Is this coat on sale?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux acheter le manteau.",
+      "accepted_en": [
+        "I'll take it.",
+        "I'll take it, please.",
+        "OK. I'll take it.",
+        "I'll take this one."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux payer par carte.",
+      "accepted_en": [
+        "Can I pay by card?",
+        "Can I pay by card, please?",
+        "Can I pay with a card?",
+        "Debit, please.",
+        "Credit, please."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux un sac en papier.",
+      "accepted_en": [
+        "Can I get a paper bag, please?",
+        "Can I get a paper bag?",
+        "A paper bag, please."
+      ]
+    },
+    {
+      "prompt_fr": "Tu cherches un article moins cher. Demande.",
+      "accepted_en": [
+        "Do you have something less expensive?",
+        "Do you have something cheaper?",
+        "Do you have something less expensive, please?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir si tu peux rapporter le manteau plus tard.",
+      "accepted_en": [
+        "Can I return it?",
+        "Can I return it later?",
+        "Can I return this?",
+        "Can I bring it back?"
+      ]
+    }
+  ],
+  "dictation": [
+    "Can I help you?",
+    "I'm just looking, thanks.",
+    "Do you have this in medium?",
+    "Can I try it on?",
+    "Where are the fitting rooms?",
+    "It's too small and too short.",
+    "Is this on sale?",
+    "I'll take it.",
+    "That's a good deal for forty dollars.",
+    "The quality is great.",
+    "I like the coat in the window.",
+    "Your top matches your jeans."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "jess",
+      "text_en": "Hi {name}, it's Jess! I'm in a store in Brooklyn. I love this light jacket, but I need a small. The salesperson is over there. What do I ask? Tell me!",
+      "text_fr": "Salut {name}, c'est Jess ! Je suis dans un magasin à Brooklyn. J'adore cette veste légère, mais il me faut un S. Le vendeur est là-bas. Qu'est-ce que je demande ? Dis-moi !",
+      "expected_keywords": [
+        "have",
+        "small",
+        "size",
+        "jacket",
+        "please",
+        "excuse",
+        "any"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}! A salesperson says: Can I help you? But I only want to look around. What do I say? Tell me!",
+      "text_fr": "Salut {name} ! Un vendeur me dit : Can I help you? Mais je veux seulement regarder autour de moi. Qu'est-ce que je dis ? Dis-moi !",
+      "expected_keywords": [
+        "looking",
+        "just",
+        "thanks",
+        "thank",
+        "no",
+        "around",
+        "browsing",
+        "fine"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "{name}, look at this winter hat in the window! It's beautiful. It's forty dollars, but it's half price today. Is it worth it? How much is it now? Tell me!",
+      "text_fr": "{name}, regarde ce bonnet dans la vitrine ! Il est magnifique. Il coûte quarante dollars, mais il est à moitié prix aujourd'hui. Ça vaut le coup ? Il coûte combien maintenant ? Dis-moi !",
+      "expected_keywords": [
+        "twenty",
+        "half",
+        "price",
+        "worth",
+        "yes",
+        "cost",
+        "now"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "sign",
+    "text_en": "Huge winter sale! Coats: one hundred dollars, now half price! Low prices on hats and gloves. Members: special offer, ten percent off. Final sale items: no returns. The fitting rooms are on the second floor. Customers: please ask a staff member for help. All products: tax not included.",
+    "text_fr": "Gros solde d'hiver ! Manteaux : cent dollars, maintenant à moitié prix ! Prix bas sur les bonnets et les gants. Membres : offre spéciale, dix pour cent de rabais. Articles en vente finale : aucun retour. Les cabines d'essayage sont au deuxième étage. Clients : demandez de l'aide à un membre du personnel. Tous les produits : taxes non comprises.",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Combien coûte un manteau aujourd'hui ?",
+        "choices_en": [
+          "Fifty dollars",
+          "One hundred dollars",
+          "Twenty dollars"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Hats and gloves have low prices.",
+        "statement_fr": "Les bonnets et les gants sont à bas prix.",
+        "answer": true
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Où sont les cabines d'essayage ?",
+        "choices_en": [
+          "Outside",
+          "On the second floor",
+          "Next to the door"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "Final sale items: no returns.",
+        "question_fr": "Que veut dire cette phrase ?",
+        "choices_fr": [
+          "Il faut revenir demain.",
+          "Ces articles sont gratuits.",
+          "On ne reprend pas ces articles."
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Tax is included in the price.",
+        "statement_fr": "Les taxes sont comprises dans le prix.",
+        "answer": false
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Demande si tu peux essayer un manteau.",
+        "accepted_en": [
+          "Can I try on a coat?",
+          "Can I try it on?",
+          "Can I try this coat on?",
+          "Can I try this on?"
+        ]
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "Members: special offer, ten percent off.",
+        "question_fr": "Qui a une offre spéciale ?",
+        "choices_fr": [
+          "Tout le monde",
+          "Le personnel",
+          "Les membres"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "Please ask a staff member for help.",
+        "text_fr": "Demande de l'aide à un membre du personnel."
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "priya",
+    "scenario_en": "You are Priya, a student from Chicago. You work part-time in a clothing store in Brooklyn. {name} is a customer. Speak slowly in short sentences. The winter coat is forty dollars plus tax. It comes in small, medium and large. The fitting rooms are on the second floor.",
+    "tutor_goal_en": "Help {name} say {he|she} is just looking, ask for a size, try the coat on, and pay. Be patient and friendly.",
+    "learner_goal_fr": "Tu dis que tu regardes, tu demandes une taille, tu essaies le manteau, tu l'achètes et tu paies.",
+    "success_criteria": [
+      "{name} said {he|she} was just looking",
+      "{name} asked for a size with Do you have",
+      "{name} asked to try it on",
+      "{name} said {he|she} would take it"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hi! Can I help you?",
+        "tutor_fr": "Salut ! Je peux t'aider ?",
+        "learner_en": "I'm just looking, thanks.",
+        "learner_fr": "Je regarde seulement, merci.",
+        "accepted_en": [
+          "I'm just looking, thanks.",
+          "I'm just looking.",
+          "Just looking, thanks.",
+          "No, thanks. I'm just looking."
+        ]
+      },
+      {
+        "tutor_en": "Sure! Just ask if you need help.",
+        "tutor_fr": "Bien sûr ! Demande-moi si tu as besoin d'aide.",
+        "learner_en": "Excuse me! Do you have this in medium?",
+        "learner_fr": "Pardon ! Vous l'avez en taille M ?",
+        "accepted_en": [
+          "Excuse me! Do you have this in medium?",
+          "Do you have this in medium?",
+          "Excuse me, do you have this in medium?",
+          "Do you have this coat in medium?",
+          "Do you have it in medium?"
+        ]
+      },
+      {
+        "tutor_en": "One second. Yes, here you go.",
+        "tutor_fr": "Une seconde. Oui, voilà.",
+        "learner_en": "Thanks! Can I try it on?",
+        "learner_fr": "Merci ! Je peux l'essayer ?",
+        "accepted_en": [
+          "Thanks! Can I try it on?",
+          "Can I try it on?",
+          "Can I try this on?",
+          "Thanks! Can I try this on?"
+        ]
+      },
+      {
+        "tutor_en": "Sure! Try it on and tell me: how does it fit?",
+        "tutor_fr": "Bien sûr ! Essaie-le et dis-moi : il te va comment ?",
+        "learner_en": "It's too small. Do you have a large?",
+        "learner_fr": "Il est trop petit. Vous avez un L ?",
+        "accepted_en": [
+          "It's too small. Do you have a large?",
+          "It's too small.",
+          "Do you have a large?",
+          "It's too small. Do you have this in large?"
+        ]
+      },
+      {
+        "tutor_en": "Let me check. Yes! Here's a large. It's a good style for you.",
+        "tutor_fr": "Je regarde. Oui ! Voilà un L. C'est un bon style pour toi.",
+        "learner_en": "Perfect! I'll take it.",
+        "learner_fr": "Parfait ! Je le prends.",
+        "accepted_en": [
+          "Perfect! I'll take it.",
+          "I'll take it.",
+          "I'll take it, please.",
+          "Great! I'll take it.",
+          "OK. I'll take it."
+        ]
+      },
+      {
+        "tutor_en": "That's forty dollars plus tax. Are you a member?",
+        "tutor_fr": "Ça fait quarante dollars plus les taxes. Tu es membre ?",
+        "learner_en": "No, I'm not. Can I pay by card?",
+        "learner_fr": "Non. Je peux payer par carte ?",
+        "accepted_en": [
+          "No, I'm not. Can I pay by card?",
+          "No. Can I pay by card?",
+          "Can I pay by card?",
+          "No, I'm not a member. Can I pay by card?"
+        ]
+      },
+      {
+        "tutor_en": "Sure! Do you want a paper bag?",
+        "tutor_fr": "Bien sûr ! Tu veux un sac en papier ?",
+        "learner_en": "Yes, please. Thanks, Priya!",
+        "learner_fr": "Oui, s'il te plaît. Merci, Priya !",
+        "accepted_en": [
+          "Yes, please. Thanks, Priya!",
+          "Yes, please.",
+          "Yes, please. Thanks!",
+          "No, thanks.",
+          "No, thank you."
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hi! Can I help you?",
+        "tutor_fr": "Salut ! Je peux t'aider ?",
+        "hint_fr": "Dis que tu regardes seulement.",
+        "accepted_en": [
+          "I'm just looking, thanks.",
+          "I'm just looking.",
+          "Just looking, thanks.",
+          "No, thanks. I'm just looking."
+        ]
+      },
+      {
+        "tutor_en": "Sure! Just ask if you need help.",
+        "tutor_fr": "Bien sûr ! Demande-moi si tu as besoin d'aide.",
+        "hint_fr": "Demande le manteau en taille M.",
+        "accepted_en": [
+          "Excuse me! Do you have this in medium?",
+          "Do you have this in medium?",
+          "Excuse me, do you have this in medium?",
+          "Do you have this coat in medium?",
+          "Do you have it in medium?"
+        ]
+      },
+      {
+        "tutor_en": "One second. Yes, here you go.",
+        "tutor_fr": "Une seconde. Oui, voilà.",
+        "hint_fr": "Remercie Priya et demande à l'essayer.",
+        "accepted_en": [
+          "Thanks! Can I try it on?",
+          "Can I try it on?",
+          "Can I try this on?",
+          "Thanks! Can I try this on?"
+        ]
+      },
+      {
+        "tutor_en": "Sure! Try it on and tell me: how does it fit?",
+        "tutor_fr": "Bien sûr ! Essaie-le et dis-moi : il te va comment ?",
+        "hint_fr": "Dis que c'est trop petit et demande un L.",
+        "accepted_en": [
+          "It's too small. Do you have a large?",
+          "It's too small.",
+          "Do you have a large?",
+          "It's too small. Do you have this in large?"
+        ]
+      },
+      {
+        "tutor_en": "Let me check. Yes! Here's a large. It's a good style for you.",
+        "tutor_fr": "Je regarde. Oui ! Voilà un L. C'est un bon style pour toi.",
+        "hint_fr": "Dis que tu le prends.",
+        "accepted_en": [
+          "Perfect! I'll take it.",
+          "I'll take it.",
+          "I'll take it, please.",
+          "Great! I'll take it.",
+          "OK. I'll take it."
+        ]
+      },
+      {
+        "tutor_en": "That's forty dollars plus tax. Are you a member?",
+        "tutor_fr": "Ça fait quarante dollars plus les taxes. Tu es membre ?",
+        "hint_fr": "Dis non et demande si tu peux payer par carte.",
+        "accepted_en": [
+          "No, I'm not. Can I pay by card?",
+          "No. Can I pay by card?",
+          "Can I pay by card?",
+          "No, I'm not a member. Can I pay by card?"
+        ]
+      },
+      {
+        "tutor_en": "Sure! Do you want a paper bag?",
+        "tutor_fr": "Bien sûr ! Tu veux un sac en papier ?",
+        "hint_fr": "Réponds oui ou non, puis remercie Priya.",
+        "accepted_en": [
+          "Yes, please. Thanks, Priya!",
+          "Yes, please.",
+          "Yes, please. Thanks!",
+          "No, thanks.",
+          "No, thank you."
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "I look only.",
+      "right": "I'm just looking.",
+      "explain_fr": "Pour dire que tu regardes juste, on dit I'm just looking. Just se met devant looking."
+    },
+    {
+      "wrong": "Can I try it?",
+      "right": "Can I try it on?",
+      "explain_fr": "Pour un vêtement, il faut le petit on : try it on."
+    },
+    {
+      "wrong": "It's too much small.",
+      "right": "It's too small.",
+      "explain_fr": "En anglais, too suffit : too small, too big. Pas de much."
+    },
+    {
+      "wrong": "Do you have a pull in medium?",
+      "right": "Do you have a sweater in medium?",
+      "explain_fr": "Le mot pull ne désigne pas un vêtement en anglais : il veut dire « tirer ». Un pull se dit sweater."
+    },
+    {
+      "wrong": "I like this pants.",
+      "right": "I like these pants.",
+      "explain_fr": "Pants est toujours au pluriel, comme jeans et shorts : these pants, a pair of jeans."
+    },
+    {
+      "wrong": "It's in sale.",
+      "right": "It's on sale.",
+      "explain_fr": "On dit on sale pour « en solde ». For sale veut dire « à vendre »."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Can I try it?",
+      "choices_en": [
+        "Can I try on it?",
+        "Can I try it on?",
+        "Can I try in it?"
+      ],
+      "answer": 1,
+      "explain_fr": "Pour un vêtement, il faut le petit on : try it on."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "sale",
+      "choices_fr": [
+        "un solde, une vente",
+        "sale (pas propre)",
+        "une salle"
+      ],
+      "answer": 0,
+      "explain_fr": "Sale veut dire « solde » ou « vente ». Pour « sale » (pas propre), on dit dirty."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "It's too much small.",
+      "choices_en": [
+        "It's very too small.",
+        "It's too small.",
+        "It's too more small."
+      ],
+      "answer": 1,
+      "explain_fr": "En anglais, too suffit : too small."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je regarde seulement.",
+      "choices_en": [
+        "I look only.",
+        "I'm looking only.",
+        "I'm just looking."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "false_friend",
+      "word_en": "costume",
+      "choices_fr": [
+        "un déguisement",
+        "un costume (veste et pantalon)",
+        "un maillot de bain"
+      ],
+      "answer": 0,
+      "explain_fr": "Costume veut dire « déguisement ». Un costume d'homme se dit a suit."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I like this pants.",
+      "choices_en": [
+        "I like these pants.",
+        "I like these pant.",
+        "I like this pant."
+      ],
+      "answer": 0,
+      "explain_fr": "Pants est toujours au pluriel : these pants."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est en solde.",
+      "choices_en": [
+        "It's in sale.",
+        "It's at sale.",
+        "It's on sale."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "false_friend",
+      "word_en": "pull",
+      "choices_fr": [
+        "un pull",
+        "tirer",
+        "pousser"
+      ],
+      "answer": 1,
+      "explain_fr": "Pull veut dire « tirer ». Un pull se dit sweater."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Vous avez un pull en taille M ?",
+      "choices_en": [
+        "Do you have a sweater in medium?",
+        "Have you a pull in medium?",
+        "Do you have a pull in medium?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I look only.",
+      "choices_en": [
+        "I look just.",
+        "I'm just looking.",
+        "I'm looking just."
+      ],
+      "answer": 1,
+      "explain_fr": "Pour dire que tu regardes juste, on dit I'm just looking."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "pants",
+      "choices_fr": [
+        "un short",
+        "une jupe",
+        "un pantalon (aux États-Unis)"
+      ],
+      "answer": 2,
+      "explain_fr": "Aux États-Unis, pants veut dire « pantalon ». En Angleterre, c'est un slip : attention avec Oliver !"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je vais le prendre.",
+      "choices_en": [
+        "I'll take it.",
+        "I go take it.",
+        "I will to take it."
+      ],
+      "answer": 0
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte comment tu achètes un manteau.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ],
+    "sentences": [
+      "I'm in a store.",
+      "Hi! I'm just looking, thanks.",
+      "Do you have this in medium?",
+      "Can I try it on? It's too small.",
+      "Do you have a large? Yes! I'll take it.",
+      "I'm just looking. Do you have this in medium? Can I try it on? It's too small. Do you have a large? I'll take it."
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Can I help you?",
+      "choices_fr": [
+        "Je peux vous payer ?",
+        "Je peux vous aider ?",
+        "Je peux vous suivre ?"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Do you have this in medium?",
+      "question_fr": "Que demande-t-on ?",
+      "choices_fr": [
+        "Si c'est en solde",
+        "Si on peut l'essayer",
+        "Si c'est en taille M"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "{name} tries the coat on.",
+      "statement_fr": "{name} essaie le manteau.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Priya says: it's too small.",
+      "statement_fr": "Priya dit : c'est trop petit.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Is this on sale?"
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "I'll take it."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "Do you have it in black?",
+      "gap": "black",
+      "choices_en": [
+        "back",
+        "block",
+        "black"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "That's forty dollars plus tax.",
+      "question_fr": "Combien ça coûte avant les taxes ?",
+      "choices_fr": [
+        "14 $",
+        "44 $",
+        "40 $"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : je regarde seulement, merci.",
+      "accepted_en": [
+        "I'm just looking, thanks.",
+        "I'm just looking.",
+        "Just looking, thanks.",
+        "I'm just looking, thank you."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Demande un manteau en taille M.",
+      "accepted_en": [
+        "Do you have this in medium?",
+        "Do you have this coat in medium?",
+        "Do you have this in a medium?",
+        "Do you have it in medium?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Can I try it on?",
+      "text_fr": "Je peux l'essayer ?"
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu veux savoir si tu peux payer par carte.",
+      "accepted_en": [
+        "Can I pay by card?",
+        "Can I pay by card, please?",
+        "Can I pay with a card?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Il y a trop de choix. Dis que c'est dur de choisir.",
+      "accepted_en": [
+        "It's hard to choose!",
+        "I can't choose!",
+        "It's so hard to choose!"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu préfères le blanc.",
+      "accepted_en": [
+        "I prefer the white one.",
+        "I prefer white.",
+        "I prefer the white one, please."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu veux savoir si le manteau est disponible en taille M.",
+      "accepted_en": [
+        "Is this available in medium?",
+        "Is it available in medium?",
+        "Is this coat available in medium?",
+        "Do you have this in medium?"
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "small",
+          "fr": "petit"
+        },
+        {
+          "en": "medium",
+          "fr": "moyen"
+        },
+        {
+          "en": "large",
+          "fr": "grand"
+        },
+        {
+          "en": "extra large",
+          "fr": "très grand"
+        },
+        {
+          "en": "size",
+          "fr": "la taille"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "en solde",
+      "choices_en": [
+        "in sale",
+        "on sale",
+        "for sale"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "sale",
+      "choices_fr": [
+        "un solde, une vente",
+        "sale (pas propre)",
+        "une salle"
+      ],
+      "answer": 0,
+      "explain_fr": "Sale veut dire « solde » ou « vente ». Pour « sale » (pas propre), on dit dirty."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "essayer un vêtement",
+      "choices_en": [
+        "try it",
+        "try on",
+        "test on"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "la cabine d'essayage",
+      "choices_en": [
+        "the fitting room",
+        "the room of try",
+        "the dress corner"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "costume",
+      "choices_fr": [
+        "un costume (veste et pantalon)",
+        "un maillot de bain",
+        "un déguisement"
+      ],
+      "answer": 2,
+      "explain_fr": "Costume veut dire « déguisement ». Un costume d'homme se dit a suit."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Choisis une taille.",
+      "choices_en": [
+        "Picking a size.",
+        "Pick a size.",
+        "Pick up size."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Vous l'avez en taille M ?",
+      "answer_en": "Do you have this in medium?"
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Je peux l'essayer ?",
+      "answer_en": "Can I try it on?"
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "Can I pay by card?",
+      "gap": "Can",
+      "choices_en": [
+        "Do",
+        "Can",
+        "Is"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "Can I try it?",
+      "choices_en": [
+        "Can I try in it?",
+        "Can I try on it?",
+        "Can I try it on?"
+      ],
+      "answer": 2,
+      "explain_fr": "Pour un vêtement, il faut le petit on : try it on."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "It's too much small.",
+      "choices_en": [
+        "It's too small.",
+        "It's too more small.",
+        "It's very too small."
+      ],
+      "answer": 0,
+      "explain_fr": "En anglais, too suffit : too small."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "It's in sale.",
+      "choices_en": [
+        "It's at sale.",
+        "It's on sale.",
+        "It's by sale."
+      ],
+      "answer": 1,
+      "explain_fr": "On dit on sale pour « en solde »."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je peux payer par carte ?",
+      "choices_en": [
+        "I can pay by card?",
+        "Can I paying by card?",
+        "Can I pay by card?"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Vous avez un L ?",
+      "answer_en": "Do you have a large?"
+    }
+  ],
+  "culture_fr": "Aux États-Unis, la cabine d'essayage se dit fitting room. Les prix affichés n'incluent souvent pas la taxe : elle s'ajoute à la caisse, alors ne sois pas {surpris|surprise}. Les soldes (sales) sont fréquents, surtout fin novembre pour le Black Friday. Et à New York, beaucoup de magasins reprennent un article pendant 30 jours si tu gardes le ticket.",
+  "tip_ids": [
+    "tip-uncountable-plural-7",
+    "tip-library-bookstore-41",
+    "tip-borrow-lend-76",
+    "tip-can-cant-129",
+    "tip-taxes-149",
+    "tip-liquor-store-153",
+    "tip-bodega-154",
+    "tip-sim-card-196",
+    "tip-currency-exchange-197"
+  ],
+  "mission_ids": [
+    "mission-ask-size-45"
+  ]
+}

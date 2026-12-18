@@ -1,0 +1,1759 @@
+{
+  "number": 42,
+  "level": "B1",
+  "title_fr": "Présenter un projet",
+  "title_en": "Presenting",
+  "can_do_fr": "Je sais présenter un projet en cours : où j'en suis, ce qui reste à faire, et ma conclusion",
+  "vocab": [
+    "present",
+    "background",
+    "map",
+    "conclusion",
+    "analysis",
+    "statistic",
+    "perspective",
+    "lesson",
+    "benefit",
+    "parallel",
+    "largely",
+    "fully",
+    "successfully",
+    "bottom",
+    "indicate",
+    "observe",
+    "incorporate",
+    "route",
+    "district",
+    "visitor",
+    "bike",
+    "repair",
+    "hypothesis",
+    "formula",
+    "pitch",
+    "role",
+    "ability",
+    "variety",
+    "increasingly",
+    "rapid",
+    "stability",
+    "gap",
+    "length",
+    "lecture",
+    "block",
+    "path",
+    "freeze",
+    "operate",
+    "revenue",
+    "ground"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Mike",
+        "persona_id": "mike",
+        "voice": "am_echo"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      },
+      {
+        "name": "Priya",
+        "persona_id": "priya",
+        "voice": "af_bella"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Mike",
+        "en": "Okay {name}, take it from the top. Present it to me like I'm the whole class.",
+        "fr": "Bon, {name}, reprends depuis le début. Présente-le-moi comme si j'étais toute la classe."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Good morning, everyone. Today, I'm going to talk about our class project: a booking website for a bike repair shop.",
+        "fr": "Bonjour à tous. Aujourd'hui, je vais vous parler de notre projet de classe : un site de réservation pour un atelier de réparation de vélos."
+      },
+      {
+        "speaker": "Mike",
+        "en": "Nice and clear. Keep going.",
+        "fr": "Clair et net. Continue."
+      },
+      {
+        "speaker": "{name}",
+        "en": "First, some background. The shop operates six days a week, but customers had to call to book a repair, and the phone was always busy.",
+        "fr": "D'abord, un peu de contexte. L'atelier ouvre six jours par semaine, mais les clients devaient appeler pour réserver une réparation, et la ligne était toujours occupée."
+      },
+      {
+        "speaker": "Priya",
+        "en": "So far, we've finished the design and the map page. Right now, we're building the booking form.",
+        "fr": "Jusqu'ici, nous avons terminé le design et la page de la carte. En ce moment, nous construisons le formulaire de réservation."
+      },
+      {
+        "speaker": "{name}",
+        "en": "In parallel, we're testing it. Next, we'll try it with real customers.",
+        "fr": "En parallèle, nous le testons. Ensuite, nous l'essaierons avec de vrais clients."
+      },
+      {
+        "speaker": "Mike",
+        "en": "Good. Now give me your conclusion.",
+        "fr": "Bien. Maintenant, donne-moi ta conclusion."
+      },
+      {
+        "speaker": "{name}",
+        "en": "To sum up, the design is largely done, the form is almost ready, and we launch in two weeks. Thank you! Any questions?",
+        "fr": "Pour résumer, le design est en grande partie terminé, le formulaire est presque prêt, et nous lançons dans deux semaines. Merci ! Des questions ?"
+      },
+      {
+        "speaker": "Priya",
+        "en": "You sounded great, but you went a little fast.",
+        "fr": "Tu étais super, mais tu as un peu accéléré."
+      },
+      {
+        "speaker": "Mike",
+        "en": "She's right. Slow down and look at the audience, not at your slides.",
+        "fr": "Elle a raison. Ralentis et regarde le public, pas tes diapos."
+      },
+      {
+        "speaker": "{name}",
+        "en": "I know. I speed up when I'm nervous. Sometimes I even freeze.",
+        "fr": "Je sais. J'accélère quand je suis {nerveux|nerveuse}. Parfois, je me fige même."
+      },
+      {
+        "speaker": "Mike",
+        "en": "Everyone does. Take a breath, pause after each point, and you'll be fine.",
+        "fr": "Ça arrive à tout le monde. Respire, fais une pause après chaque point, et ça ira."
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Today, I'm going to talk about our class project.",
+      "question_fr": "Que fait {name} ?",
+      "choices_fr": [
+        "{Il|Elle} pose une question.",
+        "{Il|Elle} termine sa présentation.",
+        "{Il|Elle} ouvre sa présentation."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The project is a website for a bike repair shop.",
+      "statement_fr": "Le projet est un site pour un atelier de réparation de vélos.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "The phone was always busy.",
+      "question_fr": "Quel était le problème du magasin ?",
+      "choices_fr": [
+        "Le magasin était souvent fermé.",
+        "La ligne téléphonique était toujours occupée.",
+        "Les vélos coûtaient trop cher."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The booking form is already finished.",
+      "statement_fr": "Le formulaire de réservation est déjà terminé.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Slow down and look at the audience.",
+      "question_fr": "Quel conseil donne Mike ?",
+      "choices_fr": [
+        "Aller plus vite.",
+        "Lire ses diapos mot pour mot.",
+        "Ralentir et regarder le public."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} says {he|she} never gets nervous.",
+      "statement_fr": "{name} dit ne jamais être {nerveux|nerveuse}.",
+      "answer": false
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "Mike plays the role of the class.",
+      "statement_fr": "Mike joue le rôle de la classe.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The shop is open seven days a week.",
+      "statement_fr": "L'atelier est ouvert sept jours par semaine.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Customers used to call the shop to book a repair.",
+      "statement_fr": "Les clients appelaient l'atelier pour réserver une réparation.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The design and the map page are finished.",
+      "statement_fr": "Le design et la page de la carte sont terminés.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "They are testing the form in parallel.",
+      "statement_fr": "Ils testent le formulaire en parallèle.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The team will launch in two weeks.",
+      "statement_fr": "L'équipe lancera le site dans deux semaines.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya thinks {name} went too slowly.",
+      "statement_fr": "Priya trouve que {name} a parlé trop lentement.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Mike tells {name} to look at the audience.",
+      "statement_fr": "Mike dit à {name} de regarder le public.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I speed up when I'm nervous.",
+      "question_fr": "Que dit {name} ?",
+      "choices_fr": [
+        "{Il|Elle} ralentit quand {il|elle} est {nerveux|nerveuse}.",
+        "{Il|Elle} ne parle plus quand {il|elle} est {nerveux|nerveuse}.",
+        "{Il|Elle} accélère quand {il|elle} est {nerveux|nerveuse}."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Take a breath, pause after each point, and you'll be fine.",
+      "question_fr": "Que conseille Mike ?",
+      "choices_fr": [
+        "Respirer et faire une pause après chaque point.",
+        "Parler sans s'arrêter.",
+        "Boire un café avant de parler."
+      ],
+      "answer": 0
+    }
+  ],
+  "chunks": [
+    {
+      "en": "Today, I'm going to talk about our project.",
+      "fr": "Aujourd'hui, je vais vous parler de notre projet.",
+      "note_fr": "La phrase d'ouverture classique. Après talk about, tu mets un nom : our project, the budget, the plan."
+    },
+    {
+      "en": "First, some background.",
+      "fr": "D'abord, un peu de contexte.",
+      "note_fr": "Background veut dire « contexte, arrière-plan ». Tu l'utilises avant d'entrer dans le détail."
+    },
+    {
+      "en": "So far, we've finished the design.",
+      "fr": "Jusqu'ici, nous avons terminé le design.",
+      "note_fr": "So far + have + participe : ce qui est fait jusqu'à maintenant."
+    },
+    {
+      "en": "Right now, we're building the booking form.",
+      "fr": "En ce moment, nous construisons le formulaire de réservation.",
+      "note_fr": "Right now + -ing : ce qui est en cours. Booking form veut dire « formulaire de réservation »."
+    },
+    {
+      "en": "Next, we'll test it with real customers.",
+      "fr": "Ensuite, nous le testerons avec de vrais clients.",
+      "note_fr": "Next + we'll : la prochaine étape. Real veut dire « vrai, réel »."
+    },
+    {
+      "en": "As you can see on this slide, most visitors use their phones.",
+      "fr": "Comme vous le voyez sur cette diapo, la plupart des visiteurs utilisent leur téléphone.",
+      "note_fr": "As you can see : très courant quand tu montres un écran ou un chiffre. Pour une diapo, on dit on this slide."
+    },
+    {
+      "en": "The bottom line is that it saves time.",
+      "fr": "L'essentiel, c'est que ça fait gagner du temps.",
+      "note_fr": "The bottom line : la conclusion qui compte vraiment. Très courant en affaires."
+    },
+    {
+      "en": "To sum up, the design is largely done.",
+      "fr": "Pour résumer, le design est en grande partie terminé.",
+      "note_fr": "To sum up : le résumé final en une phrase. Largely veut dire « en grande partie »."
+    },
+    {
+      "en": "Thank you for listening. Any questions?",
+      "fr": "Merci de m'avoir {écouté|écoutée}. Des questions ?",
+      "note_fr": "Ta phrase de fin. Après thank you for, le verbe prend -ing : listening."
+    },
+    {
+      "en": "That's a great question.",
+      "fr": "Bonne question.",
+      "note_fr": "Pour réagir à une question et gagner quelques secondes. Si tu ne sais pas, enchaîne avec I'll get back to you on that."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "Today, I'm going to talk about our project.",
+      "text_fr": "Aujourd'hui, je vais vous parler de notre projet."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "First, some background.",
+      "choices_fr": [
+        "Pour finir, un résumé.",
+        "D'abord, un peu de contexte.",
+        "Ensuite, une question."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Ouvre ta présentation : dis de quoi tu vas parler.",
+      "accepted_en": [
+        "Today, I'm going to talk about our project.",
+        "I'm going to talk about our project today.",
+        "Today, I'm going to talk about my project.",
+        "Today I'm going to talk about our project."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Jusqu'ici, nous avons terminé le design.",
+      "choices_en": [
+        "So far, we finish the design.",
+        "So far, we're finished the design.",
+        "So far, we've finished the design."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "So far, we've finished the design.",
+      "text_fr": "Jusqu'ici, nous avons terminé le design."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Right now, we're building the booking form.",
+      "question_fr": "Où en est le projet ?",
+      "choices_fr": [
+        "Le formulaire est en construction.",
+        "Le formulaire est terminé.",
+        "Le formulaire est annulé."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis ce que vous faites en ce moment : le formulaire de réservation.",
+      "accepted_en": [
+        "Right now, we're building the booking form.",
+        "We're building the booking form right now.",
+        "Right now, we're working on the booking form.",
+        "At the moment, we're building the booking form."
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "background",
+          "fr": "contexte"
+        },
+        {
+          "en": "so far",
+          "fr": "jusqu'ici"
+        },
+        {
+          "en": "right now",
+          "fr": "en ce moment"
+        },
+        {
+          "en": "next",
+          "fr": "ensuite"
+        }
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ensuite, nous le testerons avec de vrais clients.",
+      "choices_en": [
+        "Next, we tested it with real customers.",
+        "Next, we'll test it with real customers.",
+        "Next, we're test it with real customers."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "As you can see on this slide, most visitors use their phones.",
+      "text_fr": "Comme vous le voyez sur cette diapo, la plupart des visiteurs utilisent leur téléphone."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "The bottom line is that it saves time.",
+      "question_fr": "Que dit cette phrase ?",
+      "choices_fr": [
+        "Le prix est trop bas.",
+        "Le projet est en retard.",
+        "L'essentiel est que ça fait gagner du temps."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Annonce que le plus important, c'est que ça fait gagner du temps.",
+      "accepted_en": [
+        "The bottom line is that it saves time.",
+        "The bottom line is it saves time.",
+        "The main point is that it saves time.",
+        "Bottom line: it saves time."
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "To sum up, the design is largely done.",
+      "text_fr": "Pour résumer, le design est en grande partie terminé."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Pour résumer, tout est presque prêt.",
+      "choices_en": [
+        "To resume, everything is almost ready.",
+        "To sum up, everything is almost ready.",
+        "To summary, everything is almost ready."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Conclus ta présentation et invite le public à poser des questions.",
+      "accepted_en": [
+        "Thank you for listening. Any questions?",
+        "Thank you. Any questions?",
+        "Thanks for listening. Any questions?",
+        "Thank you for listening. Does anyone have any questions?"
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "That's a great question.",
+      "question_fr": "Quand dit-on cette phrase ?",
+      "choices_fr": [
+        "Pour finir la présentation",
+        "Pour demander le silence",
+        "Pour réagir à une question"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "slide",
+          "fr": "diapositive"
+        },
+        {
+          "en": "audience",
+          "fr": "public"
+        },
+        {
+          "en": "booking",
+          "fr": "réservation"
+        },
+        {
+          "en": "launch",
+          "fr": "lancer"
+        }
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Merci de m'avoir {écouté|écoutée}.",
+      "choices_en": [
+        "Thanks to listen to me.",
+        "Thanks for to listen.",
+        "Thank you for listening."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Quelqu'un pose une question. Tu veux gagner un peu de temps.",
+      "accepted_en": [
+        "That's a great question.",
+        "That's a good question.",
+        "Good question.",
+        "Great question."
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "That's a great question.",
+      "text_fr": "Bonne question."
+    }
+  ],
+  "pattern": {
+    "title_fr": "Où en est le projet : have + participe, -ing, will",
+    "explain_fr": "Pour dire où en est un projet, utilise trois formes : So far, we've finished... pour ce qui est fait (have + participe), Right now, we're building... pour ce qui est en cours (-ing) et Next, we'll test... pour la suite (will). Avec already et yet, tu précises : we've already tested it, we haven't launched it yet.",
+    "examples": [
+      {
+        "en": "So far, we've finished the design.",
+        "fr": "Jusqu'ici, nous avons terminé le design."
+      },
+      {
+        "en": "We've already tested the booking form.",
+        "fr": "Nous avons déjà testé le formulaire de réservation."
+      },
+      {
+        "en": "We've successfully tested the map page.",
+        "fr": "Nous avons testé la page de la carte avec succès."
+      },
+      {
+        "en": "We haven't added online payments yet.",
+        "fr": "Nous n'avons pas encore ajouté le paiement en ligne."
+      },
+      {
+        "en": "Right now, we're building the booking form.",
+        "fr": "En ce moment, nous construisons le formulaire de réservation."
+      },
+      {
+        "en": "Next, we'll test it with real customers.",
+        "fr": "Ensuite, nous le testerons avec de vrais clients."
+      },
+      {
+        "en": "We'll launch the site in two weeks.",
+        "fr": "Nous lancerons le site dans deux semaines."
+      },
+      {
+        "en": "The design is largely done, and the form is almost ready.",
+        "fr": "Le design est en grande partie terminé, et le formulaire est presque prêt."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Jusqu'ici, nous avons terminé le design.",
+      "answer_en": "So far, we've finished the design."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Right now, we're building the booking form.",
+      "gap": "building",
+      "choices_en": [
+        "building",
+        "build",
+        "built"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : nous avons déjà testé le formulaire.",
+      "accepted_en": [
+        "We've already tested the form.",
+        "We have already tested the form.",
+        "We already tested the form.",
+        "We've tested the form already."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ensuite, nous le testerons avec de vrais clients.",
+      "choices_en": [
+        "Next, we tested it with real customers.",
+        "Next, we'll test it with real customers.",
+        "Next, we're test it with real customers."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "So far, we finish the design.",
+      "choices_en": [
+        "So far, we're finish the design.",
+        "So far, we finishing the design.",
+        "So far, we've finished the design."
+      ],
+      "answer": 2,
+      "explain_fr": "Pour ce qui est fait jusqu'ici, on utilise have + participe : we've finished."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Nous n'avons pas encore lancé le site.",
+      "answer_en": "We haven't launched the site yet."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "We haven't added payments yet.",
+      "gap": "yet",
+      "choices_en": [
+        "yet",
+        "already",
+        "still"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : en ce moment, nous construisons la page d'accueil.",
+      "accepted_en": [
+        "Right now, we're building the homepage.",
+        "Right now, we're building the home page.",
+        "At the moment, we're building the homepage.",
+        "We're building the homepage right now."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Nous lancerons le site dans deux semaines.",
+      "choices_en": [
+        "We launched the site in two weeks.",
+        "We launch the site since two weeks.",
+        "We'll launch the site in two weeks."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Right now, we build the form.",
+      "choices_en": [
+        "Right now, we're building the form.",
+        "Right now, we building the form.",
+        "Right now, we're build the form."
+      ],
+      "answer": 0,
+      "explain_fr": "Pour ce qui est en cours en ce moment, on utilise be + -ing : we're building."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Ensuite, nous ajouterons le paiement en ligne.",
+      "answer_en": "Next, we'll add online payments."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : le design est en grande partie terminé.",
+      "accepted_en": [
+        "The design is largely done.",
+        "The design is mostly done.",
+        "The design is largely finished.",
+        "The design is mostly finished."
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "We've already tested the map.",
+      "gap": "already",
+      "choices_en": [
+        "already",
+        "yet",
+        "since"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Nous avons déjà reçu dix réservations.",
+      "choices_en": [
+        "We're already receive ten bookings.",
+        "We have already receiving ten bookings.",
+        "We've already received ten bookings."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "We will to test it next week.",
+      "choices_en": [
+        "We will testing it next week.",
+        "We'll test it next week.",
+        "We will tested it next week."
+      ],
+      "answer": 1,
+      "explain_fr": "Après will, le verbe reste simple, sans to : we'll test."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "En parallèle, je travaille sur la carte.",
+      "answer_en": "In parallel, I'm working on the map."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : nous n'avons pas encore reçu le logo.",
+      "accepted_en": [
+        "We haven't received the logo yet.",
+        "We have not received the logo yet.",
+        "We still haven't received the logo.",
+        "The logo hasn't arrived yet."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Pour l'instant, tout fonctionne bien.",
+      "choices_en": [
+        "So far, everything works well.",
+        "Until now, everything are working well.",
+        "For the moment, everything is work well."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Next, we'll add online payments.",
+      "gap": "we'll",
+      "choices_en": [
+        "we'll",
+        "we've",
+        "we're"
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "We are in the process to build the form.",
+      "choices_en": [
+        "We're in the process to building the form.",
+        "We're in the process of building the form.",
+        "We're in process of build the form."
+      ],
+      "answer": 1,
+      "explain_fr": "On dit in the process of + verbe en -ing : in the process of building."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : nous avons construit le site de zéro.",
+      "accepted_en": [
+        "We've built the site from the ground up.",
+        "We built the site from the ground up.",
+        "We've built the site from scratch.",
+        "We built the site from scratch."
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Nous avons déjà testé la stabilité du site.",
+      "answer_en": "We've already tested the stability of the site."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ensuite, nous ferons un test rapide avec dix utilisateurs.",
+      "choices_en": [
+        "Next, we'll run a rapid test with ten users.",
+        "Next, we run a rapid test with ten users yesterday.",
+        "Next, we're ran a rapid test with ten users."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : en ce moment, nous corrigeons un bug dans le calendrier.",
+      "accepted_en": [
+        "Right now, we're fixing a bug in the calendar.",
+        "We're fixing a bug in the calendar right now.",
+        "At the moment, we're fixing a bug in the calendar.",
+        "Right now, we're fixing a bug in the booking calendar."
+      ]
+    }
+  ],
+  "sound": {
+    "contrast_id": "stress",
+    "tip_fr": "En anglais, le sens change selon la syllabe forte. Un project (PRO-ject) est un nom, to project (pro-JECT) est un verbe. Même chose pour present : a PRE-sent est un cadeau, to pre-SENT veut dire « présenter ». Progress se dit PRO-gress quand c'est un nom (We're making progress). Dans analysis, la syllabe forte est NAL : a-NAL-y-sis.",
+    "words": [
+      "project",
+      "present",
+      "progress",
+      "analysis",
+      "statistics",
+      "presentation",
+      "conclusion",
+      "perspective"
+    ],
+    "sentences": [
+      "Our project is making good progress.",
+      "I'm going to present our project today.",
+      "The analysis shows the same result.",
+      "The statistics are on the last slide.",
+      "My conclusion is on the next slide."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "I'm going to talk about our project.",
+      "natural": "I'm gonna talk about our project.",
+      "tip_fr": "Going to se réduit à « gonna » dans presque toutes les phrases parlées."
+    },
+    {
+      "careful": "Let me show you the map.",
+      "natural": "Lemme show ya the map.",
+      "tip_fr": "Let me devient « lemme » et you devient « ya »."
+    },
+    {
+      "careful": "As you can see on the slide.",
+      "natural": "As ya can see on the slide.",
+      "tip_fr": "You se réduit à « ya », très léger."
+    },
+    {
+      "careful": "We want to launch next week.",
+      "natural": "We wanna launch next week.",
+      "tip_fr": "Want to devient « wanna »."
+    },
+    {
+      "careful": "A lot of customers call the shop.",
+      "natural": "A lotta customers call the shop.",
+      "tip_fr": "A lot of se dit « a lotta »."
+    },
+    {
+      "careful": "What do you think?",
+      "natural": "Whaddya think?",
+      "tip_fr": "What do you se colle en « whaddya »."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Tu ouvres ta présentation. Dis de quoi tu vas parler : le site de réservation.",
+      "accepted_en": [
+        "Today, I'm going to talk about our booking website.",
+        "Today, I'm going to talk about the booking website.",
+        "I'm going to talk about our booking website today.",
+        "Today I'd like to talk about our booking website."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux donner un peu de contexte avant d'entrer dans le détail.",
+      "accepted_en": [
+        "First, some background.",
+        "Let me give you some background.",
+        "First, let me give you some background.",
+        "Let me start with some background."
+      ]
+    },
+    {
+      "prompt_fr": "Dis ce qui est déjà terminé : le design.",
+      "accepted_en": [
+        "So far, we've finished the design.",
+        "We've finished the design.",
+        "So far, we have finished the design.",
+        "We've already finished the design."
+      ]
+    },
+    {
+      "prompt_fr": "Dis ce que vous faites en ce moment : le formulaire de réservation.",
+      "accepted_en": [
+        "Right now, we're building the booking form.",
+        "We're building the booking form right now.",
+        "At the moment, we're working on the booking form.",
+        "Right now, we're working on the booking form."
+      ]
+    },
+    {
+      "prompt_fr": "Annonce la prochaine étape : un test avec de vrais clients.",
+      "accepted_en": [
+        "Next, we'll test it with real customers.",
+        "The next step is to test it with real customers.",
+        "Next, we're going to test it with real customers.",
+        "Next, we will test it with real customers."
+      ]
+    },
+    {
+      "prompt_fr": "Tu montres la carte. Dis que le magasin est à deux rues du métro, dans le Financial District.",
+      "accepted_en": [
+        "The shop is two blocks from the subway, in the Financial District.",
+        "As you can see on the map, the shop is two blocks from the subway.",
+        "The shop is in the Financial District, two blocks from the subway.",
+        "On the map, you can see the shop is two blocks from the subway."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux dire l'essentiel : le site fait gagner du temps aux clients.",
+      "accepted_en": [
+        "The bottom line is that the site saves customers time.",
+        "The bottom line is that it saves time.",
+        "The bottom line is it saves customers time.",
+        "The bottom line: it saves time."
+      ]
+    },
+    {
+      "prompt_fr": "Tu conclus : le projet avance bien et sera prêt la semaine prochaine.",
+      "accepted_en": [
+        "To sum up, the project is going well, and it'll be ready next week.",
+        "To sum up, the project is on track and will be ready next week.",
+        "In conclusion, the project is going well and will be ready next week.",
+        "To sum up, we'll be ready next week."
+      ]
+    },
+    {
+      "prompt_fr": "Tu termines et tu invites le public à poser des questions.",
+      "accepted_en": [
+        "Thank you. Any questions?",
+        "Thank you for listening. Any questions?",
+        "Thanks. Does anyone have any questions?",
+        "That's it. Any questions?"
+      ]
+    },
+    {
+      "prompt_fr": "Quelqu'un pose une bonne question et tu veux gagner du temps.",
+      "accepted_en": [
+        "That's a great question.",
+        "That's a good question.",
+        "Good question.",
+        "Great question. Let me think."
+      ]
+    },
+    {
+      "prompt_fr": "On te pose une question dont tu n'as pas la réponse. Promets de répondre plus tard.",
+      "accepted_en": [
+        "I'll get back to you on that.",
+        "Let me get back to you on that.",
+        "I don't have the numbers with me, but I'll get back to you.",
+        "I'm not sure. I'll get back to you on that."
+      ]
+    },
+    {
+      "prompt_fr": "Le propriétaire de l'atelier a donné son avis. Dis que vous l'avez intégré.",
+      "accepted_en": [
+        "We incorporated the owner's feedback.",
+        "We've incorporated the owner's feedback.",
+        "We incorporated his feedback into the design.",
+        "We've incorporated the owner's comments."
+      ]
+    }
+  ],
+  "dictation": [
+    "Today, I'm going to talk about our booking website.",
+    "First, I'll give you some background on the project.",
+    "The shop offers a variety of repairs, from flat tires to full tune-ups.",
+    "The map also shows the best bike route to the shop.",
+    "The analysis shows that most visitors use their phones.",
+    "The statistics indicate that customers prefer to book online.",
+    "We observed that people leave when a page is slow.",
+    "Our hypothesis was simple: fewer clicks mean more bookings.",
+    "The main benefit is the ability to book at any hour.",
+    "The design is largely done, and the form is fully tested.",
+    "To sum up, the project is on track.",
+    "Thank you for listening. Any questions?"
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "priya",
+      "text_en": "Hey {name}, it's Priya. I rehearsed my intro last night, and it's way too long. I give the whole background, and my pitch takes three minutes! Is there a simple formula for an opening? I need something short that I can memorize. Thanks!",
+      "text_fr": "Salut {name}, c'est Priya. Je me suis entraînée sur mon intro hier soir et elle est beaucoup trop longue. Je donne tout le contexte et mon pitch dure trois minutes ! Est-ce qu'il existe une formule simple pour commencer ? Il me faut quelque chose de court que je peux mémoriser. Merci !",
+      "expected_keywords": [
+        "today",
+        "talk",
+        "going",
+        "short",
+        "project",
+        "start",
+        "simple",
+        "introduce"
+      ]
+    },
+    {
+      "persona_id": "mike",
+      "text_en": "Hi {name}, it's Mike. One last check before tomorrow. Tell me about your role in the project, what you've done so far, and what comes next. Keep it under thirty seconds. And if you freeze, take a breath and look at the audience.",
+      "text_fr": "Salut {name}, c'est Mike. Une dernière vérification avant demain. Parle-moi de ton rôle dans le projet, de ce que tu as fait jusqu'ici et de la suite. Reste sous trente secondes. Et si tu te figes, respire et regarde le public.",
+      "expected_keywords": [
+        "far",
+        "next",
+        "role",
+        "design",
+        "finished",
+        "building",
+        "form",
+        "test"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hi {name}, it's Jess! I'll be in the audience tomorrow. From a customer's perspective, what's the biggest benefit of your booking site? And give me one lesson you learned from the project. I can't wait to hear it!",
+      "text_fr": "Salut {name}, c'est Jess ! Je serai dans le public demain. Du point de vue d'un client, quel est le plus grand avantage de ton site de réservation ? Et dis-moi une leçon que tu as tirée du projet. J'ai hâte d'entendre ça !",
+      "expected_keywords": [
+        "benefit",
+        "lesson",
+        "customers",
+        "time",
+        "book",
+        "online",
+        "learned",
+        "saves"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "announcement",
+    "text_en": "Final project presentations, Web Design 202. Presentations will take place on Thursday, December 3, in lecture hall B-210, starting at nine. Each team will present for seven minutes, plus three minutes for questions. Please respect the length: the timer is strict. Your talk should have four parts: a short background, what you have done so far, what you are doing now and what comes next, and a conclusion. Use no more than eight slides, and show at least one map, chart or screenshot. Please do not read your slides word for word. Each team member must speak. Visitors from local businesses will attend, so arrive early. Send your slides to Professor Miller by Wednesday at noon. Questions? Write to the course assistant.",
+    "text_fr": "Présentations des projets finaux, Design web 202. Les présentations auront lieu le jeudi 3 décembre, dans l'amphithéâtre B-210, à partir de 9 h. Chaque équipe présentera pendant sept minutes, puis trois minutes seront consacrées aux questions. Merci de respecter la durée : le chronomètre est strict. Votre exposé doit avoir quatre parties : un court contexte, ce que vous avez fait jusqu'ici, ce que vous faites maintenant et la suite, et une conclusion. Utilisez huit diapositives au maximum, et montrez au moins une carte, un graphique ou une capture d'écran. Ne lisez pas vos diapositives mot pour mot. Chaque membre de l'équipe doit parler. Des représentants d'entreprises locales seront présents, alors arrivez en avance. Envoyez vos diapositives au professeur Miller avant mercredi midi. Des questions ? Écrivez à l'assistant du cours.",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Combien de temps dure la présentation d'une équipe ?",
+        "choices_en": [
+          "Fifteen minutes",
+          "Three minutes in total",
+          "Seven minutes, plus questions"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Each team member must speak.",
+        "statement_fr": "Chaque membre de l'équipe doit parler.",
+        "answer": true
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "Please do not read your slides word for word.",
+        "question_fr": "Que demande le professeur ?",
+        "choices_fr": [
+          "De lire les diapos très vite",
+          "De ne pas lire les diapos mot pour mot",
+          "De ne pas utiliser de diapos"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Teams can use as many slides as they want.",
+        "statement_fr": "Les équipes peuvent utiliser autant de diapos qu'elles veulent.",
+        "answer": false
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Quand faut-il envoyer les diapositives ?",
+        "choices_en": [
+          "On Thursday morning",
+          "A week later",
+          "By Wednesday at noon"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Visitors from local businesses will attend.",
+        "statement_fr": "Des représentants d'entreprises locales seront présents.",
+        "answer": true
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Dis : chaque équipe a sept minutes.",
+        "accepted_en": [
+          "Each team has seven minutes.",
+          "Each group has seven minutes.",
+          "Every team has seven minutes.",
+          "Each team gets seven minutes."
+        ]
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "Please respect the length of your talk.",
+        "text_fr": "Merci de respecter la durée de votre exposé."
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "priya",
+    "scenario_en": "You are Priya, {name}'s classmate from Chicago. You and {name} are rehearsing the final presentation of your web design class in New York: a booking website for a bike repair shop. You are the audience. Let {name} present: {he|she} should open with Today, I'm going to talk about..., give some background, say what is done so far, what is happening now and what comes next, and finish with To sum up and an invitation to ask questions. Then ask one question about the shop's revenue and give one piece of friendly feedback (slow down, look at the audience). Speak naturally, with short sentences.",
+    "tutor_goal_en": "Help {name} present a project in progress in about one minute: an opening, some background, so far / right now / next, a conclusion, and an answer to one question. Correct {him|her} gently, one thing at a time, and point out word-for-word translations from French such as To resume.",
+    "learner_goal_fr": "Tu présentes le projet à Priya : tu annonces le sujet, le contexte, ce qui est fait, ce que tu fais en ce moment et la suite, puis tu conclus et tu réponds à sa question.",
+    "success_criteria": [
+      "{name} opened with Today, I'm going to talk about...",
+      "{name} gave some background on the project",
+      "{name} said what is done so far, what {he|she} is doing now, and what comes next",
+      "{name} ended with To sum up and invited questions",
+      "{name} answered a question from the audience"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Okay, I'm your audience. Whenever you're ready!",
+        "tutor_fr": "D'accord, je suis ton public. Quand tu veux !",
+        "learner_en": "Good morning, everyone. Today, I'm going to talk about our booking website for a bike repair shop.",
+        "learner_fr": "Bonjour à tous. Aujourd'hui, je vais vous parler de notre site de réservation pour un atelier de réparation de vélos.",
+        "accepted_en": [
+          "Good morning, everyone. Today, I'm going to talk about our booking website for a bike repair shop.",
+          "Today, I'm going to talk about our booking website for a bike repair shop.",
+          "Good morning. Today, I'm going to talk about our booking website.",
+          "Today, I'm going to talk about our project: a booking website for a bike repair shop."
+        ]
+      },
+      {
+        "tutor_en": "Interesting! What problem does the website solve?",
+        "tutor_fr": "Intéressant ! Quel problème le site résout-il ?",
+        "learner_en": "First, some background. Customers had to call the shop, and the phone was always busy.",
+        "learner_fr": "D'abord, un peu de contexte. Les clients devaient appeler l'atelier, et la ligne était toujours occupée.",
+        "accepted_en": [
+          "First, some background. Customers had to call the shop, and the phone was always busy.",
+          "First, some background. Customers had to call, and the phone was always busy.",
+          "Let me give you some background. Customers had to call the shop, and the line was always busy.",
+          "Customers had to call the shop, and the phone was always busy."
+        ]
+      },
+      {
+        "tutor_en": "I see. So where are you with the project?",
+        "tutor_fr": "Je vois. Alors, où en êtes-vous dans le projet ?",
+        "learner_en": "So far, we've finished the design and the map page.",
+        "learner_fr": "Jusqu'ici, nous avons terminé le design et la page de la carte.",
+        "accepted_en": [
+          "So far, we've finished the design and the map page.",
+          "So far, we've finished the design.",
+          "We've finished the design and the map page.",
+          "So far, we have finished the design and the map page."
+        ]
+      },
+      {
+        "tutor_en": "Nice. And what's happening right now?",
+        "tutor_fr": "Sympa. Et que se passe-t-il en ce moment ?",
+        "learner_en": "Right now, we're building the booking form. In parallel, we're testing it.",
+        "learner_fr": "En ce moment, nous construisons le formulaire de réservation. En parallèle, nous le testons.",
+        "accepted_en": [
+          "Right now, we're building the booking form. In parallel, we're testing it.",
+          "Right now, we're building the booking form.",
+          "We're building the booking form right now.",
+          "Right now, we're working on the booking form."
+        ]
+      },
+      {
+        "tutor_en": "What comes next?",
+        "tutor_fr": "Et ensuite ?",
+        "learner_en": "Next, we'll test it with real customers.",
+        "learner_fr": "Ensuite, nous le testerons avec de vrais clients.",
+        "accepted_en": [
+          "Next, we'll test it with real customers.",
+          "Next, we're going to test it with real customers.",
+          "Next, we will test it with real customers.",
+          "The next step is to test it with real customers."
+        ]
+      },
+      {
+        "tutor_en": "Great. Can you wrap up for us?",
+        "tutor_fr": "Très bien. Tu peux conclure pour nous ?",
+        "learner_en": "To sum up, the design is largely done, and we launch in two weeks. Thank you. Any questions?",
+        "learner_fr": "Pour résumer, le design est en grande partie terminé, et nous lançons dans deux semaines. Merci. Des questions ?",
+        "accepted_en": [
+          "To sum up, the design is largely done, and we launch in two weeks. Thank you. Any questions?",
+          "To sum up, the design is largely done, and we launch in two weeks.",
+          "To sum up, we're on track to launch in two weeks. Thank you. Any questions?",
+          "To sum up, the project is going well. Thank you. Any questions?"
+        ]
+      },
+      {
+        "tutor_en": "Yes, one question. Will the site increase the shop's revenue?",
+        "tutor_fr": "Oui, une question. Le site va-t-il augmenter le chiffre d'affaires de l'atelier ?",
+        "learner_en": "That's a great question. Online booking is increasingly popular, so I think so.",
+        "learner_fr": "Très bonne question. La réservation en ligne est de plus en plus populaire, donc je pense que oui.",
+        "accepted_en": [
+          "That's a great question. Online booking is increasingly popular, so I think so.",
+          "Good question. I think so, because online booking is increasingly popular.",
+          "That's a great question. I think so. More and more customers book online.",
+          "I think so. Online booking is increasingly popular."
+        ]
+      },
+      {
+        "tutor_en": "Makes sense. One tip: slow down a little, and look at us, not at your notes.",
+        "tutor_fr": "Logique. Un conseil : ralentis un peu, et regarde-nous, pas tes notes.",
+        "learner_en": "Thanks, Priya. I speed up when I'm nervous. I'll slow down.",
+        "learner_fr": "Merci, Priya. J'accélère quand je suis {nerveux|nerveuse}. Je vais ralentir.",
+        "accepted_en": [
+          "Thanks, Priya. I speed up when I'm nervous. I'll slow down.",
+          "Thanks, Priya. I'll slow down.",
+          "Thanks! I speed up when I'm nervous.",
+          "Good tip, thanks. I'll slow down and look at the audience."
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Okay, I'm your audience. Whenever you're ready!",
+        "tutor_fr": "D'accord, je suis ton public. Quand tu veux !",
+        "hint_fr": "Dis bonjour à la classe et annonce le sujet : le site de réservation pour un atelier de vélos.",
+        "accepted_en": [
+          "Good morning, everyone. Today, I'm going to talk about our booking website for a bike repair shop.",
+          "Today, I'm going to talk about our booking website for a bike repair shop.",
+          "Good morning. Today, I'm going to talk about our booking website.",
+          "Today, I'm going to talk about our project: a booking website for a bike repair shop."
+        ]
+      },
+      {
+        "tutor_en": "Interesting! What problem does the website solve?",
+        "tutor_fr": "Intéressant ! Quel problème le site résout-il ?",
+        "hint_fr": "Donne le contexte : les clients devaient appeler, la ligne était toujours occupée.",
+        "accepted_en": [
+          "First, some background. Customers had to call the shop, and the phone was always busy.",
+          "First, some background. Customers had to call, and the phone was always busy.",
+          "Let me give you some background. Customers had to call the shop, and the line was always busy.",
+          "Customers had to call the shop, and the phone was always busy."
+        ]
+      },
+      {
+        "tutor_en": "I see. So where are you with the project?",
+        "tutor_fr": "Je vois. Alors, où en êtes-vous dans le projet ?",
+        "hint_fr": "Dis ce qui est terminé : le design et la page de la carte.",
+        "accepted_en": [
+          "So far, we've finished the design and the map page.",
+          "So far, we've finished the design.",
+          "We've finished the design and the map page.",
+          "So far, we have finished the design and the map page."
+        ]
+      },
+      {
+        "tutor_en": "Nice. And what's happening right now?",
+        "tutor_fr": "Sympa. Et que se passe-t-il en ce moment ?",
+        "hint_fr": "Dis ce que vous construisez en ce moment, et ce que vous testez en parallèle.",
+        "accepted_en": [
+          "Right now, we're building the booking form. In parallel, we're testing it.",
+          "Right now, we're building the booking form.",
+          "We're building the booking form right now.",
+          "Right now, we're working on the booking form."
+        ]
+      },
+      {
+        "tutor_en": "What comes next?",
+        "tutor_fr": "Et ensuite ?",
+        "hint_fr": "Annonce la prochaine étape : un test avec de vrais clients.",
+        "accepted_en": [
+          "Next, we'll test it with real customers.",
+          "Next, we're going to test it with real customers.",
+          "Next, we will test it with real customers.",
+          "The next step is to test it with real customers."
+        ]
+      },
+      {
+        "tutor_en": "Great. Can you wrap up for us?",
+        "tutor_fr": "Très bien. Tu peux conclure pour nous ?",
+        "hint_fr": "Résume en une phrase, puis remercie et invite aux questions.",
+        "accepted_en": [
+          "To sum up, the design is largely done, and we launch in two weeks. Thank you. Any questions?",
+          "To sum up, the design is largely done, and we launch in two weeks.",
+          "To sum up, we're on track to launch in two weeks. Thank you. Any questions?",
+          "To sum up, the project is going well. Thank you. Any questions?"
+        ]
+      },
+      {
+        "tutor_en": "Yes, one question. Will the site increase the shop's revenue?",
+        "tutor_fr": "Oui, une question. Le site va-t-il augmenter le chiffre d'affaires de l'atelier ?",
+        "hint_fr": "Réagis à la question, puis dis que la réservation en ligne est de plus en plus populaire.",
+        "accepted_en": [
+          "That's a great question. Online booking is increasingly popular, so I think so.",
+          "Good question. I think so, because online booking is increasingly popular.",
+          "That's a great question. I think so. More and more customers book online.",
+          "I think so. Online booking is increasingly popular."
+        ]
+      },
+      {
+        "tutor_en": "Makes sense. One tip: slow down a little, and look at us, not at your notes.",
+        "tutor_fr": "Logique. Un conseil : ralentis un peu, et regarde-nous, pas tes notes.",
+        "hint_fr": "Remercie Priya et dis que tu accélères quand tu es {nerveux|nerveuse}.",
+        "accepted_en": [
+          "Thanks, Priya. I speed up when I'm nervous. I'll slow down.",
+          "Thanks, Priya. I'll slow down.",
+          "Thanks! I speed up when I'm nervous.",
+          "Good tip, thanks. I'll slow down and look at the audience."
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "To resume, the project is going well.",
+      "right": "To sum up, the project is going well.",
+      "explain_fr": "To resume veut dire « reprendre ». Pour « résumer », dis to sum up ou to summarize."
+    },
+    {
+      "wrong": "We did a lot of progress.",
+      "right": "We've made a lot of progress.",
+      "explain_fr": "Progress ne prend pas de s, et on dit make progress, pas do progress."
+    },
+    {
+      "wrong": "Let me explain you the plan.",
+      "right": "Let me explain the plan to you.",
+      "explain_fr": "Avec explain, la personne vient après to : explain something to someone. On ne dit pas « explain you »."
+    },
+    {
+      "wrong": "We are in advance on the planning.",
+      "right": "We're ahead of schedule.",
+      "explain_fr": "« En avance sur le planning » se dit ahead of schedule. « En retard » se dit behind schedule."
+    },
+    {
+      "wrong": "In this slide, you can see the map.",
+      "right": "On this slide, you can see the map.",
+      "explain_fr": "Sur une diapo, on dit on this slide, comme on dit on the screen."
+    },
+    {
+      "wrong": "Thanks to listen.",
+      "right": "Thanks for listening.",
+      "explain_fr": "« Merci d'avoir écouté » se dit thanks for listening. Après for, le verbe prend -ing."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "To resume, the project is going well.",
+      "choices_en": [
+        "To summary, the project is going well.",
+        "To sum up, the project is going well.",
+        "To resumé, the project is going well."
+      ],
+      "answer": 1,
+      "explain_fr": "To resume veut dire « reprendre ». Pour « résumer », dis to sum up."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "resume",
+      "choices_fr": [
+        "résumer",
+        "reprendre",
+        "résoudre"
+      ],
+      "answer": 1,
+      "explain_fr": "To resume veut dire « reprendre ». Pour « résumer », dis sum up ou summarize."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Nous avons fait beaucoup de progrès.",
+      "choices_en": [
+        "We did many progress.",
+        "We've made a lot of progress.",
+        "We've made a lot of progresses."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Let me explain you the plan.",
+      "choices_en": [
+        "Let me explain the plan to you.",
+        "Let me explain you of the plan.",
+        "Let me explain for you the plan."
+      ],
+      "answer": 0,
+      "explain_fr": "Avec explain, la personne vient après to : explain the plan to you."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Nous sommes en avance sur le planning.",
+      "choices_en": [
+        "We're in advance on the planning.",
+        "We're in front of schedule.",
+        "We're ahead of schedule."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "In this slide, you can see the map.",
+      "choices_en": [
+        "On this slide, you can see the map.",
+        "At this slide, you can see the map.",
+        "Into this slide, you can see the map."
+      ],
+      "answer": 0,
+      "explain_fr": "Sur une diapo, on dit on this slide."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "lecture",
+      "choices_fr": [
+        "lecture d'un texte",
+        "cours magistral, conférence",
+        "bibliothèque"
+      ],
+      "answer": 1,
+      "explain_fr": "Lecture veut dire « cours magistral ». Pour « lecture », dis reading."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Merci de m'avoir {écouté|écoutée}.",
+      "choices_en": [
+        "Thanks to listen to me.",
+        "Thanks for to listen.",
+        "Thank you for listening."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Nous sommes en train de construire le site.",
+      "choices_en": [
+        "We are in process to build the site.",
+        "We're in the process of building the site.",
+        "We're in the process to building the site."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "We are in late on the schedule.",
+      "choices_en": [
+        "We're in late on schedule.",
+        "We're behind schedule.",
+        "We're delayed from schedule."
+      ],
+      "answer": 1,
+      "explain_fr": "« En retard sur le planning » se dit behind schedule."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je vais vous parler de notre projet.",
+      "choices_en": [
+        "I'm going to speak you about our project.",
+        "I'm going to talk you about our project.",
+        "I'm going to talk to you about our project."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "false_friend",
+      "word_en": "a present",
+      "choices_fr": [
+        "une présentation",
+        "un cadeau",
+        "un projet"
+      ],
+      "answer": 1,
+      "explain_fr": "A present veut dire « un cadeau ». Pour « une présentation », dis a presentation. L'accent est sur la première syllabe : PRE-sent."
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Présente ton projet en cours : ce que c'est, où tu en es, ce qui reste à faire et ta conclusion.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Today, I'm going to talk about our project.",
+      "question_fr": "Que fait cette personne ?",
+      "choices_fr": [
+        "Elle termine sa présentation.",
+        "Elle ouvre sa présentation.",
+        "Elle pose une question."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "So far, we've finished the design.",
+      "question_fr": "Où en est le projet ?",
+      "choices_fr": [
+        "Le design est terminé.",
+        "Le design n'a pas commencé.",
+        "Le projet est annulé."
+      ],
+      "answer": 0
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Each team has seven minutes.",
+      "statement_fr": "Chaque équipe a sept minutes.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Mike tells {name} to speak faster.",
+      "statement_fr": "Mike dit à {name} de parler plus vite.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "To sum up, the project is on track."
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Thank you for listening. Any questions?"
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "The path to the booking form is only two clicks.",
+      "gap": "path",
+      "choices_en": [
+        "path",
+        "bath",
+        "pass"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "stress",
+      "heard": "a present",
+      "other": "to present"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Ouvre ta présentation : dis de quoi tu vas parler.",
+      "accepted_en": [
+        "Today, I'm going to talk about our project.",
+        "I'm going to talk about our project today.",
+        "Today, I'm going to talk about my project.",
+        "Today I'm going to talk about our project."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis ce qui est déjà fait : le design.",
+      "accepted_en": [
+        "So far, we've finished the design.",
+        "We've finished the design.",
+        "So far, we have finished the design.",
+        "We've already finished the design."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Right now, we're building the booking form.",
+      "text_fr": "En ce moment, nous construisons le formulaire de réservation."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu conclus ta présentation : le projet avance bien.",
+      "accepted_en": [
+        "To sum up, the project is going well.",
+        "To sum up, the project is on track.",
+        "In conclusion, the project is going well.",
+        "To sum up, we're on track."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu invites le public à poser des questions.",
+      "accepted_en": [
+        "Any questions?",
+        "Thank you. Any questions?",
+        "Does anyone have any questions?",
+        "Thank you for listening. Any questions?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "That's a great question.",
+      "text_fr": "Bonne question."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "On te pose une question dont tu ne connais pas la réponse.",
+      "accepted_en": [
+        "I'll get back to you on that.",
+        "Let me get back to you on that.",
+        "I don't have the numbers with me, but I'll get back to you.",
+        "I'm not sure. I'll get back to you on that."
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "background",
+          "fr": "contexte"
+        },
+        {
+          "en": "benefit",
+          "fr": "avantage"
+        },
+        {
+          "en": "lesson",
+          "fr": "leçon"
+        },
+        {
+          "en": "conclusion",
+          "fr": "conclusion"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "une diapositive",
+      "choices_en": [
+        "a slice",
+        "a diapo",
+        "a slide"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "lecture",
+      "choices_fr": [
+        "lecture d'un texte",
+        "cours magistral, conférence",
+        "bibliothèque"
+      ],
+      "answer": 1,
+      "explain_fr": "Lecture veut dire « cours magistral ». Pour « lecture », dis reading."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "résumer",
+      "choices_en": [
+        "to resume",
+        "to sum up",
+        "to result"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "so far",
+          "fr": "jusqu'ici"
+        },
+        {
+          "en": "right now",
+          "fr": "en ce moment"
+        },
+        {
+          "en": "in parallel",
+          "fr": "en parallèle"
+        },
+        {
+          "en": "largely",
+          "fr": "en grande partie"
+        },
+        {
+          "en": "next",
+          "fr": "ensuite"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "cloze_audio",
+      "audio_en": "The calendar shows the gaps in the schedule.",
+      "gap": "gaps",
+      "choices_en": [
+        "gaps",
+        "gasps",
+        "gas"
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "une carte de la ville",
+      "choices_en": [
+        "a card",
+        "a menu",
+        "a map"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Jusqu'ici, nous avons terminé le design.",
+      "answer_en": "So far, we've finished the design."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Ensuite, nous testerons le formulaire.",
+      "answer_en": "Next, we'll test the form."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "Right now, we're working on the map.",
+      "gap": "working",
+      "choices_en": [
+        "working",
+        "work",
+        "worked"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "To resume, we are ready.",
+      "choices_en": [
+        "To summary, we're ready.",
+        "To sum up, we're ready.",
+        "To resumé, we're ready."
+      ],
+      "answer": 1,
+      "explain_fr": "To resume veut dire « reprendre ». Pour « résumer », dis to sum up."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "We did a lot of progress.",
+      "choices_en": [
+        "We did many progresses.",
+        "We made lots of progresses.",
+        "We've made a lot of progress."
+      ],
+      "answer": 2,
+      "explain_fr": "Progress ne prend pas de s, et on dit make progress."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "Thanks to listen.",
+      "choices_en": [
+        "Thanks for listen.",
+        "Thanks to listening.",
+        "Thanks for listening."
+      ],
+      "answer": 2,
+      "explain_fr": "Après thanks for, le verbe prend -ing : thanks for listening."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Nous n'avons pas encore lancé le site.",
+      "choices_en": [
+        "We don't launch the site yet.",
+        "We haven't launched the site yet.",
+        "We didn't launched the site still."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "We'll launch the site next week.",
+      "gap": "We'll",
+      "choices_en": [
+        "We'll",
+        "We've",
+        "We're"
+      ]
+    }
+  ],
+  "culture_fr": "Dans les universités américaines, les présentations de groupe comptent souvent dans la note, et chaque membre de l'équipe doit parler. À la fin, il y a un moment de questions, le Q&A : c'est normal, ce n'est pas une attaque. Un bon plan consiste à annoncer ce que tu vas dire, à le dire, puis à résumer. Aux États-Unis, le public applaudit en général à la fin d'un exposé, et le prof dit souvent Great job! même quand tout n'était pas parfait.",
+  "tip_ids": [
+    "tip-direct-polite-177",
+    "tip-to-sum-up-268"
+  ],
+  "mission_ids": []
+}

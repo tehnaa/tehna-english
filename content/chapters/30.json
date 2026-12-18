@@ -1,0 +1,1749 @@
+{
+  "number": 30,
+  "level": "A2",
+  "title_fr": "Raconter une histoire",
+  "title_en": "Telling a story",
+  "can_do_fr": "Je sais raconter une anecdote au passé",
+  "vocab": [
+    "incident",
+    "panic",
+    "confusion",
+    "notice",
+    "discover",
+    "eventually",
+    "ultimately",
+    "burn",
+    "smoke",
+    "flight",
+    "pilot",
+    "land",
+    "ship",
+    "hero",
+    "witness",
+    "kick",
+    "frighten",
+    "wipe",
+    "shore",
+    "nowhere",
+    "dramatic",
+    "tension",
+    "daughter",
+    "expression",
+    "pot",
+    "crisis",
+    "description",
+    "invent",
+    "adopt",
+    "surround",
+    "entire",
+    "heavily",
+    "stupid",
+    "spread",
+    "resist",
+    "tackle",
+    "shade",
+    "substitute",
+    "praise",
+    "tend"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Priya",
+        "persona_id": "priya",
+        "voice": "af_bella"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Priya",
+        "en": "You look tired, {name}. What happened?",
+        "fr": "Tu as l'air {fatigué|fatiguée}, {name}. Qu'est-ce qui s'est passé ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "You won't believe this! So, yesterday, I was cooking pasta.",
+        "fr": "Tu ne vas pas y croire ! Alors, hier, j'étais en train de cuisiner des pâtes."
+      },
+      {
+        "speaker": "Priya",
+        "en": "OK... and?",
+        "fr": "OK... et alors ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "I was on a video call with a client. All of a sudden, I smelled smoke!",
+        "fr": "J'étais en visio avec une cliente. Tout à coup, j'ai senti de la fumée !"
+      },
+      {
+        "speaker": "Priya",
+        "en": "No way! What did you do?",
+        "fr": "Pas possible ! Tu as fait quoi ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "I ran to the kitchen. The pot was burning, and the alarm went off!",
+        "fr": "J'ai couru dans la cuisine. La casserole brûlait, et l'alarme s'est déclenchée !"
+      },
+      {
+        "speaker": "Priya",
+        "en": "Oh no! Did you panic?",
+        "fr": "Oh non ! Tu as paniqué ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Totally! I left the pot on the stove. So stupid! Then I opened the window.",
+        "fr": "Complètement ! J'avais laissé la casserole sur le feu. Trop bête ! Ensuite, j'ai ouvert la fenêtre."
+      },
+      {
+        "speaker": "Priya",
+        "en": "Ha! And what about the client?",
+        "fr": "Ha ! Et la cliente ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "She saw everything on camera. She laughed so hard!",
+        "fr": "Elle a tout vu à la caméra. Elle a tellement ri !"
+      },
+      {
+        "speaker": "Priya",
+        "en": "So, how did it end?",
+        "fr": "Alors, comment ça s'est fini ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "In the end, she signed the contract. Long story short, I'm a hero!",
+        "fr": "Au final, elle a signé le contrat. Pour faire court, je suis {un|une} {héros|héroïne} !"
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "So, yesterday, I was cooking pasta.",
+      "question_fr": "Que raconte {name} ?",
+      "choices_fr": [
+        "Hier, je faisais cuire des pâtes.",
+        "Demain, je vais cuisiner des pâtes.",
+        "Hier, j'ai mangé des pâtes."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} was talking to a client.",
+      "statement_fr": "{name} parlait à une cliente.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "All of a sudden, I smelled smoke!",
+      "question_fr": "Que dit {name} ?",
+      "choices_fr": [
+        "Tout à coup, j'ai entendu un bruit !",
+        "Tout à coup, j'ai vu un client !",
+        "Tout à coup, j'ai senti de la fumée !"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The alarm stayed quiet.",
+      "statement_fr": "L'alarme est restée silencieuse.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "She laughed so hard.",
+      "question_fr": "Que fait la cliente ?",
+      "choices_fr": [
+        "Elle a pleuré.",
+        "Elle a beaucoup ri.",
+        "Elle a quitté l'appel."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The client signed the contract.",
+      "statement_fr": "La cliente a signé le contrat.",
+      "answer": true
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} looks tired.",
+      "statement_fr": "{name} a l'air {fatigué|fatiguée}.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} was cooking rice.",
+      "statement_fr": "{name} faisait cuire du riz.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} was on a video call.",
+      "statement_fr": "{name} était en visio.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} smelled smoke.",
+      "statement_fr": "{name} a senti de la fumée.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The alarm went off.",
+      "statement_fr": "L'alarme s'est déclenchée.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} opened a window.",
+      "statement_fr": "{name} a ouvert une fenêtre.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The client was angry.",
+      "statement_fr": "La cliente était en colère.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The client left the call.",
+      "statement_fr": "La cliente a quitté l'appel.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "No way! What did you do?",
+      "question_fr": "Que dit Priya ?",
+      "choices_fr": [
+        "Tu as fait quoi hier ?",
+        "Pas possible ! Tu as fait quoi ?",
+        "Où étais-tu ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "In the end, she signed the contract.",
+      "question_fr": "Comment finit l'histoire ?",
+      "choices_fr": [
+        "Au final, elle a perdu le contrat.",
+        "Au début, elle a lu le contrat.",
+        "Au final, elle a signé le contrat."
+      ],
+      "answer": 2
+    }
+  ],
+  "chunks": [
+    {
+      "en": "So, yesterday...",
+      "fr": "Alors, hier...",
+      "note_fr": "So est la façon la plus courante de lancer une histoire à l'oral. Tu peux changer le moment : So, last week... ou So, this morning..."
+    },
+    {
+      "en": "Guess what happened!",
+      "fr": "Devine ce qui s'est passé !",
+      "note_fr": "Pour mettre ton ami en haleine. Il répond souvent What?! ou Tell me!"
+    },
+    {
+      "en": "I was cooking when...",
+      "fr": "J'étais en train de cuisiner quand...",
+      "note_fr": "Was + un verbe en -ing dit ce qui était en cours. When introduit ce qui arrive à ce moment-là."
+    },
+    {
+      "en": "All of a sudden...",
+      "fr": "Tout à coup...",
+      "note_fr": "À dire avec un petit suspense. Suddenly marche aussi, mais all of a sudden sonne plus naturel à l'oral."
+    },
+    {
+      "en": "And then...",
+      "fr": "Et puis...",
+      "note_fr": "Parfait pour enchaîner les actions. Tu peux aussi dire After that..., puis la suite au passé."
+    },
+    {
+      "en": "No way! What happened next?",
+      "fr": "Pas possible ! Et ensuite ?",
+      "note_fr": "No way! montre ta surprise. What happened next? donne envie à l'autre de continuer."
+    },
+    {
+      "en": "I totally panicked!",
+      "fr": "J'ai complètement paniqué !",
+      "note_fr": "Totally renforce le verbe, comme « complètement ». Panicked se termine par un t : « panikt »."
+    },
+    {
+      "en": "It was so embarrassing!",
+      "fr": "C'était trop la honte !",
+      "note_fr": "Embarrassing décrit la situation. Pour parler de toi, dis I was so embarrassed!"
+    },
+    {
+      "en": "In the end...",
+      "fr": "Au final...",
+      "note_fr": "Pour conclure. Attention : in the end, pas at the end. At the end of the movie veut dire « à la fin du film »."
+    },
+    {
+      "en": "Long story short...",
+      "fr": "Pour faire court...",
+      "note_fr": "Tu l'utilises quand tu veux sauter les détails et arriver à la fin."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "So, yesterday...",
+      "text_fr": "Alors, hier..."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Guess what happened!",
+      "choices_fr": [
+        "Devine ce qui s'est passé !",
+        "Devine ce que je fais !",
+        "Devine où je vais !"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Commence une anecdote : « Alors, hier... »",
+      "accepted_en": [
+        "So, yesterday...",
+        "So, yesterday, something crazy happened.",
+        "So, yesterday, I...",
+        "Yesterday..."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tout à coup...",
+      "choices_en": [
+        "Suddenly all...",
+        "All of a sudden...",
+        "All a sudden..."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "All of a sudden...",
+      "text_fr": "Tout à coup..."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I was cooking when...",
+      "choices_fr": [
+        "J'ai cuisiné après...",
+        "Je vais cuisiner quand...",
+        "J'étais en train de cuisiner quand..."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'étais en train de cuisiner quand l'alarme a sonné.",
+      "accepted_en": [
+        "I was cooking when the alarm went off.",
+        "I was cooking when the alarm rang.",
+        "I was cooking when the alarm started."
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "No way! What happened next?",
+      "text_fr": "Pas possible ! Et ensuite ?"
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "So, yesterday...",
+          "fr": "Alors, hier..."
+        },
+        {
+          "en": "All of a sudden...",
+          "fr": "Tout à coup..."
+        },
+        {
+          "en": "In the end...",
+          "fr": "Au final..."
+        },
+        {
+          "en": "Long story short...",
+          "fr": "Pour faire court..."
+        }
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai complètement paniqué !",
+      "choices_en": [
+        "I totally panic!",
+        "I totally panicked!",
+        "I totally am panicked!"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Réagis à une histoire folle, puis demande la suite.",
+      "accepted_en": [
+        "No way! What happened next?",
+        "No way! And then?",
+        "Wow! What happened next?",
+        "Really? What happened next?"
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It was so embarrassing!",
+      "choices_fr": [
+        "C'était trop drôle !",
+        "C'était trop la honte !",
+        "C'était trop long !"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "It was so embarrassing!",
+      "text_fr": "C'était trop la honte !"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Au final...",
+      "choices_en": [
+        "At the final...",
+        "On the end...",
+        "In the end..."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Conclus ton histoire : « Au final... »",
+      "accepted_en": [
+        "In the end...",
+        "In the end, everything was fine.",
+        "In the end, it was fine.",
+        "In the end, I laughed."
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Long story short...",
+      "text_fr": "Pour faire court..."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Long story short...",
+      "choices_fr": [
+        "Une longue histoire...",
+        "Pour faire court...",
+        "Une histoire courte..."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Guess what happened!",
+          "fr": "Devine ce qui s'est passé !"
+        },
+        {
+          "en": "I totally panicked!",
+          "fr": "J'ai complètement paniqué !"
+        },
+        {
+          "en": "And then...",
+          "fr": "Et puis..."
+        },
+        {
+          "en": "It was so embarrassing!",
+          "fr": "C'était trop la honte !"
+        }
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : et puis j'ai ouvert la fenêtre.",
+      "accepted_en": [
+        "And then I opened the window.",
+        "Then I opened the window.",
+        "And then, I opened the window.",
+        "After that, I opened the window."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Et puis...",
+      "choices_en": [
+        "And than...",
+        "And when...",
+        "And then..."
+      ],
+      "answer": 2
+    }
+  ],
+  "pattern": {
+    "title_fr": "Raconter une anecdote au passé",
+    "explain_fr": "Pour les actions qui s'enchaînent, on met le verbe au passé simple : I ran, I opened, I called. Pour ce qui était en cours quand quelque chose arrive, on dit was ou were + un verbe en -ing : I was cooking when the alarm went off. Pour faire avancer l'histoire, ajoute so, then, all of a sudden, in the end.",
+    "examples": [
+      {
+        "en": "I was cooking when the alarm went off.",
+        "fr": "J'étais en train de cuisiner quand l'alarme s'est déclenchée."
+      },
+      {
+        "en": "All of a sudden, I smelled smoke.",
+        "fr": "Tout à coup, j'ai senti de la fumée."
+      },
+      {
+        "en": "I ran to the kitchen, and then I opened the window.",
+        "fr": "J'ai couru dans la cuisine, et puis j'ai ouvert la fenêtre."
+      },
+      {
+        "en": "While I was talking, the pot was burning.",
+        "fr": "Pendant que je parlais, la casserole brûlait."
+      },
+      {
+        "en": "We were walking home when it started to rain.",
+        "fr": "On rentrait à pied quand il a commencé à pleuvoir."
+      },
+      {
+        "en": "She didn't see anything because she was sleeping.",
+        "fr": "Elle n'a rien vu parce qu'elle dormait."
+      },
+      {
+        "en": "In the end, everything was fine.",
+        "fr": "Au final, tout allait bien."
+      },
+      {
+        "en": "Long story short, I missed my flight.",
+        "fr": "Pour faire court, j'ai raté mon vol."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Je faisais la cuisine quand l'alarme a sonné.",
+      "answer_en": "I was cooking when the alarm went off."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I was cooking when the alarm went off.",
+      "gap": "was",
+      "choices_en": [
+        "was",
+        "were",
+        "am"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : tout à coup, j'ai senti de la fumée.",
+      "accepted_en": [
+        "All of a sudden, I smelled smoke.",
+        "Suddenly, I smelled smoke.",
+        "All of a sudden, I smelled the smoke.",
+        "Suddenly, I smelled the smoke."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Nous marchions quand il a commencé à pleuvoir.",
+      "choices_en": [
+        "We walked when it started to rain.",
+        "We was walking when it started to rain.",
+        "We were walking when it started to rain."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I was run to the kitchen.",
+      "choices_en": [
+        "I ran to the kitchen.",
+        "I was ran to the kitchen.",
+        "I running to the kitchen."
+      ],
+      "answer": 0,
+      "explain_fr": "Pour une action qui fait avancer l'histoire, on utilise le passé simple : ran. Was + -ing sert pour une action en cours."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Le prof remplaçant m'a {regardé|regardée} et il a ri.",
+      "answer_en": "The substitute teacher looked at me and laughed."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "While I was talking, the pot was burning.",
+      "gap": "burning",
+      "choices_en": [
+        "burning",
+        "burned",
+        "burn"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'ai complètement paniqué.",
+      "accepted_en": [
+        "I totally panicked.",
+        "I panicked.",
+        "I totally panicked!",
+        "I panicked!"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Soudain, la porte s'est ouverte.",
+      "choices_en": [
+        "All of sudden, the door opened.",
+        "All of a sudden, the door was opening.",
+        "All of a sudden, the door opened."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I was calling the landlord after that.",
+      "choices_en": [
+        "I called the landlord after that.",
+        "I was call the landlord after that.",
+        "I did called the landlord after that."
+      ],
+      "answer": 0,
+      "explain_fr": "Après that, l'histoire avance : on utilise le passé simple, called."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : on a atterri à New York à minuit.",
+      "accepted_en": [
+        "We landed in New York at midnight.",
+        "We landed in New York at twelve.",
+        "We landed at midnight.",
+        "We landed in New York at midnight!"
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Le pilote a parlé pendant le vol.",
+      "answer_en": "The pilot talked during the flight."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "We were sitting on the shore.",
+      "gap": "shore",
+      "choices_en": [
+        "shore",
+        "short",
+        "sure"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Personne n'a été témoin de l'incident.",
+      "choices_en": [
+        "Nobody witnessed the incident.",
+        "Nobody was witness the incident.",
+        "Nobody did witnessed the incident."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je n'ai pas remarqué le problème.",
+      "accepted_en": [
+        "I didn't notice the problem.",
+        "I didn't notice it.",
+        "I didn't notice anything.",
+        "I did not notice the problem."
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I didn't noticed the smoke.",
+      "choices_en": [
+        "I didn't notice the smoke.",
+        "I didn't noticing the smoke.",
+        "I not noticed the smoke."
+      ],
+      "answer": 0,
+      "explain_fr": "Après didn't, le verbe reste simple : notice. Le passé est déjà dans didn't."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Elle a essuyé la table avec un chiffon.",
+      "answer_en": "She wiped the table with a cloth."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : hier, j'ai découvert un nouveau café.",
+      "accepted_en": [
+        "Yesterday, I discovered a new café.",
+        "I discovered a new café yesterday.",
+        "Yesterday, I discovered a new cafe.",
+        "I discovered a new cafe yesterday."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Il a donné un coup de pied dans le ballon.",
+      "choices_en": [
+        "He was kick the ball.",
+        "He did kicked the ball.",
+        "He kicked the ball."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "The ship left at noon.",
+      "gap": "left",
+      "choices_en": [
+        "left",
+        "leave",
+        "leaving"
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Yesterday, I was go to the store.",
+      "choices_en": [
+        "Yesterday, I went to the store.",
+        "Yesterday, I was went to the store.",
+        "Yesterday, I going to the store."
+      ],
+      "answer": 0,
+      "explain_fr": "Avec yesterday, on utilise le passé simple : went. Was + -ing sert seulement pour une action en cours."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'ai tendance à exagérer.",
+      "accepted_en": [
+        "I tend to exaggerate.",
+        "I tend to exaggerate a lot.",
+        "I tend to exaggerate!"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ça m'a fait peur.",
+      "choices_en": [
+        "It was frighten me.",
+        "It frightened me.",
+        "It did frightened me."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Au final, tout allait bien.",
+      "answer_en": "In the end, everything was fine."
+    }
+  ],
+  "sound": {
+    "contrast_id": "ed",
+    "tip_fr": "Dans une histoire au passé, tu dis beaucoup de verbes en -ed. Ils ne se prononcent pas tous pareil : un t après un son sourd (laughed, looked), un d après un son voisé (called, opened), et une syllabe « id » après t ou d (wanted, started). Surtout, ne dis pas « éd » partout !",
+    "words": [
+      "laughed",
+      "looked",
+      "walked",
+      "called",
+      "opened",
+      "wanted",
+      "started",
+      "needed"
+    ],
+    "sentences": [
+      "I looked at the pot and laughed.",
+      "She called, and I opened the window.",
+      "We wanted to leave, but the alarm started again.",
+      "He walked in, and we needed help."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "Let me tell you.",
+      "natural": "Lemme tell ya.",
+      "tip_fr": "Let me devient « lemme » et you devient « ya » : parfait pour lancer une histoire."
+    },
+    {
+      "careful": "Did you see that?",
+      "natural": "Didja see that?",
+      "tip_fr": "Did you se colle en « didja », très vite."
+    },
+    {
+      "careful": "It's kind of funny.",
+      "natural": "It's kinda funny.",
+      "tip_fr": "Kind of devient « kinda » : ça veut dire « un peu » ou « plutôt »."
+    },
+    {
+      "careful": "I was going to call you.",
+      "natural": "I was gonna call ya.",
+      "tip_fr": "Going to devient « gonna », et you devient « ya »."
+    },
+    {
+      "careful": "And then I opened the window.",
+      "natural": "An' then I opened the window.",
+      "tip_fr": "And perd son d : on entend seulement « an' », ou même juste « n' »."
+    },
+    {
+      "careful": "It was a lot of fun.",
+      "natural": "It was a lotta fun.",
+      "tip_fr": "A lot of devient « a lotta » : of se réduit à un petit « a »."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Tu veux commencer une anecdote sur ce qui s'est passé hier.",
+      "accepted_en": [
+        "So, yesterday...",
+        "So, yesterday, something crazy happened.",
+        "Guess what happened yesterday!",
+        "You won't believe what happened yesterday."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux dire à ton amie : devine ce qui s'est passé !",
+      "accepted_en": [
+        "Guess what happened!",
+        "Guess what happened?",
+        "You won't believe this!",
+        "You won't believe what happened!"
+      ]
+    },
+    {
+      "prompt_fr": "Tu étais en train de cuisiner quand l'alarme a sonné.",
+      "accepted_en": [
+        "I was cooking when the alarm went off.",
+        "I was cooking when the alarm rang.",
+        "I was cooking when the alarm started."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux dire que tout à coup, tu as vu de la fumée.",
+      "accepted_en": [
+        "All of a sudden, I saw smoke.",
+        "Suddenly, I saw smoke.",
+        "All of a sudden, I saw some smoke.",
+        "Suddenly, I saw some smoke."
+      ]
+    },
+    {
+      "prompt_fr": "Ton amie raconte une histoire folle. Tu réagis, puis tu demandes la suite.",
+      "accepted_en": [
+        "No way! What happened next?",
+        "No way! And then?",
+        "Wow! What happened next?",
+        "Really? What happened next?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux dire que tu as complètement paniqué.",
+      "accepted_en": [
+        "I totally panicked!",
+        "I panicked!",
+        "I totally panicked.",
+        "I was in a total panic."
+      ]
+    },
+    {
+      "prompt_fr": "Tu dis que c'était très gênant.",
+      "accepted_en": [
+        "It was so embarrassing!",
+        "It was really embarrassing!",
+        "It was so embarrassing.",
+        "I was so embarrassed!"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux dire qu'après ça, tu as appelé ton propriétaire.",
+      "accepted_en": [
+        "After that, I called my landlord.",
+        "Then I called my landlord.",
+        "And then I called my landlord.",
+        "After that, I called the landlord."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux conclure ton histoire : finalement, tout allait bien.",
+      "accepted_en": [
+        "In the end, everything was fine.",
+        "In the end, it was fine.",
+        "In the end, everything was OK.",
+        "In the end, everything was okay."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux raccourcir ton histoire pour arriver à la fin.",
+      "accepted_en": [
+        "Long story short...",
+        "Long story short, I missed the bus.",
+        "Long story short, I was late.",
+        "Long story short, everything was fine."
+      ]
+    },
+    {
+      "prompt_fr": "Tu dis que l'expression sur son visage était géniale.",
+      "accepted_en": [
+        "The expression on her face was priceless!",
+        "You should've seen the expression on her face!",
+        "Her expression was priceless!",
+        "The look on her face was priceless!"
+      ]
+    },
+    {
+      "prompt_fr": "Tu dis qu'il y avait beaucoup de tension, mais que ça s'est bien fini.",
+      "accepted_en": [
+        "There was a lot of tension, but it ended well.",
+        "There was a lot of confusion, but it ended well.",
+        "It was tense, but it ended well.",
+        "There was a lot of tension, but it was fine in the end."
+      ]
+    }
+  ],
+  "dictation": [
+    "So, yesterday, I was cooking when the alarm went off.",
+    "All of a sudden, I smelled smoke.",
+    "It was a funny little incident, and nobody was hurt.",
+    "A dog came out of nowhere, and everybody laughed.",
+    "Eventually, the alarm stopped, and the smoke disappeared.",
+    "Ultimately, it was a good day.",
+    "The woman and her daughter were in the kitchen.",
+    "I invented a story, but nobody believed me.",
+    "The expression on his face was priceless.",
+    "Don't panic! It's just a small crisis.",
+    "Everybody praised the story, so I couldn't resist telling it again.",
+    "In the end, everything was fine."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "jess",
+      "text_en": "Hi {name}, it's Jess! You won't believe this. Yesterday, my sister adopted a puppy. I was wiping the table when the puppy came out of nowhere and jumped on me! There was so much confusion. In the end, we all laughed. What did you do yesterday? Tell me a story!",
+      "text_fr": "Salut {name}, c'est Jess ! Tu ne vas pas y croire. Hier, ma sœur a adopté un chiot. J'étais en train d'essuyer la table quand le chiot est sorti de nulle part et m'a sauté dessus ! C'était la pagaille. Au final, on a tous ri. Et toi, qu'est-ce que tu as fait hier ? Raconte-moi une histoire !",
+      "expected_keywords": [
+        "yesterday",
+        "went",
+        "was",
+        "watched",
+        "studied",
+        "worked",
+        "friends",
+        "home"
+      ]
+    },
+    {
+      "persona_id": "priya",
+      "text_en": "Hey {name}, Priya here! Last weekend, I was walking on the shore with my cousin. We sat in the shade for a while. All of a sudden, a big wave surrounded our feet, and we got soaked! A man witnessed everything and laughed. Tell me about your weekend!",
+      "text_fr": "Salut {name}, c'est Priya ! Le week-end dernier, je marchais sur la rive avec ma cousine. On s'est assises à l'ombre un moment. Tout à coup, une grosse vague nous a entouré les pieds, et on s'est retrouvées trempées ! Un homme a tout vu et il a ri. Raconte-moi ton week-end !",
+      "expected_keywords": [
+        "weekend",
+        "went",
+        "was",
+        "friends",
+        "studied",
+        "relaxed",
+        "park",
+        "home"
+      ]
+    },
+    {
+      "persona_id": "oliver",
+      "text_en": "Hi {name}, Oliver here. I have a funny story. Last Saturday, I was at a soccer game when a fan ran onto the field. A security guard tackled him, and a player kicked the ball into the crowd! It was so dramatic. Ultimately, nobody was hurt. Have you ever seen something like that? Tell me!",
+      "text_fr": "Salut {name}, c'est Oliver. J'ai une histoire marrante. Samedi dernier, j'étais à un match de foot quand un supporter est entré en courant sur le terrain. Un agent de sécurité l'a plaqué, et un joueur a envoyé le ballon dans la foule ! C'était tellement spectaculaire. Au final, personne n'a été blessé. Tu as déjà vu un truc comme ça ? Dis-moi !",
+      "expected_keywords": [
+        "saw",
+        "yes",
+        "no",
+        "never",
+        "once",
+        "game",
+        "crazy",
+        "seen"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "email",
+    "text_en": "Hi Sami! You won't believe what happened on my flight. I was sleeping when the pilot made an announcement. We had a small crisis: the coffee machine was broken! The entire plane laughed. Then the pilot invented a new rule: free hot chocolate for everybody! All of a sudden, the flight attendants were heroes. We landed in New York at midnight, and it was snowing heavily. I was so tired that I took the wrong bus. Ultimately, a kind woman helped me, and I got home at two. What a first day! {name}",
+    "text_fr": "Salut Sami ! Tu ne vas pas croire ce qui s'est passé pendant mon vol. Je dormais quand le pilote a fait une annonce. On avait une petite crise : la machine à café était en panne ! Tout l'avion a ri. Puis le pilote a inventé une nouvelle règle : chocolat chaud gratuit pour tout le monde ! Tout à coup, le personnel de bord était composé de héros. On a atterri à New York à minuit, et il neigeait fort. J'étais tellement {fatigué|fatiguée} que j'ai pris le mauvais bus. Au final, une gentille dame m'a {aidé|aidée}, et je suis {rentré|rentrée} à deux heures. Quelle première journée ! {name}",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Que faisait {name} pendant l'annonce ?",
+        "choices_en": [
+          "{He|She} was sleeping.",
+          "{He|She} was eating.",
+          "{He|She} was reading."
+        ],
+        "answer": 0
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The coffee machine was broken.",
+        "statement_fr": "La machine à café était en panne.",
+        "answer": true
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "The entire plane laughed.",
+        "question_fr": "Que s'est-il passé dans l'avion ?",
+        "choices_fr": [
+          "L'avion était vide.",
+          "Tout l'avion a ri.",
+          "L'avion a décollé."
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The pilot gave everybody free coffee.",
+        "statement_fr": "Le pilote a offert du café à tout le monde.",
+        "answer": false
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "À quelle heure ont-ils atterri ?",
+        "choices_en": [
+          "At noon.",
+          "At two.",
+          "At midnight."
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "It was snowing heavily in New York.",
+        "statement_fr": "Il neigeait fort à New York.",
+        "answer": true
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Qui a aidé {name} ?",
+        "choices_en": [
+          "The pilot.",
+          "A kind woman.",
+          "A security guard."
+        ],
+        "answer": 1
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Dis : quelle première journée !",
+        "accepted_en": [
+          "What a first day!",
+          "What a crazy first day!",
+          "It was a crazy first day.",
+          "What a day!"
+        ]
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "jess",
+    "scenario_en": "You are Jess, a funny student in New York. It is Monday morning at school. {name} looks tired, and you ask {him|her} what happened. {name} tells you a story from yesterday: {he|she} was cooking pasta during a video call with a client, the pot burned, the smoke alarm went off, and {he|she} panicked. React like a friend (No way! Really?), ask what happened next, and speak slowly in short sentences.",
+    "tutor_goal_en": "Help {name} tell {his|her} story in order, with past verbs for the events (I ran, I opened) and was or were plus -ing for the background (I was cooking when...). Encourage story words: so, all of a sudden, then, in the end. Ask what happened next. Be patient and kind.",
+    "learner_goal_fr": "Jess voit que tu as l'air {fatigué|fatiguée}. Raconte-lui ton anecdote dans l'ordre : ce que tu faisais, ce qui s'est passé tout à coup, ce que tu as fait, et comment ça s'est fini.",
+    "success_criteria": [
+      "{name} started the story with So, yesterday or Guess what happened",
+      "{name} used was or were plus an -ing verb to say what {he|she} was doing",
+      "{name} used a story word such as all of a sudden, then or in the end",
+      "{name} used past verbs for the events (ran, opened, called)"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hey {name}, you look tired. What happened?",
+        "tutor_fr": "Salut {name}, tu as l'air {fatigué|fatiguée}. Qu'est-ce qui s'est passé ?",
+        "learner_en": "Guess what happened! So, yesterday, I was cooking.",
+        "learner_fr": "Devine ce qui s'est passé ! Alors, hier, j'étais en train de cuisiner.",
+        "accepted_en": [
+          "Guess what happened! So, yesterday, I was cooking.",
+          "So, yesterday, I was cooking.",
+          "Guess what happened! Yesterday, I was cooking.",
+          "You won't believe this! So, yesterday, I was cooking.",
+          "So, yesterday, I was cooking pasta."
+        ]
+      },
+      {
+        "tutor_en": "Ha! And what happened next?",
+        "tutor_fr": "Ha ! Et ensuite ?",
+        "learner_en": "All of a sudden, I smelled smoke.",
+        "learner_fr": "Tout à coup, j'ai senti de la fumée.",
+        "accepted_en": [
+          "All of a sudden, I smelled smoke.",
+          "All of a sudden, I smelled smoke!",
+          "Suddenly, I smelled smoke.",
+          "All of a sudden, I saw smoke.",
+          "Suddenly, I saw smoke."
+        ]
+      },
+      {
+        "tutor_en": "No way! What did you do?",
+        "tutor_fr": "Pas possible ! Tu as fait quoi ?",
+        "learner_en": "I ran to the kitchen. The pot was burning!",
+        "learner_fr": "J'ai couru dans la cuisine. La casserole brûlait !",
+        "accepted_en": [
+          "I ran to the kitchen. The pot was burning!",
+          "I ran to the kitchen. The pot was burning.",
+          "I ran to the kitchen, and the pot was burning!",
+          "I ran to the kitchen.",
+          "The pot was burning!"
+        ]
+      },
+      {
+        "tutor_en": "Oh no! Were you scared?",
+        "tutor_fr": "Oh non ! Tu as eu peur ?",
+        "learner_en": "I totally panicked! The alarm went off.",
+        "learner_fr": "J'ai complètement paniqué ! L'alarme s'est déclenchée.",
+        "accepted_en": [
+          "I totally panicked! The alarm went off.",
+          "I panicked! The alarm went off.",
+          "I totally panicked!",
+          "Yes, I totally panicked!",
+          "Yes! I panicked, and the alarm went off."
+        ]
+      },
+      {
+        "tutor_en": "Ha! And then? Did anybody come?",
+        "tutor_fr": "Ha ! Et ensuite ? Quelqu'un est venu ?",
+        "learner_en": "Yes, my landlord knocked on the door. It was so embarrassing!",
+        "learner_fr": "Oui, mon propriétaire a frappé à la porte. C'était trop la honte !",
+        "accepted_en": [
+          "Yes, my landlord knocked on the door. It was so embarrassing!",
+          "Yes, my landlord came. It was so embarrassing!",
+          "My landlord knocked on the door. It was so embarrassing!",
+          "And then my landlord knocked on the door.",
+          "Yes, my landlord knocked on the door."
+        ]
+      },
+      {
+        "tutor_en": "Poor you! So, how did it end?",
+        "tutor_fr": "Pauvre toi ! Alors, comment ça s'est fini ?",
+        "learner_en": "In the end, everything was fine. Long story short, I'm a hero!",
+        "learner_fr": "Au final, tout allait bien. Pour faire court, je suis {un|une} {héros|héroïne} !",
+        "accepted_en": [
+          "In the end, everything was fine. Long story short, I'm a hero!",
+          "In the end, everything was fine.",
+          "In the end, it was fine.",
+          "Long story short, everything was fine.",
+          "In the end, everything was OK."
+        ]
+      },
+      {
+        "tutor_en": "You're a legend! Next time, order a pizza.",
+        "tutor_fr": "Tu es une légende ! La prochaine fois, commande une pizza.",
+        "learner_en": "Ha ha! Good idea!",
+        "learner_fr": "Ha ha ! Bonne idée !",
+        "accepted_en": [
+          "Ha ha! Good idea!",
+          "Good idea!",
+          "Ha ha! That's a good idea!",
+          "Ha ha! Good idea, Jess!",
+          "Ha ha, good idea!"
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hey {name}, you look tired. What happened?",
+        "tutor_fr": "Salut {name}, tu as l'air {fatigué|fatiguée}. Qu'est-ce qui s'est passé ?",
+        "hint_fr": "Lance ton histoire : devine ce qui s'est passé, hier tu étais en train de cuisiner.",
+        "accepted_en": [
+          "Guess what happened! So, yesterday, I was cooking.",
+          "So, yesterday, I was cooking.",
+          "Guess what happened! Yesterday, I was cooking.",
+          "You won't believe this! So, yesterday, I was cooking.",
+          "So, yesterday, I was cooking pasta."
+        ]
+      },
+      {
+        "tutor_en": "Ha! And what happened next?",
+        "tutor_fr": "Ha ! Et ensuite ?",
+        "hint_fr": "Dis que tout à coup, tu as senti de la fumée.",
+        "accepted_en": [
+          "All of a sudden, I smelled smoke.",
+          "All of a sudden, I smelled smoke!",
+          "Suddenly, I smelled smoke.",
+          "All of a sudden, I saw smoke.",
+          "Suddenly, I saw smoke."
+        ]
+      },
+      {
+        "tutor_en": "No way! What did you do?",
+        "tutor_fr": "Pas possible ! Tu as fait quoi ?",
+        "hint_fr": "Dis que tu as couru dans la cuisine et que la casserole brûlait.",
+        "accepted_en": [
+          "I ran to the kitchen. The pot was burning!",
+          "I ran to the kitchen. The pot was burning.",
+          "I ran to the kitchen, and the pot was burning!",
+          "I ran to the kitchen.",
+          "The pot was burning!"
+        ]
+      },
+      {
+        "tutor_en": "Oh no! Were you scared?",
+        "tutor_fr": "Oh non ! Tu as eu peur ?",
+        "hint_fr": "Dis que tu as complètement paniqué et que l'alarme s'est déclenchée.",
+        "accepted_en": [
+          "I totally panicked! The alarm went off.",
+          "I panicked! The alarm went off.",
+          "I totally panicked!",
+          "Yes, I totally panicked!",
+          "Yes! I panicked, and the alarm went off."
+        ]
+      },
+      {
+        "tutor_en": "Ha! And then? Did anybody come?",
+        "tutor_fr": "Ha ! Et ensuite ? Quelqu'un est venu ?",
+        "hint_fr": "Dis que ton propriétaire a frappé à la porte et que c'était la honte.",
+        "accepted_en": [
+          "Yes, my landlord knocked on the door. It was so embarrassing!",
+          "Yes, my landlord came. It was so embarrassing!",
+          "My landlord knocked on the door. It was so embarrassing!",
+          "And then my landlord knocked on the door.",
+          "Yes, my landlord knocked on the door."
+        ]
+      },
+      {
+        "tutor_en": "Poor you! So, how did it end?",
+        "tutor_fr": "Pauvre toi ! Alors, comment ça s'est fini ?",
+        "hint_fr": "Conclus : au final, tout allait bien. Tu es {un|une} {héros|héroïne} !",
+        "accepted_en": [
+          "In the end, everything was fine. Long story short, I'm a hero!",
+          "In the end, everything was fine.",
+          "In the end, it was fine.",
+          "Long story short, everything was fine.",
+          "In the end, everything was OK."
+        ]
+      },
+      {
+        "tutor_en": "You're a legend! Next time, order a pizza.",
+        "tutor_fr": "Tu es une légende ! La prochaine fois, commande une pizza.",
+        "hint_fr": "Réponds que c'est une bonne idée.",
+        "accepted_en": [
+          "Ha ha! Good idea!",
+          "Good idea!",
+          "Ha ha! That's a good idea!",
+          "Ha ha! Good idea, Jess!",
+          "Ha ha, good idea!"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "Yesterday, I have cooked pasta.",
+      "right": "Yesterday, I cooked pasta.",
+      "explain_fr": "En français, on dit « j'ai cuisiné » avec avoir. En anglais, pour un moment précis comme yesterday, on met juste le verbe au passé : cooked."
+    },
+    {
+      "wrong": "I cooked when the alarm went off.",
+      "right": "I was cooking when the alarm went off.",
+      "explain_fr": "Pour ce que tu faisais quand quelque chose est arrivé, on utilise was + un verbe en -ing : I was cooking. L'action qui interrompt reste au passé simple : went off."
+    },
+    {
+      "wrong": "At the end, she signed the contract.",
+      "right": "In the end, she signed the contract.",
+      "explain_fr": "In the end veut dire « finalement, au final ». At the end sert pour la fin de quelque chose : at the end of the movie."
+    },
+    {
+      "wrong": "After, I called my landlord.",
+      "right": "After that, I called my landlord.",
+      "explain_fr": "After seul a besoin d'un complément. Pour dire « après » tout court, dis after that ou then."
+    },
+    {
+      "wrong": "He said me that he was tired.",
+      "right": "He told me that he was tired.",
+      "explain_fr": "Say ne se met pas directement devant une personne : he said that... Avec une personne, on utilise tell : he told me that..."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Yesterday, I have cooked pasta.",
+      "choices_en": [
+        "Yesterday, I cooked pasta.",
+        "Yesterday, I have cook pasta.",
+        "Yesterday, I did cooked pasta."
+      ],
+      "answer": 0,
+      "explain_fr": "Avec yesterday, on met juste le verbe au passé : cooked. Pas de have."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je cuisinais quand l'alarme a sonné.",
+      "choices_en": [
+        "I cooked when the alarm went off.",
+        "I was cooking when the alarm went off.",
+        "I cook when the alarm went off."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "At the end, she signed the contract.",
+      "choices_en": [
+        "In the end, she signed the contract.",
+        "In end, she signed the contract.",
+        "At the finish, she signed the contract."
+      ],
+      "answer": 0,
+      "explain_fr": "In the end veut dire « finalement ». At the end sert pour la fin de quelque chose."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "sympathetic",
+      "choices_fr": [
+        "sympathique",
+        "compatissant",
+        "sympathisant"
+      ],
+      "answer": 1,
+      "explain_fr": "Sympathetic veut dire « compatissant ». Pour « sympathique », dis nice ou friendly."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Après ça, j'ai appelé mon propriétaire.",
+      "choices_en": [
+        "After, I called my landlord.",
+        "After that, I called my landlord.",
+        "After this, I was calling my landlord."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "He said me that he was tired.",
+      "choices_en": [
+        "He told me that he was tired.",
+        "He told to me that he was tired.",
+        "He said to me what he was tired."
+      ],
+      "answer": 0,
+      "explain_fr": "Avec une personne, on utilise tell : he told me. Say se passe de la personne : he said that..."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Que s'est-il passé ensuite ?",
+      "choices_en": [
+        "What did happen then after?",
+        "What was happening then?",
+        "What happened next?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I was open the window.",
+      "choices_en": [
+        "I opened the window.",
+        "I was opened the window.",
+        "I open the window."
+      ],
+      "answer": 0,
+      "explain_fr": "Pour une action qui fait avancer l'histoire, on utilise le passé simple : opened."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "deception",
+      "choices_fr": [
+        "déception",
+        "tromperie",
+        "décoration"
+      ],
+      "answer": 1,
+      "explain_fr": "Deception veut dire « tromperie ». Pour « déception », dis disappointment."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Pour faire court...",
+      "choices_en": [
+        "Short story long...",
+        "Long story short...",
+        "For make short..."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "We were walking when it start to rain.",
+      "choices_en": [
+        "We were walking when it started to rain.",
+        "We were walking when it was start to rain.",
+        "We walk when it started to rain."
+      ],
+      "answer": 0,
+      "explain_fr": "Dans une histoire, l'action qui interrompt est au passé simple : started."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Soudain, j'ai entendu un bruit.",
+      "choices_en": [
+        "Suddenly, I hear a noise.",
+        "Suddenly, I was hearing a noise.",
+        "Suddenly, I heard a noise."
+      ],
+      "answer": 2
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte une anecdote qui t'est arrivée : ce que tu faisais, ce qui s'est passé tout à coup, ce que tu as fait, et comment ça s'est fini.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ],
+    "sentences": [
+      "So, yesterday, I was cooking pasta.",
+      "All of a sudden, I smelled smoke!",
+      "I ran to the kitchen, and the alarm went off.",
+      "Then I opened the window, and the smoke disappeared.",
+      "In the end, the client laughed and signed the contract.",
+      "So, yesterday, I was cooking when the alarm went off. I panicked, but in the end, everything was fine."
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "All of a sudden, I smelled smoke!",
+      "question_fr": "Que dit-on ?",
+      "choices_fr": [
+        "Tout à coup, j'ai vu un chat !",
+        "Tout à coup, j'ai senti de la fumée !",
+        "Tout à coup, j'ai perdu mon téléphone !"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "No way! What happened next?",
+      "choices_fr": [
+        "Pas de chance ! Et hier ?",
+        "Pas question ! Et après ?",
+        "Pas possible ! Et ensuite ?"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "{name} opened the window.",
+      "statement_fr": "{name} a ouvert la fenêtre.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "The alarm stayed quiet.",
+      "statement_fr": "L'alarme est restée silencieuse.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "No way! What happened next?"
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "In the end, everything was fine."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "I was cooking when the alarm went off.",
+      "gap": "cooking",
+      "choices_en": [
+        "cooking",
+        "cooked",
+        "cook"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "ed",
+      "heard": "looked",
+      "other": "look"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Commence une anecdote : « Alors, hier... »",
+      "accepted_en": [
+        "So, yesterday...",
+        "So, yesterday, I...",
+        "Yesterday...",
+        "So, yesterday, something crazy happened."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : tout à coup, j'ai senti de la fumée.",
+      "accepted_en": [
+        "All of a sudden, I smelled smoke.",
+        "Suddenly, I smelled smoke.",
+        "All of a sudden, I smelled the smoke.",
+        "Suddenly, I smelled the smoke."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "In the end, everything was fine.",
+      "text_fr": "Au final, tout allait bien."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Ton amie dit : « You won't believe this! » Tu réagis.",
+      "accepted_en": [
+        "No way! What happened?",
+        "No way!",
+        "What happened?",
+        "Really? What happened?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu veux dire que tu as complètement paniqué.",
+      "accepted_en": [
+        "I totally panicked!",
+        "I panicked!",
+        "I totally panicked.",
+        "I was in a total panic."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "It was so embarrassing!",
+      "text_fr": "C'était trop la honte !"
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu termines ton histoire : pour faire court, tout allait bien.",
+      "accepted_en": [
+        "Long story short, everything was fine.",
+        "Long story short, it was fine.",
+        "Long story short, everything was OK.",
+        "Long story short, everything was okay."
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "smoke",
+          "fr": "fumée"
+        },
+        {
+          "en": "pot",
+          "fr": "casserole"
+        },
+        {
+          "en": "burn",
+          "fr": "brûler"
+        },
+        {
+          "en": "alarm",
+          "fr": "alarme"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "atterrir",
+      "choices_en": [
+        "lend",
+        "land",
+        "load"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "un héros",
+      "choices_en": [
+        "a hero",
+        "a here",
+        "a heron"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "sympathetic",
+      "choices_fr": [
+        "sympathique",
+        "compatissant",
+        "sympathisant"
+      ],
+      "answer": 1,
+      "explain_fr": "Sympathetic veut dire « compatissant ». Pour « sympathique », dis nice ou friendly."
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "description",
+          "fr": "description"
+        },
+        {
+          "en": "incident",
+          "fr": "incident"
+        },
+        {
+          "en": "tension",
+          "fr": "tension"
+        },
+        {
+          "en": "crisis",
+          "fr": "crise"
+        },
+        {
+          "en": "expression",
+          "fr": "expression"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "remarquer",
+      "choices_en": [
+        "know",
+        "note",
+        "notice"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "entier",
+      "choices_en": [
+        "enter",
+        "entire",
+        "entry"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "deception",
+      "choices_fr": [
+        "déception",
+        "tromperie",
+        "décoration"
+      ],
+      "answer": 1,
+      "explain_fr": "Deception veut dire « tromperie ». Pour « déception », dis disappointment."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Soudain, j'ai senti de la fumée.",
+      "answer_en": "All of a sudden, I smelled smoke."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "I was cooking when the alarm went off.",
+      "gap": "was",
+      "choices_en": [
+        "was",
+        "were",
+        "am"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I cooked when the alarm went off.",
+      "choices_en": [
+        "I was cook when the alarm went off.",
+        "I was cooking when the alarm went off.",
+        "I cooking when the alarm went off."
+      ],
+      "answer": 1,
+      "explain_fr": "Pour ce qui était en cours, on dit was + un verbe en -ing : I was cooking."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "At the end, she signed the contract.",
+      "choices_en": [
+        "In the end, she signed the contract.",
+        "In end, she signed the contract.",
+        "At the finish, she signed the contract."
+      ],
+      "answer": 0,
+      "explain_fr": "In the end veut dire « finalement ». At the end sert pour la fin de quelque chose."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Après ça, j'ai appelé mon propriétaire.",
+      "choices_en": [
+        "After, I called my landlord.",
+        "After that, I called my landlord.",
+        "After this, I was calling my landlord."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "L'histoire s'est répandue vite.",
+      "answer_en": "The story spread fast."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "He said me that he was tired.",
+      "choices_en": [
+        "He told me that he was tired.",
+        "He told to me that he was tired.",
+        "He said to me what he was tired."
+      ],
+      "answer": 0,
+      "explain_fr": "Avec une personne, on utilise tell : he told me. Say se passe de la personne."
+    }
+  ],
+  "culture_fr": "Les Américains adorent les anecdotes : on lance l'histoire avec So, on ajoute du suspense avec all of a sudden, et on exagère un peu, c'est normal. Côté sécurité, le numéro d'urgence aux États-Unis est le 911, et à New York chaque logement doit avoir un détecteur de fumée. Donc si tes pâtes brûlent, tout l'immeuble le saura !",
+  "tip_ids": [
+    "tip-said-me-11",
+    "tip-linking-141",
+    "tip-festivals-182",
+    "tip-long-story-short-258"
+  ],
+  "mission_ids": [
+    "mission-story-two-min-56"
+  ]
+}

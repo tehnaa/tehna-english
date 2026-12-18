@@ -1,0 +1,1735 @@
+{
+  "number": 16,
+  "level": "A1",
+  "title_fr": "Le week-end dernier",
+  "title_en": "Last weekend",
+  "can_do_fr": "Je sais raconter mon week-end",
+  "vocab": [
+    "laugh",
+    "put",
+    "into",
+    "even",
+    "through",
+    "happen",
+    "hear",
+    "though",
+    "part",
+    "around",
+    "whole",
+    "guess",
+    "somebody",
+    "woman",
+    "guy",
+    "while",
+    "everybody",
+    "support",
+    "dad",
+    "boy",
+    "yesterday",
+    "mother",
+    "almost",
+    "against",
+    "myself",
+    "listen",
+    "during",
+    "town",
+    "nobody",
+    "score",
+    "clean",
+    "period",
+    "noise",
+    "fight",
+    "poor",
+    "player",
+    "star",
+    "goal"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Priya",
+        "persona_id": "priya",
+        "voice": "af_bella"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Priya",
+        "en": "Hi, {name}! How was your weekend?",
+        "fr": "Salut, {name} ! C'était comment, ton week-end ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "It was amazing! I went out with friends.",
+        "fr": "C'était génial ! Je suis {sorti|sortie} avec des amis."
+      },
+      {
+        "speaker": "Priya",
+        "en": "Nice! What did you do?",
+        "fr": "Sympa ! Tu as fait quoi ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "We watched a game in Brooklyn. New York won!",
+        "fr": "On a regardé un match à Brooklyn. New York a gagné !"
+      },
+      {
+        "speaker": "Priya",
+        "en": "Cool! Was it fun?",
+        "fr": "Cool ! C'était sympa ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "So fun! We saw three goals. We ate pizza, too.",
+        "fr": "Trop bien ! On a vu trois buts. On a aussi mangé de la pizza."
+      },
+      {
+        "speaker": "Priya",
+        "en": "Pizza? Of course, this is New York! I wanted to go out, but I worked.",
+        "fr": "De la pizza ? Évidemment, on est à New York ! Moi, je voulais sortir, mais j'ai travaillé."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Oh no! Did you have a good weekend?",
+        "fr": "Oh non ! Tu as passé un bon week-end quand même ?"
+      },
+      {
+        "speaker": "Priya",
+        "en": "I guess it was OK. I stayed home, but I had brunch with my sister on Sunday.",
+        "fr": "Ça allait, je crois. Je suis restée chez moi, mais dimanche j'ai fait un brunch avec ma sœur."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Next time, come with us!",
+        "fr": "La prochaine fois, viens avec nous !"
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I went out with friends.",
+      "question_fr": "Que dit {name} ?",
+      "choices_fr": [
+        "{Il|Elle} est {resté|restée} chez {lui|elle}.",
+        "{Il|Elle} est {sorti|sortie} avec des amis.",
+        "{Il|Elle} a travaillé avec des amis."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} watched a game.",
+      "statement_fr": "{name} a regardé un match.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "New York won!",
+      "question_fr": "Que s'est-il passé ?",
+      "choices_fr": [
+        "New York a gagné.",
+        "New York a perdu.",
+        "Le match a été annulé."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya went to the game.",
+      "statement_fr": "Priya est allée au match.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "We ate pizza, too.",
+      "question_fr": "Qu'ont-ils mangé ?",
+      "choices_fr": [
+        "Des crêpes",
+        "Des hot-dogs",
+        "De la pizza"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Next time, come with us!",
+      "question_fr": "Que dit {name} à Priya ?",
+      "choices_fr": [
+        "Reste chez toi la prochaine fois !",
+        "Viens avec nous la prochaine fois !",
+        "Appelle-moi demain !"
+      ],
+      "answer": 1
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name}'s weekend was amazing.",
+      "statement_fr": "Le week-end de {name} était génial.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} stayed home all weekend.",
+      "statement_fr": "{name} est {resté|restée} chez {lui|elle} tout le week-end.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} and {his|her} friends watched a game.",
+      "statement_fr": "{name} et ses amis ont regardé un match.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "New York lost.",
+      "statement_fr": "New York a perdu.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} saw three goals.",
+      "statement_fr": "{name} a vu trois buts.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} ate sushi.",
+      "statement_fr": "{name} a mangé des sushis.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya wanted to go out.",
+      "statement_fr": "Priya voulait sortir.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya had brunch with her mom.",
+      "statement_fr": "Priya a fait un brunch avec sa mère.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "How was your weekend?",
+      "question_fr": "Que demande Priya ?",
+      "choices_fr": [
+        "Tu fais quoi ce week-end ?",
+        "Tu as passé un bon dimanche ?",
+        "C'était comment, ton week-end ?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What did you do?",
+      "question_fr": "Que veut savoir Priya ?",
+      "choices_fr": [
+        "Ce que {name} a fait",
+        "Ce que {name} va faire demain",
+        "Où {name} habite"
+      ],
+      "answer": 0
+    }
+  ],
+  "chunks": [
+    {
+      "en": "How was your weekend?",
+      "fr": "C'était comment, ton week-end ?",
+      "note_fr": "On pose cette question le lundi, en cours ou au travail. Was est le passé de is."
+    },
+    {
+      "en": "It was amazing.",
+      "fr": "C'était génial.",
+      "note_fr": "Was veut dire « était ». Tu peux aussi dire It was great ou It was awesome."
+    },
+    {
+      "en": "I went out with friends.",
+      "fr": "Je suis {sorti|sortie} avec des amis.",
+      "note_fr": "Went est le passé de go. Go out veut dire « sortir »."
+    },
+    {
+      "en": "We watched a game.",
+      "fr": "On a regardé un match.",
+      "note_fr": "Aux États-Unis, un match de hockey ou de baseball se dit a game."
+    },
+    {
+      "en": "What did you do?",
+      "fr": "Tu as fait quoi ?",
+      "note_fr": "Did sert à poser la question au passé. Tu réponds avec le verbe au passé : I went out."
+    },
+    {
+      "en": "I had brunch on Sunday.",
+      "fr": "J'ai fait un brunch dimanche.",
+      "note_fr": "Had est le passé de have. Le brunch du dimanche est une vraie tradition à New York."
+    },
+    {
+      "en": "I saw a movie with Jess.",
+      "fr": "J'ai vu un film avec Jess.",
+      "note_fr": "Saw est le passé de see. Aux États-Unis, on dit surtout movie."
+    },
+    {
+      "en": "I ate too much!",
+      "fr": "J'ai trop mangé !",
+      "note_fr": "Ate est le passé de eat. Parfait après un gros repas."
+    },
+    {
+      "en": "I stayed home.",
+      "fr": "Je suis {resté|restée} chez moi.",
+      "note_fr": "Pas de to devant home : stay home, go home, come home."
+    },
+    {
+      "en": "Did you have a good weekend?",
+      "fr": "Tu as passé un bon week-end ?",
+      "note_fr": "Après did, le verbe reste simple : Did you have… ? Jamais Did you had."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "How was your weekend?",
+      "text_fr": "C'était comment, ton week-end ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It was amazing.",
+      "choices_fr": [
+        "C'était génial.",
+        "C'était long.",
+        "C'était cher."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je suis {sorti|sortie} avec des amis.",
+      "accepted_en": [
+        "I went out with friends.",
+        "I went out with my friends.",
+        "I went out with some friends."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "On a regardé un match.",
+      "choices_en": [
+        "We watch a game.",
+        "We looked a game.",
+        "We watched a game."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "We watched a game.",
+      "text_fr": "On a regardé un match."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What did you do?",
+      "choices_fr": [
+        "Tu fais quoi ?",
+        "Tu as fait quoi ?",
+        "Tu veux faire quoi ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : c'était génial.",
+      "accepted_en": [
+        "It was amazing.",
+        "It was great.",
+        "It was awesome.",
+        "It was so good."
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "What did you do?",
+      "text_fr": "Tu as fait quoi ?"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande à Priya comment était son week-end.",
+      "accepted_en": [
+        "How was your weekend?",
+        "How was your weekend, Priya?",
+        "How was the weekend?"
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "How was your weekend?",
+          "fr": "C'était comment, ton week-end ?"
+        },
+        {
+          "en": "It was amazing.",
+          "fr": "C'était génial."
+        },
+        {
+          "en": "I went out with friends.",
+          "fr": "Je suis {sorti|sortie} avec des amis."
+        },
+        {
+          "en": "We watched a game.",
+          "fr": "On a regardé un match."
+        }
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai trop mangé !",
+      "choices_en": [
+        "I ate too much!",
+        "I eat too much!",
+        "I eated too much!"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "I went",
+          "fr": "je suis {allé|allée}"
+        },
+        {
+          "en": "I saw",
+          "fr": "j'ai vu"
+        },
+        {
+          "en": "I had",
+          "fr": "j'ai eu"
+        },
+        {
+          "en": "I ate",
+          "fr": "j'ai mangé"
+        }
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I stayed home.",
+      "choices_fr": [
+        "Je suis {rentré|rentrée} tard.",
+        "Je suis {resté|restée} chez moi.",
+        "Je suis {parti|partie} tôt."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande à Priya si elle a passé un bon week-end.",
+      "accepted_en": [
+        "Did you have a good weekend?",
+        "Did you have a good weekend, Priya?",
+        "Did you have a nice weekend?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai vu un film.",
+      "choices_en": [
+        "I see a movie.",
+        "I saw a movie.",
+        "I seed a movie."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I had brunch on Sunday.",
+      "text_fr": "J'ai fait un brunch dimanche."
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I ate too much!",
+      "text_fr": "J'ai trop mangé !"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'ai vu un film.",
+      "accepted_en": [
+        "I saw a movie.",
+        "I saw a film.",
+        "We saw a movie."
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu as fait un brunch dimanche.",
+      "accepted_en": [
+        "I had brunch on Sunday.",
+        "I had brunch with friends on Sunday.",
+        "On Sunday, I had brunch.",
+        "I had a brunch on Sunday."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Did you have a good weekend?",
+      "question_fr": "Que demande-t-on ?",
+      "choices_fr": [
+        "Tu passes un bon week-end ?",
+        "Tu veux un bon week-end ?",
+        "Tu as passé un bon week-end ?"
+      ],
+      "answer": 2
+    }
+  ],
+  "pattern": {
+    "title_fr": "Raconter le passé : -ed et les verbes qui changent",
+    "explain_fr": "Pour parler du week-end dernier, tu mets le verbe au passé : on ajoute -ed à la plupart des verbes (watch → watched), et quelques verbes très courants changent de forme (go → went, have → had, see → saw, eat → ate). Le passé ne change pas selon la personne : I went, she went, we went (sauf be : I was, we were).",
+    "examples": [
+      {
+        "en": "I watched a game.",
+        "fr": "J'ai regardé un match."
+      },
+      {
+        "en": "We stayed home.",
+        "fr": "On est restés chez nous."
+      },
+      {
+        "en": "I went out with friends.",
+        "fr": "Je suis {sorti|sortie} avec des amis."
+      },
+      {
+        "en": "I had brunch on Sunday.",
+        "fr": "J'ai fait un brunch dimanche."
+      },
+      {
+        "en": "We saw a movie.",
+        "fr": "On a vu un film."
+      },
+      {
+        "en": "I ate too much!",
+        "fr": "J'ai trop mangé !"
+      },
+      {
+        "en": "I saw a movie two days ago.",
+        "fr": "J'ai vu un film il y a deux jours."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "J'ai regardé un match.",
+      "answer_en": "I watched a game."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I watched a game.",
+      "gap": "watched",
+      "choices_en": [
+        "watch",
+        "watched",
+        "watching"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je suis {allé|allée} à un match.",
+      "accepted_en": [
+        "I went to a game.",
+        "I went to the game.",
+        "I went to a hockey game."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "On a mangé de la pizza.",
+      "choices_en": [
+        "We ate pizza.",
+        "We eat pizza.",
+        "We eated pizza."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I goed out on Saturday.",
+      "choices_en": [
+        "I went out on Saturday.",
+        "I gone out on Saturday.",
+        "I wented out on Saturday."
+      ],
+      "answer": 0,
+      "explain_fr": "Go change de forme au passé : c'est went. On ne dit jamais goed."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "On est restés à la maison.",
+      "answer_en": "We stayed home."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I had brunch on Sunday.",
+      "gap": "had",
+      "choices_en": [
+        "have",
+        "had",
+        "has"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : on a raté le métro.",
+      "accepted_en": [
+        "We missed the subway.",
+        "I missed the subway.",
+        "We missed the train."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Elle a travaillé samedi.",
+      "choices_en": [
+        "She works on Saturday.",
+        "She working on Saturday.",
+        "She worked on Saturday."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I seen a movie.",
+      "choices_en": [
+        "I seed a movie.",
+        "I saw a movie.",
+        "I see a movie."
+      ],
+      "answer": 1,
+      "explain_fr": "Le passé de see, c'est saw : I saw a movie."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "On a écouté de la musique.",
+      "answer_en": "We listened to music."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "We ate pizza.",
+      "gap": "ate",
+      "choices_en": [
+        "eat",
+        "ate",
+        "eaten"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : on a beaucoup ri.",
+      "accepted_en": [
+        "We laughed a lot.",
+        "We laughed a lot!",
+        "We all laughed a lot."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Nous sommes partis à dix heures.",
+      "choices_en": [
+        "We leaved at ten.",
+        "We left at ten.",
+        "We leave at ten."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "We watch a game yesterday.",
+      "choices_en": [
+        "We watching a game yesterday.",
+        "We watched a game yesterday.",
+        "We watches a game yesterday."
+      ],
+      "answer": 1,
+      "explain_fr": "Avec yesterday ou last weekend, le verbe va au passé : watched."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "J'ai vu un film il y a deux jours.",
+      "answer_en": "I saw a movie two days ago."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'ai appelé ma mère.",
+      "accepted_en": [
+        "I called my mother.",
+        "I called my mom.",
+        "I called my mom yesterday."
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "We went to a bar.",
+      "gap": "went",
+      "choices_en": [
+        "go",
+        "went",
+        "gone"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "On a passé une belle soirée.",
+      "choices_en": [
+        "We passed a great evening.",
+        "We did a great evening.",
+        "We had a great evening."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "She goes out last night.",
+      "choices_en": [
+        "She go out last night.",
+        "She went out last night.",
+        "She going out last night."
+      ],
+      "answer": 1,
+      "explain_fr": "Last night parle du passé : went. Et au passé, pas de -s avec she."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "On s'est assis au bar.",
+      "answer_en": "We sat at the bar."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'ai goûté un bagel.",
+      "accepted_en": [
+        "I tried a bagel.",
+        "I tried bagels.",
+        "I tried a New York bagel."
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I stayed home last night.",
+      "gap": "stayed",
+      "choices_en": [
+        "stay",
+        "stayed",
+        "staying"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je suis {resté|restée} chez moi parce que j'ai travaillé.",
+      "accepted_en": [
+        "I stayed home because I worked.",
+        "I stayed at home because I worked.",
+        "I stayed home because I had to work."
+      ]
+    }
+  ],
+  "sound": {
+    "contrast_id": "ed",
+    "tip_fr": "Le -ed du passé ne se dit pas toujours pareil. Dans watched et worked, il sonne comme un t. Dans played et stayed, comme un d. Et dans wanted et waited, tu ajoutes une petite syllabe « id ». Surtout, ne dis pas « éd » partout !",
+    "words": [
+      "watched",
+      "worked",
+      "played",
+      "stayed",
+      "wanted",
+      "waited"
+    ],
+    "sentences": [
+      "I watched a game and played cards.",
+      "We wanted pizza, so we ordered two.",
+      "We waited an hour, and we talked a lot.",
+      "She worked on Saturday, but I stayed home."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "How was your weekend?",
+      "natural": "How wuz yer weekend?",
+      "tip_fr": "Was et your sont faibles : on entend « wuz » et « yer »."
+    },
+    {
+      "careful": "What did you do?",
+      "natural": "Whadja do?",
+      "tip_fr": "What did you se colle en un seul mot : « whadja »."
+    },
+    {
+      "careful": "Did you have fun?",
+      "natural": "Didja have fun?",
+      "tip_fr": "Did you devient « didja », très vite."
+    },
+    {
+      "careful": "We watched a game.",
+      "natural": "We watchta game.",
+      "tip_fr": "Le t de watched se lie au a qui suit : « watch-ta »."
+    },
+    {
+      "careful": "It was amazing.",
+      "natural": "It wuz amazing.",
+      "tip_fr": "Dans une phrase, was devient « wuz »."
+    },
+    {
+      "careful": "Last weekend, I stayed home.",
+      "natural": "Lass weekend, I stayed home.",
+      "tip_fr": "Le t de last tombe devant weekend : « lass weekend »."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Priya te demande : « How was your weekend? » C'était génial.",
+      "accepted_en": [
+        "It was amazing.",
+        "It was amazing!",
+        "It was great.",
+        "It was great!",
+        "It was awesome."
+      ]
+    },
+    {
+      "prompt_fr": "Priya demande : « What did you do? » Tu es {sorti|sortie} avec des amis.",
+      "accepted_en": [
+        "I went out with friends.",
+        "I went out with my friends.",
+        "I went out with some friends.",
+        "I went out."
+      ]
+    },
+    {
+      "prompt_fr": "Priya demande : « What did you do on Saturday? » Vous avez regardé un match.",
+      "accepted_en": [
+        "We watched a game.",
+        "I watched a game.",
+        "We watched a game with friends.",
+        "I watched a game with friends."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux dire que tu as mangé de la pizza.",
+      "accepted_en": [
+        "I ate pizza.",
+        "We ate pizza.",
+        "I ate some pizza.",
+        "We ate pizza, too."
+      ]
+    },
+    {
+      "prompt_fr": "Priya demande : « Did you have fun? » Tu t'es très bien {amusé|amusée}.",
+      "accepted_en": [
+        "Yes, I enjoyed myself!",
+        "Yes! I had so much fun.",
+        "Yes, I had a great time!",
+        "Yes, a lot!",
+        "Yes, I really enjoyed myself."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux dire que tu as fait un brunch dimanche.",
+      "accepted_en": [
+        "I had brunch on Sunday.",
+        "I had brunch.",
+        "On Sunday, I had brunch.",
+        "I had a brunch on Sunday."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux demander à Priya comment était son week-end.",
+      "accepted_en": [
+        "How was your weekend?",
+        "How was your weekend, Priya?",
+        "Did you have a good weekend?",
+        "And you? How was your weekend?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux demander à Priya ce qu'elle a fait.",
+      "accepted_en": [
+        "What did you do?",
+        "What did you do, Priya?",
+        "And you? What did you do?",
+        "What did you do on the weekend?"
+      ]
+    },
+    {
+      "prompt_fr": "Priya te dit : « Oh no! I missed the subway! » Tu demandes ce qui s'est passé.",
+      "accepted_en": [
+        "What happened?",
+        "Oh no! What happened?",
+        "Oh no, what happened?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu as trop mangé et tu rigoles.",
+      "accepted_en": [
+        "I ate too much!",
+        "I ate way too much!",
+        "I ate too much.",
+        "Oh no, I ate too much!"
+      ]
+    },
+    {
+      "prompt_fr": "Priya te dit : « I worked all weekend. » Tu es {désolé|désolée} pour elle.",
+      "accepted_en": [
+        "Oh no! Poor you.",
+        "Oh no!",
+        "That's too bad.",
+        "Oh no, I'm sorry.",
+        "Oh no! That's too bad."
+      ]
+    },
+    {
+      "prompt_fr": "Tu invites Priya à sortir avec vous la prochaine fois.",
+      "accepted_en": [
+        "Next time, come with us!",
+        "Come with us next time!",
+        "Next time, come with us.",
+        "Next time, come with us, Priya!"
+      ]
+    }
+  ],
+  "dictation": [
+    "I went to a bar with friends.",
+    "We walked through the park and into a bar.",
+    "We watched the game, and New York won!",
+    "The best part was the first goal.",
+    "We heard so much noise!",
+    "During the game, we laughed a lot.",
+    "Nobody wanted to go home early.",
+    "Somebody sang, and everybody danced.",
+    "We almost missed the subway.",
+    "I stayed home and cleaned my room.",
+    "Did you have a good weekend?",
+    "Next time, come with us!"
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "jess",
+      "text_en": "Hi {name}, it's Jess! My weekend was crazy. On Friday, I went to a party. A woman sang, and a guy danced on a table! It was so funny! Then I slept until noon. How was your weekend? Tell me everything!",
+      "text_fr": "Salut {name}, c'est Jess ! Mon week-end était dingue. Vendredi, je suis allée à une fête. Une femme a chanté, et un gars a dansé sur une table ! C'était trop drôle ! Ensuite, j'ai dormi jusqu'à midi. Et ton week-end, c'était comment ? Raconte-moi tout !",
+      "expected_keywords": [
+        "was",
+        "weekend",
+        "good",
+        "great",
+        "fun",
+        "relaxing",
+        "friends",
+        "went"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}, Jess here! On Saturday, my dad and I watched a hockey game. A little boy next to us cheered the whole time! We ate hot dogs while we watched. Then we walked around town. What did you eat on Saturday? Tell me!",
+      "text_fr": "Salut {name}, c'est Jess ! Samedi, mon père et moi, on a regardé un match de hockey. Un petit garçon à côté de nous a applaudi pendant tout le match ! On a mangé des hot-dogs en regardant. Ensuite, on s'est promenés en ville. Et toi, qu'est-ce que tu as mangé samedi ? Dis-moi !",
+      "expected_keywords": [
+        "ate",
+        "pizza",
+        "breakfast",
+        "lunch",
+        "dinner",
+        "pasta",
+        "restaurant",
+        "had"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hi {name}, it's Jess again! On Sunday, my sister and I went to brunch. We waited half an hour for a table! The food was great, but I ate too much. Where did you go on Sunday? Tell me your story!",
+      "text_fr": "Salut {name}, c'est encore Jess ! Dimanche, ma sœur et moi, on est allées au brunch. On a attendu une demi-heure pour avoir une table ! C'était délicieux, mais j'ai trop mangé. Et toi, tu es {allé|allée} où dimanche ? Raconte-moi ton histoire !",
+      "expected_keywords": [
+        "went",
+        "home",
+        "park",
+        "friends",
+        "stayed",
+        "brunch",
+        "restaurant",
+        "walk"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "message",
+    "text_en": "Hi Léa! My weekend in New York was amazing. On Friday, I stayed home and worked on a website. On Saturday morning, I walked through Central Park, and in the afternoon, I went to a museum. In the evening, we watched a hockey game at a bar in Brooklyn. New York played against Boston. Everybody put on a blue jersey to support the team. The noise was crazy! One star player scored two goals in the second period. There was even a fight on the ice! We laughed a lot, and we ate pizza. Then we missed the subway, so we walked home. It was cold, though! But I was so happy. On Sunday, I slept until noon. How was your weekend? {name}",
+    "text_fr": "Salut Léa ! Mon week-end à New York était génial. Vendredi, je suis {resté|restée} chez moi et j'ai travaillé sur un site web. Samedi matin, j'ai traversé Central Park à pied, et l'après-midi, je suis {allé|allée} au musée. Le soir, on a regardé un match de hockey dans un bar de Brooklyn. New York jouait contre Boston. Tout le monde avait enfilé un maillot bleu pour soutenir l'équipe. Le bruit était dingue ! Une star de l'équipe a marqué deux buts pendant la deuxième période. Il y a même eu une bagarre sur la glace ! On a beaucoup ri, et on a mangé de la pizza. Ensuite, on a raté le métro, alors on est rentrés à pied. Il faisait froid, pourtant ! Mais j'étais tellement {content|contente}. Dimanche, j'ai dormi jusqu'à midi. Et ton week-end, c'était comment ? {name}",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Qu'a fait {name} vendredi ?",
+        "choices_en": [
+          "{He|She} went to a bar.",
+          "{He|She} stayed home and worked.",
+          "{He|She} watched a game."
+        ],
+        "answer": 1
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Contre qui joue New York ?",
+        "choices_en": [
+          "Chicago",
+          "Philadelphia",
+          "Boston"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Everybody wore a blue jersey.",
+        "statement_fr": "Tout le monde portait un maillot bleu.",
+        "answer": true
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "A star player scored two goals.",
+        "statement_fr": "Une star de l'équipe a marqué deux buts.",
+        "answer": true
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "There was even a fight on the ice!",
+        "question_fr": "Que s'est-il passé sur la glace ?",
+        "choices_fr": [
+          "Il y a eu une bagarre.",
+          "Il y a eu une panne de courant.",
+          "Il y a eu un concert."
+        ],
+        "answer": 0
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "They took a taxi home.",
+        "statement_fr": "Ils sont rentrés en taxi.",
+        "answer": false
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Dis : j'ai dormi jusqu'à midi.",
+        "accepted_en": [
+          "I slept until noon.",
+          "I slept until twelve.",
+          "I slept until noon on Sunday."
+        ]
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "The noise was crazy!",
+        "text_fr": "Le bruit était dingue !"
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "priya",
+    "scenario_en": "You are Priya, a friendly classmate from Chicago. It is Monday morning at school in New York. You ask {name} about {his|her} weekend. Speak slowly in short sentences. Your own weekend was quiet: you stayed home and worked, but you had brunch with your sister on Sunday.",
+    "tutor_goal_en": "Help {name} tell you about {his|her} weekend with past verbs. Ask: how was your weekend? What did you do? Did you eat something? Be patient and kind.",
+    "learner_goal_fr": "Tu racontes ton week-end à Priya : c'était comment, ce que vous avez regardé, ce que tu as mangé. Puis tu lui demandes comment était son week-end.",
+    "success_criteria": [
+      "{name} said how {his|her} weekend was",
+      "{name} said what {he|she} did with a past verb",
+      "{name} said what {he|she} ate or saw",
+      "{name} asked Priya about her weekend"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hi, {name}! How was your weekend?",
+        "tutor_fr": "Salut, {name} ! C'était comment, ton week-end ?",
+        "learner_en": "It was amazing! I went out with friends.",
+        "learner_fr": "C'était génial ! Je suis {sorti|sortie} avec des amis.",
+        "accepted_en": [
+          "It was amazing! I went out with friends.",
+          "It was amazing. I went out with friends.",
+          "It was great! I went out with friends.",
+          "It was amazing!",
+          "It was great!",
+          "I went out with friends."
+        ]
+      },
+      {
+        "tutor_en": "Nice! What did you do?",
+        "tutor_fr": "Sympa ! Tu as fait quoi ?",
+        "learner_en": "We watched a game.",
+        "learner_fr": "On a regardé un match.",
+        "accepted_en": [
+          "We watched a game.",
+          "I watched a game.",
+          "We watched a game with friends.",
+          "We watched the game.",
+          "I watched a game with friends."
+        ]
+      },
+      {
+        "tutor_en": "Cool! Who won?",
+        "tutor_fr": "Cool ! Qui a gagné ?",
+        "learner_en": "New York won!",
+        "learner_fr": "New York a gagné !",
+        "accepted_en": [
+          "New York won!",
+          "New York won.",
+          "We won!",
+          "Our team won!",
+          "New York won the game."
+        ]
+      },
+      {
+        "tutor_en": "Yes! Did you eat something?",
+        "tutor_fr": "Génial ! Vous avez mangé quelque chose ?",
+        "learner_en": "Yes, we ate pizza.",
+        "learner_fr": "Oui, on a mangé de la pizza.",
+        "accepted_en": [
+          "Yes, we ate pizza.",
+          "We ate pizza.",
+          "Yes. We ate pizza.",
+          "Yes, I ate pizza.",
+          "I ate pizza."
+        ]
+      },
+      {
+        "tutor_en": "Pizza! I'm jealous. I stayed home the whole weekend and worked.",
+        "tutor_fr": "De la pizza ! Je suis jalouse. Je suis restée chez moi tout le week-end et j'ai travaillé.",
+        "learner_en": "Oh no! Did you have a good weekend?",
+        "learner_fr": "Oh non ! Tu as passé un bon week-end quand même ?",
+        "accepted_en": [
+          "Oh no! Did you have a good weekend?",
+          "Oh no! How was your weekend?",
+          "Did you have a good weekend?",
+          "How was your weekend?",
+          "Oh no! And your weekend?"
+        ]
+      },
+      {
+        "tutor_en": "I guess it was OK. I had brunch with my sister on Sunday.",
+        "tutor_fr": "Ça allait, je crois. J'ai fait un brunch avec ma sœur dimanche.",
+        "learner_en": "Nice! Next time, come with us!",
+        "learner_fr": "Sympa ! La prochaine fois, viens avec nous !",
+        "accepted_en": [
+          "Nice! Next time, come with us!",
+          "Next time, come with us!",
+          "Come with us next time!",
+          "Cool! Next time, come with us!",
+          "Nice! Come with us next time!"
+        ]
+      },
+      {
+        "tutor_en": "I'd love that! See you in class.",
+        "tutor_fr": "Avec plaisir ! À tout à l'heure en cours.",
+        "learner_en": "See you!",
+        "learner_fr": "À tout à l'heure !",
+        "accepted_en": [
+          "See you!",
+          "See you later!",
+          "See you in class!",
+          "Bye!",
+          "See you, Priya!"
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hi, {name}! How was your weekend?",
+        "tutor_fr": "Salut, {name} ! C'était comment, ton week-end ?",
+        "hint_fr": "Dis que c'était génial et que tu es {sorti|sortie} avec des amis.",
+        "accepted_en": [
+          "It was amazing! I went out with friends.",
+          "It was amazing. I went out with friends.",
+          "It was great! I went out with friends.",
+          "It was amazing!",
+          "It was great!",
+          "I went out with friends."
+        ]
+      },
+      {
+        "tutor_en": "Nice! What did you do?",
+        "tutor_fr": "Sympa ! Tu as fait quoi ?",
+        "hint_fr": "Dis que vous avez regardé un match.",
+        "accepted_en": [
+          "We watched a game.",
+          "I watched a game.",
+          "We watched a game with friends.",
+          "We watched the game.",
+          "I watched a game with friends."
+        ]
+      },
+      {
+        "tutor_en": "Cool! Who won?",
+        "tutor_fr": "Cool ! Qui a gagné ?",
+        "hint_fr": "Dis que New York a gagné.",
+        "accepted_en": [
+          "New York won!",
+          "New York won.",
+          "We won!",
+          "Our team won!",
+          "New York won the game."
+        ]
+      },
+      {
+        "tutor_en": "Yes! Did you eat something?",
+        "tutor_fr": "Génial ! Vous avez mangé quelque chose ?",
+        "hint_fr": "Dis oui : vous avez mangé de la pizza.",
+        "accepted_en": [
+          "Yes, we ate pizza.",
+          "We ate pizza.",
+          "Yes. We ate pizza.",
+          "Yes, I ate pizza.",
+          "I ate pizza."
+        ]
+      },
+      {
+        "tutor_en": "Pizza! I'm jealous. I stayed home the whole weekend and worked.",
+        "tutor_fr": "De la pizza ! Je suis jalouse. Je suis restée chez moi tout le week-end et j'ai travaillé.",
+        "hint_fr": "Demande à Priya si son week-end était bien.",
+        "accepted_en": [
+          "Oh no! Did you have a good weekend?",
+          "Oh no! How was your weekend?",
+          "Did you have a good weekend?",
+          "How was your weekend?",
+          "Oh no! And your weekend?"
+        ]
+      },
+      {
+        "tutor_en": "I guess it was OK. I had brunch with my sister on Sunday.",
+        "tutor_fr": "Ça allait, je crois. J'ai fait un brunch avec ma sœur dimanche.",
+        "hint_fr": "Invite Priya à venir avec vous la prochaine fois.",
+        "accepted_en": [
+          "Nice! Next time, come with us!",
+          "Next time, come with us!",
+          "Come with us next time!",
+          "Cool! Next time, come with us!",
+          "Nice! Come with us next time!"
+        ]
+      },
+      {
+        "tutor_en": "I'd love that! See you in class.",
+        "tutor_fr": "Avec plaisir ! À tout à l'heure en cours.",
+        "hint_fr": "Dis à bientôt à Priya.",
+        "accepted_en": [
+          "See you!",
+          "See you later!",
+          "See you in class!",
+          "Bye!",
+          "See you, Priya!"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "I have watched a game yesterday.",
+      "right": "I watched a game yesterday.",
+      "explain_fr": "En français, on dit « j'ai regardé » avec avoir. En anglais, pour un moment précis (yesterday, last night), on met juste le verbe au passé : watched."
+    },
+    {
+      "wrong": "I am went out with friends.",
+      "right": "I went out with friends.",
+      "explain_fr": "« Je suis {sorti|sortie} » ne se traduit pas mot à mot. Pas de am devant : went suffit."
+    },
+    {
+      "wrong": "The last weekend, I stayed home.",
+      "right": "Last weekend, I stayed home.",
+      "explain_fr": "Pas de the devant last weekend, last night ou last year."
+    },
+    {
+      "wrong": "We watched a match.",
+      "right": "We watched a game.",
+      "explain_fr": "Pour le hockey, le baseball ou le football américain, on dit a game. Match existe, mais il sonne britannique, ou il sert pour le tennis et la boxe."
+    },
+    {
+      "wrong": "I passed a good weekend.",
+      "right": "I had a good weekend.",
+      "explain_fr": "« Passer un bon week-end » se dit have a good weekend. Passed veut dire autre chose, par exemple « réussi un examen »."
+    },
+    {
+      "wrong": "Did you went out?",
+      "right": "Did you go out?",
+      "explain_fr": "Après did, le verbe reste simple : Did you go ? Le passé est déjà dans did."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I have watched a game yesterday.",
+      "choices_en": [
+        "I have watch a game yesterday.",
+        "I did watched a game yesterday.",
+        "I watched a game yesterday."
+      ],
+      "answer": 2,
+      "explain_fr": "Avec yesterday, on met le verbe au passé : watched. Pas de have."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis {sorti|sortie} avec des amis.",
+      "choices_en": [
+        "I went out with friends.",
+        "I am went out with friends.",
+        "I am gone out with friends."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "The last weekend, I stayed home.",
+      "choices_en": [
+        "In last weekend, I stayed home.",
+        "Last weekend, I stayed home.",
+        "The last weekend I stay home."
+      ],
+      "answer": 1,
+      "explain_fr": "Pas de the devant last weekend, last night ou last year."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "assist",
+      "choices_fr": [
+        "aider",
+        "assister à",
+        "s'asseoir"
+      ],
+      "answer": 0,
+      "explain_fr": "Assist veut dire « aider ». Pour « assister à un match », dis go to a game."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "We watched a match.",
+      "choices_en": [
+        "We watched a play.",
+        "We watched a party.",
+        "We watched a game."
+      ],
+      "answer": 2,
+      "explain_fr": "Pour le hockey, le baseball ou le football américain, on dit a game."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai passé un bon week-end.",
+      "choices_en": [
+        "I passed a good weekend.",
+        "I had a good weekend.",
+        "I did a good weekend."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Did you went out?",
+      "choices_en": [
+        "Did you go out?",
+        "Do you went out?",
+        "Did you going out?"
+      ],
+      "answer": 0,
+      "explain_fr": "Après did, le verbe reste simple : go. Le passé est déjà dans did."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Le week-end dernier, j'ai vu un film.",
+      "choices_en": [
+        "The last weekend, I saw a movie.",
+        "In the last weekend, I saw a movie.",
+        "Last weekend, I saw a movie."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I eated pizza.",
+      "choices_en": [
+        "I eaten pizza.",
+        "I eating pizza.",
+        "I ate pizza."
+      ],
+      "answer": 2,
+      "explain_fr": "Eat change de forme au passé : c'est ate. Pas de -ed."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "On est allés au cinéma.",
+      "choices_en": [
+        "We went to the movies.",
+        "We went at the cinema.",
+        "We went in the movies."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "false_friend",
+      "word_en": "eventually",
+      "choices_fr": [
+        "éventuellement",
+        "finalement, à la fin",
+        "rapidement"
+      ],
+      "answer": 1,
+      "explain_fr": "Eventually veut dire « finalement ». Pour « éventuellement », on dit maybe ou possibly."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Hier soir, j'ai regardé un match.",
+      "choices_en": [
+        "Yesterday evening, I have watched a game.",
+        "Last night, I am watched a game.",
+        "Last night, I watched a game."
+      ],
+      "answer": 2
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte ton week-end à Priya : ce que tu as fait, ce que tu as regardé et ce que tu as mangé.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ],
+    "sentences": [
+      "It was amazing.",
+      "I went out with friends.",
+      "We watched a game, and New York won!",
+      "We saw three goals, and we ate pizza after the game.",
+      "On Sunday, I had brunch with Jess, and I ate too much!",
+      "My weekend was amazing. I went out, we watched a game, and we ate pizza."
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "We watched a game.",
+      "question_fr": "Qu'ont-ils fait ?",
+      "choices_fr": [
+        "Ils ont joué à un jeu.",
+        "Ils ont acheté un ticket.",
+        "Ils ont regardé un match."
+      ],
+      "answer": 2
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "I ate too much!",
+      "choices_fr": [
+        "J'ai trop dormi !",
+        "J'ai trop mangé !",
+        "J'ai trop travaillé !"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "{name} went out with friends.",
+      "statement_fr": "{name} est {sorti|sortie} avec des amis.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Priya went to the game.",
+      "statement_fr": "Priya est allée au match.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "How was your weekend?"
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "I had brunch on Sunday."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "We watched a game.",
+      "gap": "watched",
+      "choices_en": [
+        "watch",
+        "watched",
+        "watching"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "ed",
+      "heard": "walked",
+      "other": "walk"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : c'était génial.",
+      "accepted_en": [
+        "It was amazing.",
+        "It was great.",
+        "It was awesome.",
+        "It was so good."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : je suis {sorti|sortie} avec des amis.",
+      "accepted_en": [
+        "I went out with friends.",
+        "I went out with my friends.",
+        "I went out with some friends."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "We watched a game.",
+      "text_fr": "On a regardé un match."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Priya te demande : « What did you do? » Vous avez regardé un match.",
+      "accepted_en": [
+        "We watched a game.",
+        "I watched a game.",
+        "We watched a game with friends.",
+        "We watched the game."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Priya te demande : « How was your weekend? » C'était génial.",
+      "accepted_en": [
+        "It was amazing.",
+        "It was amazing!",
+        "It was great.",
+        "It was great!"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "I stayed home and worked.",
+      "text_fr": "Je suis {resté|restée} chez moi et j'ai travaillé."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Priya te dit : « Oh no! I missed the subway! » Tu demandes ce qui s'est passé.",
+      "accepted_en": [
+        "What happened?",
+        "Oh no! What happened?",
+        "Oh no, what happened?"
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "watch",
+          "fr": "regarder"
+        },
+        {
+          "en": "stay",
+          "fr": "rester"
+        },
+        {
+          "en": "visit",
+          "fr": "rendre visite"
+        },
+        {
+          "en": "win",
+          "fr": "gagner"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "écouter de la musique",
+      "choices_en": [
+        "to hear music",
+        "to listen to music",
+        "to look at music"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "assist",
+      "choices_fr": [
+        "aider",
+        "assister à",
+        "s'asseoir"
+      ],
+      "answer": 0,
+      "explain_fr": "Assist veut dire « aider ». Pour « assister à un match », dis go to a game."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "hier soir",
+      "choices_en": [
+        "tomorrow night",
+        "next night",
+        "last night"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "goal",
+          "fr": "but"
+        },
+        {
+          "en": "game",
+          "fr": "match"
+        },
+        {
+          "en": "yesterday",
+          "fr": "hier"
+        },
+        {
+          "en": "funny",
+          "fr": "drôle"
+        },
+        {
+          "en": "laugh",
+          "fr": "rire"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "entendre",
+      "choices_en": [
+        "hear",
+        "here",
+        "hair"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "eventually",
+      "choices_fr": [
+        "éventuellement",
+        "finalement, à la fin",
+        "rapidement"
+      ],
+      "answer": 1,
+      "explain_fr": "Eventually veut dire « finalement ». Pour « éventuellement », on dit maybe ou possibly."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "J'ai regardé un match.",
+      "answer_en": "I watched a game."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "On est sortis avec des amis.",
+      "answer_en": "We went out with friends."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "I had brunch on Sunday.",
+      "gap": "had",
+      "choices_en": [
+        "have",
+        "had",
+        "has"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I goed out on Saturday.",
+      "choices_en": [
+        "I went out on Saturday.",
+        "I gone out on Saturday.",
+        "I wented out on Saturday."
+      ],
+      "answer": 0,
+      "explain_fr": "Go change de forme au passé : c'est went. On ne dit jamais goed."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I have watched a game yesterday.",
+      "choices_en": [
+        "I have watch a game yesterday.",
+        "I did watched a game yesterday.",
+        "I watched a game yesterday."
+      ],
+      "answer": 2,
+      "explain_fr": "Avec yesterday, on met le verbe au passé : watched. Pas de have."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "Did you went out?",
+      "choices_en": [
+        "Did you go out?",
+        "Do you went out?",
+        "Did you going out?"
+      ],
+      "answer": 0,
+      "explain_fr": "Après did, le verbe reste simple : go. Le passé est déjà dans did."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai vu un film.",
+      "choices_en": [
+        "I seed a movie.",
+        "I see a movie.",
+        "I saw a movie."
+      ],
+      "answer": 2
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "We ate pizza.",
+      "gap": "ate",
+      "choices_en": [
+        "eat",
+        "ate",
+        "eaten"
+      ]
+    }
+  ],
+  "culture_fr": "À New York, le week-end passe vite : une balade à Central Park le matin, un musée l'après-midi, puis un match de hockey au Madison Square Garden ou dans un bar de Brooklyn, entre amis. Le dimanche, le brunch est sacré, et il faut parfois attendre une heure pour avoir une table. Aux États-Unis, un match de hockey, de baseball ou de football américain se dit a game.",
+  "tip_ids": [
+    "tip-since-duration-5",
+    "tip-did-past-27",
+    "tip-use-to-38",
+    "tip-pass-spend-46",
+    "tip-do-mistake-73",
+    "tip-sorry-late-89",
+    "tip-wednesday-134",
+    "tip-hang-out-246"
+  ],
+  "mission_ids": [
+    "mission-weekend-chat-47"
+  ]
+}

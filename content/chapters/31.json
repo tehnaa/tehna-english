@@ -1,0 +1,1753 @@
+{
+  "number": 31,
+  "level": "A2",
+  "title_fr": "En voyage",
+  "title_en": "Traveling",
+  "can_do_fr": "Je sais gérer un hôtel, une réservation et un imprévu en voyage",
+  "vocab": [
+    "breakfast",
+    "extend",
+    "insurance",
+    "proof",
+    "refuse",
+    "unfortunately",
+    "trouble",
+    "bother",
+    "possible",
+    "able",
+    "however",
+    "least",
+    "mistake",
+    "settle",
+    "supplement",
+    "hurry",
+    "registration",
+    "province",
+    "village",
+    "famous",
+    "tourism",
+    "left",
+    "west",
+    "jacket",
+    "cable",
+    "sky",
+    "wing",
+    "shut",
+    "glad",
+    "classic",
+    "mail",
+    "hospital",
+    "dangerous",
+    "disappoint",
+    "shock",
+    "quietly",
+    "weird",
+    "manage",
+    "regular",
+    "ignore"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Marc",
+        "persona_id": "marc",
+        "voice": "am_michael"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      },
+      {
+        "name": "Jess",
+        "persona_id": "jess",
+        "voice": "af_heart"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Marc",
+        "en": "Good evening! Welcome to Hotel Bellamy.",
+        "fr": "Bonsoir ! Bienvenue à l'hôtel Bellamy."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Hi! I have a reservation under {name}.",
+        "fr": "Bonjour ! J'ai une réservation au nom de {name}."
+      },
+      {
+        "speaker": "Marc",
+        "en": "Let me check. Yes, two nights, one room with two beds.",
+        "fr": "Je regarde. Oui, deux nuits, une chambre avec deux lits."
+      },
+      {
+        "speaker": "{name}",
+        "en": "That's right. Is breakfast included?",
+        "fr": "C'est ça. Le petit déjeuner est inclus ?"
+      },
+      {
+        "speaker": "Marc",
+        "en": "Unfortunately, no. It's a supplement of twelve dollars.",
+        "fr": "Malheureusement, non. C'est un supplément de douze dollars."
+      },
+      {
+        "speaker": "Jess",
+        "en": "That's OK. Sorry we're late. Our train was canceled.",
+        "fr": "Pas de souci. Désolée du retard. Notre train a été annulé."
+      },
+      {
+        "speaker": "Marc",
+        "en": "Oh no! Here are your keys. Your room is in the east wing, on the left.",
+        "fr": "Oh non ! Voici vos clés. Votre chambre est dans l'aile est, à gauche."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Thanks! What time is check-out?",
+        "fr": "Merci ! Le départ, c'est à quelle heure ?"
+      },
+      {
+        "speaker": "Marc",
+        "en": "At eleven. I can give you a late check-out if you ask.",
+        "fr": "À onze heures. Je peux vous accorder un départ tardif si vous le demandez."
+      },
+      {
+        "speaker": "Jess",
+        "en": "{name}, where is your key? You've lost it already!",
+        "fr": "{name}, elle est où, ta clé ? Tu l'as déjà perdue !"
+      },
+      {
+        "speaker": "{name}",
+        "en": "No, no. It's in my jacket. Here it is!",
+        "fr": "Mais non. Elle est dans ma veste. La voilà !"
+      },
+      {
+        "speaker": "Marc",
+        "en": "Great. We're glad you're here. Enjoy your stay!",
+        "fr": "Parfait. Nous sommes contents de vous avoir. Bon séjour !"
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I have a reservation under {name}.",
+      "question_fr": "Que dit {name} ?",
+      "choices_fr": [
+        "{Il|Elle} veut annuler sa réservation.",
+        "{Il|Elle} a une réservation à son nom.",
+        "{Il|Elle} cherche un taxi."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Breakfast is included.",
+      "statement_fr": "Le petit déjeuner est inclus.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Our train was canceled.",
+      "question_fr": "Pourquoi sont-ils en retard ?",
+      "choices_fr": [
+        "Leur train a été annulé.",
+        "Leur vol est en retard.",
+        "Ils ont perdu leurs valises."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Your room is on the left.",
+      "statement_fr": "Votre chambre est à gauche.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What time is check-out?",
+      "question_fr": "Que demande {name} ?",
+      "choices_fr": [
+        "L'heure du petit déjeuner.",
+        "L'heure d'arrivée.",
+        "L'heure du départ de l'hôtel."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} lost {his|her} key.",
+      "statement_fr": "{name} a perdu sa clé.",
+      "answer": false
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "The room is for two nights.",
+      "statement_fr": "La chambre est pour deux nuits.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The room has one big bed.",
+      "statement_fr": "La chambre a un grand lit.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Breakfast costs twelve dollars.",
+      "statement_fr": "Le petit déjeuner coûte douze dollars.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess and {name} arrived early.",
+      "statement_fr": "Jess et {name} sont {arrivés|arrivées} en avance.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Their train was canceled.",
+      "statement_fr": "Leur train a été annulé.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Their room is on the right.",
+      "statement_fr": "Leur chambre est à droite.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Check-out is at eleven.",
+      "statement_fr": "Le départ est à onze heures.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Marc can give a late check-out.",
+      "statement_fr": "Marc peut accorder un départ tardif.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "You've lost it already!",
+      "question_fr": "Que dit Jess ?",
+      "choices_fr": [
+        "Tu l'as trouvée !",
+        "Tu l'as déjà perdue !",
+        "Tu la perdras demain !"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's in my jacket.",
+      "question_fr": "Où est la clé ?",
+      "choices_fr": [
+        "Dans sa veste",
+        "Dans la chambre",
+        "Dans son sac"
+      ],
+      "answer": 0
+    }
+  ],
+  "chunks": [
+    {
+      "en": "I have a reservation under {name}.",
+      "fr": "J'ai une réservation au nom de {name}.",
+      "note_fr": "Under veut dire « au nom de ». Après under, tu dis ton prénom."
+    },
+    {
+      "en": "Is breakfast included?",
+      "fr": "Le petit déjeuner est inclus ?",
+      "note_fr": "Included veut dire « compris ». Ça marche aussi pour le Wi-Fi, les taxes ou le parking."
+    },
+    {
+      "en": "What time is check-out?",
+      "fr": "On doit libérer la chambre à quelle heure ?",
+      "note_fr": "Check-in, c'est l'arrivée. Check-out, c'est le départ."
+    },
+    {
+      "en": "Could I have a late check-out?",
+      "fr": "Je pourrais partir plus tard ?",
+      "note_fr": "Could I... ? est plus poli que Can I... ? Late veut dire « tard »."
+    },
+    {
+      "en": "My flight was canceled.",
+      "fr": "Mon vol a été annulé.",
+      "note_fr": "Was canceled : quelqu'un a annulé le vol, ce n'est pas toi. Aux États-Unis, on écrit canceled avec un seul l."
+    },
+    {
+      "en": "I've lost my key.",
+      "fr": "J'ai perdu ma clé.",
+      "note_fr": "I've = I have. On utilise have + participe quand le problème est encore là maintenant."
+    },
+    {
+      "en": "The Wi-Fi doesn't work.",
+      "fr": "Le wifi ne marche pas.",
+      "note_fr": "Doesn't work convient pour tout ce qui est en panne : la douche, la clim, la télé."
+    },
+    {
+      "en": "Could you call a taxi, please?",
+      "fr": "Vous pourriez appeler un taxi, s'il vous plaît ?",
+      "note_fr": "Could you... ? et please : la formule polie pour demander un service."
+    },
+    {
+      "en": "Is it possible to extend my stay?",
+      "fr": "Est-ce possible de prolonger mon séjour ?",
+      "note_fr": "Extend veut dire « prolonger ». Tu peux aussi dire : Can I stay one more night ?"
+    },
+    {
+      "en": "Sorry to bother you, but I need help.",
+      "fr": "{Désolé|Désolée} de vous déranger, mais j'ai besoin d'aide.",
+      "note_fr": "Bother veut dire « déranger ». C'est une façon polie d'attirer l'attention de quelqu'un."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "I have a reservation under {name}.",
+      "text_fr": "J'ai une réservation au nom de {name}."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Is breakfast included?",
+      "choices_fr": [
+        "Le petit déjeuner est inclus ?",
+        "Le petit déjeuner est cher ?",
+        "Le petit déjeuner est à quelle heure ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu as une réservation à ton nom.",
+      "accepted_en": [
+        "I have a reservation under {name}.",
+        "I have a reservation.",
+        "I have a reservation under my name.",
+        "I have a booking under {name}."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Mon vol a été annulé.",
+      "choices_en": [
+        "My flight canceled.",
+        "My flight was canceled.",
+        "My flight is cancel."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "What time is check-out?",
+      "text_fr": "On doit libérer la chambre à quelle heure ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I've lost my key.",
+      "choices_fr": [
+        "J'ai trouvé ma clé.",
+        "J'ai oublié ma clé.",
+        "J'ai perdu ma clé."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande si le petit déjeuner est inclus.",
+      "accepted_en": [
+        "Is breakfast included?",
+        "Is the breakfast included?",
+        "Is breakfast included in the price?"
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "check-in",
+          "fr": "l'arrivée à l'hôtel"
+        },
+        {
+          "en": "check-out",
+          "fr": "le départ de l'hôtel"
+        },
+        {
+          "en": "reservation",
+          "fr": "réservation"
+        },
+        {
+          "en": "key",
+          "fr": "clé"
+        }
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Le wifi ne marche pas.",
+      "choices_en": [
+        "The Wi-Fi no works.",
+        "The Wi-Fi doesn't works.",
+        "The Wi-Fi doesn't work."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Could you call a taxi, please?",
+      "text_fr": "Vous pourriez appeler un taxi, s'il vous plaît ?"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande poliment un taxi.",
+      "accepted_en": [
+        "Could you call a taxi, please?",
+        "Could you call me a taxi, please?",
+        "Can you call a taxi, please?",
+        "Could you call a taxi?"
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Could I have a late check-out?",
+      "choices_fr": [
+        "Je pourrais arriver plus tôt ?",
+        "Je pourrais partir plus tard ?",
+        "Je pourrais avoir une clé de plus ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu as perdu ta clé.",
+      "accepted_en": [
+        "I've lost my key.",
+        "I have lost my key.",
+        "I lost my key."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Est-ce possible de prolonger mon séjour ?",
+      "choices_en": [
+        "Is it possible to extend my stay?",
+        "Is possible to extend my stay?",
+        "Is it possible extending my stay?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Sorry to bother you, but I need help.",
+      "text_fr": "{Désolé|Désolée} de vous déranger, mais j'ai besoin d'aide."
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Could I...?",
+          "fr": "Je pourrais... ?"
+        },
+        {
+          "en": "Sorry to bother you",
+          "fr": "{Désolé|Désolée} de vous déranger"
+        },
+        {
+          "en": "Is it possible to...?",
+          "fr": "Est-ce possible de... ?"
+        },
+        {
+          "en": "late check-out",
+          "fr": "départ tardif"
+        }
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Sorry to bother you.",
+      "choices_fr": [
+        "{Désolé|Désolée} de vous déranger.",
+        "Merci de votre aide.",
+        "{Désolé|Désolée} du retard."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que ton vol a été annulé.",
+      "accepted_en": [
+        "My flight was canceled.",
+        "My train was canceled.",
+        "Our flight was canceled.",
+        "My flight was cancelled.",
+        "My train was cancelled.",
+        "Our flight was cancelled."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What time is check-out?",
+      "question_fr": "Que demande-t-on ?",
+      "choices_fr": [
+        "Le prix de la chambre",
+        "L'heure du départ de l'hôtel",
+        "L'heure du petit déjeuner"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande si tu peux prolonger ton séjour.",
+      "accepted_en": [
+        "Is it possible to extend my stay?",
+        "Can I extend my stay?",
+        "Could I extend my stay?",
+        "Can I stay another night?"
+      ]
+    }
+  ],
+  "pattern": {
+    "title_fr": "Un problème maintenant ou un fait passé : have + participe, ou passé simple",
+    "explain_fr": "Quand un problème est encore là maintenant, utilise have + participe passé : I've lost my key (je ne l'ai toujours pas). Quand tu dis quand c'est arrivé (yesterday, at eight, last night), reviens au passé simple : I lost it at eight.",
+    "examples": [
+      {
+        "en": "I've lost my key.",
+        "fr": "J'ai perdu ma clé (et je ne l'ai pas)."
+      },
+      {
+        "en": "I lost my key at the bar.",
+        "fr": "J'ai perdu ma clé au bar."
+      },
+      {
+        "en": "We've missed the train.",
+        "fr": "On a raté le train (et il est parti)."
+      },
+      {
+        "en": "My flight was canceled yesterday.",
+        "fr": "Mon vol a été annulé hier."
+      },
+      {
+        "en": "The Wi-Fi hasn't worked since last night.",
+        "fr": "Le wifi ne marche plus depuis hier soir."
+      },
+      {
+        "en": "Have you seen my passport?",
+        "fr": "Tu as vu mon passeport ?"
+      },
+      {
+        "en": "I've never been to Philadelphia.",
+        "fr": "Je ne suis jamais {allé|allée} à Philadelphie."
+      },
+      {
+        "en": "We hurried to the station, but we missed the train.",
+        "fr": "On s'est dépêchés vers la gare, mais on a raté le train."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "J'ai perdu ma clé.",
+      "answer_en": "I've lost my key."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I've lost my key.",
+      "gap": "lost",
+      "choices_en": [
+        "lose",
+        "lost",
+        "losing"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : on a raté le train.",
+      "accepted_en": [
+        "We've missed the train.",
+        "We missed the train.",
+        "I've missed the train."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Mon vol a été annulé hier.",
+      "choices_en": [
+        "My flight has canceled yesterday.",
+        "My flight has been canceled yesterday.",
+        "My flight was canceled yesterday."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I have lost my key yesterday.",
+      "choices_en": [
+        "I lost my key yesterday.",
+        "I have lose my key yesterday.",
+        "I losed my key yesterday."
+      ],
+      "answer": 0,
+      "explain_fr": "Avec yesterday, on revient au passé simple : lost. Pas de have."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "On a raté le dernier train.",
+      "answer_en": "We missed the last train."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "We've missed the train.",
+      "gap": "missed",
+      "choices_en": [
+        "miss",
+        "missing",
+        "missed"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : le wifi ne marche pas depuis hier soir.",
+      "accepted_en": [
+        "The Wi-Fi hasn't worked since last night.",
+        "The Wi-Fi hasn't been working since last night.",
+        "The Wi-Fi hasn't worked since yesterday."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu as vu mon passeport ?",
+      "choices_en": [
+        "Have you seen my passport?",
+        "Did you saw my passport?",
+        "Have you saw my passport?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I've never went to Philadelphia.",
+      "choices_en": [
+        "I never have been to Philadelphia.",
+        "I've never been to Philadelphia.",
+        "I've never go to Philadelphia."
+      ],
+      "answer": 1,
+      "explain_fr": "Avec have, il faut le participe passé : been, pas went. Be → was → been."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je n'ai jamais pris l'avion.",
+      "answer_en": "I've never taken a plane."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'ai perdu mon passeport.",
+      "accepted_en": [
+        "I've lost my passport.",
+        "I have lost my passport.",
+        "I lost my passport."
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "She hasn't called me yet.",
+      "gap": "hasn't",
+      "choices_en": [
+        "hasn't",
+        "haven't",
+        "doesn't"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Le chauffeur a refusé d'attendre.",
+      "choices_en": [
+        "The driver refuses to waited.",
+        "The driver refused to wait.",
+        "The driver has refuse to wait."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "We have arrived at 8 p.m.",
+      "choices_en": [
+        "We arrived at 8 p.m.",
+        "We have arrive at 8 p.m.",
+        "We are arrived at 8 p.m."
+      ],
+      "answer": 0,
+      "explain_fr": "Avec une heure précise, on utilise le passé simple : arrived. Et on ne dit jamais « we are arrived »."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je n'ai pas pu dormir.",
+      "accepted_en": [
+        "I wasn't able to sleep.",
+        "I couldn't sleep.",
+        "I was not able to sleep."
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Tu as déjà été à Philadelphie ?",
+      "answer_en": "Have you ever been to Philadelphia?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "The road was dangerous because of the snow.",
+      "gap": "dangerous",
+      "choices_en": [
+        "danger",
+        "dangerous",
+        "dangerously"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "On a eu des problèmes avec le wifi.",
+      "choices_en": [
+        "We've had trouble with the Wi-Fi.",
+        "We've had trouble to the Wi-Fi.",
+        "We have trouble had with the Wi-Fi."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "My train has been late yesterday.",
+      "choices_en": [
+        "My train was late yesterday.",
+        "My train has be late yesterday.",
+        "My train is late yesterday."
+      ],
+      "answer": 0,
+      "explain_fr": "Avec yesterday, on utilise le passé simple : was. Le present perfect ne va pas avec un moment précis."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : on a réglé la note.",
+      "accepted_en": [
+        "We settled the bill.",
+        "We've settled the bill.",
+        "I settled the bill.",
+        "I've settled the bill."
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'ai oublié mon câble de téléphone.",
+      "accepted_en": [
+        "I've forgotten my phone cable.",
+        "I forgot my phone cable.",
+        "I've forgotten my charger cable.",
+        "I have forgotten my phone cable."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai déjà payé.",
+      "choices_en": [
+        "I already pay.",
+        "I've already paying.",
+        "I've already paid."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "We lost the key at the bar.",
+      "gap": "lost",
+      "choices_en": [
+        "lost",
+        "loss",
+        "lose"
+      ]
+    }
+  ],
+  "sound": {
+    "contrast_id": "r-l",
+    "tip_fr": "Pour le r anglais, la langue se recourbe vers l'arrière et ne touche rien. Pas de r de gorge comme en français. Pour le l, le bout de la langue touche le haut des dents. Right et light ne changent que par ce début.",
+    "words": [
+      "right",
+      "light",
+      "left",
+      "room",
+      "lost",
+      "late",
+      "really",
+      "reservation"
+    ],
+    "sentences": [
+      "Turn right, then left at the lobby.",
+      "My room is on the left, and the light is broken.",
+      "I really lost my reservation in the rain.",
+      "The late train was really long."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "Could you call a taxi?",
+      "natural": "Couldja call a taxi?",
+      "tip_fr": "Could you se colle en « couldja »."
+    },
+    {
+      "careful": "Do you have a room?",
+      "natural": "D'ya have a room?",
+      "tip_fr": "Do you devient « d'ya », très rapide."
+    },
+    {
+      "careful": "What time is check-out?",
+      "natural": "Whaddime is check-out?",
+      "tip_fr": "What time se prononce presque « whaddime » : le t de what devient un petit d."
+    },
+    {
+      "careful": "I have to leave early.",
+      "natural": "I hafta leave early.",
+      "tip_fr": "Have to se dit « hafta »."
+    },
+    {
+      "careful": "Sorry to bother you.",
+      "natural": "Sorry ta bother ya.",
+      "tip_fr": "To devient « ta » et you devient « ya » : les petits mots sont faibles."
+    },
+    {
+      "careful": "Let me check.",
+      "natural": "Lemme check.",
+      "tip_fr": "Let me se colle en « lemme »."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Tu arrives à l'hôtel. Dis que tu as une réservation au nom de {name}.",
+      "accepted_en": [
+        "I have a reservation under {name}.",
+        "I have a reservation under the name {name}.",
+        "I have a booking under {name}.",
+        "Hi, I have a reservation under {name}."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir si le petit déjeuner est compris.",
+      "accepted_en": [
+        "Is breakfast included?",
+        "Is breakfast included in the price?",
+        "Does it include breakfast?",
+        "Is the breakfast included?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir à quelle heure il faut libérer la chambre.",
+      "accepted_en": [
+        "What time is check-out?",
+        "What time is the check-out?",
+        "When is check-out?",
+        "What time do I need to check out?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux partir plus tard demain. Demande poliment.",
+      "accepted_en": [
+        "Could I have a late check-out?",
+        "Can I have a late check-out?",
+        "Could I check out later?",
+        "Is it possible to have a late check-out?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu as perdu ta clé. Dis-le à la réception.",
+      "accepted_en": [
+        "I've lost my key.",
+        "I lost my key.",
+        "I have lost my key.",
+        "Sorry, I've lost my key."
+      ]
+    },
+    {
+      "prompt_fr": "Le wifi de ta chambre ne marche pas. Dis-le.",
+      "accepted_en": [
+        "The Wi-Fi doesn't work.",
+        "The Wi-Fi isn't working.",
+        "The Wi-Fi in my room doesn't work.",
+        "Sorry to bother you, but the Wi-Fi doesn't work."
+      ]
+    },
+    {
+      "prompt_fr": "À l'aéroport, ton ami demande ce qui se passe. Ton vol est annulé.",
+      "accepted_en": [
+        "My flight was canceled.",
+        "The flight was canceled.",
+        "My flight got canceled.",
+        "My flight was cancelled.",
+        "The flight was cancelled.",
+        "My flight got cancelled."
+      ]
+    },
+    {
+      "prompt_fr": "Tu as besoin d'un taxi. Demande à la réception.",
+      "accepted_en": [
+        "Could you call a taxi, please?",
+        "Could you call me a taxi, please?",
+        "Can you call a taxi, please?",
+        "Could you call a taxi for me, please?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux rester une nuit de plus. Demande.",
+      "accepted_en": [
+        "Is it possible to extend my stay?",
+        "Can I extend my stay?",
+        "Could I stay one more night?",
+        "Can I stay another night?",
+        "Is it possible to stay one more night?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux attirer l'attention d'un employé poliment.",
+      "accepted_en": [
+        "Excuse me.",
+        "Sorry to bother you.",
+        "Excuse me, sorry to bother you.",
+        "Sorry to bother you, but I have a question."
+      ]
+    },
+    {
+      "prompt_fr": "Il y a une erreur sur ta facture : on t'a fait payer deux fois le petit déjeuner. Signale-la.",
+      "accepted_en": [
+        "There's a mistake on my bill.",
+        "There is a mistake on my bill.",
+        "I think there's a mistake on my bill.",
+        "Sorry, there's a mistake on my bill."
+      ]
+    },
+    {
+      "prompt_fr": "Ton ami est malade. Demande où est l'hôpital le plus proche.",
+      "accepted_en": [
+        "Where is the nearest hospital?",
+        "Where's the nearest hospital?",
+        "Where is the closest hospital?",
+        "Is there a hospital near here?"
+      ]
+    }
+  ],
+  "dictation": [
+    "I have a reservation under {name}.",
+    "Breakfast is a supplement of twelve dollars.",
+    "Unfortunately, our train was canceled.",
+    "Your room is on the left, on the second floor.",
+    "Sorry to bother you, but the door won't shut.",
+    "I've lost my key, and I need help.",
+    "Our host grew up in a small village in a French province.",
+    "Please fill out the registration form.",
+    "The hotel is in the west part of the city.",
+    "We managed to find a taxi at midnight.",
+    "The sky was clear, and the river looked great.",
+    "Do you have travel insurance?"
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "jess",
+      "text_en": "Hi {name}, Jess here! Big problem at the hotel. The Wi-Fi doesn't work, and I've lost my phone charger. I called the front desk twice, but they ignored me! Have you ever lost something on a trip? What did you do?",
+      "text_fr": "Salut {name}, c'est Jess ! Gros problème à l'hôtel. Le wifi ne marche pas, et j'ai perdu mon chargeur de téléphone. J'ai appelé la réception deux fois, mais ils m'ont ignorée ! Toi, tu as déjà perdu quelque chose en voyage ? Tu as fait quoi ?",
+      "expected_keywords": [
+        "lost",
+        "wallet",
+        "phone",
+        "passport",
+        "bag",
+        "luggage",
+        "found",
+        "called"
+      ]
+    },
+    {
+      "persona_id": "priya",
+      "text_en": "Hey {name}, it's Priya. I'm at the airport in Chicago, and my flight was canceled! What a shock. I hurried to the desk, but the line was huge. I'm so disappointed. What should I say to get another flight?",
+      "text_fr": "Salut {name}, c'est Priya. Je suis à l'aéroport de Chicago et mon vol a été annulé ! Quel choc. Je me suis dépêchée d'aller au comptoir, mais la file était énorme. Je suis vraiment déçue. Qu'est-ce que je dois dire pour avoir un autre vol ?",
+      "expected_keywords": [
+        "flight",
+        "another",
+        "next",
+        "please",
+        "ticket",
+        "book",
+        "change",
+        "can"
+      ]
+    },
+    {
+      "persona_id": "marc",
+      "text_en": "Hi {name}, it's Marc from Hotel Bellamy. Unfortunately, your room isn't ready. It will be ready in one hour. Can you wait? You can have a coffee in our café, or visit the tourism office across the street. Please call me back!",
+      "text_fr": "Bonjour {name}, c'est Marc de l'hôtel Bellamy. Malheureusement, votre chambre n'est pas prête. Elle le sera dans une heure. Vous pouvez attendre ? Vous pouvez prendre un café chez nous ou passer à l'office de tourisme en face. Rappelez-moi, s'il vous plaît !",
+      "expected_keywords": [
+        "wait",
+        "yes",
+        "no",
+        "sure",
+        "coffee",
+        "fine",
+        "hour",
+        "okay"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "email",
+    "text_en": "Hello {name}, thank you for your reservation at Hotel Bellamy. Here are the details. Arrival: Friday, March 14, after 3 p.m. Departure: Sunday, March 16, before 11 a.m. Room: two beds, non-smoking. Price: 140 dollars a night, taxes included. Breakfast is not included. It is a supplement of 12 dollars each. Please bring proof of your reservation and your ID. You also need to fill out a registration form at the front desk. If you need to change your dates, please write to us at least 48 hours before your arrival. If you need a copy of your bill, we can mail it to you. Our rooms are small. However, they are very comfortable, and our regular guests love them. We are in the old part of Boston, ten minutes from the train station, in a classic building. Our rooftop is famous for its view of the river. Please speak quietly in the halls after 10 p.m. We hope you have a great stay! The Hotel Bellamy team",
+    "text_fr": "Bonjour {name}, merci de votre réservation à l'hôtel Bellamy. Voici les détails. Arrivée : vendredi 14 mars, après 15 h. Départ : dimanche 16 mars, avant 11 h. Chambre : deux lits, non-fumeur. Prix : 140 dollars la nuit, taxes comprises. Le petit déjeuner n'est pas inclus. C'est un supplément de 12 dollars par personne. Merci d'apporter une preuve de votre réservation et une pièce d'identité. Vous devez aussi remplir une fiche d'enregistrement à la réception. Si vous voulez changer vos dates, écrivez-nous au moins 48 heures avant votre arrivée. Si vous avez besoin d'une copie de votre facture, nous pouvons vous l'envoyer par la poste. Nos chambres sont petites. Mais elles sont très confortables, et nos clients réguliers les adorent. Nous sommes dans le vieux Boston, à dix minutes de la gare, dans un bâtiment classique. Notre terrasse sur le toit est célèbre pour sa vue sur la rivière. Merci de parler doucement dans les couloirs après 22 h. Nous vous souhaitons un excellent séjour ! L'équipe de l'hôtel Bellamy",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Quand {name} arrive-t-{il|elle} ?",
+        "choices_en": [
+          "On Friday, after 3 p.m.",
+          "On Saturday, at noon",
+          "On Sunday morning"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Breakfast is included in the price.",
+        "statement_fr": "Le petit déjeuner est compris dans le prix.",
+        "answer": false
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "Please bring proof of your reservation and your ID.",
+        "question_fr": "Que faut-il apporter ?",
+        "choices_fr": [
+          "De l'argent liquide seulement",
+          "Un contrat signé",
+          "Une preuve de réservation et une pièce d'identité"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The hotel is in a new building.",
+        "statement_fr": "L'hôtel est dans un bâtiment neuf.",
+        "answer": false
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Combien coûte le petit déjeuner ?",
+        "choices_en": [
+          "It is free",
+          "12 dollars each",
+          "140 dollars"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "You can change your dates one hour before arrival.",
+        "statement_fr": "Tu peux changer tes dates une heure avant l'arrivée.",
+        "answer": false
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Dis : j'ai une réservation pour deux nuits.",
+        "accepted_en": [
+          "I have a reservation for two nights.",
+          "I have a booking for two nights.",
+          "We have a reservation for two nights."
+        ]
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "Please bring proof of your reservation.",
+        "text_fr": "Merci d'apporter une preuve de votre réservation."
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "marc",
+    "scenario_en": "You are Marc. This week you work the front desk at your uncle's small hotel in Boston. It is Friday evening and {name} arrives by train from New York with a reservation for two nights. Speak clearly in short sentences. Breakfast is not included: it is a supplement of twelve dollars. Check-out is at eleven. Later, {name} calls from {his|her} room because the Wi-Fi in room 204 doesn't work. Room 206 is free, so you can offer it.",
+    "tutor_goal_en": "Help {name} check in. Let {him|her} say {he|she} has a reservation, ask if breakfast is included, ask about check-out, and explain one problem politely (the Wi-Fi doesn't work). Then see if {he|she} can ask to extend {his|her} stay. Be friendly and patient.",
+    "learner_goal_fr": "Tu fais ton check-in : tu donnes ton nom, tu demandes si le petit déjeuner est inclus et l'heure du départ. Plus tard, tu signales un problème de wifi et tu demandes à prolonger ton séjour.",
+    "success_criteria": [
+      "{name} said {he|she} has a reservation under {his|her} name",
+      "{name} asked if breakfast is included",
+      "{name} asked about the check-out time",
+      "{name} explained a problem politely",
+      "{name} asked to extend {his|her} stay"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Good evening! Welcome to Hotel Bellamy.",
+        "tutor_fr": "Bonsoir ! Bienvenue à l'hôtel Bellamy.",
+        "learner_en": "Hi! I have a reservation under {name}.",
+        "learner_fr": "Bonjour ! J'ai une réservation au nom de {name}.",
+        "accepted_en": [
+          "Hi! I have a reservation under {name}.",
+          "I have a reservation under {name}.",
+          "Hello! I have a reservation under {name}.",
+          "Hi, I have a booking under {name}."
+        ]
+      },
+      {
+        "tutor_en": "Let me check. Yes, I see it. Two nights, right?",
+        "tutor_fr": "Je regarde. Oui, je le vois. Deux nuits, c'est bien ça ?",
+        "learner_en": "Yes, two nights. Is breakfast included?",
+        "learner_fr": "Oui, deux nuits. Le petit déjeuner est inclus ?",
+        "accepted_en": [
+          "Yes, two nights. Is breakfast included?",
+          "Yes. Is breakfast included?",
+          "Is breakfast included?",
+          "That's right. Is breakfast included?",
+          "Yes, two nights. Is the breakfast included?"
+        ]
+      },
+      {
+        "tutor_en": "Unfortunately, no. It's a supplement of twelve dollars.",
+        "tutor_fr": "Malheureusement, non. C'est un supplément de douze dollars.",
+        "learner_en": "That's OK. What time is check-out?",
+        "learner_fr": "Pas de souci. Le départ, c'est à quelle heure ?",
+        "accepted_en": [
+          "That's OK. What time is check-out?",
+          "What time is check-out?",
+          "OK. What time is check-out?",
+          "That's fine. What time is check-out?",
+          "What time is the check-out?"
+        ]
+      },
+      {
+        "tutor_en": "At eleven. Here is your key. Room 204, on the left.",
+        "tutor_fr": "À onze heures. Voici votre clé. Chambre 204, à gauche.",
+        "learner_en": "Thank you! Good night.",
+        "learner_fr": "Merci ! Bonne nuit.",
+        "accepted_en": [
+          "Thank you! Good night.",
+          "Thanks! Good night.",
+          "Thank you very much!",
+          "Thanks!",
+          "Thank you!"
+        ]
+      },
+      {
+        "tutor_en": "(Ten minutes later, on the phone.) Front desk, Marc speaking. How can I help?",
+        "tutor_fr": "(Dix minutes plus tard, au téléphone.) Réception, Marc à l'appareil. Je peux vous aider ?",
+        "learner_en": "Sorry to bother you, but the Wi-Fi doesn't work.",
+        "learner_fr": "{Désolé|Désolée} de vous déranger, mais le wifi ne marche pas.",
+        "accepted_en": [
+          "Sorry to bother you, but the Wi-Fi doesn't work.",
+          "The Wi-Fi doesn't work.",
+          "Sorry, the Wi-Fi doesn't work in my room.",
+          "Hi, the Wi-Fi isn't working.",
+          "The Wi-Fi in my room doesn't work."
+        ]
+      },
+      {
+        "tutor_en": "Oh, I'm sorry! Room 206 is free. Can you move there?",
+        "tutor_fr": "Oh, désolé ! La chambre 206 est libre. Vous pouvez y aller ?",
+        "learner_en": "Yes, that's fine. Thank you!",
+        "learner_fr": "Oui, très bien. Merci !",
+        "accepted_en": [
+          "Yes, that's fine. Thank you!",
+          "Yes, that's fine.",
+          "Yes, please. Thank you!",
+          "Yes, thanks!",
+          "Yes, that's great. Thanks!"
+        ]
+      },
+      {
+        "tutor_en": "No problem. Anything else?",
+        "tutor_fr": "Pas de problème. Autre chose ?",
+        "learner_en": "Yes. Is it possible to extend my stay?",
+        "learner_fr": "Oui. Est-ce possible de prolonger mon séjour ?",
+        "accepted_en": [
+          "Yes. Is it possible to extend my stay?",
+          "Is it possible to extend my stay?",
+          "Can I extend my stay?",
+          "Could I stay one more night?",
+          "Can I stay another night?"
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Good evening! Welcome to Hotel Bellamy.",
+        "tutor_fr": "Bonsoir ! Bienvenue à l'hôtel Bellamy.",
+        "hint_fr": "Dis que tu as une réservation à ton nom.",
+        "accepted_en": [
+          "Hi! I have a reservation under {name}.",
+          "I have a reservation under {name}.",
+          "Hello! I have a reservation under {name}.",
+          "Hi, I have a booking under {name}."
+        ]
+      },
+      {
+        "tutor_en": "Let me check. Yes, I see it. Two nights, right?",
+        "tutor_fr": "Je regarde. Oui, je le vois. Deux nuits, c'est bien ça ?",
+        "hint_fr": "Confirme, puis demande si le petit déjeuner est inclus.",
+        "accepted_en": [
+          "Yes, two nights. Is breakfast included?",
+          "Yes. Is breakfast included?",
+          "Is breakfast included?",
+          "That's right. Is breakfast included?",
+          "Yes, two nights. Is the breakfast included?"
+        ]
+      },
+      {
+        "tutor_en": "Unfortunately, no. It's a supplement of twelve dollars.",
+        "tutor_fr": "Malheureusement, non. C'est un supplément de douze dollars.",
+        "hint_fr": "Dis que c'est OK, puis demande l'heure du départ.",
+        "accepted_en": [
+          "That's OK. What time is check-out?",
+          "What time is check-out?",
+          "OK. What time is check-out?",
+          "That's fine. What time is check-out?",
+          "What time is the check-out?"
+        ]
+      },
+      {
+        "tutor_en": "At eleven. Here is your key. Room 204, on the left.",
+        "tutor_fr": "À onze heures. Voici votre clé. Chambre 204, à gauche.",
+        "hint_fr": "Remercie Marc.",
+        "accepted_en": [
+          "Thank you! Good night.",
+          "Thanks! Good night.",
+          "Thank you very much!",
+          "Thanks!",
+          "Thank you!"
+        ]
+      },
+      {
+        "tutor_en": "(Ten minutes later, on the phone.) Front desk, Marc speaking. How can I help?",
+        "tutor_fr": "(Dix minutes plus tard, au téléphone.) Réception, Marc à l'appareil. Je peux vous aider ?",
+        "hint_fr": "Excuse-toi de déranger et dis que le wifi ne marche pas.",
+        "accepted_en": [
+          "Sorry to bother you, but the Wi-Fi doesn't work.",
+          "The Wi-Fi doesn't work.",
+          "Sorry, the Wi-Fi doesn't work in my room.",
+          "Hi, the Wi-Fi isn't working.",
+          "The Wi-Fi in my room doesn't work."
+        ]
+      },
+      {
+        "tutor_en": "Oh, I'm sorry! Room 206 is free. Can you move there?",
+        "tutor_fr": "Oh, désolé ! La chambre 206 est libre. Vous pouvez y aller ?",
+        "hint_fr": "Dis oui et remercie.",
+        "accepted_en": [
+          "Yes, that's fine. Thank you!",
+          "Yes, that's fine.",
+          "Yes, please. Thank you!",
+          "Yes, thanks!",
+          "Yes, that's great. Thanks!"
+        ]
+      },
+      {
+        "tutor_en": "No problem. Anything else?",
+        "tutor_fr": "Pas de problème. Autre chose ?",
+        "hint_fr": "Demande si tu peux prolonger ton séjour.",
+        "accepted_en": [
+          "Yes. Is it possible to extend my stay?",
+          "Is it possible to extend my stay?",
+          "Can I extend my stay?",
+          "Could I stay one more night?",
+          "Can I stay another night?"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "I have a reservation on {name}.",
+      "right": "I have a reservation under {name}.",
+      "explain_fr": "« Au nom de » se dit under. Ni on ni in."
+    },
+    {
+      "wrong": "I have lost my key yesterday.",
+      "right": "I lost my key yesterday.",
+      "explain_fr": "Avec un moment précis (yesterday, at eight), on utilise le passé simple. Have + participe sert quand le problème est là maintenant."
+    },
+    {
+      "wrong": "The breakfast is included?",
+      "right": "Is breakfast included?",
+      "explain_fr": "En anglais, on inverse pour poser la question : Is breakfast... ? Et on met souvent pas de the devant breakfast, lunch ou dinner."
+    },
+    {
+      "wrong": "I want to annul my reservation.",
+      "right": "I want to cancel my reservation.",
+      "explain_fr": "Annuler se dit cancel. Annul n'existe pas dans ce sens."
+    },
+    {
+      "wrong": "I search my key.",
+      "right": "I'm looking for my key.",
+      "explain_fr": "Search veut dire « fouiller » (un sac, un site). Pour chercher quelque chose, dis look for."
+    },
+    {
+      "wrong": "I'm making a trip to Washington.",
+      "right": "I'm taking a trip to Washington.",
+      "explain_fr": "On dit take a trip, pas make a trip. Tu peux aussi dire go on a trip."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I have a reservation on {name}.",
+      "choices_en": [
+        "I have a reservation in {name}.",
+        "I have a reservation at {name}.",
+        "I have a reservation under {name}."
+      ],
+      "answer": 2,
+      "explain_fr": "« Au nom de » se dit under."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai une réservation au nom de Jess.",
+      "choices_en": [
+        "I have a reservation under Jess.",
+        "I have a reservation on Jess.",
+        "I have a reservation at Jess."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I have lost my key yesterday.",
+      "choices_en": [
+        "I have lose my key yesterday.",
+        "I lost my key yesterday.",
+        "I did lost my key yesterday."
+      ],
+      "answer": 1,
+      "explain_fr": "Avec yesterday, on utilise le passé simple : lost."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "The breakfast is included?",
+      "choices_en": [
+        "Is breakfast included?",
+        "Breakfast included is?",
+        "Is the breakfast include?"
+      ],
+      "answer": 0,
+      "explain_fr": "On inverse is et breakfast pour poser la question."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "location",
+      "choices_fr": [
+        "location de voiture",
+        "endroit, emplacement",
+        "locale"
+      ],
+      "answer": 1,
+      "explain_fr": "Location veut dire « endroit ». Pour « louer », dis rent : a car rental."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je veux annuler ma réservation.",
+      "choices_en": [
+        "I want to annul my reservation.",
+        "I want to cancelling my reservation.",
+        "I want to cancel my reservation."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I search my key.",
+      "choices_en": [
+        "I'm looking for my key.",
+        "I'm searching to my key.",
+        "I look my key."
+      ],
+      "answer": 0,
+      "explain_fr": "Pour chercher, on dit look for. Search est pour fouiller."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je pars en voyage à Washington.",
+      "choices_en": [
+        "I'm taking a trip to Washington.",
+        "I'm making a trip to Washington.",
+        "I'm doing a trip to Washington."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "false_friend",
+      "word_en": "chamber",
+      "choices_fr": [
+        "salle, assemblée (pas une chambre d'hôtel)",
+        "chambre d'hôtel",
+        "chambre froide"
+      ],
+      "answer": 0,
+      "explain_fr": "Chamber ne se dit pas pour une chambre d'hôtel. Dis room."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Mon vol est en retard.",
+      "choices_en": [
+        "My flight is retarded.",
+        "My flight is delayed.",
+        "My flight has retard."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "false_friend",
+      "word_en": "journey",
+      "choices_fr": [
+        "une journée",
+        "un journal",
+        "un trajet, un voyage"
+      ],
+      "answer": 2,
+      "explain_fr": "Journey veut dire « trajet ». Pour « journée », dis day."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "We have arrived yesterday at eight.",
+      "choices_en": [
+        "We are arrived yesterday at eight.",
+        "We have arrive yesterday at eight.",
+        "We arrived yesterday at eight."
+      ],
+      "answer": 2,
+      "explain_fr": "Avec yesterday et une heure, on utilise le passé simple : arrived."
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte ton arrivée à l'hôtel à Boston : la réservation, un imprévu et comment tu l'as réglé.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Do you have travel insurance?",
+      "question_fr": "Que demande-t-on ?",
+      "choices_fr": [
+        "Si tu as un billet",
+        "Si tu as une réservation",
+        "Si tu as une assurance voyage"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "There's a weird noise in my room.",
+      "question_fr": "Quel est le problème ?",
+      "choices_fr": [
+        "Un bruit bizarre dans la chambre",
+        "Le wifi ne marche pas",
+        "La chambre est trop froide"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Check-out is at eleven.",
+      "statement_fr": "Le départ est à onze heures.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Jess and {name} took a plane.",
+      "statement_fr": "Jess et {name} ont pris l'avion.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Is breakfast included?"
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "My flight was canceled."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "I've lost my key.",
+      "gap": "lost",
+      "choices_en": [
+        "lose",
+        "lost",
+        "loss"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "r-l",
+      "heard": "right",
+      "other": "light"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : j'ai une réservation au nom de {name}.",
+      "accepted_en": [
+        "I have a reservation under {name}.",
+        "I have a reservation.",
+        "I have a booking under {name}."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Demande si le petit déjeuner est inclus.",
+      "accepted_en": [
+        "Is breakfast included?",
+        "Is the breakfast included?",
+        "Is breakfast included in the price?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Could I have a late check-out?",
+      "text_fr": "Je pourrais partir plus tard ?"
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Le wifi de ta chambre ne marche pas. Tu appelles la réception.",
+      "accepted_en": [
+        "The Wi-Fi doesn't work.",
+        "The Wi-Fi isn't working.",
+        "Sorry to bother you, but the Wi-Fi doesn't work.",
+        "The Wi-Fi in my room doesn't work."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu as perdu ta clé. Tu l'expliques à la réception.",
+      "accepted_en": [
+        "I've lost my key.",
+        "I lost my key.",
+        "I have lost my key.",
+        "Sorry, I've lost my key."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Sorry to bother you, but I need help.",
+      "text_fr": "{Désolé|Désolée} de vous déranger, mais j'ai besoin d'aide."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu veux savoir si tu peux rester une nuit de plus.",
+      "accepted_en": [
+        "Is it possible to extend my stay?",
+        "Can I extend my stay?",
+        "Could I stay one more night?",
+        "Can I stay another night?"
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "reservation",
+          "fr": "réservation"
+        },
+        {
+          "en": "key",
+          "fr": "clé"
+        },
+        {
+          "en": "bill",
+          "fr": "note, facture"
+        },
+        {
+          "en": "floor",
+          "fr": "étage"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "annuler",
+      "choices_en": [
+        "cancel",
+        "delete",
+        "annul"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "location",
+      "choices_fr": [
+        "location de voiture",
+        "endroit, emplacement",
+        "locale"
+      ],
+      "answer": 1,
+      "explain_fr": "Location veut dire « endroit ». Pour « louer », dis rent."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "le petit déjeuner",
+      "choices_en": [
+        "lunch",
+        "breakfast",
+        "dinner"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "left",
+          "fr": "gauche"
+        },
+        {
+          "en": "right",
+          "fr": "droite"
+        },
+        {
+          "en": "west",
+          "fr": "ouest"
+        },
+        {
+          "en": "sky",
+          "fr": "ciel"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "le départ (de l'hôtel)",
+      "choices_en": [
+        "check-out",
+        "check-in",
+        "check-up"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "chamber",
+      "choices_fr": [
+        "chambre d'hôtel",
+        "chambre froide",
+        "salle, assemblée (pas une chambre d'hôtel)"
+      ],
+      "answer": 2,
+      "explain_fr": "Chamber ne se dit pas pour une chambre d'hôtel. Dis room."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "J'ai perdu ma clé.",
+      "answer_en": "I've lost my key."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "On a raté le train.",
+      "answer_en": "We've missed the train."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "I arrived at eight.",
+      "gap": "arrived",
+      "choices_en": [
+        "arrive",
+        "arriving",
+        "arrived"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I have lost my key yesterday.",
+      "choices_en": [
+        "I lost my key yesterday.",
+        "I have lose my key yesterday.",
+        "I losed my key yesterday."
+      ],
+      "answer": 0,
+      "explain_fr": "Avec yesterday, on utilise le passé simple : lost."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I have a reservation on {name}.",
+      "choices_en": [
+        "I have a reservation in {name}.",
+        "I have a reservation under {name}.",
+        "I have a reservation at {name}."
+      ],
+      "answer": 1,
+      "explain_fr": "« Au nom de » se dit under."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "The breakfast is included?",
+      "choices_en": [
+        "Breakfast included is?",
+        "Is the breakfast include?",
+        "Is breakfast included?"
+      ],
+      "answer": 2,
+      "explain_fr": "On inverse is et breakfast pour poser la question."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu as déjà réservé ?",
+      "choices_en": [
+        "Have you booked yet?",
+        "Did you booked yet?",
+        "Are you booked yet?"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "The Wi-Fi hasn't worked since last night.",
+      "gap": "since",
+      "choices_en": [
+        "since",
+        "for",
+        "from"
+      ]
+    }
+  ],
+  "culture_fr": "Aux États-Unis, l'hôtel demande une pièce d'identité et une carte bancaire à l'arrivée, pour une caution. Le prix affiché est souvent sans les taxes. Le petit déjeuner est souvent en supplément, mais le wifi est presque toujours gratuit. Depuis New York, Boston est à environ quatre heures de train ou de bus. Et le bus coûte souvent moins cher.",
+  "tip_ids": [
+    "tip-will-after-when-25",
+    "tip-travel-trip-44",
+    "tip-in-holidays-94",
+    "tip-hostel-booking-199",
+    "tip-train-trip-200",
+    "tip-tourist-spots-203"
+  ],
+  "mission_ids": []
+}

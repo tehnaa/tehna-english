@@ -1,0 +1,1798 @@
+{
+  "number": 22,
+  "level": "A2",
+  "title_fr": "À l'école",
+  "title_en": "At school",
+  "can_do_fr": "Je sais suivre un cours et parler à un prof",
+  "vocab": [
+    "unclear",
+    "mark",
+    "essay",
+    "review",
+    "repeat",
+    "explanation",
+    "attention",
+    "advice",
+    "challenge",
+    "solution",
+    "result",
+    "previous",
+    "original",
+    "assign",
+    "evaluate",
+    "examine",
+    "figure",
+    "matter",
+    "depend",
+    "activity",
+    "list",
+    "process",
+    "approach",
+    "content",
+    "poll",
+    "novel",
+    "poet",
+    "artist",
+    "glance",
+    "deserve",
+    "slowly",
+    "obvious",
+    "lunch",
+    "whatever",
+    "normally",
+    "architecture",
+    "silly",
+    "journalist",
+    "powerful",
+    "intelligence"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Priya",
+        "persona_id": "priya",
+        "voice": "af_bella"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Priya",
+        "en": "Hey {name}! Did you understand the lecture today?",
+        "fr": "Salut {name} ! Tu as compris le cours aujourd'hui ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Not really. The professor spoke fast, and the instructions were unclear.",
+        "fr": "Pas vraiment. La prof parlait vite, et les consignes n'étaient pas claires."
+      },
+      {
+        "speaker": "Priya",
+        "en": "Which part? I can explain it slowly.",
+        "fr": "Quelle partie ? Je peux te l'expliquer lentement."
+      },
+      {
+        "speaker": "{name}",
+        "en": "The essay. When is it due, and how long is it?",
+        "fr": "La dissertation. C'est pour quand, et ça fait combien de mots ?"
+      },
+      {
+        "speaker": "Priya",
+        "en": "It's due next Friday. It's about a novel, and it's about a thousand words.",
+        "fr": "C'est pour vendredi prochain. Ça porte sur un roman, et ça fait environ mille mots."
+      },
+      {
+        "speaker": "{name}",
+        "en": "A thousand words! That's a big challenge in English.",
+        "fr": "Mille mots ! C'est un gros défi en anglais."
+      },
+      {
+        "speaker": "Priya",
+        "en": "Don't worry. You can ask the professor for advice. She has office hours at two.",
+        "fr": "Ne t'inquiète pas. Tu peux demander conseil à la prof. Elle reçoit à deux heures."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Good idea, but I'm nervous. Could you come with me?",
+        "fr": "Bonne idée, mais je stresse. Tu pourrais venir avec moi ?"
+      },
+      {
+        "speaker": "Priya",
+        "en": "Sure! And remember, there are no silly questions.",
+        "fr": "Bien sûr ! Et rappelle-toi : il n'y a pas de question idiote."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Thanks, Priya! Let's have lunch first. I'm starving.",
+        "fr": "Merci, Priya ! Mangeons d'abord. Je meurs de faim."
+      },
+      {
+        "speaker": "Priya",
+        "en": "Deal! Then office hours.",
+        "fr": "Marché conclu ! Ensuite, les heures de bureau."
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Did you understand the lecture today?",
+      "question_fr": "Que demande Priya ?",
+      "choices_fr": [
+        "Tu as compris le cours aujourd'hui ?",
+        "Tu as fini ton devoir ?",
+        "Tu viens au cours demain ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The professor spoke slowly.",
+      "statement_fr": "La prof parlait lentement.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "When is it due?",
+      "question_fr": "Que demande {name} ?",
+      "choices_fr": [
+        "C'est où ?",
+        "C'est pour quand ?",
+        "C'est combien ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The essay is about a novel.",
+      "statement_fr": "La dissertation porte sur un roman.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "There are no silly questions.",
+      "question_fr": "Que dit Priya ?",
+      "choices_fr": [
+        "Il n'y a aucune question.",
+        "Les questions sont difficiles.",
+        "Il n'y a pas de question idiote."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} isn't nervous.",
+      "statement_fr": "{name} n'est pas {stressé|stressée}.",
+      "answer": false
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya asks about the lecture.",
+      "statement_fr": "Priya pose une question sur le cours.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The instructions were clear.",
+      "statement_fr": "Les consignes étaient claires.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I can explain it slowly.",
+      "question_fr": "Que propose Priya ?",
+      "choices_fr": [
+        "Expliquer lentement",
+        "Écrire la dissertation",
+        "Parler à la prof"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The essay is due next Friday.",
+      "statement_fr": "La dissertation est pour vendredi prochain.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The essay is about a poem.",
+      "statement_fr": "La dissertation porte sur un poème.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "How long is it?",
+      "question_fr": "Que veut savoir {name} ?",
+      "choices_fr": [
+        "La date du cours",
+        "La longueur de la dissertation",
+        "Le nom de la prof"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The essay is about a thousand words.",
+      "statement_fr": "La dissertation fait environ mille mots.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya has office hours at two.",
+      "statement_fr": "Priya reçoit à deux heures.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Could you come with me?",
+      "question_fr": "Que demande {name} ?",
+      "choices_fr": [
+        "Si Priya a le temps de manger",
+        "Si Priya a fini la dissertation",
+        "Si Priya peut venir avec {lui|elle}"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "They go to office hours before lunch.",
+      "statement_fr": "Ils vont aux heures de bureau avant de manger.",
+      "answer": false
+    }
+  ],
+  "chunks": [
+    {
+      "en": "Could you explain that again?",
+      "fr": "Tu pourrais réexpliquer ça ?",
+      "note_fr": "Could rend la demande polie. C'est parfait avec un prof."
+    },
+    {
+      "en": "Could you repeat that, please?",
+      "fr": "Tu pourrais répéter, s'il te plaît ?",
+      "note_fr": "Après could, le verbe reste tout seul : repeat, jamais to repeat."
+    },
+    {
+      "en": "When is the assignment due?",
+      "fr": "C'est pour quand, le devoir ?",
+      "note_fr": "Due veut dire « à rendre ». Assignment est un devoir ou un travail à faire."
+    },
+    {
+      "en": "I'm not sure I understand.",
+      "fr": "Je ne suis pas {sûr|sûre} de comprendre.",
+      "note_fr": "Plus doux que I don't understand. Ça passe très bien avec un prof."
+    },
+    {
+      "en": "Could you speak more slowly?",
+      "fr": "Tu pourrais parler plus lentement ?",
+      "note_fr": "Slowly est l'adverbe. On peut aussi dire a little slower."
+    },
+    {
+      "en": "What does this word mean?",
+      "fr": "Que veut dire ce mot ?",
+      "note_fr": "Avec le sujet word, on dit does : What does this word mean?"
+    },
+    {
+      "en": "Do you have office hours?",
+      "fr": "Vous avez des heures de bureau ?",
+      "note_fr": "Les office hours sont les moments où le prof reçoit les étudiants sans rendez-vous."
+    },
+    {
+      "en": "Can I have an extension?",
+      "fr": "Je peux avoir un délai ?",
+      "note_fr": "An extension, c'est un jour ou deux de plus pour rendre un devoir."
+    },
+    {
+      "en": "Will this be on the test?",
+      "fr": "Ça va tomber au contrôle ?",
+      "note_fr": "Une question que tous les étudiants posent, et le prof le sait !"
+    },
+    {
+      "en": "Do you want to study together?",
+      "fr": "Ça te dit de réviser ensemble ?",
+      "note_fr": "Study together est la phrase classique avant un examen."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "Could you explain that again?",
+      "text_fr": "Tu pourrais réexpliquer ça ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Could you repeat that, please?",
+      "choices_fr": [
+        "Tu pourrais répéter, s'il te plaît ?",
+        "Tu peux me l'envoyer, s'il te plaît ?",
+        "Tu peux m'aider, s'il te plaît ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande poliment au prof de réexpliquer.",
+      "accepted_en": [
+        "Could you explain that again?",
+        "Could you explain that again, please?",
+        "Could you explain it again?",
+        "Can you explain that again?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est pour quand, le devoir ?",
+      "choices_en": [
+        "When is the assignment do?",
+        "When is the assignment due?",
+        "What is the assignment due?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "When is the assignment due?",
+      "text_fr": "C'est pour quand, le devoir ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm not sure I understand.",
+      "choices_fr": [
+        "Je ne suis pas {sûr|sûre} d'être là.",
+        "Je ne suis pas {prêt|prête}.",
+        "Je ne suis pas {sûr|sûre} de comprendre."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je ne suis pas {sûr|sûre} de comprendre.",
+      "accepted_en": [
+        "I'm not sure I understand.",
+        "I am not sure I understand.",
+        "I'm not sure I get it."
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Could you repeat that?",
+          "fr": "Tu pourrais répéter ?"
+        },
+        {
+          "en": "Due",
+          "fr": "À rendre"
+        },
+        {
+          "en": "Office hours",
+          "fr": "Heures de bureau"
+        },
+        {
+          "en": "Extension",
+          "fr": "Délai supplémentaire"
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Could you speak more slowly?",
+      "text_fr": "Tu pourrais parler plus lentement ?"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu pourrais parler plus lentement ?",
+      "choices_en": [
+        "Could you speak more slowly?",
+        "Could you speak more slow?",
+        "Could you speaking more slowly?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What does this word mean?",
+      "choices_fr": [
+        "Comment on écrit ce mot ?",
+        "Que veut dire ce mot ?",
+        "Où est ce mot ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande ce que ce mot veut dire.",
+      "accepted_en": [
+        "What does this word mean?",
+        "What does that word mean?",
+        "What does this mean?"
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Do you have office hours?",
+      "text_fr": "Vous avez des heures de bureau ?"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Vous avez des heures de bureau ?",
+      "choices_en": [
+        "Do you have offices hour?",
+        "Have you office hours?",
+        "Do you have office hours?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Can I have an extension?",
+      "choices_fr": [
+        "Je peux avoir un délai ?",
+        "Je peux avoir une copie ?",
+        "Je peux avoir une note ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande un délai pour ta dissertation.",
+      "accepted_en": [
+        "Can I have an extension?",
+        "Could I have an extension?",
+        "Can I get an extension?"
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Will this be on the test?",
+      "choices_fr": [
+        "C'est où, le contrôle ?",
+        "Ça va tomber au contrôle ?",
+        "Le contrôle est fini ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande à Priya si vous révisez ensemble.",
+      "accepted_en": [
+        "Do you want to study together?",
+        "Do you wanna study together?",
+        "Want to study together?",
+        "Should we study together?"
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Will this be on the test?",
+          "fr": "Ça va tomber au contrôle ?"
+        },
+        {
+          "en": "I'm not sure I understand.",
+          "fr": "Je ne suis pas {sûr|sûre} de comprendre."
+        },
+        {
+          "en": "What does this word mean?",
+          "fr": "Que veut dire ce mot ?"
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Do you want to study together?",
+      "text_fr": "Ça te dit de réviser ensemble ?"
+    }
+  ],
+  "pattern": {
+    "title_fr": "Demander poliment avec « Could you... ? »",
+    "explain_fr": "Pour demander poliment, dis Could you + le verbe tout seul : Could you repeat that? Pour une date ou un détail du cours, pose la question directe : When is it due?",
+    "examples": [
+      {
+        "en": "Could you repeat that, please?",
+        "fr": "Tu pourrais répéter, s'il te plaît ?"
+      },
+      {
+        "en": "Could you explain the topic again?",
+        "fr": "Tu pourrais réexpliquer le sujet ?"
+      },
+      {
+        "en": "Could you speak more slowly?",
+        "fr": "Tu pourrais parler plus lentement ?"
+      },
+      {
+        "en": "Could you send me the reading list?",
+        "fr": "Tu pourrais m'envoyer la liste de lectures ?"
+      },
+      {
+        "en": "Could you come with me?",
+        "fr": "Tu pourrais venir avec moi ?"
+      },
+      {
+        "en": "When is the essay due?",
+        "fr": "C'est pour quand, la dissertation ?"
+      },
+      {
+        "en": "When does the class start?",
+        "fr": "À quelle heure commence le cours ?"
+      },
+      {
+        "en": "Where is room 204?",
+        "fr": "Où est la salle 204 ?"
+      },
+      {
+        "en": "It depends on the professor.",
+        "fr": "Ça dépend du prof."
+      },
+      {
+        "en": "Let's figure it out together.",
+        "fr": "On va trouver ça ensemble."
+      },
+      {
+        "en": "It doesn't matter if you make mistakes.",
+        "fr": "Ce n'est pas grave si tu fais des erreurs."
+      },
+      {
+        "en": "Please pay attention to the instructions.",
+        "fr": "Fais attention aux consignes."
+      },
+      {
+        "en": "Could you go over the previous lesson with me?",
+        "fr": "Tu pourrais revoir la leçon précédente avec moi ?"
+      },
+      {
+        "en": "Could you take a quick glance at my essay?",
+        "fr": "Tu pourrais jeter un coup d'œil à ma dissertation ?"
+      },
+      {
+        "en": "Could you help me find a solution?",
+        "fr": "Tu pourrais m'aider à trouver une solution ?"
+      },
+      {
+        "en": "Whatever topic you choose is fine.",
+        "fr": "Peu importe le sujet que tu choisis, ça va."
+      },
+      {
+        "en": "Normally, the class starts at nine.",
+        "fr": "D'habitude, le cours commence à neuf heures."
+      },
+      {
+        "en": "It was a powerful novel, but a little sad.",
+        "fr": "C'était un roman puissant, mais un peu triste."
+      },
+      {
+        "en": "What's your approach to writing an essay?",
+        "fr": "Quelle est ta méthode pour écrire une dissertation ?"
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Tu pourrais répéter ?",
+      "answer_en": "Could you repeat that?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Could you explain that again?",
+      "gap": "Could",
+      "choices_en": [
+        "Do",
+        "Are",
+        "Could"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande poliment à Priya de répéter.",
+      "accepted_en": [
+        "Could you repeat that?",
+        "Could you repeat that, please?",
+        "Could you say that again?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu pourrais m'aider avec la dissertation ?",
+      "choices_en": [
+        "Could you help me with the essay?",
+        "Could you to help me with the essay?",
+        "Could you helping me with the essay?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Could you to repeat that?",
+      "choices_en": [
+        "Could you repeating that?",
+        "Could you repeat that?",
+        "Could you repeats that?"
+      ],
+      "answer": 1,
+      "explain_fr": "Après could, le verbe reste tout seul, sans to : Could you repeat that?"
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "C'est pour quand, la dissertation ?",
+      "answer_en": "When is the essay due?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "When is the assignment due?",
+      "gap": "due",
+      "choices_en": [
+        "do",
+        "done",
+        "due"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande à Priya quand est le contrôle.",
+      "accepted_en": [
+        "When is the test?",
+        "When's the test?",
+        "When is the midterm?",
+        "When is the exam?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu pourrais parler plus lentement ?",
+      "choices_en": [
+        "Could you speak more slowly?",
+        "Could you speak more slow?",
+        "Could you speaking more slowly?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Could you explain me that?",
+      "choices_en": [
+        "Could you explain to that me?",
+        "Could you explain that to me?",
+        "Could you me explain that?"
+      ],
+      "answer": 1,
+      "explain_fr": "Explain se construit ainsi : explain + la chose + to + la personne."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Tu pourrais m'envoyer la liste ?",
+      "answer_en": "Could you send me the list?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Could you send me the reading list?",
+      "gap": "send",
+      "choices_en": [
+        "sent",
+        "sending",
+        "send"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande à Priya si elle peut venir avec toi.",
+      "accepted_en": [
+        "Could you come with me?",
+        "Can you come with me?",
+        "Could you come with me, please?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ça dépend du prof.",
+      "choices_en": [
+        "It depends on the professor.",
+        "It depends of the professor.",
+        "It depend on the professor."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "It depends of the topic.",
+      "choices_en": [
+        "It depends from the topic.",
+        "It depends on the topic.",
+        "It depends at the topic."
+      ],
+      "answer": 1,
+      "explain_fr": "Depend va toujours avec on : it depends on the topic."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je ne suis pas {sûr|sûre} de comprendre l'exercice.",
+      "answer_en": "I'm not sure I understand the exercise."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I'm not sure I understand.",
+      "gap": "sure",
+      "choices_en": [
+        "so",
+        "sorry",
+        "sure"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis poliment que tu n'as pas bien compris.",
+      "accepted_en": [
+        "Sorry, I didn't understand.",
+        "I'm not sure I understand.",
+        "Sorry, I don't understand.",
+        "Sorry, I didn't get that."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu pourrais me prêter ton stylo ?",
+      "choices_en": [
+        "Could you lend me your pen?",
+        "Could you borrow me your pen?",
+        "Could you lend to me your pen?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "À quelle heure commence le cours ?",
+      "answer_en": "When does the class start?"
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "When the class starts?",
+      "choices_en": [
+        "When the class does start?",
+        "When does the class start?",
+        "When start the class?"
+      ],
+      "answer": 1,
+      "explain_fr": "Dans une question avec when, on met does avant le sujet : When does the class start?"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande où se trouve la salle 204.",
+      "accepted_en": [
+        "Where is room 204?",
+        "Where's room 204?",
+        "Could you tell me where room 204 is?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu pourrais répéter le numéro de la salle ?",
+      "choices_en": [
+        "Could you repeat the number room?",
+        "Could you repeating the room number?",
+        "Could you repeat the room number?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Could you speak more slowly?",
+      "gap": "slowly",
+      "choices_en": [
+        "slowly",
+        "slow",
+        "slower"
+      ]
+    }
+  ],
+  "sound": {
+    "contrast_id": "dh-d",
+    "tip_fr": "Le th de the, this, that et they est « voisé » : la langue touche le bout des dents du haut et la gorge vibre. Ce n'est pas un d, où la langue serait derrière les dents. Entraîne-toi avec they et day : ils ne se disent pas pareil.",
+    "words": [
+      "the",
+      "this",
+      "that",
+      "they",
+      "then",
+      "there",
+      "another",
+      "together"
+    ],
+    "sentences": [
+      "This is the other class.",
+      "They asked the teacher together.",
+      "Then she explained that again.",
+      "There are another three weeks of the term.",
+      "My brother and I study together.",
+      "Then the artist explained the process.",
+      "That journalist writes about architecture."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "Could you repeat that?",
+      "natural": "Couldja repeat that?",
+      "tip_fr": "Could you se colle en « couldja », presque en un seul mot."
+    },
+    {
+      "careful": "What do you mean?",
+      "natural": "Whaddaya mean?",
+      "tip_fr": "What do you devient « whaddaya » à l'oral."
+    },
+    {
+      "careful": "I don't know.",
+      "natural": "I dunno.",
+      "tip_fr": "I don't know se réduit à « I dunno ». Tu l'entendras tout le temps dans les couloirs."
+    },
+    {
+      "careful": "Did you do the reading?",
+      "natural": "Didja do the reading?",
+      "tip_fr": "Did you se prononce « didja »."
+    },
+    {
+      "careful": "Let me see.",
+      "natural": "Lemme see.",
+      "tip_fr": "Let me se colle en « lemme »."
+    },
+    {
+      "careful": "I'm going to ask the professor.",
+      "natural": "I'm gonna ask the professor.",
+      "tip_fr": "Going to devient « gonna » quand on parle vite."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Tu n'as pas compris ce que le prof vient de dire. Demande-lui de répéter.",
+      "accepted_en": [
+        "Could you repeat that, please?",
+        "Sorry, could you repeat that?",
+        "Could you say that again, please?",
+        "Sorry, I didn't catch that. Could you repeat it?"
+      ]
+    },
+    {
+      "prompt_fr": "Le prof parle trop vite. Demande-lui de parler plus lentement.",
+      "accepted_en": [
+        "Could you speak more slowly, please?",
+        "Could you speak a little slower?",
+        "Sorry, could you speak more slowly?",
+        "Could you slow down, please?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir pour quand est le devoir.",
+      "accepted_en": [
+        "When is the assignment due?",
+        "When is it due?",
+        "When's the assignment due?",
+        "Could you tell me when it's due?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu ne connais pas un mot dans le texte. Demande à Priya ce qu'il veut dire.",
+      "accepted_en": [
+        "What does this word mean?",
+        "What does that word mean?",
+        "Do you know what this word means?",
+        "What does this mean?"
+      ]
+    },
+    {
+      "prompt_fr": "Le prof te demande : « Do you have any questions? » Tout est clair pour toi.",
+      "accepted_en": [
+        "No, it's clear. Thank you!",
+        "No, thank you. It's clear.",
+        "No, I understand. Thanks!",
+        "No questions. Thank you!"
+      ]
+    },
+    {
+      "prompt_fr": "Tu as besoin de plus de temps pour ta dissertation. Demande un délai.",
+      "accepted_en": [
+        "Can I have an extension, please?",
+        "Could I have an extension?",
+        "Can I have more time, please?",
+        "Can I get an extension?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir si le prof reçoit les étudiants cette semaine.",
+      "accepted_en": [
+        "Do you have office hours this week?",
+        "Do you have office hours?",
+        "When are your office hours?",
+        "Are you free this week?"
+      ]
+    },
+    {
+      "prompt_fr": "Priya te dit : « Do you want to study together tonight? » Tu es d'accord.",
+      "accepted_en": [
+        "Sure! What time?",
+        "Yes, sure! Let's study together.",
+        "Sure, sounds great!",
+        "Yes, good idea! What time?"
+      ]
+    },
+    {
+      "prompt_fr": "Priya dit : « Our group activity is tomorrow. » Tu l'avais oublié.",
+      "accepted_en": [
+        "Oh no, I forgot! Thanks for telling me.",
+        "Oh no, I forgot!",
+        "Really? I forgot! Thanks!",
+        "Oh no! Thanks for telling me."
+      ]
+    },
+    {
+      "prompt_fr": "Le prof dit : « Your mark is eighty-five percent. » Tu es très {content|contente}.",
+      "accepted_en": [
+        "Thank you! I'm really happy.",
+        "Wow, thank you! I'm very happy.",
+        "Thank you so much!",
+        "Really? That's great! Thank you!"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir si ça va être dans le contrôle.",
+      "accepted_en": [
+        "Will this be on the test?",
+        "Is this going to be on the test?",
+        "Is this on the test?",
+        "Will it be on the test?"
+      ]
+    },
+    {
+      "prompt_fr": "Le prof t'a bien expliqué le sujet. Remercie-le.",
+      "accepted_en": [
+        "Thank you for your help.",
+        "Thanks for the explanation.",
+        "Thank you for the explanation.",
+        "Thanks for your help!"
+      ]
+    }
+  ],
+  "dictation": [
+    "Could you explain that again?",
+    "When is the essay due?",
+    "Please pay attention to the instructions.",
+    "Could you speak more slowly, please?",
+    "We examine a poem by an American poet today.",
+    "I have office hours on Wednesday afternoon.",
+    "The group activity is on Thursday morning.",
+    "My mark depends on the essay and the final test.",
+    "It's obvious to Priya, but not to me.",
+    "Let's study together before lunch.",
+    "A journalist visited our class this week.",
+    "Thanks for your advice and your explanation."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "priya",
+      "text_en": "Hi {name}, it's Priya. The professor changed the schedule. The essay is now due on Monday, not Friday. That's good news! She also made a class poll about the group activity, so please vote. Do you want to work on the essay together this weekend? Tell me when you're free.",
+      "text_fr": "Salut {name}, c'est Priya. La prof a changé le calendrier. La dissertation est maintenant pour lundi, pas vendredi. C'est une bonne nouvelle ! Elle a aussi lancé un sondage de classe sur l'activité de groupe, alors vote. Tu veux travailler la dissertation ensemble ce week-end ? Dis-moi quand tu es libre.",
+      "expected_keywords": [
+        "free",
+        "weekend",
+        "Saturday",
+        "Sunday",
+        "yes",
+        "afternoon",
+        "morning",
+        "together"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}, it's Jess. I have a big test tomorrow, and I don't understand the review sheet. The questions about artificial intelligence are so hard! I'm so stressed! Could you help me for an hour tonight? I can make pasta. What do you say?",
+      "text_fr": "Salut {name}, c'est Jess. J'ai un gros contrôle demain, et je ne comprends pas la fiche de révision. Les questions sur l'intelligence artificielle sont hyper difficiles ! Je suis stressée ! Tu pourrais m'aider une heure ce soir ? Je peux faire des pâtes. Tu en dis quoi ?",
+      "expected_keywords": [
+        "help",
+        "yes",
+        "sure",
+        "course",
+        "sorry",
+        "pasta",
+        "hour",
+        "happy"
+      ]
+    },
+    {
+      "persona_id": "priya",
+      "text_en": "{name}, I saw your mark! Eighty-five percent for your first essay in English! That's a great result, and you deserve it. Were you surprised? Tell me how you feel!",
+      "text_fr": "{name}, j'ai vu ta note ! Quatre-vingt-cinq pour cent pour ta première dissertation en anglais ! C'est un super résultat, et tu le mérites. Tu as été {surpris|surprise} ? Dis-moi comment tu te sens !",
+      "expected_keywords": [
+        "happy",
+        "proud",
+        "surprised",
+        "great",
+        "excited",
+        "good",
+        "yes",
+        "thanks"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "email",
+    "text_en": "Hello everyone, here is an update for next week. The review class is on Tuesday at ten, in room 204. Please bring your notes and your questions. The test covers the content of the previous three lectures. The essay about the novel is due on Friday at noon. Send it online, as a PDF. Your mark depends on three things. I evaluate your ideas, your organization and your language. An original idea is good, but a clear one is better. A short and clear essay is better than a long and unclear one. On Thursday, I'll assign the reading list for the next course. If you need advice, come to my office hours on Wednesday, from two to four. Please don't wait until the last day! Professor Chen",
+    "text_fr": "Bonjour à tous, voici les nouvelles pour la semaine prochaine. Le cours de révision est mardi à dix heures, en salle 204. Apportez vos notes et vos questions. Le contrôle porte sur le contenu des trois derniers cours. La dissertation sur le roman est à rendre vendredi à midi. Envoyez-la en ligne, au format PDF. Votre note dépend de trois choses. J'évalue vos idées, votre organisation et votre langue. Une idée originale, c'est bien, mais une idée claire, c'est mieux. Une dissertation courte et claire vaut mieux qu'une longue et confuse. Jeudi, je donnerai la liste de lectures du prochain cours. Si vous avez besoin de conseils, venez à mes heures de bureau mercredi, de deux à quatre heures. N'attendez pas le dernier jour, s'il vous plaît ! Professeure Chen",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Quand a lieu le cours de révision ?",
+        "choices_en": [
+          "On Friday.",
+          "On Tuesday.",
+          "On Wednesday."
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The essay is due on Friday at noon.",
+        "statement_fr": "La dissertation est à rendre vendredi à midi.",
+        "answer": true
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "Send it online, as a PDF.",
+        "question_fr": "Comment envoyer la dissertation ?",
+        "choices_fr": [
+          "Sur papier, en main propre",
+          "Par la poste",
+          "En ligne, en PDF"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "A long essay is always better.",
+        "statement_fr": "Une longue dissertation est toujours mieux.",
+        "answer": false
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Quand sont les heures de bureau ?",
+        "choices_en": [
+          "On Wednesday, from two to four.",
+          "On Tuesday, at ten.",
+          "On Friday, at noon."
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "Your mark depends on three things.",
+        "question_fr": "De quoi dépend la note ?",
+        "choices_fr": [
+          "D'un seul examen",
+          "De trois critères",
+          "De la présence en classe"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Demande à la prof de répéter.",
+        "accepted_en": [
+          "Could you repeat that, please?",
+          "Sorry, could you repeat that?",
+          "Could you say that again, please?"
+        ]
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "Please don't wait until the last day!",
+        "text_fr": "N'attendez pas le dernier jour, s'il vous plaît !"
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "priya",
+    "scenario_en": "You are Priya, a friendly student at a university in New York. You play Professor Chen during office hours so that {name} can practice talking to a teacher. Stay in the role of the professor. Be kind. Speak clearly in short sentences. {name} is confused about {his|her} essay on a novel. The essay is due on Friday at noon, it is about a thousand words, and {he|she} can have one extra day if {he|she} asks.",
+    "tutor_goal_en": "Help {name} practice polite requests with Could you. {He|She} should say the instructions are unclear, ask you to explain again, ask you to repeat, ask when the essay is due, and ask for an extension. If {he|she} makes a mistake, repeat the sentence correctly and kindly.",
+    "learner_goal_fr": "Tu vas voir la prof pendant ses heures de bureau : tu expliques que les consignes ne sont pas claires, tu demandes de répéter, tu demandes la date et tu demandes un délai. Sois {poli|polie} !",
+    "success_criteria": [
+      "{name} said the instructions were unclear and asked for an explanation",
+      "{name} asked the professor to repeat with Could you",
+      "{name} asked when the essay is due",
+      "{name} asked for an extension politely",
+      "{name} thanked the professor"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hello, {name}! Come in. How can I help you?",
+        "tutor_fr": "Bonjour, {name} ! Entrez. Comment puis-je vous aider ?",
+        "learner_en": "Hi, Professor. I have a question about the essay.",
+        "learner_fr": "Bonjour, professeure. J'ai une question sur la dissertation.",
+        "accepted_en": [
+          "Hi, Professor. I have a question about the essay.",
+          "Hello! I have a question about the essay.",
+          "I have a question about the essay.",
+          "Hi! Can I ask a question about the essay?",
+          "Hello, Professor. I have a question about the assignment."
+        ]
+      },
+      {
+        "tutor_en": "Of course. What's the problem?",
+        "tutor_fr": "Bien sûr. Quel est le problème ?",
+        "learner_en": "The instructions are unclear. Could you explain the topic again?",
+        "learner_fr": "Les consignes ne sont pas claires. Vous pourriez réexpliquer le sujet ?",
+        "accepted_en": [
+          "The instructions are unclear. Could you explain the topic again?",
+          "Could you explain the topic again, please?",
+          "I'm not sure I understand the topic. Could you explain it again?",
+          "Could you explain the essay again?",
+          "The topic is unclear. Could you explain it again?"
+        ]
+      },
+      {
+        "tutor_en": "Sure. Choose a novel from the list, and write about the main character, in about a thousand words.",
+        "tutor_fr": "Bien sûr. Choisissez un roman dans la liste et écrivez sur le personnage principal, en environ mille mots.",
+        "learner_en": "Sorry, could you repeat that, please?",
+        "learner_fr": "Pardon, vous pourriez répéter, s'il vous plaît ?",
+        "accepted_en": [
+          "Sorry, could you repeat that, please?",
+          "Could you repeat that, please?",
+          "Could you speak more slowly, please?",
+          "Sorry, could you say that again?",
+          "Could you repeat that?"
+        ]
+      },
+      {
+        "tutor_en": "No problem. A novel from the list. The main character. A thousand words.",
+        "tutor_fr": "Pas de souci. Un roman de la liste. Le personnage principal. Mille mots.",
+        "learner_en": "Thank you. When is the essay due?",
+        "learner_fr": "Merci. C'est pour quand, la dissertation ?",
+        "accepted_en": [
+          "Thank you. When is the essay due?",
+          "Thanks. When is it due?",
+          "OK, thank you. When is the essay due?",
+          "When is the essay due?",
+          "Great. When is it due?"
+        ]
+      },
+      {
+        "tutor_en": "It's due on Friday at noon. You send it online.",
+        "tutor_fr": "C'est pour vendredi à midi. Vous l'envoyez en ligne.",
+        "learner_en": "English is not my first language. Can I have an extension?",
+        "learner_fr": "L'anglais n'est pas ma langue maternelle. Je peux avoir un délai ?",
+        "accepted_en": [
+          "English is not my first language. Can I have an extension?",
+          "Can I have an extension, please?",
+          "Could I have an extension?",
+          "I need more time. Can I have an extension?",
+          "Can I get an extension, please?"
+        ]
+      },
+      {
+        "tutor_en": "Hmm. I can give you one extra day. Is that enough?",
+        "tutor_fr": "Hmm. Je peux vous donner un jour de plus. Ça suffit ?",
+        "learner_en": "Yes, that's perfect. Thank you very much!",
+        "learner_fr": "Oui, c'est parfait. Merci beaucoup !",
+        "accepted_en": [
+          "Yes, that's perfect. Thank you very much!",
+          "Yes, that's great. Thank you!",
+          "That's perfect. Thanks!",
+          "Yes, thank you very much!",
+          "That's great. Thank you so much!"
+        ]
+      },
+      {
+        "tutor_en": "You're welcome. Any other questions?",
+        "tutor_fr": "Je vous en prie. D'autres questions ?",
+        "learner_en": "No, it's clear now. Thanks for your help!",
+        "learner_fr": "Non, c'est clair maintenant. Merci de votre aide !",
+        "accepted_en": [
+          "No, it's clear now. Thanks for your help!",
+          "No, thank you. It's clear now.",
+          "No, that's all. Thanks for your help!",
+          "No, everything is clear. Thank you!",
+          "No, I understand now. Thanks!"
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hello, {name}! Come in. How can I help you?",
+        "tutor_fr": "Bonjour, {name} ! Entrez. Comment puis-je vous aider ?",
+        "hint_fr": "Dis bonjour et dis que tu as une question sur la dissertation.",
+        "accepted_en": [
+          "Hi, Professor. I have a question about the essay.",
+          "Hello! I have a question about the essay.",
+          "I have a question about the essay.",
+          "Hi! Can I ask a question about the essay?",
+          "Hello, Professor. I have a question about the assignment."
+        ]
+      },
+      {
+        "tutor_en": "Of course. What's the problem?",
+        "tutor_fr": "Bien sûr. Quel est le problème ?",
+        "hint_fr": "Dis que les consignes ne sont pas claires et demande de réexpliquer.",
+        "accepted_en": [
+          "The instructions are unclear. Could you explain the topic again?",
+          "Could you explain the topic again, please?",
+          "I'm not sure I understand the topic. Could you explain it again?",
+          "Could you explain the essay again?",
+          "The topic is unclear. Could you explain it again?"
+        ]
+      },
+      {
+        "tutor_en": "Sure. Choose a novel from the list, and write about the main character, in about a thousand words.",
+        "tutor_fr": "Bien sûr. Choisissez un roman dans la liste et écrivez sur le personnage principal, en environ mille mots.",
+        "hint_fr": "La prof parle vite. Demande-lui de répéter, poliment.",
+        "accepted_en": [
+          "Sorry, could you repeat that, please?",
+          "Could you repeat that, please?",
+          "Could you speak more slowly, please?",
+          "Sorry, could you say that again?",
+          "Could you repeat that?"
+        ]
+      },
+      {
+        "tutor_en": "No problem. A novel from the list. The main character. A thousand words.",
+        "tutor_fr": "Pas de souci. Un roman de la liste. Le personnage principal. Mille mots.",
+        "hint_fr": "Remercie, puis demande pour quand est la dissertation.",
+        "accepted_en": [
+          "Thank you. When is the essay due?",
+          "Thanks. When is it due?",
+          "OK, thank you. When is the essay due?",
+          "When is the essay due?",
+          "Great. When is it due?"
+        ]
+      },
+      {
+        "tutor_en": "It's due on Friday at noon. You send it online.",
+        "tutor_fr": "C'est pour vendredi à midi. Vous l'envoyez en ligne.",
+        "hint_fr": "Explique que l'anglais n'est pas ta langue maternelle et demande un délai.",
+        "accepted_en": [
+          "English is not my first language. Can I have an extension?",
+          "Can I have an extension, please?",
+          "Could I have an extension?",
+          "I need more time. Can I have an extension?",
+          "Can I get an extension, please?"
+        ]
+      },
+      {
+        "tutor_en": "Hmm. I can give you one extra day. Is that enough?",
+        "tutor_fr": "Hmm. Je peux vous donner un jour de plus. Ça suffit ?",
+        "hint_fr": "Dis que c'est parfait et remercie beaucoup.",
+        "accepted_en": [
+          "Yes, that's perfect. Thank you very much!",
+          "Yes, that's great. Thank you!",
+          "That's perfect. Thanks!",
+          "Yes, thank you very much!",
+          "That's great. Thank you so much!"
+        ]
+      },
+      {
+        "tutor_en": "You're welcome. Any other questions?",
+        "tutor_fr": "Je vous en prie. D'autres questions ?",
+        "hint_fr": "Dis que c'est clair et remercie pour l'aide.",
+        "accepted_en": [
+          "No, it's clear now. Thanks for your help!",
+          "No, thank you. It's clear now.",
+          "No, that's all. Thanks for your help!",
+          "No, everything is clear. Thank you!",
+          "No, I understand now. Thanks!"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "Could you explain me that?",
+      "right": "Could you explain that to me?",
+      "explain_fr": "En français, on dit « m'expliquer ça ». En anglais, il faut to : explain that to me."
+    },
+    {
+      "wrong": "I have a lot of homeworks.",
+      "right": "I have a lot of homework.",
+      "explain_fr": "Homework ne prend jamais de s. On dit aussi some homework, jamais a homework."
+    },
+    {
+      "wrong": "I passed an exam yesterday.",
+      "right": "I took an exam yesterday.",
+      "explain_fr": "Pass veut dire « réussir ». Pour « passer un examen », on dit take an exam."
+    },
+    {
+      "wrong": "She gave me some advices.",
+      "right": "She gave me some advice.",
+      "explain_fr": "Advice n'a pas de pluriel. Pour en compter un, on dit a piece of advice."
+    },
+    {
+      "wrong": "I assisted the class this morning.",
+      "right": "I attended the class this morning.",
+      "explain_fr": "Assist veut dire « aider ». Pour « assister à un cours », on dit attend."
+    },
+    {
+      "wrong": "Where is the librairie?",
+      "right": "Where is the library?",
+      "explain_fr": "Library veut dire « bibliothèque ». Pour une librairie, on dit bookstore."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Could you explain me that?",
+      "choices_en": [
+        "Could you explain to me that?",
+        "Could you me explain that?",
+        "Could you explain that to me?"
+      ],
+      "answer": 2,
+      "explain_fr": "Explain se construit avec to : explain that to me."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai beaucoup de devoirs.",
+      "choices_en": [
+        "I have a lot of homework.",
+        "I have a lot of homeworks.",
+        "I have many homeworks."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "false_friend",
+      "word_en": "attend",
+      "choices_fr": [
+        "attendre",
+        "assister à",
+        "aider"
+      ],
+      "answer": 1,
+      "explain_fr": "Attend veut dire « assister à » : I attended the lecture. Pour « attendre », on dit wait."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "She gave me some advices.",
+      "choices_en": [
+        "She gave me some advises.",
+        "She gave me an advices.",
+        "She gave me some advice."
+      ],
+      "answer": 2,
+      "explain_fr": "Advice ne prend pas de s. C'est un mot qu'on ne compte pas."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai passé un examen hier.",
+      "choices_en": [
+        "I took an exam yesterday.",
+        "I passed an exam yesterday.",
+        "I past an exam yesterday."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "false_friend",
+      "word_en": "lecture",
+      "choices_fr": [
+        "une lecture",
+        "un cours magistral",
+        "un livre"
+      ],
+      "answer": 1,
+      "explain_fr": "Lecture veut dire « cours magistral » à l'université. Pour la lecture d'un livre, on dit reading."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I passed an exam yesterday.",
+      "choices_en": [
+        "I did pass an exam yesterday.",
+        "I passed to an exam yesterday.",
+        "I took an exam yesterday."
+      ],
+      "answer": 2,
+      "explain_fr": "To pass an exam veut dire « réussir ». Pour le passer, on dit take."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "library",
+      "choices_fr": [
+        "une bibliothèque",
+        "une librairie",
+        "un livre"
+      ],
+      "answer": 0,
+      "explain_fr": "Library veut dire « bibliothèque ». Une librairie se dit bookstore."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis {allé|allée} au cours ce matin.",
+      "choices_en": [
+        "I assisted the class this morning.",
+        "I attended the class this morning.",
+        "I attended to the class this morning."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Elle m'a donné un conseil.",
+      "choices_en": [
+        "She gave me an advice.",
+        "She gave me some advices.",
+        "She gave me some advice."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I assisted the class this morning.",
+      "choices_en": [
+        "I attended the class this morning.",
+        "I attended to the class this morning.",
+        "I helped the class this morning."
+      ],
+      "answer": 0,
+      "explain_fr": "Pour « assister à », on dit attend, sans to après."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "assignment",
+      "choices_fr": [
+        "une assignation",
+        "un devoir",
+        "une mission secrète"
+      ],
+      "answer": 1,
+      "explain_fr": "Assignment veut dire « devoir » ou « travail à rendre ». Ce n'est pas une assignation en justice."
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte ta journée de cours : ce que tu n'as pas compris, ce que Priya t'a expliqué et ce que tu as demandé à la prof.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ],
+    "sentences": [
+      "I didn't understand the lecture.",
+      "The instructions for the essay were unclear.",
+      "Priya explained the essay to me slowly.",
+      "The essay is about a novel, and it's due on Friday.",
+      "I asked the professor for advice and for an extension.",
+      "She gave me one extra day, so I'm happy."
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Could you repeat that, please?",
+      "choices_fr": [
+        "Tu pourrais m'aider, s'il te plaît ?",
+        "Tu pourrais venir, s'il te plaît ?",
+        "Tu pourrais répéter, s'il te plaît ?"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "When is the assignment due?",
+      "question_fr": "Que demande-t-on ?",
+      "choices_fr": [
+        "C'est pour quand, le devoir ?",
+        "Le devoir est facile ?",
+        "Où est le devoir ?"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "The professor has office hours at two.",
+      "statement_fr": "La prof reçoit à deux heures.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "The essay is about a poem.",
+      "statement_fr": "La dissertation porte sur un poème.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Could you explain that again?"
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "When is the essay due?"
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "Could you speak more slowly?",
+      "gap": "more",
+      "choices_en": [
+        "most",
+        "more",
+        "much"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "dh-d",
+      "heard": "they",
+      "other": "day"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Demande poliment à quelqu'un de répéter.",
+      "accepted_en": [
+        "Could you repeat that, please?",
+        "Could you repeat that?",
+        "Could you say that again, please?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Could you speak more slowly?",
+      "text_fr": "Tu pourrais parler plus lentement ?"
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu veux savoir pour quand est la dissertation.",
+      "accepted_en": [
+        "When is the essay due?",
+        "When is it due?",
+        "Could you tell me when the essay is due?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu as besoin de plus de temps. Demande un délai au prof.",
+      "accepted_en": [
+        "Can I have an extension, please?",
+        "Could I have an extension?",
+        "Can I have more time, please?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu ne comprends pas un mot. Demande ce qu'il veut dire.",
+      "accepted_en": [
+        "What does this word mean?",
+        "What does that word mean?",
+        "What does this mean?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Au café, Marc te demande : « What can I get you? » Tu veux un thé.",
+      "accepted_en": [
+        "Can I get a tea, please?",
+        "A tea, please.",
+        "I'd like a tea, please."
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "essay",
+          "fr": "dissertation"
+        },
+        {
+          "en": "mark",
+          "fr": "note"
+        },
+        {
+          "en": "advice",
+          "fr": "conseil"
+        },
+        {
+          "en": "lecture",
+          "fr": "cours magistral"
+        },
+        {
+          "en": "library",
+          "fr": "bibliothèque"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "un devoir",
+      "choices_en": [
+        "an assignation",
+        "a devoir",
+        "an assignment"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "attend",
+      "choices_fr": [
+        "assister à",
+        "attendre",
+        "aider"
+      ],
+      "answer": 0,
+      "explain_fr": "Attend veut dire « assister à » : I attended the lecture. Pour « attendre », on dit wait."
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Could you repeat that?",
+          "fr": "Tu pourrais répéter ?"
+        },
+        {
+          "en": "Office hours",
+          "fr": "Heures de bureau"
+        },
+        {
+          "en": "Extension",
+          "fr": "Délai supplémentaire"
+        },
+        {
+          "en": "Due",
+          "fr": "À rendre"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "une bibliothèque",
+      "choices_en": [
+        "a librairie",
+        "a library",
+        "a bookstore"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "library",
+      "choices_fr": [
+        "une librairie",
+        "un livre",
+        "une bibliothèque"
+      ],
+      "answer": 2,
+      "explain_fr": "Library veut dire « bibliothèque ». Une librairie se dit bookstore."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "un conseil",
+      "choices_en": [
+        "a piece of advice",
+        "an advices",
+        "a advice"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "lentement",
+      "choices_en": [
+        "slow",
+        "slowly",
+        "fastly"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Tu pourrais répéter ?",
+      "answer_en": "Could you repeat that?"
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "C'est pour quand, la dissertation ?",
+      "answer_en": "When is the essay due?"
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "Could you explain that again?",
+      "gap": "Could",
+      "choices_en": [
+        "Do",
+        "Are",
+        "Could"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "Could you to repeat that?",
+      "choices_en": [
+        "Could you repeat that?",
+        "Could you repeating that?",
+        "Could you repeats that?"
+      ],
+      "answer": 0,
+      "explain_fr": "Après could, le verbe reste tout seul, sans to."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu pourrais m'expliquer ça ?",
+      "choices_en": [
+        "Could you explain me that?",
+        "Could you explain that to me?",
+        "Could you to explain me that?"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "It depends of the topic.",
+      "choices_en": [
+        "It depends from the topic.",
+        "It depends at the topic.",
+        "It depends on the topic."
+      ],
+      "answer": 2,
+      "explain_fr": "Depend va toujours avec on."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Hier, j'ai passé un examen.",
+      "choices_en": [
+        "Yesterday, I took an exam.",
+        "Yesterday, I passed an exam.",
+        "Yesterday, I have took an exam."
+      ],
+      "answer": 0
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je vais demander conseil à la prof.",
+      "choices_en": [
+        "I go to ask the professor advices.",
+        "I'm going to ask the professor for advice.",
+        "I'm going ask the professor for advice."
+      ],
+      "answer": 1
+    }
+  ],
+  "culture_fr": "Dans une université new-yorkaise, on appelle souvent le prof Professor suivi de son nom, et certains préfèrent leur prénom. Chaque prof a des office hours : des heures où tu peux venir poser tes questions sans rendez-vous. N'hésite pas, c'est fait pour ça ! Les notes sont en pourcentage ou en lettres (A, B, C…), et tu entends surtout grade, parfois mark.",
+  "tip_ids": [
+    "tip-uncountable-plural-9",
+    "tip-listen-to-37",
+    "tip-the-school-54",
+    "tip-the-general-56",
+    "tip-make-exam-77",
+    "tip-make-question-78",
+    "tip-campus-life-170"
+  ],
+  "mission_ids": [
+    "mission-uni-site-25",
+    "mission-ask-teacher-48"
+  ]
+}

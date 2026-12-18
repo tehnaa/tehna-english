@@ -1,0 +1,1745 @@
+{
+  "number": 19,
+  "level": "A2",
+  "title_fr": "Chercher un logement",
+  "title_en": "Finding a place",
+  "can_do_fr": "Je sais visiter un appart et poser les bonnes questions",
+  "vocab": [
+    "whether",
+    "certain",
+    "cover",
+    "mention",
+    "basically",
+    "budget",
+    "feature",
+    "below",
+    "directly",
+    "search",
+    "property",
+    "estate",
+    "neighborhood",
+    "lock",
+    "north",
+    "east",
+    "permanent",
+    "priority",
+    "sink",
+    "bath",
+    "dust",
+    "mess",
+    "mouse",
+    "ancient",
+    "gray",
+    "pink",
+    "dish",
+    "plate",
+    "frame",
+    "concrete",
+    "fence",
+    "grass",
+    "loud",
+    "disturb",
+    "lend",
+    "exact",
+    "apparently",
+    "either",
+    "neither",
+    "wealthy",
+    "move"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Mr. Thompson",
+        "persona_id": "thompson",
+        "voice": "bm_fable"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Mr. Thompson",
+        "en": "Come in, {name}. It's a small one-bedroom, but it's very bright.",
+        "fr": "Entre, {name}. C'est un petit appart avec une chambre, mais il est très lumineux."
+      },
+      {
+        "speaker": "{name}",
+        "en": "It's nice! How much is the rent?",
+        "fr": "Il est joli ! Le loyer, c'est combien ?"
+      },
+      {
+        "speaker": "Mr. Thompson",
+        "en": "It's eleven hundred a month. That's cheap for New York.",
+        "fr": "C'est 1 100 $ par mois. C'est pas cher pour New York."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Is heating included?",
+        "fr": "Le chauffage est compris ?"
+      },
+      {
+        "speaker": "Mr. Thompson",
+        "en": "Yes, heating is included, but electricity isn't. You pay the electric bill yourself.",
+        "fr": "Oui, le chauffage est compris, mais pas l'électricité. Tu paies la facture d'électricité toi-même."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Okay. Is the subway far from here?",
+        "fr": "D'accord. Le métro est loin d'ici ?"
+      },
+      {
+        "speaker": "Mr. Thompson",
+        "en": "No, it's five minutes on foot, and the street is quiet.",
+        "fr": "Non, c'est à cinq minutes à pied, et la rue est calme."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Great! When can I move in?",
+        "fr": "Super ! Quand est-ce que je peux emménager ?"
+      },
+      {
+        "speaker": "Mr. Thompson",
+        "en": "On July first. The lease is for twelve months.",
+        "fr": "Le 1er juillet. Le bail est de douze mois."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Do you need a deposit?",
+        "fr": "Il faut un dépôt de garantie ?"
+      },
+      {
+        "speaker": "Mr. Thompson",
+        "en": "Yes, one month's rent. You get it back at the end of the year.",
+        "fr": "Oui, un mois de loyer. Tu le récupères à la fin de l'année."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Perfect. I'd like to take it, please.",
+        "fr": "Parfait. Je voudrais le prendre, s'il vous plaît."
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Is heating included?",
+      "question_fr": "Que demande {name} ?",
+      "choices_fr": [
+        "Le chauffage est compris ?",
+        "Il fait chaud ici ?",
+        "Tu paies le chauffage ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The apartment is very dark.",
+      "statement_fr": "L'appartement est très sombre.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's eleven hundred a month.",
+      "question_fr": "Combien coûte le loyer ?",
+      "choices_fr": [
+        "1 001 $ par mois",
+        "1 100 $ par mois",
+        "11 000 $ par an"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Electricity isn't included.",
+      "statement_fr": "L'électricité n'est pas comprise.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "On July first.",
+      "question_fr": "Quand {name} peut-{il|elle} emménager ?",
+      "choices_fr": [
+        "Le 1er juin",
+        "Le 11 juillet",
+        "Le 1er juillet"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The subway is five minutes on foot.",
+      "statement_fr": "Le métro est à cinq minutes à pied.",
+      "answer": true
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "It's a one-bedroom apartment.",
+      "statement_fr": "C'est un appartement avec une chambre.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Mr. Thompson says the apartment is bright.",
+      "statement_fr": "M. Thompson dit que l'appartement est lumineux.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "That's cheap for New York.",
+      "question_fr": "Que veut dire M. Thompson ?",
+      "choices_fr": [
+        "Le prix est bas pour New York.",
+        "New York est dangereux.",
+        "Le prix est trop élevé."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} pays the electric bill {himself|herself}.",
+      "statement_fr": "{name} paie la facture d'électricité {lui-même|elle-même}.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The subway is far from the apartment.",
+      "statement_fr": "Le métro est loin de l'appartement.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The street is noisy.",
+      "statement_fr": "La rue est bruyante.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "The lease is for twelve months.",
+      "question_fr": "Que dit M. Thompson ?",
+      "choices_fr": [
+        "Le loyer monte en douze mois.",
+        "Le bail dure douze mois.",
+        "Il faut payer douze fois."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Mr. Thompson asks for a deposit.",
+      "statement_fr": "M. Thompson demande un dépôt de garantie.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "You get it back at the end of the year.",
+      "question_fr": "Que dit M. Thompson ?",
+      "choices_fr": [
+        "Tu paies chaque année.",
+        "Tu le récupères à la fin de l'année.",
+        "Tu le perds à la fin de l'année."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} wants to take the apartment.",
+      "statement_fr": "{name} veut prendre l'appartement.",
+      "answer": true
+    }
+  ],
+  "chunks": [
+    {
+      "en": "How much is the rent?",
+      "fr": "Le loyer, c'est combien ?",
+      "note_fr": "Le loyer se paie par mois : It's eleven hundred a month."
+    },
+    {
+      "en": "Is heating included?",
+      "fr": "Le chauffage est compris ?",
+      "note_fr": "Included veut dire « compris ». À New York, l'électricité est souvent à ta charge."
+    },
+    {
+      "en": "When can I move in?",
+      "fr": "Quand est-ce que je peux emménager ?",
+      "note_fr": "Move in : emménager. Move out : partir et rendre les clés."
+    },
+    {
+      "en": "How long is the lease?",
+      "fr": "Le bail dure combien de temps ?",
+      "note_fr": "Lease veut dire « bail ». Douze mois, c'est le plus courant."
+    },
+    {
+      "en": "Is it close to the subway?",
+      "fr": "C'est près du métro ?",
+      "note_fr": "Close se prononce avec un s doux ici : « clauss »."
+    },
+    {
+      "en": "Is it furnished?",
+      "fr": "C'est meublé ?",
+      "note_fr": "Furnished : avec des meubles. Unfurnished : sans meubles."
+    },
+    {
+      "en": "Are pets allowed?",
+      "fr": "Les animaux sont acceptés ?",
+      "note_fr": "Au pluriel, on dit are : Are pets allowed?"
+    },
+    {
+      "en": "Can I see the bathroom?",
+      "fr": "Je peux voir la salle de bain ?",
+      "note_fr": "Can I see… ? marche pour toutes les pièces : the kitchen, the bedroom."
+    },
+    {
+      "en": "I'd like to take it.",
+      "fr": "Je voudrais le prendre.",
+      "note_fr": "On dit it pour un appartement, jamais him."
+    },
+    {
+      "en": "I'll think about it.",
+      "fr": "Je vais y réfléchir.",
+      "note_fr": "Une phrase polie quand tu n'es pas encore {sûr|sûre}."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "How much is the rent?",
+      "text_fr": "Le loyer, c'est combien ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Is heating included?",
+      "choices_fr": [
+        "Le chauffage est compris ?",
+        "Le chauffage est cassé ?",
+        "Le chauffage est en haut ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande combien coûte le loyer.",
+      "accepted_en": [
+        "How much is the rent?",
+        "How much is the rent, please?",
+        "What's the rent?",
+        "How much is it a month?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Quand est-ce que je peux emménager ?",
+      "choices_en": [
+        "When can I move on?",
+        "When can I move in?",
+        "When I can move in?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "When can I move in?",
+      "text_fr": "Quand est-ce que je peux emménager ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "How long is the lease?",
+      "choices_fr": [
+        "Le loyer monte de combien ?",
+        "Le bail commence quand ?",
+        "Le bail dure combien de temps ?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande si c'est près du métro.",
+      "accepted_en": [
+        "Is it close to the subway?",
+        "Is it near the subway?",
+        "Is the subway close?",
+        "Is the subway near?"
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "lease",
+          "fr": "bail"
+        },
+        {
+          "en": "rent",
+          "fr": "loyer"
+        },
+        {
+          "en": "landlord",
+          "fr": "propriétaire"
+        },
+        {
+          "en": "tenant",
+          "fr": "locataire"
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Is it furnished?",
+      "text_fr": "C'est meublé ?"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Les animaux sont acceptés ?",
+      "choices_en": [
+        "Are pets allowed?",
+        "Do pets allowed?",
+        "Are pets allow?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande si les animaux sont acceptés.",
+      "accepted_en": [
+        "Are pets allowed?",
+        "Can I have a pet?",
+        "Can I have a cat?",
+        "Can I have a dog?"
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'd like to take it.",
+      "choices_fr": [
+        "Je voudrais le voir.",
+        "Je voudrais le prendre.",
+        "Je voudrais l'acheter."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I'll think about it.",
+      "text_fr": "Je vais y réfléchir."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu veux prendre l'appartement.",
+      "accepted_en": [
+        "I'd like to take it.",
+        "I'll take it.",
+        "I want to take it.",
+        "I'd like to take it, please."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est meublé ?",
+      "choices_en": [
+        "Is it furniture?",
+        "Is it furnish?",
+        "Is it furnished?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Can I see the bathroom?",
+      "choices_fr": [
+        "Je peux voir la salle de bain ?",
+        "Je peux utiliser la salle de bain ?",
+        "Je peux nettoyer la salle de bain ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu vas y réfléchir.",
+      "accepted_en": [
+        "I'll think about it.",
+        "I'm going to think about it.",
+        "Let me think about it.",
+        "I'll think about it, thanks."
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Is it furnished?",
+          "fr": "C'est meublé ?"
+        },
+        {
+          "en": "Are pets allowed?",
+          "fr": "Les animaux sont acceptés ?"
+        },
+        {
+          "en": "Is heating included?",
+          "fr": "Le chauffage est compris ?"
+        },
+        {
+          "en": "I'll think about it.",
+          "fr": "Je vais y réfléchir."
+        }
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je peux voir la salle de bain ?",
+      "choices_en": [
+        "Can I seen the bathroom?",
+        "Can I see the bathroom?",
+        "I can see bathroom?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande à voir la cuisine.",
+      "accepted_en": [
+        "Can I see the kitchen?",
+        "Can I see the kitchen, please?",
+        "Could I see the kitchen?",
+        "Can I see the kitchen too?"
+      ]
+    }
+  ],
+  "pattern": {
+    "title_fr": "Demander si c'est compris, comparer et donner ses raisons",
+    "explain_fr": "Pour savoir si quelque chose est compris, dis Is + la chose + included ? (au pluriel : Are… allowed ?). Pour donner tes raisons, relie tes idées avec but, because ou so, et compare avec -er than : It's small, but it's cheaper than the other one.",
+    "examples": [
+      {
+        "en": "Is heating included?",
+        "fr": "Le chauffage est compris ?"
+      },
+      {
+        "en": "Are pets allowed?",
+        "fr": "Les animaux sont acceptés ?"
+      },
+      {
+        "en": "Does the rent cover water?",
+        "fr": "Le loyer comprend l'eau ?"
+      },
+      {
+        "en": "It's small, but it's very bright.",
+        "fr": "C'est petit, mais très lumineux."
+      },
+      {
+        "en": "I like it because it's close to school.",
+        "fr": "Je l'aime bien parce que c'est près de l'école."
+      },
+      {
+        "en": "It's cheap, so I'll take it.",
+        "fr": "C'est pas cher, donc je le prends."
+      },
+      {
+        "en": "This one is cheaper than the other one.",
+        "fr": "Celui-ci est moins cher que l'autre."
+      },
+      {
+        "en": "It's bigger, but it's farther from the subway.",
+        "fr": "C'est plus grand, mais plus loin du métro."
+      },
+      {
+        "en": "I've seen three apartments today.",
+        "fr": "J'ai vu trois appartements aujourd'hui."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Le chauffage est compris ?",
+      "answer_en": "Is heating included?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Is electricity included?",
+      "gap": "included",
+      "choices_en": [
+        "included",
+        "include",
+        "including"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande si l'eau chaude est comprise.",
+      "accepted_en": [
+        "Is hot water included?",
+        "Is the hot water included?",
+        "Does the rent cover hot water?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est petit, mais c'est lumineux.",
+      "choices_en": [
+        "It's small, but it's bright.",
+        "It's small, so it's bright.",
+        "It's small, because it's bright."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Is include the heating?",
+      "choices_en": [
+        "Heating is include?",
+        "Is heating included?",
+        "Is heating including?"
+      ],
+      "answer": 1,
+      "explain_fr": "Pour dire « compris », on utilise included, après is : Is heating included?"
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je l'aime bien parce que c'est calme.",
+      "answer_en": "I like it because it's quiet."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "It's cheap, so I'll take it.",
+      "gap": "so",
+      "choices_en": [
+        "but",
+        "because",
+        "so"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : c'est petit, mais c'est pas cher.",
+      "accepted_en": [
+        "It's small, but it's cheap.",
+        "It's small but cheap.",
+        "It's small, but it's not expensive."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Les animaux sont acceptés ?",
+      "choices_en": [
+        "Is pets allowed?",
+        "Are pets allow?",
+        "Are pets allowed?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "It's cheap, because I'll take it.",
+      "choices_en": [
+        "It's cheap, so I'll take it.",
+        "It's cheap, but I'll take it.",
+        "It's cheap, because take it."
+      ],
+      "answer": 0,
+      "explain_fr": "Because donne la raison. Pour dire « donc », utilise so : It's cheap, so I'll take it."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Celui-ci est moins cher que l'autre.",
+      "answer_en": "This one is cheaper than the other one."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "This apartment is bigger than my room.",
+      "gap": "than",
+      "choices_en": [
+        "that",
+        "than",
+        "then"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande si le loyer comprend l'eau.",
+      "accepted_en": [
+        "Does the rent cover water?",
+        "Is water included?",
+        "Is the water included?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai vu trois appartements aujourd'hui.",
+      "choices_en": [
+        "I've seen three apartments today.",
+        "I see three apartments today.",
+        "I have saw three apartments today."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "This one is more cheap than the other.",
+      "choices_en": [
+        "This one is more cheaper than the other.",
+        "This one is cheap than the other.",
+        "This one is cheaper than the other one."
+      ],
+      "answer": 2,
+      "explain_fr": "Avec un mot court comme cheap, on ajoute -er : cheaper than. Pas de more."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "C'est plus grand, mais plus loin du métro.",
+      "answer_en": "It's bigger, but it's farther from the subway."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je l'aime bien parce que c'est près de l'école.",
+      "accepted_en": [
+        "I like it because it's close to school.",
+        "I like it because it's near school.",
+        "I like it because it's close to the school."
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "The rent is below my budget, so I'm happy.",
+      "gap": "so",
+      "choices_en": [
+        "so",
+        "but",
+        "if"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Le loyer est plus bas que mon budget.",
+      "choices_en": [
+        "The rent is more low than my budget.",
+        "The rent is lower than my budget.",
+        "The rent is low than my budget."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande si le bail est de douze mois.",
+      "accepted_en": [
+        "Is the lease for twelve months?",
+        "Is the lease twelve months?",
+        "Is it a twelve-month lease?"
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "It's small, so it's very bright.",
+      "choices_en": [
+        "It's small, because it's very bright.",
+        "It's small, or it's very bright.",
+        "It's small, but it's very bright."
+      ],
+      "answer": 2,
+      "explain_fr": "But oppose deux idées. Petit, mais lumineux : small, but bright."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "J'ai déjà visité deux appartements.",
+      "answer_en": "I've already visited two apartments."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est plus cher que mon budget, donc je dis non.",
+      "choices_en": [
+        "It's more expensive than my budget, so I'll say no.",
+        "It's more expensive that my budget, so I'll say no.",
+        "It's expensiver than my budget, so I'll say no."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : le métro est juste en face.",
+      "accepted_en": [
+        "The subway is directly across the street.",
+        "The subway is right across the street.",
+        "The subway is just across the street."
+      ]
+    }
+  ],
+  "sound": {
+    "contrast_id": "ih-iy",
+    "tip_fr": "Dans ce chapitre, le i de heating, lease et street est long (iy), alors que celui de kitchen, building et live est court (ih). Pour le long, étire les lèvres comme pour sourire. Pour le court, détends tout. Live et leave n'ont pas le même sens : « habiter » et « partir ».",
+    "words": [
+      "lease",
+      "heating",
+      "street",
+      "key",
+      "kitchen",
+      "building",
+      "live",
+      "bill"
+    ],
+    "sentences": [
+      "I live on a quiet street.",
+      "Is heating included in the bill?",
+      "I need the key to the building.",
+      "Please sit in the kitchen."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "Do you have a key?",
+      "natural": "D'ya have a key?",
+      "tip_fr": "Do you se réduit à « d'ya », très rapide."
+    },
+    {
+      "careful": "Can I see the kitchen?",
+      "natural": "Canai see the kitchen?",
+      "tip_fr": "Can I se colle : « canai »."
+    },
+    {
+      "careful": "I'm going to take it.",
+      "natural": "I'm gonna take it.",
+      "tip_fr": "Going to devient « gonna » à l'oral."
+    },
+    {
+      "careful": "Is it close to the subway?",
+      "natural": "Izzit close to the subway?",
+      "tip_fr": "Is it se lie en un seul mot : « izzit »."
+    },
+    {
+      "careful": "What kind of building is it?",
+      "natural": "Whaddakinda building is it?",
+      "tip_fr": "What kind of se colle : « whaddakinda »."
+    },
+    {
+      "careful": "I have got to ask you something.",
+      "natural": "I gotta ask you something.",
+      "tip_fr": "Got to se dit « gotta »."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Tu veux savoir combien coûte le loyer.",
+      "accepted_en": [
+        "How much is the rent?",
+        "How much is the rent, please?",
+        "What's the rent?",
+        "How much is it a month?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir si le chauffage est compris.",
+      "accepted_en": [
+        "Is heating included?",
+        "Is the heating included?",
+        "Does the rent cover heating?",
+        "Is heating included in the rent?"
+      ]
+    },
+    {
+      "prompt_fr": "M. Thompson dit : « Electricity isn't included. » Ça ne te dérange pas.",
+      "accepted_en": [
+        "That's okay.",
+        "That's fine.",
+        "No problem.",
+        "That's fine. I can pay the electric bill."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir si la rue est bruyante la nuit.",
+      "accepted_en": [
+        "Is the street loud at night?",
+        "Is the street noisy at night?",
+        "Is it loud at night?",
+        "Is it noisy at night?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir si le métro est près.",
+      "accepted_en": [
+        "Is it close to the subway?",
+        "Is the subway close?",
+        "Is the subway near?",
+        "Is it near the subway?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux voir la salle de bain.",
+      "accepted_en": [
+        "Can I see the bathroom?",
+        "Can I see the bathroom, please?",
+        "Could I see the bathroom?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir si les animaux sont acceptés.",
+      "accepted_en": [
+        "Are pets allowed?",
+        "Can I have a pet?",
+        "Can I have a cat?",
+        "Can I have a dog?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir si l'appartement est meublé.",
+      "accepted_en": [
+        "Is it furnished?",
+        "Is the apartment furnished?",
+        "Is there any furniture?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir quand tu peux emménager.",
+      "accepted_en": [
+        "When can I move in?",
+        "When can I move in, please?",
+        "When is the move-in date?",
+        "Can I move in on July first?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu aimes l'appartement et tu veux le prendre.",
+      "accepted_en": [
+        "I'd like to take it.",
+        "I'll take it.",
+        "I'd like to take it, please.",
+        "I want to take it."
+      ]
+    },
+    {
+      "prompt_fr": "Tu hésites. Tu dis que tu vas y réfléchir.",
+      "accepted_en": [
+        "I'll think about it.",
+        "I'll think about it, thanks.",
+        "Let me think about it.",
+        "I'm going to think about it."
+      ]
+    },
+    {
+      "prompt_fr": "Tu remercies M. Thompson pour la visite.",
+      "accepted_en": [
+        "Thank you for the visit.",
+        "Thanks for the visit.",
+        "Thank you for showing me the apartment.",
+        "Thanks for showing me around."
+      ]
+    }
+  ],
+  "dictation": [
+    "How much is the rent?",
+    "Is heating included?",
+    "The apartment is small, but it's very bright.",
+    "When can I move in?",
+    "The lease is for twelve months.",
+    "I like it because it's close to the subway.",
+    "The rent is below my budget.",
+    "There's a mouse in the kitchen!",
+    "The sink is old, but it works.",
+    "Can you lend me a pen?",
+    "I'll think about it, and I'll call you tomorrow.",
+    "Thank you for showing me the apartment."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}, it's Jess! I found an apartment on the east side of Brooklyn. The rent is below your budget, and the subway is directly across the street. But it's on the fifth floor, and there's no elevator. Do you want to visit it? Tell me why!",
+      "text_fr": "Salut {name}, c'est Jess ! J'ai trouvé un appartement dans l'est de Brooklyn. Le loyer est sous ton budget, et le métro est juste en face. Mais il est au cinquième étage, sans ascenseur. Tu veux le visiter ? Dis-moi pourquoi !",
+      "expected_keywords": [
+        "visit",
+        "yes",
+        "no",
+        "because",
+        "elevator",
+        "stairs",
+        "subway",
+        "budget"
+      ]
+    },
+    {
+      "persona_id": "thompson",
+      "text_en": "Hello {name}, this is Mr. Thompson. Thank you for the visit yesterday. I have a question: do you want the apartment? Another student is interested, so I need an answer by Friday. The deposit is one month's rent, and you must sign the lease. Please call me back.",
+      "text_fr": "Bonjour {name}, ici M. Thompson. Merci pour la visite d'hier. J'ai une question : vous voulez l'appartement ? Un autre étudiant est intéressé, donc il me faut une réponse d'ici vendredi. Le dépôt de garantie est d'un mois de loyer, et il faut signer le bail. Rappelez-moi, s'il vous plaît.",
+      "expected_keywords": [
+        "take",
+        "yes",
+        "no",
+        "apartment",
+        "want",
+        "lease",
+        "sign",
+        "thank"
+      ]
+    },
+    {
+      "persona_id": "priya",
+      "text_en": "Hi {name}, it's Priya! I'm searching for an apartment too. Neither of us has a car, so the subway is my priority. What do you ask the landlord before you sign? Give me two questions!",
+      "text_fr": "Salut {name}, c'est Priya ! Je cherche un appartement aussi. Aucun de nous deux n'a de voiture, donc le métro est ma priorité. Qu'est-ce que tu demandes au propriétaire avant de signer ? Donne-moi deux questions !",
+      "expected_keywords": [
+        "rent",
+        "much",
+        "included",
+        "heating",
+        "lease",
+        "deposit",
+        "pets",
+        "internet"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "email",
+    "text_en": "Hi Sami! I'm searching for an apartment for my year in New York, and it's harder than I thought. Yesterday I visited a place in the north of the city. It's a wealthy neighborhood, but the building is ancient. There was dust and a mess everywhere. The kitchen is basically a closet, and the bedroom isn't big either. The old tenant left dirty dishes and plates in the sink! Apparently, a mouse lives there too, and the landlord didn't mention it. Today I visited a much better apartment in Brooklyn, east of Prospect Park. The best feature is the big window, and there's a small yard with real grass and a fence. The walls are pink, but I can paint them gray. The bathroom has a bath, the floors are concrete, the door has a good lock, and the bed frame is included. The rent is below my budget, and heating is included. I found it directly through the owner, so there's no real estate agent. The exact address is on Maple Street. I'm not certain yet, but I need a permanent address for the bank, and the property is clean and quiet. The owner asked me not to disturb the neighbors at night, which is fair. I think I'll take it! {name}",
+    "text_fr": "Salut Sami ! Je cherche un appartement pour mon année à New York, et c'est plus dur que je ne pensais. Hier, j'ai visité un logement dans le nord de la ville. C'est un quartier riche, mais l'immeuble est hyper vieux. Il y avait de la poussière et du désordre partout. La cuisine est en gros un placard, et la chambre n'est pas grande non plus. L'ancien locataire a laissé de la vaisselle et des assiettes sales dans l'évier ! Apparemment, une souris vit là aussi, et le propriétaire n'en a pas parlé. Aujourd'hui, j'ai visité un appartement bien mieux à Brooklyn, à l'est de Prospect Park. Le meilleur point, c'est la grande fenêtre, et il y a une petite cour avec de la vraie herbe et une clôture. Les murs sont roses, mais je peux les peindre en gris. La salle de bain a une baignoire, les sols sont en béton, la porte a une bonne serrure et le cadre de lit est fourni. Le loyer est sous mon budget, et le chauffage est compris. Je l'ai trouvé directement par le propriétaire, donc pas d'agent immobilier. L'adresse exacte est sur Maple Street. Je ne suis pas encore {certain|certaine}, mais il me faut une adresse permanente pour la banque, et le logement est propre et calme. Le propriétaire m'a demandé de ne pas déranger les voisins la nuit, ce qui est normal. Je crois que je vais le prendre ! {name}",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Où était le premier appartement ?",
+        "choices_en": [
+          "In Brooklyn",
+          "Downtown",
+          "In the north of the city"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The first building is brand new.",
+        "statement_fr": "Le premier immeuble est tout neuf.",
+        "answer": false
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "The old tenant left dirty dishes and plates in the sink!",
+        "question_fr": "Qu'a laissé l'ancien locataire ?",
+        "choices_fr": [
+          "De la vaisselle dans l'évier",
+          "Ses clés sur la table",
+          "Un chat dans la cuisine"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The second apartment has pink walls.",
+        "statement_fr": "Le deuxième appartement a des murs roses.",
+        "answer": true
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Comment {name} a trouvé le deuxième appartement ?",
+        "choices_en": [
+          "Through a real estate agent",
+          "Directly through the owner",
+          "On a poster in the street"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The rent is above {name}'s budget.",
+        "statement_fr": "Le loyer est au-dessus du budget de {name}.",
+        "answer": false
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Dis : je ne suis pas encore {certain|certaine}.",
+        "accepted_en": [
+          "I'm not certain yet.",
+          "I'm not sure yet.",
+          "I'm not certain."
+        ]
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "I think I'll take it!",
+        "text_fr": "Je crois que je vais le prendre !"
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "thompson",
+    "scenario_en": "You are Mr. Thompson, a British landlord in Brooklyn, New York. You show a bright one-bedroom apartment to {name}, a student who is spending a year in New York. The rent is eleven hundred dollars a month. Heating is included, electricity is not. The deposit is one month's rent, and the tenant gets it back at the end of the year. The lease is for twelve months and {he|she} can move in on July first. The subway is five minutes on foot. Pets are not allowed. Speak clearly, in short sentences.",
+    "tutor_goal_en": "Help {name} ask good questions about an apartment: the rent, what is included, the lease, the deposit and the move-in date. Let {him|her} decide at the end whether {he|she} takes it or needs time to think. Be warm and patient.",
+    "learner_goal_fr": "Tu visites un appartement avec M. Thompson : tu poses des questions sur le loyer, le chauffage, la date d'emménagement et le dépôt, puis tu dis si tu le prends.",
+    "success_criteria": [
+      "{name} asked how much the rent is",
+      "{name} asked whether heating is included",
+      "{name} asked when {he|she} can move in",
+      "{name} said whether {he|she} takes the apartment or needs time to think"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hello, {name}! Come in. This is the living room.",
+        "tutor_fr": "Bonjour, {name} ! Entrez. Voici le salon.",
+        "learner_en": "Nice to meet you, Mr. Thompson. It's very bright!",
+        "learner_fr": "{Enchanté|Enchantée}, monsieur Thompson. Il est très lumineux !",
+        "accepted_en": [
+          "Nice to meet you, Mr. Thompson. It's very bright!",
+          "Nice to meet you. It's very bright!",
+          "It's very bright!",
+          "It's nice and bright!",
+          "Hello, Mr. Thompson! It looks great."
+        ]
+      },
+      {
+        "tutor_en": "Thank you! Do you have any questions?",
+        "tutor_fr": "Merci ! Vous avez des questions ?",
+        "learner_en": "Yes. How much is the rent?",
+        "learner_fr": "Oui. Le loyer, c'est combien ?",
+        "accepted_en": [
+          "Yes. How much is the rent?",
+          "How much is the rent?",
+          "Yes, how much is the rent?",
+          "What's the rent?",
+          "How much is the rent, please?"
+        ]
+      },
+      {
+        "tutor_en": "It's eleven hundred a month.",
+        "tutor_fr": "C'est onze cents dollars par mois.",
+        "learner_en": "Is heating included?",
+        "learner_fr": "Le chauffage est compris ?",
+        "accepted_en": [
+          "Is heating included?",
+          "Is the heating included?",
+          "Okay. Is heating included?",
+          "Does the rent cover heating?",
+          "Is heating included in the rent?"
+        ]
+      },
+      {
+        "tutor_en": "Yes, heating is included, but electricity isn't.",
+        "tutor_fr": "Oui, le chauffage est compris, mais pas l'électricité.",
+        "learner_en": "Okay. When can I move in?",
+        "learner_fr": "D'accord. Quand est-ce que je peux emménager ?",
+        "accepted_en": [
+          "Okay. When can I move in?",
+          "When can I move in?",
+          "That is fine. When can I move in?",
+          "That's okay. When can I move in?",
+          "Okay. When is the move-in date?"
+        ]
+      },
+      {
+        "tutor_en": "On July first. The lease is for twelve months.",
+        "tutor_fr": "Le 1er juillet. Le bail est de douze mois.",
+        "learner_en": "Do you need a deposit?",
+        "learner_fr": "Il faut un dépôt de garantie ?",
+        "accepted_en": [
+          "Do you need a deposit?",
+          "Is there a deposit?",
+          "Do I need a deposit?",
+          "Do I have to pay a deposit?",
+          "Is a deposit required?"
+        ]
+      },
+      {
+        "tutor_en": "Yes, one month's rent. You get it back at the end. So, do you like it?",
+        "tutor_fr": "Oui, un mois de loyer. Vous le récupérez à la fin. Alors, il vous plaît ?",
+        "learner_en": "Yes, I'd like to take it, please.",
+        "learner_fr": "Oui, je voudrais le prendre, s'il vous plaît.",
+        "accepted_en": [
+          "Yes, I'd like to take it, please.",
+          "Yes, I'd like to take it.",
+          "Yes, I'll take it.",
+          "I like it. I'll take it.",
+          "I like it, but I'll think about it."
+        ]
+      },
+      {
+        "tutor_en": "Wonderful! I'll send you the lease tomorrow.",
+        "tutor_fr": "Parfait ! Je vous envoie le bail demain.",
+        "learner_en": "Thank you for the visit!",
+        "learner_fr": "Merci pour la visite !",
+        "accepted_en": [
+          "Thank you for the visit!",
+          "Thanks for the visit!",
+          "Thank you, Mr. Thompson!",
+          "Thank you for showing me the apartment!",
+          "Thanks a lot!"
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hello, {name}! Come in. This is the living room.",
+        "tutor_fr": "Bonjour, {name} ! Entrez. Voici le salon.",
+        "hint_fr": "Dis enchanté et fais un compliment sur la lumière.",
+        "accepted_en": [
+          "Nice to meet you, Mr. Thompson. It's very bright!",
+          "Nice to meet you. It's very bright!",
+          "It's very bright!",
+          "It's nice and bright!",
+          "Hello, Mr. Thompson! It looks great."
+        ]
+      },
+      {
+        "tutor_en": "Thank you! Do you have any questions?",
+        "tutor_fr": "Merci ! Vous avez des questions ?",
+        "hint_fr": "Demande combien coûte le loyer.",
+        "accepted_en": [
+          "Yes. How much is the rent?",
+          "How much is the rent?",
+          "Yes, how much is the rent?",
+          "What's the rent?",
+          "How much is the rent, please?"
+        ]
+      },
+      {
+        "tutor_en": "It's eleven hundred a month.",
+        "tutor_fr": "C'est onze cents dollars par mois.",
+        "hint_fr": "Demande si le chauffage est compris.",
+        "accepted_en": [
+          "Is heating included?",
+          "Is the heating included?",
+          "Okay. Is heating included?",
+          "Does the rent cover heating?",
+          "Is heating included in the rent?"
+        ]
+      },
+      {
+        "tutor_en": "Yes, heating is included, but electricity isn't.",
+        "tutor_fr": "Oui, le chauffage est compris, mais pas l'électricité.",
+        "hint_fr": "Dis que ça va, puis demande quand tu peux emménager.",
+        "accepted_en": [
+          "Okay. When can I move in?",
+          "When can I move in?",
+          "That is fine. When can I move in?",
+          "That's okay. When can I move in?",
+          "Okay. When is the move-in date?"
+        ]
+      },
+      {
+        "tutor_en": "On July first. The lease is for twelve months.",
+        "tutor_fr": "Le 1er juillet. Le bail est de douze mois.",
+        "hint_fr": "Demande s'il faut un dépôt de garantie.",
+        "accepted_en": [
+          "Do you need a deposit?",
+          "Is there a deposit?",
+          "Do I need a deposit?",
+          "Do I have to pay a deposit?",
+          "Is a deposit required?"
+        ]
+      },
+      {
+        "tutor_en": "Yes, one month's rent. You get it back at the end. So, do you like it?",
+        "tutor_fr": "Oui, un mois de loyer. Vous le récupérez à la fin. Alors, il vous plaît ?",
+        "hint_fr": "Dis que tu veux le prendre.",
+        "accepted_en": [
+          "Yes, I'd like to take it, please.",
+          "Yes, I'd like to take it.",
+          "Yes, I'll take it.",
+          "I like it. I'll take it.",
+          "I like it, but I'll think about it."
+        ]
+      },
+      {
+        "tutor_en": "Wonderful! I'll send you the lease tomorrow.",
+        "tutor_fr": "Parfait ! Je vous envoie le bail demain.",
+        "hint_fr": "Remercie M. Thompson pour la visite.",
+        "accepted_en": [
+          "Thank you for the visit!",
+          "Thanks for the visit!",
+          "Thank you, Mr. Thompson!",
+          "Thank you for showing me the apartment!",
+          "Thanks a lot!"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "How much costs the rent?",
+      "right": "How much is the rent?",
+      "explain_fr": "En anglais, on dit How much is… ? pour demander un prix. Le verbe costs ne vient pas avant le sujet."
+    },
+    {
+      "wrong": "I search an apartment.",
+      "right": "I'm searching for an apartment.",
+      "explain_fr": "« Chercher » se dit search for ou look for. Le for est obligatoire."
+    },
+    {
+      "wrong": "The apartment is near of the subway.",
+      "right": "The apartment is near the subway.",
+      "explain_fr": "Near n'a pas besoin de of. On dit near the subway, comme « près du métro »."
+    },
+    {
+      "wrong": "I like this apartment, I'll take him.",
+      "right": "I like this apartment. I'll take it.",
+      "explain_fr": "Un appartement, c'est un objet : on dit it. Him sert seulement pour un homme."
+    },
+    {
+      "wrong": "The lease is of twelve months.",
+      "right": "The lease is for twelve months.",
+      "explain_fr": "Pour dire une durée, on utilise for : for twelve months, for a year."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "How much costs the rent?",
+      "choices_en": [
+        "How much cost the rent?",
+        "How much is the rent?",
+        "How many is the rent?"
+      ],
+      "answer": 1,
+      "explain_fr": "On dit How much is the rent?, avec is."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je cherche un appartement.",
+      "choices_en": [
+        "I'm searching for an apartment.",
+        "I search an apartment.",
+        "I'm searching an apartment."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "The apartment is near of the subway.",
+      "choices_en": [
+        "The apartment is near the subway.",
+        "The apartment is near to of the subway.",
+        "The apartment is nearly the subway."
+      ],
+      "answer": 0,
+      "explain_fr": "Near se suffit à lui-même : near the subway."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "location",
+      "choices_fr": [
+        "un endroit, un emplacement",
+        "la location (louer)",
+        "un lieu de vacances"
+      ],
+      "answer": 0,
+      "explain_fr": "Location veut dire « endroit ». Pour « la location », on dit rent."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Le bail est de douze mois.",
+      "choices_en": [
+        "The lease is of twelve months.",
+        "The lease is since twelve months.",
+        "The lease is for twelve months."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'll take him.",
+      "choices_en": [
+        "I'll take he.",
+        "I'll take it.",
+        "I'll take her."
+      ],
+      "answer": 1,
+      "explain_fr": "Pour un appartement, on dit it."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "caution",
+      "choices_fr": [
+        "le dépôt de garantie",
+        "la prudence",
+        "la caution d'un garant"
+      ],
+      "answer": 1,
+      "explain_fr": "Caution veut dire « la prudence ». Pour un dépôt de garantie, on dit deposit."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Le métro est près.",
+      "choices_en": [
+        "The subway is close.",
+        "The subway is near of.",
+        "The subway is closely."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "The lease is of twelve months.",
+      "choices_en": [
+        "The lease is for twelve months.",
+        "The lease has twelve months.",
+        "The lease is since twelve months."
+      ],
+      "answer": 0,
+      "explain_fr": "Pour une durée, on utilise for."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Combien coûte le loyer ?",
+      "choices_en": [
+        "How much costs the rent?",
+        "How much is the rent?",
+        "How many is the rent?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I search for an apartment since June.",
+      "choices_en": [
+        "I've been searching for an apartment since June.",
+        "I'm searching for an apartment since June.",
+        "I search apartment since June."
+      ],
+      "answer": 0,
+      "explain_fr": "Avec since, on utilise le passé qui continue : I've been searching."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je le prends.",
+      "choices_en": [
+        "I'll take it.",
+        "I take him.",
+        "I'll take him."
+      ],
+      "answer": 0
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte ta visite chez M. Thompson : l'appartement, le loyer, ce qui est compris et ta décision.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ],
+    "sentences": [
+      "I visited an apartment in Brooklyn.",
+      "It's small, but it's very bright.",
+      "The rent is eleven hundred a month, and heating is included.",
+      "I can move in on July first, and the deposit is one month's rent.",
+      "I like it because it's close to the subway, so I'd like to take it."
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "How much is the rent?",
+      "question_fr": "Que demande-t-on ?",
+      "choices_fr": [
+        "Le loyer, c'est combien ?",
+        "Le bail, c'est combien de temps ?",
+        "Le chauffage est compris ?"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "When can I move in?",
+      "question_fr": "Que demande-t-on ?",
+      "choices_fr": [
+        "Quand est-ce que je peux emménager ?",
+        "Quand est-ce que je dois partir ?",
+        "Quand est-ce que je peux visiter ?"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Electricity is included in the rent.",
+      "statement_fr": "L'électricité est comprise dans le loyer.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "The lease is for twelve months.",
+      "statement_fr": "Le bail est de douze mois.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Is heating included?"
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "I'll think about it."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "The street is quiet, so I like it.",
+      "gap": "quiet",
+      "choices_en": [
+        "quite",
+        "quiet",
+        "quick"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "ih-iy",
+      "heard": "live",
+      "other": "leave"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Demande combien coûte le loyer.",
+      "accepted_en": [
+        "How much is the rent?",
+        "How much is the rent, please?",
+        "What's the rent?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Demande si le chauffage est compris.",
+      "accepted_en": [
+        "Is heating included?",
+        "Is the heating included?",
+        "Does the rent cover heating?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "When can I move in?",
+      "text_fr": "Quand est-ce que je peux emménager ?"
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "I'd like to take it, please.",
+      "text_fr": "Je voudrais le prendre, s'il vous plaît."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu veux savoir si les animaux sont acceptés.",
+      "accepted_en": [
+        "Are pets allowed?",
+        "Can I have a pet?",
+        "Can I have a cat?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu veux voir la cuisine.",
+      "accepted_en": [
+        "Can I see the kitchen?",
+        "Can I see the kitchen, please?",
+        "Could I see the kitchen?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu hésites. Tu dis que tu vas y réfléchir.",
+      "accepted_en": [
+        "I'll think about it.",
+        "I'll think about it, thanks.",
+        "Let me think about it."
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "rent",
+          "fr": "loyer"
+        },
+        {
+          "en": "lease",
+          "fr": "bail"
+        },
+        {
+          "en": "landlord",
+          "fr": "propriétaire"
+        },
+        {
+          "en": "tenant",
+          "fr": "locataire"
+        },
+        {
+          "en": "deposit",
+          "fr": "dépôt de garantie"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "un évier",
+      "choices_en": [
+        "a sign",
+        "a seat",
+        "a sink"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "une clôture",
+      "choices_en": [
+        "a fence",
+        "a face",
+        "a fan"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "location",
+      "choices_fr": [
+        "la location (louer)",
+        "un endroit, un emplacement",
+        "un lieu de vacances"
+      ],
+      "answer": 1,
+      "explain_fr": "Location veut dire « endroit ». Pour « la location », on dit rent."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "le budget",
+      "choices_en": [
+        "the bucket",
+        "the budget",
+        "the bridge"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "bright",
+          "fr": "lumineux"
+        },
+        {
+          "en": "quiet",
+          "fr": "calme"
+        },
+        {
+          "en": "loud",
+          "fr": "bruyant"
+        },
+        {
+          "en": "furnished",
+          "fr": "meublé"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Le chauffage est compris.",
+      "choices_en": [
+        "Heating is include.",
+        "Heating is inclusion.",
+        "Heating is included."
+      ],
+      "answer": 2
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Le chauffage est compris ?",
+      "answer_en": "Is heating included?"
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Quand est-ce que je peux emménager ?",
+      "answer_en": "When can I move in?"
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "It's small, but it's very bright.",
+      "gap": "but",
+      "choices_en": [
+        "but",
+        "so",
+        "because"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "How much costs the rent?",
+      "choices_en": [
+        "How much cost the rent?",
+        "How many is the rent?",
+        "How much is the rent?"
+      ],
+      "answer": 2,
+      "explain_fr": "On dit How much is the rent?"
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "It's cheap, because I'll take it.",
+      "choices_en": [
+        "It's cheap, but I'll take it.",
+        "It's cheap, so I'll take it.",
+        "It's cheap, because take it."
+      ],
+      "answer": 1,
+      "explain_fr": "Pour dire « donc », utilise so."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est plus grand que mon appartement.",
+      "choices_en": [
+        "It's bigger than my apartment.",
+        "It's more big than my apartment.",
+        "It's big than my apartment."
+      ],
+      "answer": 0
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai vu trois appartements aujourd'hui.",
+      "choices_en": [
+        "I see three apartments today.",
+        "I've seen three apartments today.",
+        "I have saw three apartments today."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je l'aime bien parce que c'est calme.",
+      "choices_en": [
+        "I like it so it's quiet.",
+        "I like it but it's quiet.",
+        "I like it because it's quiet."
+      ],
+      "answer": 2
+    }
+  ],
+  "culture_fr": "À New York, le dépôt de garantie (security deposit) ne peut pas dépasser un mois de loyer, et on te le rend à la fin du bail. Beaucoup d'immeubles anciens n'ont pas d'ascenseur : on les appelle des « walk-ups ». Pour payer moins, plein d'étudiants partagent un appart avec des roommates (colocataires). Et demande toujours ce qui est compris : le chauffage, l'eau chaude, l'électricité.",
+  "tip_ids": [
+    "tip-security-deposit-164",
+    "tip-landlord-talk-179"
+  ],
+  "mission_ids": [
+    "mission-flat-ad-23",
+    "mission-flat-visit-52"
+  ]
+}

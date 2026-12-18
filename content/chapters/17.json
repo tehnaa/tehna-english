@@ -1,0 +1,1742 @@
+{
+  "number": 17,
+  "level": "A1",
+  "title_fr": "Mes projets",
+  "title_en": "Plans",
+  "can_do_fr": "Je sais parler de mes projets",
+  "vocab": [
+    "over",
+    "than",
+    "test",
+    "must",
+    "between",
+    "obviously",
+    "alright",
+    "someone",
+    "sound",
+    "past",
+    "without",
+    "begin",
+    "along",
+    "ring",
+    "yourself",
+    "forward",
+    "somewhere",
+    "save",
+    "address",
+    "till",
+    "date",
+    "doctor",
+    "wish",
+    "unless",
+    "project",
+    "marry",
+    "anyone",
+    "instead",
+    "holiday",
+    "bet",
+    "join",
+    "finally",
+    "alone",
+    "nearly",
+    "interview",
+    "quarter",
+    "fly"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Jess",
+        "persona_id": "jess",
+        "voice": "af_heart"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Jess",
+        "en": "Hey {name}! What are you up to tonight?",
+        "fr": "Salut {name} ! Tu fais quoi ce soir ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Nothing much. I'm going to study.",
+        "fr": "Pas grand-chose. Je vais étudier."
+      },
+      {
+        "speaker": "Jess",
+        "en": "Boring! Are you free on Saturday?",
+        "fr": "Ennuyeux ! Tu es libre samedi ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "I think so. Why?",
+        "fr": "Je crois que oui. Pourquoi ?"
+      },
+      {
+        "speaker": "Jess",
+        "en": "I'm having a little party. Come over!",
+        "fr": "Je fais une petite fête. Viens chez moi !"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Sounds great! What time?",
+        "fr": "Ça me va ! À quelle heure ?"
+      },
+      {
+        "speaker": "Jess",
+        "en": "Eight o'clock. Priya's coming too!",
+        "fr": "Huit heures. Priya vient aussi !"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Cool! I'm going to bring dessert.",
+        "fr": "Cool ! Je vais apporter un dessert."
+      },
+      {
+        "speaker": "Jess",
+        "en": "Perfect! It's going to be so fun. Better than studying!",
+        "fr": "Parfait ! Ça va être trop bien. Mieux que d'étudier !"
+      },
+      {
+        "speaker": "{name}",
+        "en": "I'm looking forward to it! See you Saturday.",
+        "fr": "J'ai hâte ! À samedi."
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What are you up to tonight?",
+      "question_fr": "Que demande Jess ?",
+      "choices_fr": [
+        "Tu es libre ce soir ?",
+        "Tu fais quoi ce soir ?",
+        "Tu étudies ce soir ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} is going to study tonight.",
+      "statement_fr": "{name} va étudier ce soir.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Are you free on Saturday?",
+      "question_fr": "Que veut savoir Jess ?",
+      "choices_fr": [
+        "Si {name} a cours samedi",
+        "Si {name} aime le samedi",
+        "Si {name} est libre samedi"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess is having a party on Friday.",
+      "statement_fr": "Jess fait une fête vendredi.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm going to bring dessert.",
+      "question_fr": "Que va faire {name} ?",
+      "choices_fr": [
+        "{Il|Elle} va apporter un dessert.",
+        "{Il|Elle} va acheter un gâteau.",
+        "{Il|Elle} va cuisiner le dîner."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya is coming too.",
+      "statement_fr": "Priya vient aussi.",
+      "answer": true
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess asks: what are you up to tonight?",
+      "statement_fr": "Jess demande : tu fais quoi ce soir ?",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} is busy on Saturday.",
+      "statement_fr": "{name} est {occupé|occupée} samedi.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm having a little party.",
+      "question_fr": "Que fait Jess ?",
+      "choices_fr": [
+        "Elle va à une fête chez Priya.",
+        "Elle organise une petite fête.",
+        "Elle prépare un examen."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The party is at nine.",
+      "statement_fr": "La fête est à neuf heures.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What time?",
+      "question_fr": "Que demande {name} ?",
+      "choices_fr": [
+        "Quel jour ?",
+        "Où ça ?",
+        "À quelle heure ?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess says: come over!",
+      "statement_fr": "Jess dit : viens chez moi !",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} is going to bring dessert.",
+      "statement_fr": "{name} va apporter un dessert.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya can't come.",
+      "statement_fr": "Priya ne peut pas venir.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's going to be so fun.",
+      "question_fr": "Que dit Jess de la fête ?",
+      "choices_fr": [
+        "Elle va être super.",
+        "Elle va être annulée.",
+        "Elle va être longue."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm looking forward to it!",
+      "question_fr": "Que veut dire {name} ?",
+      "choices_fr": [
+        "J'ai hâte !",
+        "Je suis en retard !",
+        "J'ai peur !"
+      ],
+      "answer": 0
+    }
+  ],
+  "chunks": [
+    {
+      "en": "What are you up to tonight?",
+      "fr": "Tu fais quoi ce soir ?",
+      "note_fr": "Be up to veut dire « être en train de faire ». C'est très courant entre amis."
+    },
+    {
+      "en": "I'm going to study.",
+      "fr": "Je vais étudier.",
+      "note_fr": "I'm going to + verbe, c'est « je vais + verbe ». Tu dis ce que tu comptes faire."
+    },
+    {
+      "en": "Are you free on Saturday?",
+      "fr": "Tu es libre samedi ?",
+      "note_fr": "Avec un jour de la semaine, on dit on : on Saturday, on Monday."
+    },
+    {
+      "en": "Sorry, I'm busy.",
+      "fr": "{Désolé|Désolée}, je suis {pris|prise}.",
+      "note_fr": "Busy veut dire « occupé ». C'est une façon polie de dire non."
+    },
+    {
+      "en": "Do you want to come over?",
+      "fr": "Tu veux venir chez moi ?",
+      "note_fr": "Come over veut dire « passer chez quelqu'un »."
+    },
+    {
+      "en": "Sounds great!",
+      "fr": "Ça me va !",
+      "note_fr": "La réponse classique à une invitation. Tu peux aussi dire Sounds good!"
+    },
+    {
+      "en": "What time?",
+      "fr": "À quelle heure ?",
+      "note_fr": "Tu réponds avec l'heure : At eight."
+    },
+    {
+      "en": "I'm meeting friends at eight.",
+      "fr": "Je retrouve des amis à huit heures.",
+      "note_fr": "Pour un rendez-vous déjà fixé, on utilise -ing : I'm meeting."
+    },
+    {
+      "en": "It's going to be so fun!",
+      "fr": "Ça va être trop bien !",
+      "note_fr": "Going to sert aussi à dire ce qui va arriver."
+    },
+    {
+      "en": "I'm looking forward to it!",
+      "fr": "J'ai hâte !",
+      "note_fr": "Après to, on met it ou un nom : I'm looking forward to Saturday."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "What are you up to tonight?",
+      "text_fr": "Tu fais quoi ce soir ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Are you free on Saturday?",
+      "choices_fr": [
+        "Tu as cours samedi ?",
+        "Tu viens samedi ?",
+        "Tu es libre samedi ?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je vais étudier.",
+      "accepted_en": [
+        "I'm going to study.",
+        "I am going to study.",
+        "I'm gonna study."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu veux venir chez moi ?",
+      "choices_en": [
+        "Do you want to come over?",
+        "Do you want come over?",
+        "Do you wanting to come over?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "free",
+          "fr": "libre"
+        },
+        {
+          "en": "busy",
+          "fr": "occupé"
+        },
+        {
+          "en": "party",
+          "fr": "fête"
+        },
+        {
+          "en": "tonight",
+          "fr": "ce soir"
+        }
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Sorry, I'm busy.",
+      "choices_fr": [
+        "{Désolé|Désolée}, je suis {pris|prise}.",
+        "{Désolé|Désolée}, je suis {fatigué|fatiguée}.",
+        "{Désolé|Désolée}, je suis en retard."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu es libre samedi.",
+      "accepted_en": [
+        "I'm free on Saturday.",
+        "I'm free Saturday.",
+        "I am free on Saturday.",
+        "Yes, I'm free on Saturday."
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande à Jess ce qu'elle fait ce soir.",
+      "accepted_en": [
+        "What are you up to tonight?",
+        "What are you doing tonight?",
+        "What are you up to?"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : {désolé|désolée}, je suis {pris|prise}.",
+      "accepted_en": [
+        "Sorry, I'm busy.",
+        "Sorry, I'm busy tonight.",
+        "Sorry, I'm busy on Saturday."
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Do you want to come over?",
+      "text_fr": "Tu veux venir chez moi ?"
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Sounds great!",
+      "text_fr": "Ça me va !"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ça va être trop bien !",
+      "choices_en": [
+        "It goes to be so fun!",
+        "It's going be so fun!",
+        "It's going to be so fun!"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I'm meeting friends at eight.",
+      "text_fr": "Je retrouve des amis à huit heures."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm looking forward to it!",
+      "choices_fr": [
+        "J'ai faim !",
+        "J'ai peur !",
+        "J'ai hâte !"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "À quelle heure ?",
+      "choices_en": [
+        "What time?",
+        "What hour?",
+        "Which time?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's going to be so fun!",
+      "choices_fr": [
+        "C'était trop bien !",
+        "Ça va être trop bien !",
+        "C'est trop cher !"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Réponds à une invitation : super !",
+      "accepted_en": [
+        "Sounds great!",
+        "Sounds good!",
+        "Sounds awesome!",
+        "Great!"
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Sounds great!",
+          "fr": "Ça me va !"
+        },
+        {
+          "en": "What time?",
+          "fr": "À quelle heure ?"
+        },
+        {
+          "en": "I'm meeting friends at eight.",
+          "fr": "Je retrouve des amis à huit heures."
+        },
+        {
+          "en": "It's going to be so fun!",
+          "fr": "Ça va être trop bien !"
+        }
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je retrouve des amis à huit heures.",
+      "accepted_en": [
+        "I'm meeting friends at eight.",
+        "I'm meeting my friends at eight.",
+        "I'm meeting some friends at eight.",
+        "I'm meeting friends at eight o'clock."
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'ai hâte !",
+      "accepted_en": [
+        "I'm looking forward to it!",
+        "I'm looking forward to it.",
+        "I can't wait!"
+      ]
+    }
+  ],
+  "pattern": {
+    "title_fr": "Parler de tes projets : going to et -ing",
+    "explain_fr": "Pour dire ce que tu comptes faire, tu utilises I'm going to + verbe : I'm going to study. Quand c'est déjà organisé (avec une heure ou une personne), tu peux aussi utiliser -ing : I'm meeting Jess at eight.",
+    "examples": [
+      {
+        "en": "I'm going to study.",
+        "fr": "Je vais étudier."
+      },
+      {
+        "en": "We're going to watch a movie.",
+        "fr": "On va regarder un film."
+      },
+      {
+        "en": "She's going to cook dinner.",
+        "fr": "Elle va cuisiner."
+      },
+      {
+        "en": "It's going to be fun.",
+        "fr": "Ça va être sympa."
+      },
+      {
+        "en": "I'm not going to sleep.",
+        "fr": "Je ne vais pas dormir."
+      },
+      {
+        "en": "I'm meeting Jess at eight.",
+        "fr": "Je retrouve Jess à huit heures."
+      },
+      {
+        "en": "We're having a party on Saturday.",
+        "fr": "On fait une fête samedi."
+      },
+      {
+        "en": "I'm flying home on Friday.",
+        "fr": "Je rentre en avion vendredi."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Je vais étudier ce soir.",
+      "answer_en": "I'm going to study tonight."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I'm going to study tonight.",
+      "gap": "going",
+      "choices_en": [
+        "go",
+        "going",
+        "gone"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je vais regarder un film.",
+      "accepted_en": [
+        "I'm going to watch a movie.",
+        "I am going to watch a movie.",
+        "I'm going to watch a film.",
+        "I'm gonna watch a movie."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Elle va cuisiner.",
+      "choices_en": [
+        "She's going to cook.",
+        "She's go to cook.",
+        "She goes to cook."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I go to study tonight.",
+      "choices_en": [
+        "I'm go to study tonight.",
+        "I'm going to study tonight.",
+        "I going to study tonight."
+      ],
+      "answer": 1,
+      "explain_fr": "Pour un projet, il faut am, is ou are + going to. « I go » parle d'une habitude."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "On va manger de la pizza.",
+      "answer_en": "We're going to eat pizza."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "We're going to eat pizza.",
+      "gap": "to",
+      "choices_en": [
+        "to",
+        "at",
+        "in"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je ne vais pas dormir.",
+      "accepted_en": [
+        "I'm not going to sleep.",
+        "I am not going to sleep.",
+        "I'm not gonna sleep."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je retrouve Jess à huit heures.",
+      "choices_en": [
+        "I'm meeting Jess at eight.",
+        "I meet Jess at eight.",
+        "I'm meet Jess at eight."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm going study tonight.",
+      "choices_en": [
+        "I'm going to study tonight.",
+        "I'm going for study tonight.",
+        "I going to study tonight."
+      ],
+      "answer": 0,
+      "explain_fr": "N'oublie pas le petit to : going to + verbe."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je rentre en avion vendredi.",
+      "answer_en": "I'm flying home on Friday."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "She's going to cook dinner.",
+      "gap": "cook",
+      "choices_en": [
+        "cook",
+        "cooks",
+        "cooking"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : on va regarder un match.",
+      "accepted_en": [
+        "We're going to watch a game.",
+        "We are going to watch a game.",
+        "We're gonna watch a game."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu veux nous rejoindre ?",
+      "choices_en": [
+        "Do you want join us?",
+        "Do you want to joining us?",
+        "Do you want to join us?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "We are meet friends at eight.",
+      "choices_en": [
+        "We meeting friends at eight.",
+        "We're meeting friends at eight.",
+        "We are meets friends at eight."
+      ],
+      "answer": 1,
+      "explain_fr": "Pour un rendez-vous fixé : are + verbe en -ing."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "On retrouve des amis samedi.",
+      "answer_en": "We're meeting friends on Saturday."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu vas apporter un dessert.",
+      "accepted_en": [
+        "I'm going to bring dessert.",
+        "I'm going to bring a dessert.",
+        "I'm bringing dessert.",
+        "I'm gonna bring dessert."
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I'm having a party on Saturday.",
+      "gap": "having",
+      "choices_en": [
+        "have",
+        "having",
+        "has"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Qu'est-ce que tu vas faire ?",
+      "choices_en": [
+        "What do you going to do?",
+        "What you are going to do?",
+        "What are you going to do?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Priya is going to comes.",
+      "choices_en": [
+        "Priya is going to coming.",
+        "Priya is going to come.",
+        "Priya is go to come."
+      ],
+      "answer": 1,
+      "explain_fr": "Après going to, le verbe reste simple : come, pas comes."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Qu'est-ce que tu vas faire samedi ?",
+      "answer_en": "What are you going to do on Saturday?"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : on se retrouve à huit heures et quart.",
+      "accepted_en": [
+        "We're meeting at a quarter past eight.",
+        "We're meeting at eight fifteen.",
+        "We're going to meet at a quarter past eight."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Mes amis viennent ce soir.",
+      "choices_en": [
+        "My friends coming tonight.",
+        "My friends are come tonight.",
+        "My friends are coming tonight."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : on retrouve des amis ce soir.",
+      "accepted_en": [
+        "We're meeting friends tonight.",
+        "We're meeting some friends tonight.",
+        "We're meeting up with friends tonight."
+      ]
+    }
+  ],
+  "sound": {
+    "contrast_id": "flap-t",
+    "tip_fr": "Entre deux voyelles, le t américain se dit comme un d très rapide : party sonne « pardy », better sonne « bedder » et later sonne « lader ». Au début d'un mot, comme dans tonight, le t reste bien dur.",
+    "words": [
+      "party",
+      "better",
+      "gotta",
+      "little",
+      "Saturday",
+      "meeting",
+      "later"
+    ],
+    "sentences": [
+      "We're having a little party on Saturday.",
+      "It's going to be better than studying.",
+      "We're meeting later at the party.",
+      "I gotta go. See you later!"
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "I'm going to study.",
+      "natural": "I'm gonna study.",
+      "tip_fr": "Dans une phrase rapide, going to se dit « gonna »."
+    },
+    {
+      "careful": "What are you going to do?",
+      "natural": "Whatcha gonna do?",
+      "tip_fr": "What are you se réduit à « whatcha », et going to à « gonna »."
+    },
+    {
+      "careful": "What are you up to tonight?",
+      "natural": "Whatcha up to tonight?",
+      "tip_fr": "What are you devient « whatcha »."
+    },
+    {
+      "careful": "Do you want to come over?",
+      "natural": "Wanna come over?",
+      "tip_fr": "Do you want to se réduit à « wanna »."
+    },
+    {
+      "careful": "I've got to go.",
+      "natural": "I gotta go.",
+      "tip_fr": "Got to se dit « gotta »."
+    },
+    {
+      "careful": "See you later.",
+      "natural": "See ya lader.",
+      "tip_fr": "You devient « ya », et le t de later passe en d rapide."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Jess te demande : « What are you up to tonight? » Tu vas étudier.",
+      "accepted_en": [
+        "I'm going to study.",
+        "I'm going to study tonight.",
+        "Nothing much. I'm going to study.",
+        "I'm gonna study."
+      ]
+    },
+    {
+      "prompt_fr": "Jess demande : « Are you free on Saturday? » Tu es libre, enfin !",
+      "accepted_en": [
+        "Yes, I'm finally free!",
+        "Yes, I'm free.",
+        "Yes, I am.",
+        "Yes. Why?",
+        "I'm free on Saturday."
+      ]
+    },
+    {
+      "prompt_fr": "Jess demande : « Are you free on Saturday? » Tu as un test lundi, donc tu refuses.",
+      "accepted_en": [
+        "Sorry, I can't. I have a test on Monday.",
+        "Sorry, I'm busy. I have a test on Monday.",
+        "Sorry, I have a test on Monday."
+      ]
+    },
+    {
+      "prompt_fr": "Jess t'invite à une fête. Tu acceptes avec enthousiasme.",
+      "accepted_en": [
+        "Sounds great!",
+        "Yes, I'd love to!",
+        "Sounds great! I'd love to come.",
+        "Sounds good!"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir à quelle heure commence la fête.",
+      "accepted_en": [
+        "What time?",
+        "What time is the party?",
+        "What time does it start?",
+        "What time does the party begin?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux demander à Jess ce qu'elle fait ce soir.",
+      "accepted_en": [
+        "What are you up to tonight?",
+        "What are you doing tonight?",
+        "What are you going to do tonight?"
+      ]
+    },
+    {
+      "prompt_fr": "Jess te dit : « I'm having a party! » Tu demandes si quelqu'un d'autre vient.",
+      "accepted_en": [
+        "Is anyone else coming?",
+        "Is somebody else coming?",
+        "Who else is coming?",
+        "Is Priya coming?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu dis que tu retrouves des amis à huit heures.",
+      "accepted_en": [
+        "I'm meeting friends at eight.",
+        "I'm meeting some friends at eight.",
+        "I'm meeting my friends at eight."
+      ]
+    },
+    {
+      "prompt_fr": "Tu ne peux pas venir : tu vas chez le médecin.",
+      "accepted_en": [
+        "Sorry, I'm going to the doctor.",
+        "Sorry, I have to go to the doctor.",
+        "Sorry, I'm busy. I'm going to the doctor."
+      ]
+    },
+    {
+      "prompt_fr": "Jess demande : « Are you coming? » C'est évident !",
+      "accepted_en": [
+        "Obviously!",
+        "Of course!",
+        "Yes, obviously!",
+        "Yes! Of course!"
+      ]
+    },
+    {
+      "prompt_fr": "Tu ne peux pas venir samedi. Tu proposes dimanche à la place.",
+      "accepted_en": [
+        "Let's go on Sunday instead.",
+        "How about Sunday instead?",
+        "Can we do Sunday instead?",
+        "Sorry, I can't. Maybe next time?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu dis au revoir à Jess : tu la vois samedi.",
+      "accepted_en": [
+        "Alright, see you Saturday!",
+        "See you Saturday!",
+        "See you on Saturday!",
+        "See you on Saturday."
+      ]
+    }
+  ],
+  "dictation": [
+    "What are you up to tonight?",
+    "I'm going to study tonight.",
+    "Are you free on Saturday?",
+    "I wish I could, but I have a test.",
+    "My cousin is getting married on Sunday.",
+    "We're meeting at a quarter past eight.",
+    "You must come over! It's going to be fun.",
+    "I'm free between five and seven.",
+    "Let's go somewhere on Sunday.",
+    "Don't eat it without me!",
+    "I bet it's going to be fun.",
+    "I'm finally free on Saturday!"
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}, it's Jess! It's nearly Saturday! What are you up to tonight? Are you home alone? I'm going to cook pasta. It's going to be a disaster, unless you help me! What are you going to do?",
+      "text_fr": "Salut {name}, c'est Jess ! On est presque samedi ! Tu fais quoi ce soir ? Tu es {seul|seule} chez toi ? Moi, je vais cuisiner des pâtes. Ça va être un désastre, sauf si tu m'aides ! Et toi, qu'est-ce que tu vas faire ?",
+      "expected_keywords": [
+        "going",
+        "tonight",
+        "home",
+        "watch",
+        "cook",
+        "study",
+        "friends",
+        "work"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hi {name}, Jess again! The holidays are coming. I'm flying home to Seattle on December twentieth. I'm staying till January. What are you going to do for the holidays? And after your year here, are you going back to France? Tell me your plans!",
+      "text_fr": "Salut {name}, c'est encore Jess ! Les fêtes approchent. Je rentre en avion à Seattle le vingt décembre. Je reste jusqu'en janvier. Et toi, tu vas faire quoi pour les fêtes ? Et après ton année ici, tu rentres en France ? Dis-moi tes projets !",
+      "expected_keywords": [
+        "going",
+        "visit",
+        "family",
+        "travel",
+        "France",
+        "home",
+        "stay",
+        "holidays"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}, it's me! Priya says you're going to bring dessert on Saturday. Yay! But don't eat it without me! What are you going to bring? Tell me!",
+      "text_fr": "Salut {name}, c'est moi ! Priya dit que tu vas apporter un dessert samedi. Youpi ! Mais ne le mange pas sans moi ! Tu vas apporter quoi ? Dis-moi !",
+      "expected_keywords": [
+        "bring",
+        "dessert",
+        "cake",
+        "cookies",
+        "chocolate",
+        "pie",
+        "fruit",
+        "tiramisu"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "message",
+    "text_en": "Hi everyone! Save the date: Saturday, eight o'clock! I'm having a little party at my place. I'll text you the address. Just ring the bell. The party begins at eight. Priya is coming, and Marc is bringing the music. I'm making tacos! Please bring a drink or a snack. You can bring a friend along. Are you free? Tell me tonight! Jess",
+    "text_fr": "Salut tout le monde ! Notez la date : samedi, huit heures ! Je fais une petite fête chez moi. Je vous envoie l'adresse par texto. Il suffit de sonner. La fête commence à huit heures. Priya vient, et Marc apporte la musique. Je prépare des tacos ! Apportez une boisson ou un petit truc à grignoter. Vous pouvez venir avec un ami. Vous êtes libres ? Dites-moi ça ce soir ! Jess",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Quel jour est la fête ?",
+        "choices_en": [
+          "On Friday",
+          "On Saturday",
+          "On Sunday"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The party begins at nine.",
+        "statement_fr": "La fête commence à neuf heures.",
+        "answer": false
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Qui apporte la musique ?",
+        "choices_en": [
+          "Priya",
+          "Jess",
+          "Marc"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Jess is making pizza.",
+        "statement_fr": "Jess prépare des pizzas.",
+        "answer": false
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "Just ring the bell.",
+        "question_fr": "Que doit faire {name} en arrivant ?",
+        "choices_fr": [
+          "Sonner à la porte",
+          "Appeler Jess",
+          "Frapper trois fois"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "You can bring a friend along.",
+        "statement_fr": "Tu peux venir avec un ami.",
+        "answer": true
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Réponds à Jess : tu es libre samedi.",
+        "accepted_en": [
+          "I'm free on Saturday.",
+          "Yes, I'm free.",
+          "I'm free!",
+          "Yes! I'm free on Saturday."
+        ]
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "I'm having a little party on Saturday.",
+        "text_fr": "Je fais une petite fête samedi."
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "jess",
+    "scenario_en": "You are Jess, a funny student in New York and {name}'s friend. You want to invite {name} to your party on Saturday at eight. Speak slowly in short sentences. Ask what {he|she} is up to tonight, ask if {he|she} is free on Saturday, and tell {him|her} about the party.",
+    "tutor_goal_en": "Help {name} talk about plans. Ask: what are you up to tonight? Are you free on Saturday? What are you going to bring? Use going to and the -ing form. Be patient and kind.",
+    "learner_goal_fr": "Tu dis à Jess ce que tu vas faire ce soir, tu confirmes que tu es libre samedi, tu demandes l'heure de la fête et tu proposes d'apporter quelque chose.",
+    "success_criteria": [
+      "{name} said what {he|she} is going to do tonight",
+      "{name} said {he|she} is free on Saturday",
+      "{name} asked what time the party is",
+      "{name} said what {he|she} is going to bring"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hey {name}! What are you up to tonight?",
+        "tutor_fr": "Salut {name} ! Tu fais quoi ce soir ?",
+        "learner_en": "I'm going to study.",
+        "learner_fr": "Je vais étudier.",
+        "accepted_en": [
+          "I'm going to study.",
+          "I'm going to study tonight.",
+          "Nothing much. I'm going to study.",
+          "I'm gonna study.",
+          "Hi, Jess! I'm going to study."
+        ]
+      },
+      {
+        "tutor_en": "Boring! Are you free on Saturday?",
+        "tutor_fr": "Ennuyeux ! Tu es libre samedi ?",
+        "learner_en": "Yes, I'm free.",
+        "learner_fr": "Oui, je suis libre.",
+        "accepted_en": [
+          "Yes, I'm free.",
+          "Yes, I am.",
+          "Yes. Why?",
+          "I'm free on Saturday.",
+          "Yes, I'm free on Saturday."
+        ]
+      },
+      {
+        "tutor_en": "Great! I'm having a little party. Do you want to come over?",
+        "tutor_fr": "Super ! Je fais une petite fête. Tu veux venir chez moi ?",
+        "learner_en": "Sounds great! What time?",
+        "learner_fr": "Ça me va ! À quelle heure ?",
+        "accepted_en": [
+          "Sounds great! What time?",
+          "Yes! What time?",
+          "What time?",
+          "Sounds good! What time?",
+          "Yes, I want to come. What time?"
+        ]
+      },
+      {
+        "tutor_en": "At eight. Priya's coming too, and someone is bringing music!",
+        "tutor_fr": "À huit heures. Priya vient aussi, et quelqu'un apporte de la musique !",
+        "learner_en": "Cool! I'm going to bring dessert.",
+        "learner_fr": "Cool ! Je vais apporter un dessert.",
+        "accepted_en": [
+          "Cool! I'm going to bring dessert.",
+          "I'm going to bring dessert.",
+          "I'm bringing dessert.",
+          "I'm going to bring a dessert.",
+          "OK! I'm going to bring dessert."
+        ]
+      },
+      {
+        "tutor_en": "Perfect! It's going to be so fun.",
+        "tutor_fr": "Parfait ! Ça va être trop bien.",
+        "learner_en": "I'm looking forward to it!",
+        "learner_fr": "J'ai hâte !",
+        "accepted_en": [
+          "I'm looking forward to it!",
+          "I'm looking forward to it.",
+          "I can't wait!",
+          "Me too!",
+          "Yes, it is!"
+        ]
+      },
+      {
+        "tutor_en": "Alright! Make yourself at home when you come.",
+        "tutor_fr": "Super ! Fais comme chez toi quand tu arrives.",
+        "learner_en": "Thanks, Jess!",
+        "learner_fr": "Merci, Jess !",
+        "accepted_en": [
+          "Thanks, Jess!",
+          "Thank you!",
+          "Thanks!",
+          "Thanks a lot!",
+          "Thank you, Jess!"
+        ]
+      },
+      {
+        "tutor_en": "Don't be late! See you Saturday at eight.",
+        "tutor_fr": "Ne sois pas en retard ! À samedi, huit heures.",
+        "learner_en": "See you Saturday!",
+        "learner_fr": "À samedi !",
+        "accepted_en": [
+          "See you Saturday!",
+          "See you on Saturday!",
+          "See you later!",
+          "See you Saturday at eight!",
+          "Bye, Jess!"
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hey {name}! What are you up to tonight?",
+        "tutor_fr": "Salut {name} ! Tu fais quoi ce soir ?",
+        "hint_fr": "Dis que tu vas étudier.",
+        "accepted_en": [
+          "I'm going to study.",
+          "I'm going to study tonight.",
+          "Nothing much. I'm going to study.",
+          "I'm gonna study.",
+          "Hi, Jess! I'm going to study."
+        ]
+      },
+      {
+        "tutor_en": "Boring! Are you free on Saturday?",
+        "tutor_fr": "Ennuyeux ! Tu es libre samedi ?",
+        "hint_fr": "Dis oui, tu es libre.",
+        "accepted_en": [
+          "Yes, I'm free.",
+          "Yes, I am.",
+          "Yes. Why?",
+          "I'm free on Saturday.",
+          "Yes, I'm free on Saturday."
+        ]
+      },
+      {
+        "tutor_en": "Great! I'm having a little party. Do you want to come over?",
+        "tutor_fr": "Super ! Je fais une petite fête. Tu veux venir chez moi ?",
+        "hint_fr": "Accepte et demande l'heure.",
+        "accepted_en": [
+          "Sounds great! What time?",
+          "Yes! What time?",
+          "What time?",
+          "Sounds good! What time?",
+          "Yes, I want to come. What time?"
+        ]
+      },
+      {
+        "tutor_en": "At eight. Priya's coming too, and someone is bringing music!",
+        "tutor_fr": "À huit heures. Priya vient aussi, et quelqu'un apporte de la musique !",
+        "hint_fr": "Dis que tu vas apporter un dessert.",
+        "accepted_en": [
+          "Cool! I'm going to bring dessert.",
+          "I'm going to bring dessert.",
+          "I'm bringing dessert.",
+          "I'm going to bring a dessert.",
+          "OK! I'm going to bring dessert."
+        ]
+      },
+      {
+        "tutor_en": "Perfect! It's going to be so fun.",
+        "tutor_fr": "Parfait ! Ça va être trop bien.",
+        "hint_fr": "Dis que tu as hâte.",
+        "accepted_en": [
+          "I'm looking forward to it!",
+          "I'm looking forward to it.",
+          "I can't wait!",
+          "Me too!",
+          "Yes, it is!"
+        ]
+      },
+      {
+        "tutor_en": "Alright! Make yourself at home when you come.",
+        "tutor_fr": "Super ! Fais comme chez toi quand tu arrives.",
+        "hint_fr": "Remercie Jess.",
+        "accepted_en": [
+          "Thanks, Jess!",
+          "Thank you!",
+          "Thanks!",
+          "Thanks a lot!",
+          "Thank you, Jess!"
+        ]
+      },
+      {
+        "tutor_en": "Don't be late! See you Saturday at eight.",
+        "tutor_fr": "Ne sois pas en retard ! À samedi, huit heures.",
+        "hint_fr": "Dis à samedi à Jess.",
+        "accepted_en": [
+          "See you Saturday!",
+          "See you on Saturday!",
+          "See you later!",
+          "See you Saturday at eight!",
+          "Bye, Jess!"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "I go to study tonight.",
+      "right": "I'm going to study tonight.",
+      "explain_fr": "« Je vais étudier » se dit I'm going to study. Avec I go, tu parles d'une habitude, ou tu dis que tu pars."
+    },
+    {
+      "wrong": "I'm going study tonight.",
+      "right": "I'm going to study tonight.",
+      "explain_fr": "N'oublie pas le petit to : going to + verbe."
+    },
+    {
+      "wrong": "Are you free in Saturday?",
+      "right": "Are you free on Saturday?",
+      "explain_fr": "Avec un jour de la semaine, on dit on : on Saturday, on Monday. In, c'est pour les mois et les saisons."
+    },
+    {
+      "wrong": "I meet Jess tonight.",
+      "right": "I'm meeting Jess tonight.",
+      "explain_fr": "En français, « je retrouve Jess » suffit. En anglais, pour un projet déjà fixé, on utilise am, is ou are + le verbe en -ing."
+    },
+    {
+      "wrong": "I'm waiting Jess at eight.",
+      "right": "I'm waiting for Jess at eight.",
+      "explain_fr": "« Attendre quelqu'un » se dit wait for. Sans for, la phrase est fausse."
+    },
+    {
+      "wrong": "What do you do tonight?",
+      "right": "What are you doing tonight?",
+      "explain_fr": "Pour un projet, on dit What are you doing ? What do you do ? demande ton métier."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I go to study tonight.",
+      "choices_en": [
+        "I'm go to study tonight.",
+        "I'm going to study tonight.",
+        "I going to study tonight."
+      ],
+      "answer": 1,
+      "explain_fr": "Pour un projet, il faut am, is ou are + going to."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu es libre samedi ?",
+      "choices_en": [
+        "Are you free in Saturday?",
+        "Are you free at Saturday?",
+        "Are you free on Saturday?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm going study tonight.",
+      "choices_en": [
+        "I'm going to study tonight.",
+        "I'm going for study tonight.",
+        "I going to study tonight."
+      ],
+      "answer": 0,
+      "explain_fr": "N'oublie pas le petit to : going to + verbe."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "prevent",
+      "choices_fr": [
+        "prévenir quelqu'un",
+        "empêcher",
+        "prévoir"
+      ],
+      "answer": 1,
+      "explain_fr": "Prevent veut dire « empêcher ». Pour « prévenir quelqu'un », on dit let someone know."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'attends Jess.",
+      "choices_en": [
+        "I'm waiting Jess.",
+        "I'm attending Jess.",
+        "I'm waiting for Jess."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I meet Jess tonight.",
+      "choices_en": [
+        "I meeting Jess tonight.",
+        "I'm meeting Jess tonight.",
+        "I'm meet Jess tonight."
+      ],
+      "answer": 1,
+      "explain_fr": "Pour un projet déjà fixé : am, is ou are + verbe en -ing."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je rentre à la maison.",
+      "choices_en": [
+        "I'm going home.",
+        "I'm going to home.",
+        "I'm going at home."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "What do you do tonight?",
+      "choices_en": [
+        "What do you doing tonight?",
+        "What you do tonight?",
+        "What are you doing tonight?"
+      ],
+      "answer": 2,
+      "explain_fr": "Pour un projet, on dit What are you doing ? What do you do ? demande ton métier."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "realize",
+      "choices_fr": [
+        "réaliser un projet",
+        "se rendre compte",
+        "rendre réel"
+      ],
+      "answer": 1,
+      "explain_fr": "Realize veut dire « se rendre compte ». Pour « réaliser un projet », on dit plutôt do ou complete."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ce soir, je ne vais pas sortir.",
+      "choices_en": [
+        "Tonight, I'm not going to go out.",
+        "Tonight, I not going to go out.",
+        "Tonight, I don't going out."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Do you want come?",
+      "choices_en": [
+        "Do you wanting come?",
+        "You want come?",
+        "Do you want to come?"
+      ],
+      "answer": 2,
+      "explain_fr": "Après want, il faut to : want to come."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Qu'est-ce que tu fais ce soir ?",
+      "choices_en": [
+        "What do you do tonight?",
+        "What are you doing tonight?",
+        "What you are doing tonight?"
+      ],
+      "answer": 1
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte tes projets : ce que tu fais ce soir, samedi, et ce que tu vas apporter.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ],
+    "sentences": [
+      "I'm going to study.",
+      "I'm free on Saturday night.",
+      "Jess is having a party on Saturday.",
+      "Jess is having a party, and I'm going to bring dessert.",
+      "Tonight, I'm going to study. On Saturday, I'm meeting friends at eight.",
+      "Tonight, I'm going to study. On Saturday, I'm free. Jess is having a party, and I'm going to bring dessert."
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "What are you up to tonight?",
+      "question_fr": "Que demande-t-on ?",
+      "choices_fr": [
+        "Tu fais quoi ce soir ?",
+        "Tu étais où hier soir ?",
+        "Tu veux sortir ce soir ?"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Sorry, I can't. I have a job interview.",
+      "question_fr": "Pourquoi cette personne refuse-t-elle ?",
+      "choices_fr": [
+        "Elle a un match.",
+        "Elle est malade.",
+        "Elle a un entretien d'embauche."
+      ],
+      "answer": 2
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Jess is having a party on Saturday.",
+      "statement_fr": "Jess fait une fête samedi.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "{name} is going to cook dinner.",
+      "statement_fr": "{name} va cuisiner le dîner.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Are you free on Saturday?"
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "It's going to be fun."
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Sorry, I can't. I have a big project.",
+      "question_fr": "Pourquoi cette personne refuse-t-elle ?",
+      "choices_fr": [
+        "Elle doit finir un gros projet.",
+        "Elle doit partir en voyage.",
+        "Elle doit aller chez le dentiste."
+      ],
+      "answer": 0
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "flap-t",
+      "heard": "meeting",
+      "other": "meaning"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : je vais étudier ce soir.",
+      "accepted_en": [
+        "I'm going to study tonight.",
+        "I am going to study tonight.",
+        "I'm gonna study tonight."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Demande à Jess si elle est libre samedi.",
+      "accepted_en": [
+        "Are you free on Saturday?",
+        "Are you free Saturday?",
+        "Are you free on Saturday, Jess?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "I'm meeting friends at eight.",
+      "text_fr": "Je retrouve des amis à huit heures."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Jess te demande : « What are you up to tonight? » Tu vas regarder un film.",
+      "accepted_en": [
+        "I'm going to watch a movie.",
+        "I'm going to watch a film.",
+        "I'm gonna watch a movie.",
+        "Nothing much. I'm going to watch a movie."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Jess t'invite à une fête. Tu acceptes.",
+      "accepted_en": [
+        "Sounds great!",
+        "Sounds good!",
+        "Yes, I'd love to!",
+        "Sounds great! What time?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu ne peux pas venir samedi : tu es {pris|prise}.",
+      "accepted_en": [
+        "Sorry, I'm busy.",
+        "Sorry, I'm busy on Saturday.",
+        "Sorry, I can't. I'm busy.",
+        "Sorry, I can't come. I'm busy."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "It's going to be so fun!",
+      "text_fr": "Ça va être trop bien !"
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "free",
+          "fr": "libre"
+        },
+        {
+          "en": "busy",
+          "fr": "occupé"
+        },
+        {
+          "en": "tonight",
+          "fr": "ce soir"
+        },
+        {
+          "en": "party",
+          "fr": "fête"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "ce soir",
+      "choices_en": [
+        "tomorrow",
+        "tonight",
+        "today"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "prevent",
+      "choices_fr": [
+        "prévenir quelqu'un",
+        "empêcher",
+        "prévoir"
+      ],
+      "answer": 1,
+      "explain_fr": "Prevent veut dire « empêcher ». Pour « prévenir quelqu'un », on dit let someone know."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "apporter",
+      "choices_en": [
+        "wear",
+        "wait",
+        "bring"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Sounds great!",
+          "fr": "Super !"
+        },
+        {
+          "en": "What time?",
+          "fr": "À quelle heure ?"
+        },
+        {
+          "en": "Do you want to come over?",
+          "fr": "Tu veux venir chez moi ?"
+        },
+        {
+          "en": "It's going to be so fun!",
+          "fr": "Ça va être trop bien !"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "realize",
+      "choices_fr": [
+        "réaliser un projet",
+        "se rendre compte",
+        "rendre réel"
+      ],
+      "answer": 1,
+      "explain_fr": "Realize veut dire « se rendre compte ». Pour « réaliser un projet », on dit plutôt do ou complete."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai hâte !",
+      "choices_en": [
+        "I'm looking for it!",
+        "I'm looking forward to it!",
+        "I'm looking forward it!"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Je vais étudier ce soir.",
+      "answer_en": "I'm going to study tonight."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "On se retrouve à huit heures.",
+      "answer_en": "We're meeting at eight."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "I'm having a party on Saturday.",
+      "gap": "on",
+      "choices_en": [
+        "on",
+        "in",
+        "at"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I go to study tonight.",
+      "choices_en": [
+        "I'm going to study tonight.",
+        "I'm go to study tonight.",
+        "I going to study tonight."
+      ],
+      "answer": 0,
+      "explain_fr": "Pour un projet, il faut am, is ou are + going to."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "Are you free in Saturday?",
+      "choices_en": [
+        "Are you free at Saturday?",
+        "Are you free on Saturday?",
+        "Are you free the Saturday?"
+      ],
+      "answer": 1,
+      "explain_fr": "Avec un jour de la semaine, on dit on : on Saturday."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Qu'est-ce que tu vas faire ?",
+      "choices_en": [
+        "What do you going to do?",
+        "What you are going to do?",
+        "What are you going to do?"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I meet Jess tonight.",
+      "choices_en": [
+        "I meeting Jess tonight.",
+        "I'm meet Jess tonight.",
+        "I'm meeting Jess tonight."
+      ],
+      "answer": 2,
+      "explain_fr": "Pour un projet déjà fixé : am, is ou are + verbe en -ing."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "She's going to cook dinner.",
+      "gap": "cook",
+      "choices_en": [
+        "cook",
+        "cooks",
+        "cooking"
+      ]
+    }
+  ],
+  "culture_fr": "À New York, après le travail, on se retrouve souvent pour le happy hour : entre 17 h et 19 h, les boissons sont moins chères dans les bars. Quand on t'invite chez quelqu'un, on te demandera souvent d'apporter quelque chose à boire ou à manger. Si l'invitation dit « BYOB » (bring your own bottle), chacun amène sa boisson. Et un « Let's hang out sometime! » n'est pas toujours une vraie invitation : propose un jour, tu verras vite.",
+  "tip_ids": [
+    "tip-make-photo-10",
+    "tip-will-after-when-25",
+    "tip-go-at-34",
+    "tip-where-you-go-63",
+    "tip-prep-day-70",
+    "tip-comfortable-135",
+    "tip-im-down-247",
+    "tip-grab-coffee-248"
+  ],
+  "mission_ids": [
+    "mission-invite-49"
+  ]
+}

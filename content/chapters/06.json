@@ -1,0 +1,1638 @@
+{
+  "number": 6,
+  "level": "A0",
+  "title_fr": "Un café, s'il vous plaît",
+  "title_en": "A coffee, please",
+  "can_do_fr": "Je sais commander un café",
+  "vocab": [
+    "can",
+    "get",
+    "medium",
+    "small",
+    "large",
+    "tea",
+    "anything",
+    "else",
+    "sure",
+    "order",
+    "pay",
+    "card",
+    "cold",
+    "hot",
+    "today",
+    "very",
+    "drink",
+    "enjoy",
+    "good",
+    "want"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      },
+      {
+        "name": "Marc",
+        "persona_id": "marc",
+        "voice": "am_michael"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Marc",
+        "en": "Hi! What can I get you?",
+        "fr": "Salut ! Qu'est-ce que je vous sers ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Can I get a medium coffee, please?",
+        "fr": "Je peux avoir un café moyen, s'il vous plaît ?"
+      },
+      {
+        "speaker": "Marc",
+        "en": "Sure! For here or to go?",
+        "fr": "Bien sûr ! Sur place ou à emporter ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "To go, please.",
+        "fr": "À emporter, s'il vous plaît."
+      },
+      {
+        "speaker": "Marc",
+        "en": "Anything else?",
+        "fr": "Autre chose ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "That's it, thanks!",
+        "fr": "C'est tout, merci !"
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Can I get a medium coffee, please?",
+      "question_fr": "Que commande {name} ?",
+      "choices_fr": [
+        "Un petit thé",
+        "Un grand café",
+        "Un café moyen"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "For here or to go?",
+      "question_fr": "Que demande Marc ?",
+      "choices_fr": [
+        "Sur place ou à emporter ?",
+        "Chaud ou froid ?",
+        "Petit ou grand ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} wants a coffee.",
+      "statement_fr": "{name} veut un café.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "To go, please.",
+      "question_fr": "Que répond {name} ?",
+      "choices_fr": [
+        "Sur place",
+        "À emporter",
+        "Avec du sucre"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} asks: anything else?",
+      "statement_fr": "{name} demande : autre chose ?",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "That's it, thanks!",
+      "question_fr": "Que veut dire {name} ?",
+      "choices_fr": [
+        "C'est tout, merci !",
+        "C'est trop cher !",
+        "C'est pour moi !"
+      ],
+      "answer": 0
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} orders a small coffee.",
+      "statement_fr": "{name} commande un petit café.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} orders a medium coffee.",
+      "statement_fr": "{name} commande un café moyen.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Marc asks: for here or to go?",
+      "statement_fr": "Marc demande : sur place ou à emporter ?",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} wants {his|her} coffee for here.",
+      "statement_fr": "{name} veut son café sur place.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} says: to go, please.",
+      "statement_fr": "{name} dit : à emporter, s'il vous plaît.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} says: that's it, thanks.",
+      "statement_fr": "{name} dit : c'est tout, merci.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Marc asks: what can I get you?",
+      "statement_fr": "Marc demande : qu'est-ce que je vous sers ?",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} asks for a tea.",
+      "statement_fr": "{name} demande un thé.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Sure! For here or to go?",
+      "question_fr": "Que veut savoir Marc ?",
+      "choices_fr": [
+        "Si {name} veut un sac",
+        "Si c'est sur place ou à emporter",
+        "Si {name} a de la monnaie"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Anything else?",
+      "question_fr": "Que demande Marc ?",
+      "choices_fr": [
+        "Quelle taille ?",
+        "Quel prix ?",
+        "Autre chose ?"
+      ],
+      "answer": 2
+    }
+  ],
+  "chunks": [
+    {
+      "en": "Can I get a medium coffee?",
+      "fr": "Je peux avoir un café moyen ?",
+      "note_fr": "Can I get… ? est la façon la plus courante de commander aux États-Unis."
+    },
+    {
+      "en": "What can I get you?",
+      "fr": "Qu'est-ce que je vous sers ?",
+      "note_fr": "C'est ce que dit le barista."
+    },
+    {
+      "en": "For here or to go?",
+      "fr": "Sur place ou à emporter ?",
+      "note_fr": "Pour répondre : For here, please. ou To go, please."
+    },
+    {
+      "en": "To go, please.",
+      "fr": "À emporter, s'il vous plaît."
+    },
+    {
+      "en": "Anything else?",
+      "fr": "Autre chose ?",
+      "note_fr": "Mot à mot : « quelque chose d'autre ? »"
+    },
+    {
+      "en": "That's it, thanks.",
+      "fr": "C'est tout, merci."
+    },
+    {
+      "en": "A small tea, please.",
+      "fr": "Un petit thé, s'il vous plaît.",
+      "note_fr": "Les tailles : small (petit), medium (moyen), large (grand)."
+    },
+    {
+      "en": "Can I get a regular coffee?",
+      "fr": "Je peux avoir un regular coffee ?",
+      "note_fr": "À New York, un regular coffee, c'est un café avec du lait et du sucre. Pas un café « normal », donc !"
+    },
+    {
+      "en": "That's three fifty.",
+      "fr": "Ça fait trois cinquante.",
+      "note_fr": "Tu connais déjà les prix du chapitre 4 !"
+    },
+    {
+      "en": "Can I pay by card?",
+      "fr": "Je peux payer par carte ?"
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "Can I get a medium coffee?",
+      "text_fr": "Je peux avoir un café moyen ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "For here or to go?",
+      "choices_fr": [
+        "Sur place ou à emporter ?",
+        "Petit ou grand ?",
+        "Chaud ou froid ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : à emporter, s'il vous plaît.",
+      "accepted_en": [
+        "To go, please.",
+        "To go.",
+        "To go, thanks."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Autre chose ?",
+      "choices_en": [
+        "Anywhere else?",
+        "Anything else?",
+        "Anything free?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "small",
+          "fr": "petit"
+        },
+        {
+          "en": "medium",
+          "fr": "moyen"
+        },
+        {
+          "en": "large",
+          "fr": "grand"
+        },
+        {
+          "en": "tea",
+          "fr": "thé"
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "That's it, thanks.",
+      "text_fr": "C'est tout, merci."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "That's it, thanks.",
+      "choices_fr": [
+        "C'est cher, merci.",
+        "C'est gratuit, merci.",
+        "C'est tout, merci."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Commande un café moyen.",
+      "accepted_en": [
+        "Can I get a medium coffee?",
+        "Can I get a medium coffee, please?",
+        "A medium coffee, please."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Sur place, s'il vous plaît.",
+      "choices_en": [
+        "To go, please.",
+        "For here, please.",
+        "For you, please."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "For here or to go?",
+      "text_fr": "Sur place ou à emporter ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What can I get you?",
+      "question_fr": "Que demande Marc ?",
+      "choices_fr": [
+        "Qu'est-ce que je vous sers ?",
+        "Où est le café ?",
+        "Quelle heure est-il ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : c'est tout, merci.",
+      "accepted_en": [
+        "That's it, thanks.",
+        "That's it.",
+        "That's all, thanks.",
+        "That's it, thank you."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je peux avoir un regular coffee ?",
+      "choices_en": [
+        "Can I get a regular tea?",
+        "Can I get two coffees?",
+        "Can I get a regular coffee?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "A small tea, please.",
+      "text_fr": "Un petit thé, s'il vous plaît."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "That's three fifty.",
+      "question_fr": "Combien dois-tu payer ?",
+      "choices_fr": [
+        "3,15 $",
+        "3,50 $",
+        "13,50 $"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Commande un petit thé.",
+      "accepted_en": [
+        "A small tea, please.",
+        "Can I get a small tea?",
+        "Can I get a small tea, please?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ça fait trois cinquante.",
+      "choices_en": [
+        "That's three fifty.",
+        "That's thirty-five.",
+        "That's fifty-three."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande si tu peux payer par carte.",
+      "accepted_en": [
+        "Can I pay by card?",
+        "Can I pay with a card?",
+        "Can I pay by card, please?"
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "To go, please.",
+          "fr": "À emporter, s'il vous plaît."
+        },
+        {
+          "en": "For here, please.",
+          "fr": "Sur place, s'il vous plaît."
+        },
+        {
+          "en": "Anything else?",
+          "fr": "Autre chose ?"
+        },
+        {
+          "en": "That's it, thanks.",
+          "fr": "C'est tout, merci."
+        }
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Can I get a regular coffee?",
+      "question_fr": "Que veut {name} ?",
+      "choices_fr": [
+        "Un thé avec du lait",
+        "Deux cafés",
+        "Un café avec du lait et du sucre"
+      ],
+      "answer": 2
+    }
+  ],
+  "pattern": {
+    "title_fr": "Commander avec Can I get… ?",
+    "explain_fr": "Pour commander, tu dis « Can I get » puis ce que tu veux : Can I get a coffee? La taille (small, medium, large) se met avant le nom, et please rend ta demande plus polie.",
+    "examples": [
+      {
+        "en": "Can I get a coffee?",
+        "fr": "Je peux avoir un café ?"
+      },
+      {
+        "en": "Can I get a small tea?",
+        "fr": "Je peux avoir un petit thé ?"
+      },
+      {
+        "en": "Can I get a large coffee, please?",
+        "fr": "Je peux avoir un grand café, s'il vous plaît ?"
+      },
+      {
+        "en": "Can I get a cup of tea?",
+        "fr": "Je peux avoir une tasse de thé ?"
+      },
+      {
+        "en": "Can I pay by card?",
+        "fr": "Je peux payer par carte ?"
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Je peux avoir un café ?",
+      "answer_en": "Can I get a coffee?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Can I get a coffee?",
+      "gap": "get",
+      "choices_en": [
+        "got",
+        "get",
+        "give"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Commande un café.",
+      "accepted_en": [
+        "Can I get a coffee?",
+        "Can I get a coffee, please?",
+        "A coffee, please."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je peux avoir un petit thé ?",
+      "choices_en": [
+        "Can I get a small tea?",
+        "Can I get a large tea?",
+        "Can I get a small coffee?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I want a coffee.",
+      "choices_en": [
+        "I'm wanting a coffee.",
+        "Can I get a coffee?",
+        "Me, a coffee."
+      ],
+      "answer": 1,
+      "explain_fr": "« I want » sonne sec, comme un ordre. Au café, on préfère Can I get… ?"
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je peux avoir un grand thé, s'il vous plaît ?",
+      "answer_en": "Can I get a large tea, please?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Can I get a medium coffee?",
+      "gap": "medium",
+      "choices_en": [
+        "small",
+        "medium",
+        "large"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Commande un grand thé.",
+      "accepted_en": [
+        "Can I get a large tea?",
+        "Can I get a large tea, please?",
+        "A large tea, please."
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je peux avoir un muffin aussi ?",
+      "answer_en": "Can I get a muffin too?"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je peux avoir un café moyen, s'il vous plaît ?",
+      "choices_en": [
+        "Can I get a coffee medium, please?",
+        "Can I get please a medium coffee?",
+        "Can I get a medium coffee, please?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Can I get a coffee large?",
+      "choices_en": [
+        "Can I get a large coffee?",
+        "Can I get large a coffee?",
+        "Can I get a coffee of large?"
+      ],
+      "answer": 0,
+      "explain_fr": "En anglais, la taille passe avant le nom : a large coffee."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Commande un café moyen, s'il vous plaît.",
+      "accepted_en": [
+        "Can I get a medium coffee, please?",
+        "Can I get a medium coffee?",
+        "A medium coffee, please."
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Can I get a muffin too?",
+      "gap": "muffin",
+      "choices_en": [
+        "muffin",
+        "coffee",
+        "tea"
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Un petit thé, s'il vous plaît.",
+      "answer_en": "A small tea, please."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je peux avoir un grand café ?",
+      "choices_en": [
+        "Can I get a large tea?",
+        "Can I get a large coffee?",
+        "Can I get a small coffee?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Commande un petit café à emporter.",
+      "accepted_en": [
+        "Can I get a small coffee to go?",
+        "A small coffee to go, please.",
+        "A small coffee to go."
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Can I get a large tea?",
+      "gap": "Can",
+      "choices_en": [
+        "Do",
+        "Can",
+        "Is"
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Give me a tea.",
+      "choices_en": [
+        "Me a tea, please.",
+        "I giving a tea.",
+        "Can I get a tea?"
+      ],
+      "answer": 2,
+      "explain_fr": "Give me sonne comme un ordre. Au café, on dit Can I get… ?"
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je peux avoir un café et un muffin ?",
+      "answer_en": "Can I get a coffee and a muffin?"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Un grand café, s'il vous plaît.",
+      "choices_en": [
+        "A large coffee, please.",
+        "A coffee large, please.",
+        "Large a coffee, please."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : un café et un muffin, s'il vous plaît.",
+      "accepted_en": [
+        "Can I get a coffee and a muffin?",
+        "A coffee and a muffin, please."
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "A small tea, please.",
+      "gap": "please",
+      "choices_en": [
+        "please",
+        "plus",
+        "place"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je peux avoir un thé ?",
+      "choices_en": [
+        "Can I eat a tea?",
+        "Can I get a tea?",
+        "Can I be a tea?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Can I get a café?",
+      "choices_en": [
+        "Can I get a cafe shop?",
+        "Can I get a coffee shop?",
+        "Can I get a coffee?"
+      ],
+      "answer": 2,
+      "explain_fr": "Café, c'est le lieu. La boisson se dit coffee."
+    }
+  ],
+  "sound": {
+    "contrast_id": "ae-uh",
+    "tip_fr": "Dans cat, can et black, le « a » est large : ouvre bien la bouche, entre « a » et « è ». Dans cup, cut et double, le « u » est court et détendu, au milieu de la bouche, un peu comme un « a » très bref. Attention : cat (chat) et cut (couper), ce n'est pas pareil !",
+    "words": [
+      "cup",
+      "can",
+      "that's",
+      "thanks",
+      "much",
+      "muffin"
+    ],
+    "sentences": [
+      "Can I get a cup?",
+      "That's it, thanks!",
+      "A regular coffee and a muffin, please.",
+      "Can I get a black coffee?"
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "Can I get a medium coffee?",
+      "natural": "Kin I get a medium coffee?",
+      "tip_fr": "Dans la phrase, can est faible : on entend presque « kin »."
+    },
+    {
+      "careful": "What can I get you?",
+      "natural": "What can I getcha?",
+      "tip_fr": "Get you se prononce « getcha »."
+    },
+    {
+      "careful": "For here or to go?",
+      "natural": "For here or ta go?",
+      "tip_fr": "Le petit mot to est faible : on entend « ta »."
+    },
+    {
+      "careful": "Anything else?",
+      "natural": "Anythin' else?",
+      "tip_fr": "La fin -ing sonne souvent « -in » à l'oral."
+    },
+    {
+      "careful": "That's it, thanks.",
+      "natural": "Thatsit, thanks.",
+      "tip_fr": "That's it se colle en un seul bloc : « thatsit »."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Marc te dit : « Hi! What can I get you? » Tu veux un café moyen. Tu dis quoi ?",
+      "accepted_en": [
+        "Can I get a medium coffee, please?",
+        "Can I get a medium coffee?",
+        "A medium coffee, please.",
+        "Hi! Can I get a medium coffee?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux un grand thé.",
+      "accepted_en": [
+        "Can I get a large tea, please?",
+        "Can I get a large tea?",
+        "A large tea, please."
+      ]
+    },
+    {
+      "prompt_fr": "Marc demande : « For here or to go? » Tu veux emporter ton café.",
+      "accepted_en": [
+        "To go, please.",
+        "To go.",
+        "To go, thanks."
+      ]
+    },
+    {
+      "prompt_fr": "Marc demande : « For here or to go? » Tu restes sur place.",
+      "accepted_en": [
+        "For here, please.",
+        "For here.",
+        "For here, thanks."
+      ]
+    },
+    {
+      "prompt_fr": "Marc demande : « Anything else? » Tu as fini.",
+      "accepted_en": [
+        "That's it, thanks.",
+        "That's it.",
+        "That's all, thanks.",
+        "No, that's it, thanks."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux un café avec du lait et du sucre, à la new-yorkaise.",
+      "accepted_en": [
+        "Can I get a regular coffee, please?",
+        "Can I get a regular coffee?",
+        "A regular coffee, please."
+      ]
+    },
+    {
+      "prompt_fr": "Marc demande : « Anything else? » Tu veux aussi un muffin.",
+      "accepted_en": [
+        "Yes. Can I get a muffin?",
+        "Yes, a muffin, please.",
+        "Can I get a muffin too?",
+        "A muffin, please."
+      ]
+    },
+    {
+      "prompt_fr": "Marc dit : « That's three fifty. » Tu lui donnes ton argent.",
+      "accepted_en": [
+        "Here you go.",
+        "Here you go!",
+        "Here you are.",
+        "OK. Here you go."
+      ]
+    },
+    {
+      "prompt_fr": "Marc te donne ton café. Tu dis merci.",
+      "accepted_en": [
+        "Thanks!",
+        "Thank you!",
+        "Thanks a lot!",
+        "Thank you very much!"
+      ]
+    },
+    {
+      "prompt_fr": "Tu demandes le prix d'un petit thé.",
+      "accepted_en": [
+        "How much is a small tea?",
+        "How much is the tea?",
+        "How much is it?",
+        "How much is the small tea?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu n'as pas compris Marc. Tu lui demandes de répéter doucement.",
+      "accepted_en": [
+        "Sorry? Slowly, please.",
+        "Can you repeat, please?",
+        "Sorry? Can you repeat, please?",
+        "Slowly, please."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux payer par carte.",
+      "accepted_en": [
+        "Can I pay by card?",
+        "Can I pay by card, please?",
+        "Can I pay with a card?"
+      ]
+    }
+  ],
+  "dictation": [
+    "Can I get a medium coffee?",
+    "For here or to go?",
+    "Anything else?",
+    "That's it, thanks.",
+    "What can I get you?",
+    "To go, please.",
+    "A hot tea, please.",
+    "Can I get a regular coffee?",
+    "That's three fifty.",
+    "Here you go. Thanks a lot!",
+    "Can I get a muffin and a tea?",
+    "Sorry? Can you repeat, please?"
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}, it's Jess! I'm at Marc's café. It's cold today. Do you want a hot drink? A coffee? A tea? Small, medium or large? Tell me!",
+      "text_fr": "Salut {name}, c'est Jess ! Je suis au café de Marc. Il fait froid aujourd'hui. Tu veux une boisson chaude ? Un café ? Un thé ? Petit, moyen ou grand ? Dis-moi !",
+      "expected_keywords": [
+        "please",
+        "coffee",
+        "tea",
+        "small",
+        "medium",
+        "large",
+        "hot",
+        "yes"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "{name}, help! It's my turn at Marc's café. Marc asks: for here or to go? I'm late for class. What do I say?",
+      "text_fr": "{name}, à l'aide ! C'est mon tour au café de Marc. Marc demande : sur place ou à emporter ? Je suis en retard pour le cours. Qu'est-ce que je dis ?",
+      "expected_keywords": [
+        "go",
+        "here",
+        "please",
+        "take",
+        "coffee",
+        "thanks"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hi {name}, it's Jess! Look at Marc's menu. A medium coffee is three fifty. A large coffee is four fifty. I want a large coffee. How much is it?",
+      "text_fr": "Salut {name}, c'est Jess ! Regarde la carte de Marc. Un café moyen coûte trois cinquante. Un grand café coûte quatre cinquante. Je veux un grand café. Ça fait combien ?",
+      "expected_keywords": [
+        "four",
+        "fifty",
+        "large",
+        "coffee",
+        "price",
+        "cost",
+        "much"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "message",
+    "text_en": "Hi {name}! It's cold today. Go to the deli on the corner. Order a regular coffee. Say: Can I get a medium regular coffee? It's coffee with milk and sugar. It's very New York! Jess",
+    "text_fr": "Salut {name} ! Il fait froid aujourd'hui. Va au deli du coin. Commande un regular coffee. Dis : « Can I get a medium regular coffee? » C'est un café avec du lait et du sucre. C'est très New York ! Jess",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Où Jess dit-elle d'aller ?",
+        "choices_en": [
+          "Marc's Café",
+          "The deli",
+          "The subway"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "It's cold today.",
+        "statement_fr": "Il fait froid aujourd'hui.",
+        "answer": true
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Que doit dire {name} ?",
+        "choices_en": [
+          "Can I get a small regular coffee?",
+          "Can I get a large regular coffee?",
+          "Can I get a medium regular coffee?"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "A regular coffee has milk and sugar.",
+        "statement_fr": "Un regular coffee a du lait et du sucre.",
+        "answer": true
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "A regular coffee is a tea.",
+        "statement_fr": "Un regular coffee est un thé.",
+        "answer": false
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Commande un regular coffee moyen.",
+        "accepted_en": [
+          "Can I get a medium regular coffee?",
+          "Can I get a medium regular coffee, please?",
+          "A medium regular coffee, please.",
+          "Can I get a medium regular?"
+        ]
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "It's very New York!",
+        "question_fr": "Que dit Jess du regular coffee ?",
+        "choices_fr": [
+          "C'est très New York !",
+          "C'est très cher !",
+          "C'est très chaud !"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "Can I get a medium regular coffee?",
+        "text_fr": "Je peux avoir un regular coffee moyen ?"
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "marc",
+    "scenario_en": "You are Marc, a friendly Brooklyn barista. {name} orders a coffee. Speak slowly in short sentences. A medium coffee costs three fifty. A muffin costs three.",
+    "tutor_goal_en": "Help {name} order a drink with a size. Ask: for here or to go? Ask: anything else? Be patient.",
+    "learner_goal_fr": "Tu commandes un café moyen à emporter, tu ajoutes un muffin, tu dis que c'est tout, puis tu paies.",
+    "success_criteria": [
+      "{name} ordered a drink with a size",
+      "{name} answered for here or to go",
+      "{name} said that's it to anything else",
+      "{name} paid and said thanks"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hi! What can I get you?",
+        "tutor_fr": "Salut ! Qu'est-ce que je vous sers ?",
+        "learner_en": "Can I get a medium coffee, please?",
+        "learner_fr": "Je peux avoir un café moyen, s'il vous plaît ?",
+        "accepted_en": [
+          "Can I get a medium coffee, please?",
+          "Can I get a medium coffee?",
+          "A medium coffee, please.",
+          "Hi! Can I get a medium coffee?"
+        ]
+      },
+      {
+        "tutor_en": "Sure! For here or to go?",
+        "tutor_fr": "Bien sûr ! Sur place ou à emporter ?",
+        "learner_en": "To go, please.",
+        "learner_fr": "À emporter, s'il vous plaît.",
+        "accepted_en": [
+          "To go, please.",
+          "To go.",
+          "To go, thanks."
+        ]
+      },
+      {
+        "tutor_en": "Anything else?",
+        "tutor_fr": "Autre chose ?",
+        "learner_en": "Yes. Can I get a muffin?",
+        "learner_fr": "Oui. Je peux avoir un muffin ?",
+        "accepted_en": [
+          "Yes. Can I get a muffin?",
+          "Yes, a muffin, please.",
+          "Can I get a muffin?",
+          "A muffin, please.",
+          "Yes. Can I get a muffin too?"
+        ]
+      },
+      {
+        "tutor_en": "Sure! Anything else?",
+        "tutor_fr": "Bien sûr ! Autre chose ?",
+        "learner_en": "That's it, thanks.",
+        "learner_fr": "C'est tout, merci.",
+        "accepted_en": [
+          "That's it, thanks.",
+          "That's it.",
+          "No, that's it, thanks.",
+          "That's all, thanks."
+        ]
+      },
+      {
+        "tutor_en": "That's six fifty.",
+        "tutor_fr": "Ça fait six cinquante.",
+        "learner_en": "Here you go.",
+        "learner_fr": "Voilà.",
+        "accepted_en": [
+          "Here you go.",
+          "Here you go!",
+          "OK. Here you go.",
+          "Six fifty? Here you go.",
+          "Here you are."
+        ]
+      },
+      {
+        "tutor_en": "Thank you! Enjoy! Have a good one.",
+        "tutor_fr": "Merci ! Bon appétit ! Bonne journée.",
+        "learner_en": "You too! Bye!",
+        "learner_fr": "Vous aussi ! Au revoir !",
+        "accepted_en": [
+          "You too! Bye!",
+          "You too!",
+          "Thanks, you too!",
+          "Thanks! Bye!",
+          "Bye!"
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hi! What can I get you?",
+        "tutor_fr": "Salut ! Qu'est-ce que je vous sers ?",
+        "hint_fr": "Commande un café moyen, poliment.",
+        "accepted_en": [
+          "Can I get a medium coffee, please?",
+          "Can I get a medium coffee?",
+          "A medium coffee, please.",
+          "Hi! Can I get a medium coffee?"
+        ]
+      },
+      {
+        "tutor_en": "Sure! For here or to go?",
+        "tutor_fr": "Bien sûr ! Sur place ou à emporter ?",
+        "hint_fr": "Dis que c'est à emporter.",
+        "accepted_en": [
+          "To go, please.",
+          "To go.",
+          "To go, thanks."
+        ]
+      },
+      {
+        "tutor_en": "Anything else?",
+        "tutor_fr": "Autre chose ?",
+        "hint_fr": "Dis oui et demande un muffin.",
+        "accepted_en": [
+          "Yes. Can I get a muffin?",
+          "Yes, a muffin, please.",
+          "Can I get a muffin?",
+          "A muffin, please."
+        ]
+      },
+      {
+        "tutor_en": "Sure! Anything else?",
+        "tutor_fr": "Bien sûr ! Autre chose ?",
+        "hint_fr": "Dis que c'est tout.",
+        "accepted_en": [
+          "That's it, thanks.",
+          "That's it.",
+          "No, that's it, thanks.",
+          "That's all, thanks."
+        ]
+      },
+      {
+        "tutor_en": "That's six fifty.",
+        "tutor_fr": "Ça fait six cinquante.",
+        "hint_fr": "Donne ton argent à Marc.",
+        "accepted_en": [
+          "Here you go.",
+          "Here you go!",
+          "OK. Here you go.",
+          "Here you are."
+        ]
+      },
+      {
+        "tutor_en": "Thank you! Enjoy! Have a good one.",
+        "tutor_fr": "Merci ! Bon appétit ! Bonne journée.",
+        "hint_fr": "Réponds « vous aussi » et au revoir.",
+        "accepted_en": [
+          "You too! Bye!",
+          "You too!",
+          "Thanks, you too!",
+          "Thanks! Bye!",
+          "Bye!"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "I want a coffee.",
+      "right": "Can I get a coffee?",
+      "explain_fr": "« I want » est correct, mais sonne sec, comme un ordre. Au café, on préfère Can I get… ?"
+    },
+    {
+      "wrong": "I take a coffee.",
+      "right": "Can I get a coffee?",
+      "explain_fr": "« Je prends un café » ne se dit pas I take. On dit Can I get… ?"
+    },
+    {
+      "wrong": "To take away, please.",
+      "right": "To go, please.",
+      "explain_fr": "À emporter se dit to go aux États-Unis. To take away, c'est de l'anglais britannique."
+    },
+    {
+      "wrong": "Can I get a coffee large?",
+      "right": "Can I get a large coffee?",
+      "explain_fr": "En anglais, la taille passe avant le nom : a large coffee."
+    },
+    {
+      "wrong": "Can I get a café?",
+      "right": "Can I get a coffee?",
+      "explain_fr": "Café, c'est le lieu. La boisson se dit coffee."
+    },
+    {
+      "wrong": "Can I get an expresso?",
+      "right": "Can I get an espresso?",
+      "explain_fr": "En anglais, on dit espresso, avec un s. Jamais expresso."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I take a coffee.",
+      "choices_en": [
+        "Can I get a coffee?",
+        "I'm taking a coffee.",
+        "Me take a coffee."
+      ],
+      "answer": 0,
+      "explain_fr": "« Je prends un café » ne se dit pas I take. On dit Can I get… ?"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "À emporter, s'il vous plaît.",
+      "choices_en": [
+        "To take away, please.",
+        "To go, please.",
+        "To carry, please."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "false_friend",
+      "word_en": "café",
+      "choices_fr": [
+        "la boisson : un café",
+        "un cafard",
+        "le lieu : un petit café-restaurant"
+      ],
+      "answer": 2,
+      "explain_fr": "En anglais, café, c'est le lieu. La boisson, c'est coffee."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Can I get a coffee large?",
+      "choices_en": [
+        "Can I get large a coffee?",
+        "Can I get a large coffee?",
+        "Can I get a coffee of large?"
+      ],
+      "answer": 1,
+      "explain_fr": "La taille passe avant le nom : a large coffee."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est tout, merci.",
+      "choices_en": [
+        "It's all, thanks.",
+        "This is it, thanks.",
+        "That's it, thanks."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "false_friend",
+      "word_en": "large",
+      "choices_fr": [
+        "grand",
+        "large (pas étroit)",
+        "gros"
+      ],
+      "answer": 0,
+      "explain_fr": "Large veut dire « grand ». Pour « large » (pas étroit), on dit wide."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Can I get an expresso?",
+      "choices_en": [
+        "Can I get a expresso?",
+        "Can I get an expreso?",
+        "Can I get an espresso?"
+      ],
+      "answer": 2,
+      "explain_fr": "En anglais, on écrit et on dit espresso, avec un s. Jamais expresso."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je peux avoir un grand café ?",
+      "choices_en": [
+        "Can I get a large coffee?",
+        "Can I get a coffee large?",
+        "Can I get a big of coffee?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I want a tea.",
+      "choices_en": [
+        "I'm wanting a tea.",
+        "Can I get a tea?",
+        "Me, a tea."
+      ],
+      "answer": 1,
+      "explain_fr": "« I want » sonne sec, comme un ordre. On préfère Can I get… ?"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Un espresso, s'il vous plaît.",
+      "choices_en": [
+        "An expresso, please.",
+        "An exspresso, please.",
+        "An espresso, please."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "To take away, please.",
+      "choices_en": [
+        "To go, please.",
+        "To carry, please.",
+        "To leave, please."
+      ],
+      "answer": 0,
+      "explain_fr": "À emporter se dit to go aux États-Unis. To take away est britannique."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "receipt",
+      "choices_fr": [
+        "une recette",
+        "un reçu, un ticket de caisse",
+        "une réception"
+      ],
+      "answer": 1,
+      "explain_fr": "Receipt veut dire « reçu ». Une recette de cuisine se dit recipe."
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte comment tu commandes ton café chez Marc.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ],
+    "sentences": [
+      "I'm at Marc's café.",
+      "Can I get a medium coffee?",
+      "Can I get a medium coffee, please?",
+      "For here or to go? To go, please.",
+      "Anything else? That's it, thanks. Here you go.",
+      "Can I get a medium coffee? To go, please. That's it, thanks."
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Can I get a large tea?",
+      "question_fr": "Que commande-t-on ?",
+      "choices_fr": [
+        "Un petit thé",
+        "Un grand thé",
+        "Un grand café"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "To go, please.",
+      "choices_fr": [
+        "À emporter, s'il vous plaît.",
+        "Sur place, s'il vous plaît.",
+        "Avec du sucre, s'il vous plaît."
+      ],
+      "answer": 0
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "{name} orders a medium coffee.",
+      "statement_fr": "{name} commande un café moyen.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "{name} says: for here, please.",
+      "statement_fr": "{name} dit : sur place, s'il vous plaît.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Anything else?"
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "That's it, thanks."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "For here or to go?",
+      "gap": "go",
+      "choices_en": [
+        "get",
+        "go",
+        "give"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "That's three fifty.",
+      "question_fr": "Combien ça coûte ?",
+      "choices_fr": [
+        "3,15 $",
+        "13,50 $",
+        "3,50 $"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Commande un café moyen.",
+      "accepted_en": [
+        "Can I get a medium coffee?",
+        "Can I get a medium coffee, please?",
+        "A medium coffee, please."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : à emporter, s'il vous plaît.",
+      "accepted_en": [
+        "To go, please.",
+        "To go.",
+        "To go, thanks."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Anything else?",
+      "text_fr": "Autre chose ?"
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Marc te demande : « Anything else? » Tu as fini.",
+      "accepted_en": [
+        "That's it, thanks.",
+        "That's it.",
+        "That's all, thanks.",
+        "No, that's it, thanks."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Marc te demande : « For here or to go? » Tu restes sur place.",
+      "accepted_en": [
+        "For here, please.",
+        "For here.",
+        "For here, thanks."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu veux un grand thé.",
+      "accepted_en": [
+        "Can I get a large tea, please?",
+        "Can I get a large tea?",
+        "A large tea, please."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Can I get a regular coffee?",
+      "text_fr": "Je peux avoir un regular coffee ?"
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "coffee",
+          "fr": "café (la boisson)"
+        },
+        {
+          "en": "tea",
+          "fr": "thé"
+        },
+        {
+          "en": "muffin",
+          "fr": "muffin"
+        },
+        {
+          "en": "cup",
+          "fr": "tasse"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "grand",
+      "choices_en": [
+        "small",
+        "large",
+        "medium"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "large",
+      "choices_fr": [
+        "grand",
+        "large (pas étroit)",
+        "gros"
+      ],
+      "answer": 0,
+      "explain_fr": "Large veut dire « grand ». Pour « large » (pas étroit), on dit wide."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "petit",
+      "choices_en": [
+        "large",
+        "medium",
+        "small"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "à emporter",
+      "choices_en": [
+        "for here",
+        "to go",
+        "to take"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "café",
+      "choices_fr": [
+        "la boisson : un café",
+        "un cafard",
+        "le lieu : un petit café-restaurant"
+      ],
+      "answer": 2,
+      "explain_fr": "En anglais, café, c'est le lieu. La boisson, c'est coffee."
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "For here",
+          "fr": "Sur place"
+        },
+        {
+          "en": "To go",
+          "fr": "À emporter"
+        },
+        {
+          "en": "Anything else?",
+          "fr": "Autre chose ?"
+        },
+        {
+          "en": "That's it",
+          "fr": "C'est tout"
+        }
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Je peux avoir un café moyen ?",
+      "answer_en": "Can I get a medium coffee?"
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Un petit thé, s'il vous plaît.",
+      "answer_en": "A small tea, please."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "Can I get a coffee?",
+      "gap": "coffee",
+      "choices_en": [
+        "tea",
+        "coffee",
+        "muffin"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I want a coffee.",
+      "choices_en": [
+        "Can I get a coffee?",
+        "I'm wanting a coffee.",
+        "Me, a coffee."
+      ],
+      "answer": 0,
+      "explain_fr": "« I want » sonne sec, comme un ordre. Au café, on préfère Can I get… ?"
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "Can I get a coffee large?",
+      "choices_en": [
+        "Can I get large a coffee?",
+        "Can I get a large coffee?",
+        "Can I get a coffee of large?"
+      ],
+      "answer": 1,
+      "explain_fr": "La taille passe avant le nom : a large coffee."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je peux avoir un muffin aussi ?",
+      "choices_en": [
+        "Can I get too a muffin?",
+        "Can I get a too muffin?",
+        "Can I get a muffin too?"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Je peux avoir un grand thé ?",
+      "answer_en": "Can I get a large tea?"
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "That's it, thanks.",
+      "gap": "it",
+      "choices_en": [
+        "is",
+        "it",
+        "in"
+      ]
+    }
+  ],
+  "culture_fr": "Aux États-Unis, on commande souvent avec « Can I get… ? » et on dit toujours la taille. À New York, un regular coffee, c'est un café avec du lait et du sucre. Au comptoir, il y a souvent un pot à pourboires : un dollar fait plaisir, mais rien n'est obligatoire.",
+  "tip_ids": [
+    "tip-want-rude-45",
+    "tip-adjective-order-82",
+    "tip-coffee-stress-120",
+    "tip-water-flap-121",
+    "tip-regular-coffee-152",
+    "tip-sounds-good-239",
+    "tip-for-here-240",
+    "tip-can-i-have-281"
+  ],
+  "mission_ids": [
+    "mission-cafe-menu-11",
+    "mission-order-coffee-32",
+    "mission-milk-sugar-40"
+  ]
+}

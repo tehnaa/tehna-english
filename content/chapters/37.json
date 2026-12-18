@@ -1,0 +1,1758 @@
+{
+  "number": 37,
+  "level": "B1",
+  "title_fr": "Et si...",
+  "title_en": "What if",
+  "can_do_fr": "Je sais parler d'hypothèses : ce que je ferais si j'avais plus de temps ou d'argent",
+  "vocab": [
+    "thousand",
+    "rather",
+    "view",
+    "although",
+    "mile",
+    "bank",
+    "private",
+    "agent",
+    "busy",
+    "waste",
+    "plane",
+    "winter",
+    "cash",
+    "impossible",
+    "sun",
+    "opposite",
+    "museum",
+    "scientist",
+    "succeed",
+    "investor",
+    "yard",
+    "cat",
+    "everywhere",
+    "resolution",
+    "elsewhere",
+    "lucky",
+    "perfectly",
+    "personally",
+    "aside",
+    "smart",
+    "nervous",
+    "steady",
+    "furniture",
+    "extraordinary",
+    "overcome",
+    "independence",
+    "exam",
+    "twin",
+    "profession",
+    "voice"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Jess",
+        "persona_id": "jess",
+        "voice": "af_heart"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      },
+      {
+        "name": "Oliver",
+        "persona_id": "oliver",
+        "voice": "bm_george"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Jess",
+        "en": "Okay, new game. If you won a million dollars tomorrow, what would you do?",
+        "fr": "Bon, nouveau jeu. Si tu gagnais un million de dollars demain, tu ferais quoi ?"
+      },
+      {
+        "speaker": "Oliver",
+        "en": "Easy. I'd quit school and travel everywhere. Well, maybe I'd finish my exams first.",
+        "fr": "Facile. J'arrêterais l'école et je voyagerais partout. Enfin, je finirais peut-être mes examens avant."
+      },
+      {
+        "speaker": "{name}",
+        "en": "I wouldn't quit. I'd put some money aside and start my own agency, like Bluebird Studio.",
+        "fr": "Moi, je n'arrêterais pas. Je mettrais de l'argent de côté et je lancerais ma propre agence, comme Bluebird Studio."
+      },
+      {
+        "speaker": "Jess",
+        "en": "Boring! If I had that much cash, I'd buy my own plane.",
+        "fr": "Ennuyeux ! Si j'avais autant d'argent, je m'achèterais mon propre avion."
+      },
+      {
+        "speaker": "Oliver",
+        "en": "You can't fly a plane, Jess.",
+        "fr": "Tu ne sais pas piloter un avion, Jess."
+      },
+      {
+        "speaker": "Jess",
+        "en": "If I could fly one, I'd have breakfast in Paris every Sunday. Okay, {name}, what would you do if you had more free time?",
+        "fr": "Si je savais en piloter un, je prendrais mon petit déjeuner à Paris tous les dimanches. Bon, {name}, tu ferais quoi si tu avais plus de temps libre ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "If I had more time, I'd travel more. I wish I weren't so busy all the time.",
+        "fr": "Si j'avais plus de temps, je voyagerais plus. J'aimerais ne pas être aussi {occupé|occupée} tout le temps."
+      },
+      {
+        "speaker": "Oliver",
+        "en": "If I were you, I'd take a break. What if you burn out before summer?",
+        "fr": "À ta place, je ferais une pause. Et si tu faisais un burn-out avant l'été ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "I know, but what if our studio lands a big client this year? I can't stop now.",
+        "fr": "Je sais, mais et si notre studio décrochait un gros client cette année ? Je ne peux pas m'arrêter maintenant."
+      },
+      {
+        "speaker": "Jess",
+        "en": "Then you'd be rich and famous, and you'd buy me a plane.",
+        "fr": "Alors tu serais riche et célèbre, et tu m'offrirais un avion."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Deal. But you'd have to learn to fly it first.",
+        "fr": "Marché conclu. Mais il faudrait d'abord que tu apprennes à le piloter."
+      },
+      {
+        "speaker": "Oliver",
+        "en": "I'd pay to see that.",
+        "fr": "Je paierais pour voir ça."
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "If you won a million dollars tomorrow, what would you do?",
+      "question_fr": "Que demande Jess ?",
+      "choices_fr": [
+        "Combien tu as gagné hier.",
+        "Ce que tu ferais si tu gagnais un million.",
+        "Où tu as dépensé ton argent."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} would quit school.",
+      "statement_fr": "{name} arrêterait l'école.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "If I had that much cash, I'd buy my own plane.",
+      "question_fr": "Que ferait Jess avec tout cet argent ?",
+      "choices_fr": [
+        "Elle achèterait une maison.",
+        "Elle voyagerait en train.",
+        "Elle achèterait son propre avion."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Oliver would travel everywhere.",
+      "statement_fr": "Oliver voyagerait partout.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I wish I weren't so busy all the time.",
+      "question_fr": "Que dit {name} ?",
+      "choices_fr": [
+        "{Il|Elle} aimerait être moins {occupé|occupée}.",
+        "{Il|Elle} adore être {occupé|occupée}.",
+        "{Il|Elle} n'a rien à faire."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "If I were you, I'd take a break.",
+      "question_fr": "Quel conseil donne Oliver ?",
+      "choices_fr": [
+        "Changer de travail",
+        "Faire une pause",
+        "Voyager tout de suite"
+      ],
+      "answer": 1
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} would put some money aside.",
+      "statement_fr": "{name} mettrait de l'argent de côté.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} would start {his|her} own agency.",
+      "statement_fr": "{name} lancerait sa propre agence.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess would buy a house.",
+      "statement_fr": "Jess achèterait une maison.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Oliver says Jess can't fly a plane.",
+      "statement_fr": "Oliver dit que Jess ne sait pas piloter un avion.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess would have breakfast in Paris if she could fly.",
+      "statement_fr": "Jess prendrait son petit déjeuner à Paris si elle savait piloter.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} has a lot of free time.",
+      "statement_fr": "{name} a beaucoup de temps libre.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Oliver thinks {name} could burn out.",
+      "statement_fr": "Oliver pense que {name} pourrait faire un burn-out.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} wants to stop working at Bluebird Studio now.",
+      "statement_fr": "{name} veut arrêter de travailler chez Bluebird Studio maintenant.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Then you'd be rich and famous.",
+      "question_fr": "Que dit Jess ?",
+      "choices_fr": [
+        "Tu serais riche et célèbre.",
+        "Tu étais riche et célèbre.",
+        "Tu es déjà riche."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Deal. But you'd have to learn to fly it first.",
+      "question_fr": "Que répond {name} ?",
+      "choices_fr": [
+        "{Il|Elle} refuse l'avion.",
+        "{Il|Elle} promet d'acheter l'avion demain.",
+        "{Il|Elle} accepte, mais Jess doit d'abord apprendre à piloter."
+      ],
+      "answer": 2
+    }
+  ],
+  "chunks": [
+    {
+      "en": "What would you do if you won the lottery?",
+      "fr": "Tu ferais quoi si tu gagnais au loto ?",
+      "note_fr": "Dans la question, would va avec le verbe simple (do). Après if, on met le passé (won), même si ça parle d'un futur imaginaire."
+    },
+    {
+      "en": "If I had more time, I'd travel more.",
+      "fr": "Si j'avais plus de temps, je voyagerais plus.",
+      "note_fr": "I'd = I would. Le passé après if ne parle pas du passé : il dit que la situation est imaginaire."
+    },
+    {
+      "en": "If I were rich, I'd buy a house.",
+      "fr": "Si j'étais riche, j'achèterais une maison.",
+      "note_fr": "Après if, on dit were avec tous les sujets : if I were, if she were. À l'oral, if I was s'entend aussi."
+    },
+    {
+      "en": "I wouldn't quit.",
+      "fr": "Moi, je n'arrêterais pas.",
+      "note_fr": "Wouldn't = would not. Le verbe qui suit reste simple : quit, pas quitting."
+    },
+    {
+      "en": "What if it doesn't work?",
+      "fr": "Et si ça ne marche pas ?",
+      "note_fr": "What if + présent, c'est une inquiétude réaliste. What if + passé (What if we tried?), c'est une idée plus rêvée."
+    },
+    {
+      "en": "I wish I had more time.",
+      "fr": "J'aimerais avoir plus de temps.",
+      "note_fr": "I wish + passé exprime un souhait difficile à réaliser. Avec be, on dit I wish I were."
+    },
+    {
+      "en": "I'd rather stay home.",
+      "fr": "Je préférerais rester chez moi.",
+      "note_fr": "I'd rather est suivi du verbe simple, sans to. Pratique pour dire ce que tu préfères."
+    },
+    {
+      "en": "That would be amazing!",
+      "fr": "Ce serait génial !",
+      "note_fr": "Would tout seul réagit à une idée, sans if. Parfait pour répondre à une proposition."
+    },
+    {
+      "en": "Let's say you had a thousand dollars.",
+      "fr": "Disons que tu avais mille dollars.",
+      "note_fr": "Let's say lance une situation imaginaire. Tu peux aussi dire Suppose... ou Imagine..."
+    },
+    {
+      "en": "Personally, I'd say yes.",
+      "fr": "Personnellement, je dirais oui.",
+      "note_fr": "Personally annonce ton avis. I'd say = « je dirais », c'est plus doux que I say."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "What would you do if you won the lottery?",
+      "text_fr": "Tu ferais quoi si tu gagnais au loto ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "If I had more time, I'd travel more.",
+      "choices_fr": [
+        "Quand j'ai du temps, je voyage plus.",
+        "Si j'avais plus de temps, je voyagerais plus.",
+        "J'ai voyagé plus quand j'avais du temps."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : si j'étais riche, j'achèterais une maison.",
+      "accepted_en": [
+        "If I were rich, I'd buy a house.",
+        "If I were rich, I would buy a house.",
+        "If I was rich, I'd buy a house.",
+        "If I was rich, I would buy a house."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Moi, je n'arrêterais pas.",
+      "choices_en": [
+        "I don't quit.",
+        "I wouldn't quitting.",
+        "I wouldn't quit."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I wish I had more time.",
+      "text_fr": "J'aimerais avoir plus de temps."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What if it doesn't work?",
+      "choices_fr": [
+        "Pourquoi ça ne marche pas ?",
+        "Et si ça ne marche pas ?",
+        "Qu'est-ce qui marche ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu préfères rester chez toi.",
+      "accepted_en": [
+        "I'd rather stay home.",
+        "I would rather stay home.",
+        "I'd rather stay at home.",
+        "I'd rather stay in."
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "I'd rather...",
+          "fr": "Je préférerais..."
+        },
+        {
+          "en": "What if...?",
+          "fr": "Et si... ?"
+        },
+        {
+          "en": "I wish I had...",
+          "fr": "J'aimerais avoir..."
+        },
+        {
+          "en": "Let's say...",
+          "fr": "Disons que..."
+        }
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ce serait génial !",
+      "choices_en": [
+        "That will be amazing!",
+        "That would be amazing!",
+        "That was amazing!"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Let's say you had a thousand dollars.",
+      "text_fr": "Disons que tu avais mille dollars."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande à un ami ce qu'il ferait s'il gagnait au loto.",
+      "accepted_en": [
+        "What would you do if you won the lottery?",
+        "What would you do if you won the lotto?",
+        "What would you do if you won a million dollars?",
+        "What would you do if you won?"
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Personally, I'd say yes.",
+      "choices_fr": [
+        "Personne ne dit oui.",
+        "Personnellement, j'ai dit oui.",
+        "Personnellement, je dirais oui."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : si j'avais plus de temps, je voyagerais plus.",
+      "accepted_en": [
+        "If I had more time, I'd travel more.",
+        "If I had more time, I would travel more.",
+        "I'd travel more if I had more time.",
+        "I would travel more if I had more time."
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "I wouldn't quit.",
+          "fr": "Je n'arrêterais pas."
+        },
+        {
+          "en": "That would be amazing!",
+          "fr": "Ce serait génial !"
+        },
+        {
+          "en": "Personally, I'd say yes.",
+          "fr": "Personnellement, je dirais oui."
+        },
+        {
+          "en": "What if it doesn't work?",
+          "fr": "Et si ça ne marche pas ?"
+        }
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'aimerais avoir plus de temps.",
+      "choices_en": [
+        "I wish I would have more time.",
+        "I wish I have more time.",
+        "I wish I had more time."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I'd rather stay home.",
+      "text_fr": "Je préférerais rester chez moi."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Let's say you had a thousand dollars.",
+      "question_fr": "Que propose la personne ?",
+      "choices_fr": [
+        "D'imaginer qu'on a mille dollars.",
+        "De prêter mille dollars.",
+        "De dépenser mille dollars aujourd'hui."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que ce serait génial.",
+      "accepted_en": [
+        "That would be amazing!",
+        "That would be great!",
+        "That would be awesome!",
+        "That would be so cool!"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Et si ça ne marche pas ?",
+      "choices_en": [
+        "What if it not work?",
+        "What if doesn't it work?",
+        "What if it doesn't work?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : personnellement, je dirais oui.",
+      "accepted_en": [
+        "Personally, I'd say yes.",
+        "Personally, I would say yes.",
+        "I'd say yes, personally.",
+        "Personally, I'd say yes!"
+      ]
+    }
+  ],
+  "pattern": {
+    "title_fr": "Les hypothèses : if + passé, would + verbe",
+    "explain_fr": "Pour parler de quelque chose d'imaginaire ou peu probable, mets le verbe de la partie en if au passé, puis would + verbe simple dans l'autre partie : If I had time, I'd travel. Avec I, he ou she, were est la forme sûre (If I were rich), mais If I was s'entend aussi à l'oral.",
+    "examples": [
+      {
+        "en": "If I had more time, I'd travel more.",
+        "fr": "Si j'avais plus de temps, je voyagerais plus."
+      },
+      {
+        "en": "If I won the lottery, I'd buy a house.",
+        "fr": "Si je gagnais au loto, j'achèterais une maison."
+      },
+      {
+        "en": "If she were here, she'd know what to do.",
+        "fr": "Si elle était là, elle saurait quoi faire."
+      },
+      {
+        "en": "What would you do if you lost your job?",
+        "fr": "Que ferais-tu si tu perdais ton travail ?"
+      },
+      {
+        "en": "I wouldn't go if it were too expensive.",
+        "fr": "Je n'irais pas si c'était trop cher."
+      },
+      {
+        "en": "If I had my own agency, I'd hire a designer.",
+        "fr": "Si j'avais ma propre agence, j'embaucherais un designer."
+      },
+      {
+        "en": "If it were summer all year, I'd never wear a winter hat.",
+        "fr": "S'il faisait été toute l'année, je ne mettrais jamais de bonnet."
+      },
+      {
+        "en": "I'd be so nervous if I had to speak in public.",
+        "fr": "Je serais trop {stressé|stressée} si je devais parler en public."
+      },
+      {
+        "en": "If I had a better voice, I'd sing in a band.",
+        "fr": "Si j'avais une plus belle voix, je chanterais dans un groupe."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Si j'avais plus de temps, je voyagerais plus.",
+      "answer_en": "If I had more time, I'd travel more."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "If I had more time, I'd travel more.",
+      "gap": "had",
+      "choices_en": [
+        "have",
+        "had",
+        "would have"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : si je gagnais un million, je mettrais de l'argent de côté.",
+      "accepted_en": [
+        "If I won a million, I'd put some money aside.",
+        "If I won a million dollars, I'd put some money aside.",
+        "If I won a million, I would put some money aside.",
+        "I'd put some money aside if I won a million."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je serais trop {stressé|stressée} si je devais parler en public.",
+      "choices_en": [
+        "I'd be so nervous if I must speak in public.",
+        "I'd be so nervous if I had to speak in public.",
+        "I'll be so nervous if I had to speak in public."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "If I would have more time, I would travel.",
+      "choices_en": [
+        "If I had more time, I'd travel.",
+        "If I will have more time, I would travel.",
+        "If I have had more time, I travel."
+      ],
+      "answer": 0,
+      "explain_fr": "Après if, pas de would : on met le passé (had). Le would reste dans la deuxième partie."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Tu ferais quoi si tu gagnais un million ?",
+      "answer_en": "What would you do if you won a million?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "If she were here, she'd know what to do.",
+      "gap": "were",
+      "choices_en": [
+        "were",
+        "are",
+        "be"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : si j'avais un jardin, j'aurais un chat.",
+      "accepted_en": [
+        "If I had a yard, I'd get a cat.",
+        "If I had a yard, I would get a cat.",
+        "If I had a yard, I'd have a cat.",
+        "If I had a backyard, I'd get a cat."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Et si tu perdais ton travail ?",
+      "choices_en": [
+        "What if you lost your job?",
+        "What if you would lose your job?",
+        "What if you lose it your job?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "If I had a million dollars, I buy a house.",
+      "choices_en": [
+        "If I have a million dollars, I'd bought a house.",
+        "If I had a million dollars, I'd buy a house.",
+        "If I would had a million dollars, I'd buy a house."
+      ],
+      "answer": 1,
+      "explain_fr": "Dans la deuxième partie, il faut would (ou 'd) avant le verbe : I'd buy."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je n'irais pas si c'était trop cher.",
+      "answer_en": "I wouldn't go if it were too expensive."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "What would you do if you won the lottery?",
+      "gap": "would",
+      "choices_en": [
+        "will",
+        "did",
+        "would"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu n'irais pas à la fête si tu avais un examen.",
+      "accepted_en": [
+        "I wouldn't go to the party if I had an exam.",
+        "I wouldn't go if I had an exam.",
+        "If I had an exam, I wouldn't go to the party.",
+        "I wouldn't go to the party if I had a test."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Si j'avais ma propre agence, j'embaucherais un designer.",
+      "choices_en": [
+        "If I will have my own agency, I'd hire a designer.",
+        "If I have my own agency, I hired a designer.",
+        "If I had my own agency, I'd hire a designer."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "What would you do if you will win?",
+      "choices_en": [
+        "What will you do if you would win?",
+        "What you would do if you won?",
+        "What would you do if you won?"
+      ],
+      "answer": 2,
+      "explain_fr": "Dans une hypothèse, pas de will après if : on met le passé (won)."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Si elle était là, elle saurait quoi faire.",
+      "answer_en": "If she were here, she'd know what to do."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I wouldn't go if it rained all day.",
+      "gap": "rained",
+      "choices_en": [
+        "rain",
+        "will rain",
+        "rained"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande à Jess ce qu'elle ferait avec un million de dollars.",
+      "accepted_en": [
+        "What would you do with a million dollars?",
+        "What would you do if you had a million dollars?",
+        "What would you do with a million dollars, Jess?",
+        "What would you do if you won a million dollars?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Qu'est-ce que tu ferais s'il neigeait en juillet ?",
+      "choices_en": [
+        "What do you do if it will snow in July?",
+        "What would you do if it snowed in July?",
+        "What would you do if it would snow in July?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I wouldn't going if it rained.",
+      "choices_en": [
+        "I wouldn't go if it rained.",
+        "I wouldn't to go if it rained.",
+        "I don't would go if it rained."
+      ],
+      "answer": 0,
+      "explain_fr": "Après would ou wouldn't, le verbe reste simple : go. Pas de -ing et pas de to."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "J'achèterais un avion si j'avais assez d'argent.",
+      "answer_en": "I'd buy a plane if I had enough cash."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I'd rather stay home tonight.",
+      "gap": "stay",
+      "choices_en": [
+        "to stay",
+        "stay",
+        "staying"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Si j'avais un jumeau, il ferait mes devoirs.",
+      "choices_en": [
+        "If I had a twin, he'd do my homework.",
+        "If I would have a twin, he does my homework.",
+        "If I had a twin, he does my homework."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : si j'étais plus {organisé|organisée}, je serais moins {stressé|stressée}.",
+      "accepted_en": [
+        "If I were more organized, I'd be less stressed.",
+        "If I was more organized, I'd be less stressed.",
+        "If I were more organized, I would be less stressed.",
+        "If I was more organized, I would be less stressed."
+      ]
+    }
+  ],
+  "sound": {
+    "contrast_id": "schwa",
+    "tip_fr": "Dans une phrase, would, could et to perdent leur voyelle : on entend un « euh » très court. I would go sonne presque « aïd go » et could you sonne « cudja ». Garde la force sur le verbe qui suit : I'd TRAvel more.",
+    "words": [
+      "would",
+      "could",
+      "about",
+      "another",
+      "around",
+      "again",
+      "suppose"
+    ],
+    "sentences": [
+      "I would travel around the world if I could.",
+      "What would you do about it?",
+      "If I had another year, I'd start again.",
+      "Suppose you could go anywhere tonight."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "Would you go with me?",
+      "natural": "Wouldja go with me?",
+      "tip_fr": "Would you se colle en « wouldja » : le ou de you disparaît presque."
+    },
+    {
+      "careful": "I would have gone.",
+      "natural": "I woulda gone.",
+      "tip_fr": "Would have devient « woulda ». À l'écrit, on garde would have."
+    },
+    {
+      "careful": "I could have been rich.",
+      "natural": "I coulda been rich.",
+      "tip_fr": "Même chose avec could have : « coulda »."
+    },
+    {
+      "careful": "What if it rains?",
+      "natural": "Whadif it rains?",
+      "tip_fr": "Le t de what devient un d rapide et se lie à if : « whadif »."
+    },
+    {
+      "careful": "Do you think she would say yes?",
+      "natural": "D'ya think she'd say yes?",
+      "tip_fr": "Do you devient « d'ya » et she would se réduit à she'd."
+    },
+    {
+      "careful": "I would love to go.",
+      "natural": "I'd love ta go.",
+      "tip_fr": "To est un petit mot faible : on entend « ta »."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Jess te demande : « What would you do if you won a million dollars? » Tu mettrais de l'argent de côté pour lancer ta propre agence.",
+      "accepted_en": [
+        "I'd put some money aside to start my own agency.",
+        "I would put some money aside to start my own agency.",
+        "I'd save some money and start my own agency.",
+        "I'd put some money aside and start my own agency."
+      ]
+    },
+    {
+      "prompt_fr": "Quelqu'un te demande ce que tu ferais avec plus de temps. Tu voyagerais plus.",
+      "accepted_en": [
+        "I'd travel more.",
+        "If I had more time, I'd travel more.",
+        "I would travel more.",
+        "I'd travel a lot more."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir où Oliver vivrait s'il pouvait vivre n'importe où. Demande-le.",
+      "accepted_en": [
+        "If you could live anywhere, where would you live?",
+        "Where would you live if you could live anywhere?",
+        "Where would you live if you could live anywhere, Oliver?",
+        "Where would you live if you could choose?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu dis que tu n'arrêterais pas l'école, même avec beaucoup d'argent.",
+      "accepted_en": [
+        "I wouldn't quit school.",
+        "I wouldn't drop out.",
+        "I wouldn't leave school.",
+        "I wouldn't quit."
+      ]
+    },
+    {
+      "prompt_fr": "Tu es très {occupé|occupée}. Dis que tu aimerais avoir plus de temps libre.",
+      "accepted_en": [
+        "I wish I had more free time.",
+        "I wish I had more time.",
+        "I wish I weren't so busy.",
+        "I wish I were less busy.",
+        "I wish I wasn't so busy."
+      ]
+    },
+    {
+      "prompt_fr": "Un ami te propose une grosse soirée, mais tu préfères rester chez toi.",
+      "accepted_en": [
+        "I'd rather stay home.",
+        "I'd rather stay in.",
+        "I'd rather stay home tonight.",
+        "I would rather stay home."
+      ]
+    },
+    {
+      "prompt_fr": "Tu t'inquiètes pour un projet. Demande : et si le client disait non ?",
+      "accepted_en": [
+        "What if the client says no?",
+        "What if the client said no?",
+        "What if the client refuses?",
+        "What if they say no?"
+      ]
+    },
+    {
+      "prompt_fr": "Jess dit : « Imagine we had a free day tomorrow. » Tu réponds que ce serait génial.",
+      "accepted_en": [
+        "That would be amazing!",
+        "That would be great!",
+        "That would be awesome!",
+        "That would be so good!"
+      ]
+    },
+    {
+      "prompt_fr": "Tu dis que si tu étais riche, tu achèterais une maison à la campagne.",
+      "accepted_en": [
+        "If I were rich, I'd buy a house in the country.",
+        "If I was rich, I'd buy a house in the country.",
+        "If I were rich, I would buy a house in the country.",
+        "If I were rich, I'd buy a house in the countryside."
+      ]
+    },
+    {
+      "prompt_fr": "Tu dis que si tu avais une plus belle voix, tu chanterais dans un groupe.",
+      "accepted_en": [
+        "If I had a better voice, I'd sing in a band.",
+        "If I had a nicer voice, I'd sing in a band.",
+        "If I had a better voice, I would sing in a band.",
+        "If I had a great voice, I'd join a band."
+      ]
+    },
+    {
+      "prompt_fr": "Tu demandes à Jess si elle quitterait New York pour vivre à Los Angeles.",
+      "accepted_en": [
+        "Would you leave New York for Los Angeles?",
+        "Would you live in Los Angeles?",
+        "Would you leave New York to live in Los Angeles?",
+        "Would you leave New York for LA?"
+      ]
+    },
+    {
+      "prompt_fr": "On te demande ton avis sur une idée. Donne-le avec douceur : personnellement, tu dirais oui.",
+      "accepted_en": [
+        "Personally, I'd say yes.",
+        "Personally, I would say yes.",
+        "I'd say yes, personally.",
+        "Personally, I'd go for it."
+      ]
+    }
+  ],
+  "dictation": [
+    "If I had more time, I'd travel more.",
+    "What would you do if you won a thousand dollars?",
+    "I'd put some money in the bank every month.",
+    "If I were rich, I'd buy a plane.",
+    "If I had a bigger apartment, I'd buy new furniture.",
+    "She'd rather stay home than go to the party.",
+    "If it were summer all year, I'd never need a winter hat.",
+    "If I kept my New Year's resolutions, I'd be so fit.",
+    "I'd live elsewhere if I could.",
+    "If I had another year, I'd start again.",
+    "If I had a yard, I'd get a cat.",
+    "If I were smarter, I'd pass every exam."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}, it's Jess! New question for the game. If you could have any profession for one day, which one would you choose? Astronaut, scientist, chef? You can't say web designer, that's cheating. Tell me why!",
+      "text_fr": "Salut {name}, c'est Jess ! Nouvelle question pour le jeu. Si tu pouvais avoir n'importe quel métier pendant une journée, lequel choisirais-tu ? Astronaute, scientifique, chef ? Tu n'as pas le droit de dire web designer, c'est de la triche. Dis-moi pourquoi !",
+      "expected_keywords": [
+        "would",
+        "choose",
+        "because",
+        "chef",
+        "astronaut",
+        "scientist",
+        "doctor",
+        "pilot"
+      ]
+    },
+    {
+      "persona_id": "oliver",
+      "text_en": "Hi {name}, it's Oliver. Imagine I'm a travel agent, and you have a month off and a steady income. Where would I send you? A private island, or a big city with lots of museums? Tell me your dream trip!",
+      "text_fr": "Salut {name}, c'est Oliver. Imagine que je suis agent de voyage, et que tu as un mois de congé et un revenu stable. Où est-ce que je t'enverrais ? Sur une île privée, ou dans une grande ville pleine de musées ? Raconte-moi ton voyage de rêve !",
+      "expected_keywords": [
+        "would",
+        "island",
+        "city",
+        "trip",
+        "beach",
+        "museums",
+        "travel",
+        "Japan"
+      ]
+    },
+    {
+      "persona_id": "sarah",
+      "text_en": "Hi {name}, it's Sarah. Quick question about my website. What if I wanted to add an online shop next year? How long would it take, and would the price change? I'd love to know before I decide.",
+      "text_fr": "Bonjour {name}, c'est Sarah. Une petite question sur mon site. Et si je voulais ajouter une boutique en ligne l'an prochain ? Combien de temps ça prendrait, et est-ce que le prix changerait ? J'aimerais le savoir avant de décider.",
+      "expected_keywords": [
+        "would",
+        "take",
+        "weeks",
+        "price",
+        "cost",
+        "extra",
+        "change",
+        "depends"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "message",
+    "text_en": "Hi Sami! This weekend, Jess asked us a game question: what would you do with one free year? I can't stop thinking about it. If I had a few thousand dollars in the bank, I'd leave in January, when winter is at its worst, and go somewhere with sun. I'd walk for miles in every city and visit a museum in each one. I'd rent a small room with a view of the sea. It would be an extraordinary year. Personally, I'd rather travel slowly than see ten countries in two weeks. Of course, I wouldn't forget Bluebird Studio. And if I had my own agency one day, and an investor believed in it, I'd hire a designer and work fewer hours. I love my work, although I wish I weren't so busy all the time. With a steady income, I'd feel less nervous about money, and I'd have a bit of independence. It's impossible right now, but it's fun to dream. If I could overcome my fear of failing, I think I could succeed. For now, I feel lucky to spend a year in New York, and I won't waste it. What about you? What would you do? {name}",
+    "text_fr": "Salut Sami ! Ce week-end, Jess nous a posé une question de jeu : que ferais-tu avec une année libre ? Je n'arrête pas d'y penser. Si j'avais quelques milliers de dollars à la banque, je partirais en janvier, quand l'hiver est au plus dur, et j'irais quelque part où il y a du soleil. Je marcherais pendant des kilomètres dans chaque ville et je visiterais un musée dans chacune. Je louerais une petite chambre avec vue sur la mer. Ce serait une année extraordinaire. Personnellement, je préférerais voyager lentement plutôt que voir dix pays en deux semaines. Bien sûr, je n'oublierais pas Bluebird Studio. Et si j'avais ma propre agence un jour, et qu'un investisseur y croyait, j'embaucherais un designer et je travaillerais moins d'heures. J'aime mon travail, même si j'aimerais ne pas être aussi {occupé|occupée} tout le temps. Avec un revenu régulier, je serais moins {stressé|stressée} par l'argent et j'aurais un peu d'indépendance. C'est impossible en ce moment, mais c'est amusant de rêver. Si je surmontais ma peur d'échouer, je pense que je pourrais réussir. Pour l'instant, je me sens {chanceux|chanceuse} de passer un an à New York, et je ne vais pas gâcher ça. Et toi ? Tu ferais quoi ? {name}",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Quand {name} partirait-{il|elle}, dans son rêve ?",
+        "choices_en": [
+          "In January.",
+          "In July.",
+          "In September."
+        ],
+        "answer": 0
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "{name} would visit a museum in each city.",
+        "statement_fr": "{name} visiterait un musée dans chaque ville.",
+        "answer": true
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "I'd rather travel slowly than see ten countries in two weeks.",
+        "question_fr": "Que préfère {name} ?",
+        "choices_fr": [
+          "Voir dix pays en deux semaines",
+          "Voyager lentement",
+          "Rester à New York"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "{name} would forget Bluebird Studio.",
+        "statement_fr": "{name} oublierait Bluebird Studio.",
+        "answer": false
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Que ferait {name} avec sa propre agence, si un investisseur y croyait ?",
+        "choices_en": [
+          "{He|She} would quit Bluebird Studio.",
+          "{He|She} would hire a designer.",
+          "{He|She} would buy a plane."
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "{name} is never busy.",
+        "statement_fr": "{name} n'est jamais {occupé|occupée}.",
+        "answer": false
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Dis : c'est impossible maintenant, mais c'est amusant de rêver.",
+        "accepted_en": [
+          "It's impossible right now, but it's fun to dream.",
+          "It's impossible now, but it's fun to dream.",
+          "It's impossible right now, but dreaming is fun."
+        ]
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "I'd rather travel slowly.",
+        "text_fr": "Je préférerais voyager lentement."
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "jess",
+    "scenario_en": "You are Jess, {name}'s funny and curious friend in New York. You are sitting with {him|her} on a café terrace in Brooklyn on a sunny Sunday afternoon. You invent a 'what would you do if' game. Speak naturally in short sentences, one question at a time. Ask what {he|she} would do with a million dollars, with more free time, and what {he|she} would never do. Share your own silly answers too.",
+    "tutor_goal_en": "Help {name} talk about imaginary situations with if + past and would. Ask three or four 'What would you do if...?' questions. If {he|she} answers without would, gently say the full sentence back to {him|her}. Ask {him|her} to ask you one question too. Keep it light and funny.",
+    "learner_goal_fr": "Tu joues au jeu du « et si » avec Jess : tu dis ce que tu ferais avec un million, avec plus de temps, et ce que tu ne ferais jamais. Puis tu lui poses une question à ton tour.",
+    "success_criteria": [
+      "{name} said what {he|she} would do with a lot of money",
+      "{name} used if + past and would in at least one sentence",
+      "{name} said something {he|she} would never do",
+      "{name} asked Jess a 'What would you do if...?' question"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Okay, game time! If you won a million dollars tomorrow, what would you do?",
+        "tutor_fr": "C'est l'heure du jeu ! Si tu gagnais un million de dollars demain, tu ferais quoi ?",
+        "learner_en": "I'd put some money aside, and I'd start my own agency.",
+        "learner_fr": "Je mettrais de l'argent de côté et je lancerais ma propre agence.",
+        "accepted_en": [
+          "I'd put some money aside, and I'd start my own agency.",
+          "I'd put some money aside and start my own agency.",
+          "I'd start my own agency.",
+          "I would put some money aside.",
+          "I'd save some money and start my own agency."
+        ]
+      },
+      {
+        "tutor_en": "So serious! I'd buy a plane. Okay, next one. If you had more free time, what would you do?",
+        "tutor_fr": "Quel sérieux ! Moi, j'achèterais un avion. Bon, la suivante. Si tu avais plus de temps libre, tu ferais quoi ?",
+        "learner_en": "If I had more free time, I'd travel more.",
+        "learner_fr": "Si j'avais plus de temps libre, je voyagerais plus.",
+        "accepted_en": [
+          "If I had more free time, I'd travel more.",
+          "If I had more time, I'd travel more.",
+          "I'd travel more.",
+          "I would travel more.",
+          "If I had more free time, I would travel more."
+        ]
+      },
+      {
+        "tutor_en": "Nice! Where would you go first?",
+        "tutor_fr": "Sympa ! Tu irais où en premier ?",
+        "learner_en": "I'd go to Japan first.",
+        "learner_fr": "J'irais d'abord au Japon.",
+        "accepted_en": [
+          "I'd go to Japan first.",
+          "I'd go to Japan.",
+          "I would go to Japan.",
+          "I'd go somewhere with sun.",
+          "I'd go to Italy first."
+        ]
+      },
+      {
+        "tutor_en": "Cool. Now the opposite. What's something you would never do, even for a million dollars?",
+        "tutor_fr": "Cool. Maintenant le contraire. Qu'est-ce que tu ne ferais jamais, même pour un million de dollars ?",
+        "learner_en": "I'd never jump out of a plane!",
+        "learner_fr": "Je ne sauterais jamais d'un avion !",
+        "accepted_en": [
+          "I'd never jump out of a plane!",
+          "I'd never jump out of a plane.",
+          "I wouldn't jump out of a plane.",
+          "I would never jump out of a plane.",
+          "I wouldn't quit school."
+        ]
+      },
+      {
+        "tutor_en": "Ha! Me neither. Okay, here's a good one. What if you could speak English perfectly tomorrow? What would you do first?",
+        "tutor_fr": "Ha ! Moi non plus. Bon, en voici une bonne. Et si tu parlais parfaitement anglais demain ? Tu ferais quoi en premier ?",
+        "learner_en": "I'd call a client and sell our websites!",
+        "learner_fr": "J'appellerais un client et je lui vendrais nos sites !",
+        "accepted_en": [
+          "I'd call a client and sell our websites!",
+          "I'd call a client.",
+          "I would call a client and sell our websites.",
+          "I'd call every client in Boston.",
+          "I'd talk to a client in English."
+        ]
+      },
+      {
+        "tutor_en": "Ha! You'd be great at it. Okay, your turn. Ask me something!",
+        "tutor_fr": "Ha ! Tu serais très {bon|bonne}. Bon, à ton tour. Pose-moi une question !",
+        "learner_en": "What would you do if you were invisible for a day?",
+        "learner_fr": "Tu ferais quoi si tu étais invisible pendant une journée ?",
+        "accepted_en": [
+          "What would you do if you were invisible for a day?",
+          "What would you do if you were invisible?",
+          "What would you do if you could fly?",
+          "What would you do if you had a free year?",
+          "What would you do if you won a million dollars?"
+        ]
+      },
+      {
+        "tutor_en": "Easy! If I were invisible, I'd see every Broadway show for free. That would be amazing.",
+        "tutor_fr": "Facile ! Si j'étais invisible, j'irais voir tous les spectacles de Broadway gratuitement. Ce serait génial.",
+        "learner_en": "That would be amazing! Good plan.",
+        "learner_fr": "Ce serait génial ! Bon plan.",
+        "accepted_en": [
+          "That would be amazing! Good plan.",
+          "That would be amazing!",
+          "That would be great!",
+          "Ha, that would be great!",
+          "That would be awesome!"
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Okay, game time! If you won a million dollars tomorrow, what would you do?",
+        "tutor_fr": "C'est l'heure du jeu ! Si tu gagnais un million de dollars demain, tu ferais quoi ?",
+        "hint_fr": "Dis que tu mettrais de l'argent de côté et que tu lancerais ta propre agence.",
+        "accepted_en": [
+          "I'd put some money aside, and I'd start my own agency.",
+          "I'd put some money aside and start my own agency.",
+          "I'd start my own agency.",
+          "I would put some money aside.",
+          "I'd save some money and start my own agency."
+        ]
+      },
+      {
+        "tutor_en": "So serious! I'd buy a plane. Okay, next one. If you had more free time, what would you do?",
+        "tutor_fr": "Quel sérieux ! Moi, j'achèterais un avion. Bon, la suivante. Si tu avais plus de temps libre, tu ferais quoi ?",
+        "hint_fr": "Dis que si tu avais plus de temps libre, tu voyagerais plus.",
+        "accepted_en": [
+          "If I had more free time, I'd travel more.",
+          "If I had more time, I'd travel more.",
+          "I'd travel more.",
+          "I would travel more.",
+          "If I had more free time, I would travel more."
+        ]
+      },
+      {
+        "tutor_en": "Nice! Where would you go first?",
+        "tutor_fr": "Sympa ! Tu irais où en premier ?",
+        "hint_fr": "Dis où tu irais en premier. Utilise I'd go to...",
+        "accepted_en": [
+          "I'd go to Japan first.",
+          "I'd go to Japan.",
+          "I would go to Japan.",
+          "I'd go somewhere with sun.",
+          "I'd go to Italy first."
+        ]
+      },
+      {
+        "tutor_en": "Cool. Now the opposite. What's something you would never do, even for a million dollars?",
+        "tutor_fr": "Cool. Maintenant le contraire. Qu'est-ce que tu ne ferais jamais, même pour un million de dollars ?",
+        "hint_fr": "Dis quelque chose que tu ne ferais jamais, par exemple sauter d'un avion.",
+        "accepted_en": [
+          "I'd never jump out of a plane!",
+          "I'd never jump out of a plane.",
+          "I wouldn't jump out of a plane.",
+          "I would never jump out of a plane.",
+          "I wouldn't quit school."
+        ]
+      },
+      {
+        "tutor_en": "Ha! Me neither. Okay, here's a good one. What if you could speak English perfectly tomorrow? What would you do first?",
+        "tutor_fr": "Ha ! Moi non plus. Bon, en voici une bonne. Et si tu parlais parfaitement anglais demain ? Tu ferais quoi en premier ?",
+        "hint_fr": "Dis que tu appellerais un client pour lui vendre les sites du studio.",
+        "accepted_en": [
+          "I'd call a client and sell our websites!",
+          "I'd call a client.",
+          "I would call a client and sell our websites.",
+          "I'd call every client in Boston.",
+          "I'd talk to a client in English."
+        ]
+      },
+      {
+        "tutor_en": "Ha! You'd be great at it. Okay, your turn. Ask me something!",
+        "tutor_fr": "Ha ! Tu serais très {bon|bonne}. Bon, à ton tour. Pose-moi une question !",
+        "hint_fr": "Demande à Jess ce qu'elle ferait si elle était invisible pendant une journée.",
+        "accepted_en": [
+          "What would you do if you were invisible for a day?",
+          "What would you do if you were invisible?",
+          "What would you do if you could fly?",
+          "What would you do if you had a free year?",
+          "What would you do if you won a million dollars?"
+        ]
+      },
+      {
+        "tutor_en": "Easy! If I were invisible, I'd see every Broadway show for free. That would be amazing.",
+        "tutor_fr": "Facile ! Si j'étais invisible, j'irais voir tous les spectacles de Broadway gratuitement. Ce serait génial.",
+        "hint_fr": "Réagis : ce serait génial, c'est un bon plan.",
+        "accepted_en": [
+          "That would be amazing! Good plan.",
+          "That would be amazing!",
+          "That would be great!",
+          "Ha, that would be great!",
+          "That would be awesome!"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "If I would have more time, I would travel.",
+      "right": "If I had more time, I'd travel.",
+      "explain_fr": "Après if, pas de would. On met le passé (had). Le would reste dans l'autre moitié de la phrase."
+    },
+    {
+      "wrong": "If I had more time, I travel more.",
+      "right": "If I had more time, I'd travel more.",
+      "explain_fr": "Il manque le would. En français, la terminaison de « je voyagerais » porte déjà le conditionnel ; en anglais, il faut would (ou 'd) devant le verbe."
+    },
+    {
+      "wrong": "I wish I would have more time.",
+      "right": "I wish I had more time.",
+      "explain_fr": "Après I wish, on met le passé : I wish I had, I wish I were. Pas de would à cet endroit."
+    },
+    {
+      "wrong": "I'd rather to stay home.",
+      "right": "I'd rather stay home.",
+      "explain_fr": "I'd rather est suivi du verbe simple. Pas de to, comme après can ou would."
+    },
+    {
+      "wrong": "What would you do if you will win?",
+      "right": "What would you do if you won?",
+      "explain_fr": "Dans une hypothèse, jamais de will après if. Tu mets le passé : won."
+    },
+    {
+      "wrong": "I assume my mistake.",
+      "right": "I take responsibility for my mistake.",
+      "explain_fr": "Assume veut dire « supposer » (I assume you're right). Pour « assumer une erreur », dis take responsibility for it ou own up to it."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "If I would have more time, I would travel.",
+      "choices_en": [
+        "If I will have more time, I would travel.",
+        "If I had more time, I'd travel.",
+        "If I would have more time, I'd travel."
+      ],
+      "answer": 1,
+      "explain_fr": "Après if, pas de would : on met le passé (had). Le would reste dans la deuxième partie."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'aimerais être plus grand.",
+      "choices_en": [
+        "I wish I would be taller.",
+        "I wish I were taller.",
+        "I wish I am taller."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "false_friend",
+      "word_en": "assume",
+      "choices_fr": [
+        "supposer, partir du principe que",
+        "assumer une responsabilité",
+        "présumer quelqu'un coupable"
+      ],
+      "answer": 0,
+      "explain_fr": "Assume veut dire « supposer » : I assume you're free. Pour « assumer une erreur », dis take responsibility for it."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I wish I would have more time.",
+      "choices_en": [
+        "I wish I had more time.",
+        "I wish I have more time.",
+        "I wish I will have more time."
+      ],
+      "answer": 0,
+      "explain_fr": "Après I wish, on met le passé : I wish I had, I wish I were. Pas de would à cet endroit."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je n'irais pas si c'était trop cher.",
+      "choices_en": [
+        "I wouldn't go if it were too expensive.",
+        "I don't go if it would be too expensive.",
+        "I wouldn't go if it will be too expensive."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "What would you do if you will win?",
+      "choices_en": [
+        "What will you do if you would win?",
+        "What would you do if you won?",
+        "What you would do if you won?"
+      ],
+      "answer": 1,
+      "explain_fr": "Dans une hypothèse, pas de will après if : on met le passé (won)."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "sensible",
+      "choices_fr": [
+        "sensible, émotif",
+        "raisonnable, plein de bon sens",
+        "sensuel"
+      ],
+      "answer": 1,
+      "explain_fr": "Sensible veut dire « raisonnable » : a sensible choice. Pour « sensible », dis sensitive."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'd rather to stay home.",
+      "choices_en": [
+        "I'd rather staying home.",
+        "I'd rather stay home.",
+        "I rather to stay home."
+      ],
+      "answer": 1,
+      "explain_fr": "I'd rather est suivi du verbe simple, sans to."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Disons que tu avais mille dollars.",
+      "choices_en": [
+        "We say you had a thousand dollars.",
+        "Let's say you have had a thousand dollars.",
+        "Let's say you had a thousand dollars."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Et si on essayait ?",
+      "choices_en": [
+        "What we if tried?",
+        "What if we tried?",
+        "What if we would try?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I assume my mistake.",
+      "choices_en": [
+        "I assume of my mistake.",
+        "I make my mistake assumed.",
+        "I take responsibility for my mistake."
+      ],
+      "answer": 2,
+      "explain_fr": "Assume veut dire « supposer ». Pour assumer une erreur, dis take responsibility for it."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "pretend",
+      "choices_fr": [
+        "prétendre",
+        "faire semblant",
+        "prévoir"
+      ],
+      "answer": 1,
+      "explain_fr": "Pretend veut dire « faire semblant » : Let's pretend we're rich. Pour « prétendre », dis claim."
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte ce que tu ferais si tu avais un an libre et assez d'argent : où tu irais, ce que tu ferais si tu avais ta propre agence et ce que tu ne ferais jamais.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "If I had more time, I'd travel more.",
+      "question_fr": "Que dit cette personne ?",
+      "choices_fr": [
+        "Elle voyage souvent.",
+        "Elle voyagerait plus si elle avait du temps.",
+        "Elle a voyagé hier."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "I wouldn't go if it were too expensive.",
+      "choices_fr": [
+        "J'irai même si c'est cher.",
+        "Je n'y suis pas allé parce que c'était cher.",
+        "Je n'irais pas si c'était trop cher."
+      ],
+      "answer": 2
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Jess would buy a plane.",
+      "statement_fr": "Jess achèterait un avion.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "{name} says {he|she} has too much free time.",
+      "statement_fr": "{name} dit qu'{il|elle} a trop de temps libre.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "What would you do if you won the lottery?"
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "I wish I had more time."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "If I were rich, I'd buy a house.",
+      "gap": "were",
+      "choices_en": [
+        "were",
+        "are",
+        "be"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "schwa",
+      "heard": "around",
+      "other": "round"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : si j'avais plus de temps, je voyagerais plus.",
+      "accepted_en": [
+        "If I had more time, I'd travel more.",
+        "If I had more time, I would travel more.",
+        "I'd travel more if I had more time."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : j'aimerais avoir plus de temps.",
+      "accepted_en": [
+        "I wish I had more time.",
+        "I wish I had more free time.",
+        "I wish I had more time!"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "What would you do if you won a million dollars?",
+      "text_fr": "Tu ferais quoi si tu gagnais un million de dollars ?"
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Jess te demande : « What would you do if you won a million dollars? » Réponds.",
+      "accepted_en": [
+        "I'd put some money aside.",
+        "I'd buy a house.",
+        "I'd travel everywhere.",
+        "I'd start my own agency.",
+        "I'd travel around the world."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Un ami te propose une grosse soirée, mais tu préfères rester chez toi.",
+      "accepted_en": [
+        "I'd rather stay home.",
+        "I'd rather stay in.",
+        "I'd rather stay home tonight.",
+        "I would rather stay home."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "That would be amazing!",
+      "text_fr": "Ce serait génial !"
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu t'inquiètes pour ton projet. Demande : et si ça ne marche pas ?",
+      "accepted_en": [
+        "What if it doesn't work?",
+        "What if it doesn't work out?",
+        "What if it fails?",
+        "What if it doesn't work, Jess?"
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "cash",
+          "fr": "argent liquide"
+        },
+        {
+          "en": "plane",
+          "fr": "avion"
+        },
+        {
+          "en": "investor",
+          "fr": "investisseur"
+        },
+        {
+          "en": "yard",
+          "fr": "cour, jardin"
+        },
+        {
+          "en": "exam",
+          "fr": "examen"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "réussir",
+      "choices_en": [
+        "success",
+        "succeed",
+        "succession"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "assume",
+      "choices_fr": [
+        "supposer, partir du principe que",
+        "assumer une responsabilité",
+        "présumer quelqu'un coupable"
+      ],
+      "answer": 0,
+      "explain_fr": "Assume veut dire « supposer » : I assume you're free. Pour « assumer une erreur », dis take responsibility for it."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "partout",
+      "choices_en": [
+        "elsewhere",
+        "somewhere",
+        "everywhere"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "busy",
+          "fr": "occupé"
+        },
+        {
+          "en": "lucky",
+          "fr": "chanceux"
+        },
+        {
+          "en": "nervous",
+          "fr": "nerveux, stressé"
+        },
+        {
+          "en": "smart",
+          "fr": "intelligent"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "sensible",
+      "choices_fr": [
+        "sensible, émotif",
+        "raisonnable, plein de bon sens",
+        "sensuel"
+      ],
+      "answer": 1,
+      "explain_fr": "Sensible veut dire « raisonnable » : a sensible choice. Pour « sensible », dis sensitive."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "ailleurs",
+      "choices_en": [
+        "elsewhere",
+        "everywhere",
+        "anywhere"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "un revenu stable",
+      "choices_en": [
+        "a stable incoming",
+        "a steady income",
+        "a steadily income"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Si j'étais riche, j'achèterais une maison.",
+      "answer_en": "If I were rich, I'd buy a house."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Qu'est-ce que tu ferais si tu gagnais ?",
+      "answer_en": "What would you do if you won?"
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "I wouldn't go if it rained all day.",
+      "gap": "rained",
+      "choices_en": [
+        "rain",
+        "rained",
+        "will rain"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "If I would have more time, I would travel.",
+      "choices_en": [
+        "If I had more time, I'd travel.",
+        "If I will have more time, I would travel.",
+        "If I would had more time, I'd travel."
+      ],
+      "answer": 0,
+      "explain_fr": "Après if, pas de would : on met le passé (had)."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I'd rather to stay home.",
+      "choices_en": [
+        "I'd rather staying home.",
+        "I'd rather to stay home.",
+        "I'd rather stay home."
+      ],
+      "answer": 2,
+      "explain_fr": "I'd rather est suivi du verbe simple, sans to."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I wish I would have more time.",
+      "choices_en": [
+        "I wish I have more time.",
+        "I wish I had more time.",
+        "I wish I will have more time."
+      ],
+      "answer": 1,
+      "explain_fr": "Après I wish, on met le passé : I wish I had."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Et si on essayait ?",
+      "choices_en": [
+        "What if we tried?",
+        "What if we would try?",
+        "What we if tried?"
+      ],
+      "answer": 0
+    }
+  ],
+  "culture_fr": "Aux États-Unis, la loterie fait rêver. Quand un jackpot dépasse le milliard de dollars, des millions de gens achètent un ticket, et au bureau tout le monde se demande : What would you do if you won? Le rêve classique ? Une maison avec un grand jardin derrière, a big backyard. À New York, où les appartements sont minuscules, ce rêve-là fait encore plus envie.",
+  "tip_ids": [
+    "tip-if-will-26"
+  ],
+  "mission_ids": []
+}

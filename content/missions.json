@@ -1,0 +1,681 @@
+[
+  {
+    "id": "mission-phone-1",
+    "when": "before",
+    "level": "A0",
+    "chapters": [
+      1
+    ],
+    "text_fr": "Mets ton téléphone en anglais pour la journée entière."
+  },
+  {
+    "id": "mission-series-vo-2",
+    "when": "before",
+    "level": "A0",
+    "chapters": [
+      1,
+      2
+    ],
+    "text_fr": "Regarde 5 minutes d'une série en VO avec les sous-titres français."
+  },
+  {
+    "id": "mission-podcast-walk-3",
+    "when": "before",
+    "level": "A0",
+    "chapters": [
+      1
+    ],
+    "text_fr": "Écoute un épisode de podcast en anglais pour débutants en marchant."
+  },
+  {
+    "id": "mission-kitchen-4",
+    "when": "before",
+    "level": "A0",
+    "chapters": [
+      1,
+      2
+    ],
+    "text_fr": "Nomme à voix haute 5 objets de ta cuisine en anglais."
+  },
+  {
+    "id": "mission-notes-5",
+    "when": "before",
+    "level": "A0",
+    "chapters": [
+      1
+    ],
+    "text_fr": "Écris 3 phrases en anglais dans tes notes."
+  },
+  {
+    "id": "mission-mirror-6",
+    "when": "before",
+    "level": "A0",
+    "chapters": [
+      1,
+      7
+    ],
+    "text_fr": "Devant le miroir, dis « Hi, I'm {name} » trois fois, avec le sourire."
+  },
+  {
+    "id": "mission-count-7",
+    "when": "before",
+    "level": "A0",
+    "chapters": [
+      4
+    ],
+    "text_fr": "Compte de 1 à 20 en anglais à voix haute pendant que tu te brosses les dents."
+  },
+  {
+    "id": "mission-spell-8",
+    "when": "before",
+    "level": "A0",
+    "chapters": [
+      1,
+      2
+    ],
+    "text_fr": "Épelle ton prénom en anglais à voix haute, lettre par lettre."
+  },
+  {
+    "id": "mission-sorry-what-9",
+    "when": "before",
+    "level": "A0",
+    "chapters": [
+      2
+    ],
+    "text_fr": "Dis cinq fois à voix haute : « Sorry, what? » et « Can you repeat that? »"
+  },
+  {
+    "id": "mission-thanks-bye-10",
+    "when": "before",
+    "level": "A0",
+    "chapters": [
+      3
+    ],
+    "text_fr": "Quand tu paies quelque chose aujourd'hui, pense à dire « Thank you, bye » en anglais à voix basse."
+  },
+  {
+    "id": "mission-cafe-menu-11",
+    "when": "before",
+    "level": "A0",
+    "chapters": [
+      6
+    ],
+    "text_fr": "Cherche en ligne le menu d'un café de New York et lis les noms des boissons à voix haute."
+  },
+  {
+    "id": "mission-prices-12",
+    "when": "before",
+    "level": "A0",
+    "chapters": [
+      4
+    ],
+    "text_fr": "Lis à voix haute trois prix en anglais, par exemple 2.50, 10.99 et 15."
+  },
+  {
+    "id": "mission-map-13",
+    "when": "before",
+    "level": "A0",
+    "chapters": [
+      5
+    ],
+    "text_fr": "Ouvre une carte de New York, trouve un endroit que tu veux voir et dis : « Where is it? »"
+  },
+  {
+    "id": "mission-voice-14",
+    "when": "before",
+    "level": "A0",
+    "chapters": [
+      1
+    ],
+    "text_fr": "Enregistre ta voix en train de dire « Hello, my name is {name} » et réécoute-toi."
+  },
+  {
+    "id": "mission-thanks-count-15",
+    "when": "before",
+    "level": "A0",
+    "chapters": [
+      3
+    ],
+    "text_fr": "Regarde un épisode en VO et compte les fois où tu entends « thanks »."
+  },
+  {
+    "id": "mission-intro-notes-16",
+    "when": "before",
+    "level": "A1",
+    "chapters": [
+      7
+    ],
+    "text_fr": "Écris dans tes notes une présentation de toi en 4 phrases."
+  },
+  {
+    "id": "mission-day-aloud-17",
+    "when": "before",
+    "level": "A1",
+    "chapters": [
+      8
+    ],
+    "text_fr": "Le soir, raconte ta journée à voix haute en 3 phrases anglaises."
+  },
+  {
+    "id": "mission-bag-list-18",
+    "when": "before",
+    "level": "A1",
+    "chapters": [
+      9
+    ],
+    "text_fr": "Écris en anglais la liste des cinq choses à avoir dans ton sac pour l'avion."
+  },
+  {
+    "id": "mission-menu-19",
+    "when": "before",
+    "level": "A1",
+    "chapters": [
+      11
+    ],
+    "text_fr": "Lis un menu de restaurant new-yorkais en ligne et dis ce que tu commanderais, en anglais."
+  },
+  {
+    "id": "mission-weather-20",
+    "when": "before",
+    "level": "A1",
+    "chapters": [
+      14
+    ],
+    "text_fr": "Regarde la météo de New York en anglais et dis la température à voix haute."
+  },
+  {
+    "id": "mission-likes-21",
+    "when": "before",
+    "level": "A1",
+    "chapters": [
+      15
+    ],
+    "text_fr": "Écris cinq phrases qui commencent par « I like... » sur tes goûts : sport, séries, sorties."
+  },
+  {
+    "id": "mission-app-english-22",
+    "when": "before",
+    "level": "A1",
+    "chapters": [
+      13
+    ],
+    "text_fr": "Passe une appli que tu utilises tous les jours en anglais et repère trois mots nouveaux."
+  },
+  {
+    "id": "mission-flat-ad-23",
+    "when": "before",
+    "level": "A2",
+    "chapters": [
+      19
+    ],
+    "text_fr": "Lis une annonce d'appartement à New York en anglais et note cinq mots utiles."
+  },
+  {
+    "id": "mission-bank-site-24",
+    "when": "before",
+    "level": "A2",
+    "chapters": [
+      20
+    ],
+    "text_fr": "Ouvre le site d'une banque américaine et repère la page des comptes pour étudiants."
+  },
+  {
+    "id": "mission-uni-site-25",
+    "when": "before",
+    "level": "A2",
+    "chapters": [
+      22
+    ],
+    "text_fr": "Parcours le site de ton université en anglais et note le nom de trois services pour étudiants."
+  },
+  {
+    "id": "mission-studio-intro-26",
+    "when": "before",
+    "level": "B1",
+    "chapters": [
+      33
+    ],
+    "text_fr": "Écris en anglais deux phrases qui présentent Bluebird Studio à un client."
+  },
+  {
+    "id": "mission-pro-email-27",
+    "when": "before",
+    "level": "B1",
+    "chapters": [
+      41
+    ],
+    "text_fr": "Rédige un court mail en anglais pour te présenter : « Hi, I'm {name}, from Bluebird Studio... »"
+  },
+  {
+    "id": "mission-series-en-sub-28",
+    "when": "before",
+    "level": "B1",
+    "chapters": [
+      39
+    ],
+    "text_fr": "Regarde un épisode de ta série en VO avec sous-titres anglais et note trois expressions."
+  },
+  {
+    "id": "mission-podcast-sum-29",
+    "when": "before",
+    "level": "B2",
+    "chapters": [
+      47
+    ],
+    "text_fr": "Écoute un podcast en anglais de 10 minutes puis résume-le en deux phrases à voix haute."
+  },
+  {
+    "id": "mission-ten-min-30",
+    "when": "before",
+    "level": "A0",
+    "chapters": [],
+    "text_fr": "Mets un minuteur de 10 minutes et parle {seul|seule} en anglais, sur n'importe quel sujet."
+  },
+  {
+    "id": "mission-words-night-31",
+    "when": "before",
+    "level": "A0",
+    "chapters": [],
+    "text_fr": "Note trois mots nouveaux avant de te coucher et dis-les à voix haute."
+  },
+  {
+    "id": "mission-order-coffee-32",
+    "when": "any",
+    "level": "A0",
+    "chapters": [
+      6
+    ],
+    "text_fr": "Imagine que tu es dans un café de Brooklyn. Commande à voix haute : « Can I have a coffee, please? »"
+  },
+  {
+    "id": "mission-ask-way-33",
+    "when": "any",
+    "level": "A0",
+    "chapters": [
+      5
+    ],
+    "text_fr": "Enregistre un vocal où tu demandes ton chemin : « Excuse me, where is Central Park? » Puis réécoute-toi."
+  },
+  {
+    "id": "mission-talk-classmate-34",
+    "when": "any",
+    "level": "A1",
+    "chapters": [
+      18
+    ],
+    "text_fr": "Parle deux minutes en anglais à voix haute, comme si un camarade était en face de toi. Même juste de la météo."
+  },
+  {
+    "id": "mission-thanks-cashier-35",
+    "when": "any",
+    "level": "A0",
+    "chapters": [
+      3
+    ],
+    "text_fr": "Enregistre-toi en train de dire « Thank you, have a good day » trois fois, de plus en plus naturellement."
+  },
+  {
+    "id": "mission-restroom-36",
+    "when": "any",
+    "level": "A0",
+    "chapters": [
+      5
+    ],
+    "text_fr": "Dis cinq fois à voix haute : « Excuse me, where is the restroom? » À New York, les toilettes, c'est restroom."
+  },
+  {
+    "id": "mission-tell-name-37",
+    "when": "any",
+    "level": "A0",
+    "chapters": [
+      1
+    ],
+    "text_fr": "Joue une rencontre à voix haute : « Hi, I'm {name}. What's your name? » Puis réponds-toi avec un autre prénom."
+  },
+  {
+    "id": "mission-subway-ticket-38",
+    "when": "any",
+    "level": "A0",
+    "chapters": [
+      10
+    ],
+    "text_fr": "Ouvre le plan du métro de New York en ligne, choisis une station et demande à voix haute : « How do I get there? Which line is it? »"
+  },
+  {
+    "id": "mission-how-much-39",
+    "when": "any",
+    "level": "A0",
+    "chapters": [
+      4
+    ],
+    "text_fr": "Sur un site de magasin américain, choisis trois articles. Pour chacun, demande « How much is it? » et lis le prix en anglais."
+  },
+  {
+    "id": "mission-milk-sugar-40",
+    "when": "any",
+    "level": "A0",
+    "chapters": [
+      6
+    ],
+    "text_fr": "Commande à voix haute un café comme tu l'aimes : « A coffee with milk and sugar, please. »"
+  },
+  {
+    "id": "mission-bus-thanks-41",
+    "when": "any",
+    "level": "A0",
+    "chapters": [
+      3
+    ],
+    "text_fr": "Imagine que tu descends du bus à New York. Dis cinq fois à voix haute : « Thank you! Have a good one! »"
+  },
+  {
+    "id": "mission-introduce-42",
+    "when": "any",
+    "level": "A1",
+    "chapters": [
+      7
+    ],
+    "text_fr": "Enregistre un vocal de 30 secondes où tu te présentes : ton nom, d'où tu viens et ce que tu étudies."
+  },
+  {
+    "id": "mission-ask-time-43",
+    "when": "any",
+    "level": "A1",
+    "chapters": [
+      8
+    ],
+    "text_fr": "Cinq fois aujourd'hui, demande à voix haute « Excuse me, what time is it? » et réponds en anglais en regardant l'heure."
+  },
+  {
+    "id": "mission-ill-have-44",
+    "when": "any",
+    "level": "A1",
+    "chapters": [
+      11
+    ],
+    "text_fr": "Ouvre le menu d'un restaurant new-yorkais en ligne. Commande à voix haute avec « I'll have... », puis demande l'addition : « Can I get the check, please? »"
+  },
+  {
+    "id": "mission-ask-size-45",
+    "when": "any",
+    "level": "A1",
+    "chapters": [
+      12
+    ],
+    "text_fr": "Sur un site de vêtements en anglais, choisis un article et demande à voix haute une taille ou une couleur : « Do you have this in medium? »"
+  },
+  {
+    "id": "mission-wifi-46",
+    "when": "any",
+    "level": "A1",
+    "chapters": [
+      13
+    ],
+    "text_fr": "Dis à voix haute « What's the Wi-Fi password? », puis épelle en anglais un mot de passe inventé."
+  },
+  {
+    "id": "mission-weekend-chat-47",
+    "when": "any",
+    "level": "A1",
+    "chapters": [
+      16
+    ],
+    "text_fr": "Enregistre un vocal où tu racontes ton week-end en trois phrases au passé."
+  },
+  {
+    "id": "mission-ask-teacher-48",
+    "when": "any",
+    "level": "A1",
+    "chapters": [
+      22
+    ],
+    "text_fr": "Prépare trois questions en anglais à poser à un prof après le cours, et dis-les à voix haute."
+  },
+  {
+    "id": "mission-invite-49",
+    "when": "any",
+    "level": "A1",
+    "chapters": [
+      17
+    ],
+    "text_fr": "Écris un message à un ami imaginaire de New York pour l'inviter : « Want to grab a coffee? » Ajoute un jour et une heure."
+  },
+  {
+    "id": "mission-sports-chat-50",
+    "when": "any",
+    "level": "A1",
+    "chapters": [
+      15
+    ],
+    "text_fr": "Parle de ton sport préféré à voix haute pendant une minute, avec « I love... » et « Do you watch basketball? »"
+  },
+  {
+    "id": "mission-pharmacy-51",
+    "when": "any",
+    "level": "A2",
+    "chapters": [
+      21
+    ],
+    "text_fr": "Joue la scène à voix haute : explique à un pharmacien imaginaire un petit problème en anglais, par exemple un mal de tête."
+  },
+  {
+    "id": "mission-flat-visit-52",
+    "when": "any",
+    "level": "A2",
+    "chapters": [
+      19
+    ],
+    "text_fr": "Trouve en ligne une annonce d'appartement à New York et prépare trois questions en anglais pour la visite. Dis-les à voix haute."
+  },
+  {
+    "id": "mission-bank-visit-53",
+    "when": "any",
+    "level": "A2",
+    "chapters": [
+      20
+    ],
+    "text_fr": "Écris en anglais une question sur ton compte, comme si tu l'envoyais à ta banque par le chat du site."
+  },
+  {
+    "id": "mission-refund-54",
+    "when": "any",
+    "level": "A2",
+    "chapters": [
+      25
+    ],
+    "text_fr": "Écris un court message en anglais à un service client imaginaire pour demander un remboursement ou un échange."
+  },
+  {
+    "id": "mission-phone-call-55",
+    "when": "any",
+    "level": "A2",
+    "chapters": [
+      24
+    ],
+    "text_fr": "Simule un appel en anglais pour réserver une table : le jour, l'heure, le nombre de personnes. Enregistre-toi."
+  },
+  {
+    "id": "mission-story-two-min-56",
+    "when": "any",
+    "level": "A2",
+    "chapters": [
+      30
+    ],
+    "text_fr": "Raconte à voix haute une anecdote de ta semaine en deux minutes, et enregistre-toi."
+  },
+  {
+    "id": "mission-outing-57",
+    "when": "any",
+    "level": "A2",
+    "chapters": [
+      29
+    ],
+    "text_fr": "Prépare une soirée entre amis : écris trois phrases pour commander ta boisson et discuter, puis dis-les à voix haute."
+  },
+  {
+    "id": "mission-job-ask-58",
+    "when": "any",
+    "level": "A2",
+    "chapters": [
+      23
+    ],
+    "text_fr": "Lis en ligne une offre de petit boulot en anglais. Puis dis à voix haute : « Hi, are you hiring? » et deux phrases sur toi."
+  },
+  {
+    "id": "mission-pitch-studio-59",
+    "when": "any",
+    "level": "B1",
+    "chapters": [
+      33
+    ],
+    "text_fr": "Présente Bluebird Studio en une minute, en anglais, à voix haute. Enregistre-toi et réécoute."
+  },
+  {
+    "id": "mission-email-pro-60",
+    "when": "any",
+    "level": "B1",
+    "chapters": [
+      41
+    ],
+    "text_fr": "Écris un vrai mail professionnel en anglais à un client imaginaire de Bluebird Studio, puis relis-le à voix haute."
+  },
+  {
+    "id": "mission-opinion-group-61",
+    "when": "any",
+    "level": "B1",
+    "chapters": [
+      35
+    ],
+    "text_fr": "Choisis un sujet d'actualité et donne ton avis à voix haute pendant une minute : « I think that... », « In my opinion... »"
+  },
+  {
+    "id": "mission-event-network-62",
+    "when": "any",
+    "level": "B1",
+    "chapters": [
+      43
+    ],
+    "text_fr": "Prépare un événement pro : trois phrases sur toi et deux questions à poser. Dis-les à voix haute, comme à trois personnes différentes."
+  },
+  {
+    "id": "mission-client-call-63",
+    "when": "any",
+    "level": "B1",
+    "chapters": [
+      32
+    ],
+    "text_fr": "Simule à voix haute un appel avec un client anglophone : joue les deux rôles et note ce qui bloque."
+  },
+  {
+    "id": "mission-meeting-64",
+    "when": "any",
+    "level": "B2",
+    "chapters": [
+      49
+    ],
+    "text_fr": "Regarde une vidéo de réunion ou de conférence en anglais, puis résume à voix haute ce qui s'est dit et donne ton avis."
+  },
+  {
+    "id": "mission-mock-interview-65",
+    "when": "any",
+    "level": "B2",
+    "chapters": [
+      45
+    ],
+    "text_fr": "Fais un faux entretien d'embauche en anglais : écris cinq questions classiques, puis réponds à chacune à voix haute en t'enregistrant."
+  },
+  {
+    "id": "mission-debate-66",
+    "when": "any",
+    "level": "B2",
+    "chapters": [
+      44
+    ],
+    "text_fr": "Choisis un sujet de société et défends les deux côtés à voix haute, en anglais, deux minutes chacun."
+  },
+  {
+    "id": "mission-video-call-67",
+    "when": "any",
+    "level": "B2",
+    "chapters": [
+      50
+    ],
+    "text_fr": "Fais un appel vidéo d'au moins dix minutes en anglais, par exemple avec un partenaire d'échange linguistique en ligne."
+  },
+  {
+    "id": "mission-yes-no-68",
+    "when": "any",
+    "level": "A0",
+    "chapters": [],
+    "text_fr": "Réponds en anglais à toutes les questions simples de la journée : « Yes », « No », « Thanks »."
+  },
+  {
+    "id": "mission-caption-69",
+    "when": "any",
+    "level": "A0",
+    "chapters": [
+      2
+    ],
+    "text_fr": "Légende trois photos de ton téléphone avec une phrase en anglais."
+  },
+  {
+    "id": "mission-please-day-70",
+    "when": "any",
+    "level": "A0",
+    "chapters": [
+      3
+    ],
+    "text_fr": "Ajoute « please » et « thank you » en anglais à chaque demande dans ta tête, toute la journée."
+  },
+  {
+    "id": "mission-series-quote-71",
+    "when": "any",
+    "level": "A1",
+    "chapters": [
+      15
+    ],
+    "text_fr": "Choisis une phrase d'une série en VO que tu comprends et répète-la dix fois."
+  },
+  {
+    "id": "mission-cook-aloud-72",
+    "when": "any",
+    "level": "A1",
+    "chapters": [],
+    "text_fr": "Pendant que tu cuisines, décris ce que tu fais à voix haute en anglais."
+  },
+  {
+    "id": "mission-sport-talk-73",
+    "when": "any",
+    "level": "A1",
+    "chapters": [],
+    "text_fr": "Regarde dix minutes d'un match commenté en anglais et note trois mots de sport."
+  },
+  {
+    "id": "mission-radio-74",
+    "when": "any",
+    "level": "A2",
+    "chapters": [],
+    "text_fr": "Écoute la radio ou un podcast américain pendant dix minutes."
+  },
+  {
+    "id": "mission-diary-75",
+    "when": "any",
+    "level": "A2",
+    "chapters": [],
+    "text_fr": "Écris trois lignes de journal en anglais sur ta journée."
+  },
+  {
+    "id": "mission-news-76",
+    "when": "any",
+    "level": "B1",
+    "chapters": [],
+    "text_fr": "Lis un article d'actualité américain en anglais et résume-le à voix haute en trois phrases."
+  },
+  {
+    "id": "mission-talk-yourself-77",
+    "when": "any",
+    "level": "B2",
+    "chapters": [],
+    "text_fr": "Explique à voix haute, en anglais, ce que fait Bluebird Studio, comme devant un investisseur."
+  }
+]

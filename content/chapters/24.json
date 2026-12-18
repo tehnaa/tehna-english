@@ -1,0 +1,1753 @@
+{
+  "number": 24,
+  "level": "A2",
+  "title_fr": "Au téléphone",
+  "title_en": "On the phone",
+  "can_do_fr": "Je sais appeler pour prendre rendez-vous et épeler un nom",
+  "vocab": [
+    "schedule",
+    "arrange",
+    "confirm",
+    "estimate",
+    "invitation",
+    "online",
+    "software",
+    "user",
+    "direct",
+    "secure",
+    "bell",
+    "separate",
+    "impression",
+    "vision",
+    "scope",
+    "yellow",
+    "hat",
+    "buyer",
+    "future",
+    "likely",
+    "itself",
+    "abroad",
+    "fault",
+    "disaster",
+    "faithfully",
+    "domestic",
+    "coast",
+    "upper",
+    "asset",
+    "shape",
+    "plastic",
+    "feed",
+    "heart",
+    "exist",
+    "nature",
+    "throat",
+    "medicine",
+    "treatment",
+    "square",
+    "dedicate"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Sarah",
+        "persona_id": "sarah",
+        "voice": "af_sarah"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Sarah",
+        "en": "Hello? Sarah speaking.",
+        "fr": "Allô ? Sarah à l'appareil."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Hi Sarah, it's {name} from Bluebird Studio. Is this a good time?",
+        "fr": "Bonjour Sarah, c'est {name} de Bluebird Studio. C'est le bon moment ?"
+      },
+      {
+        "speaker": "Sarah",
+        "en": "Hi {name}! Yes, I have a few minutes.",
+        "fr": "Bonjour {name} ! Oui, j'ai quelques minutes."
+      },
+      {
+        "speaker": "{name}",
+        "en": "I'm calling about your online candle shop. Could we arrange a meeting?",
+        "fr": "J'appelle au sujet de ta boutique de bougies en ligne. On pourrait organiser une réunion ?"
+      },
+      {
+        "speaker": "Sarah",
+        "en": "Sure! I'm in Boston, on the East Coast too. Same time as you!",
+        "fr": "Bien sûr ! Je suis à Boston, sur la côte est aussi. Même heure que toi !"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Great. Are you free on Thursday at two?",
+        "fr": "Super. Tu es libre jeudi à quatorze heures ?"
+      },
+      {
+        "speaker": "Sarah",
+        "en": "Two works for me. Perfect! Could you send me an invitation?",
+        "fr": "Quatorze heures, ça me va. Parfait ! Tu pourrais m'envoyer une invitation ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Of course. Could you spell your email, please?",
+        "fr": "Bien sûr. Tu pourrais épeler ton e-mail, s'il te plaît ?"
+      },
+      {
+        "speaker": "Sarah",
+        "en": "Sure. S-A-R-A-H, at yellowcandles dot com.",
+        "fr": "Bien sûr. S-A-R-A-H, arobase yellowcandles point com."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Let me repeat that. S-A-R-A-H at yellowcandles dot com. Right?",
+        "fr": "Je répète. S-A-R-A-H arobase yellowcandles point com. C'est bien ça ?"
+      },
+      {
+        "speaker": "Sarah",
+        "en": "Perfect! Thanks for calling, {name}.",
+        "fr": "Parfait ! Merci d'avoir appelé, {name}."
+      },
+      {
+        "speaker": "{name}",
+        "en": "My pleasure. I'll confirm everything by email. Talk soon!",
+        "fr": "Avec plaisir. Je confirme tout par e-mail. À bientôt !"
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Is this a good time?",
+      "question_fr": "Que demande {name} ?",
+      "choices_fr": [
+        "C'est le bon moment ?",
+        "C'est quelle heure ?",
+        "C'est où ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} is calling about a candle shop.",
+      "statement_fr": "{name} appelle au sujet d'une boutique de bougies.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm on the East Coast too.",
+      "question_fr": "Que dit Sarah ?",
+      "choices_fr": [
+        "Je suis à Chicago.",
+        "Je suis aussi sur la côte est.",
+        "Je suis en voyage à l'étranger."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Sarah is three hours behind {name}.",
+      "statement_fr": "Sarah a trois heures de retard sur {name}.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Could you spell your email, please?",
+      "question_fr": "Que demande {name} ?",
+      "choices_fr": [
+        "Tu pourrais écrire ton nom ?",
+        "Tu pourrais m'appeler demain ?",
+        "Tu pourrais épeler ton e-mail ?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The meeting is on Thursday.",
+      "statement_fr": "La réunion est jeudi.",
+      "answer": true
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "Sarah answers the phone.",
+      "statement_fr": "Sarah répond au téléphone.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} works for a candle shop.",
+      "statement_fr": "{name} travaille pour une boutique de bougies.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Are you free on Thursday?",
+      "question_fr": "Que demande {name} ?",
+      "choices_fr": [
+        "Tu es libre jeudi ?",
+        "Tu travailles jeudi ?",
+        "Tu pars jeudi ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Sarah has a few minutes to talk.",
+      "statement_fr": "Sarah a quelques minutes pour parler.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The meeting is at two.",
+      "statement_fr": "La réunion est à quatorze heures.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Two works for me.",
+      "question_fr": "Que dit Sarah ?",
+      "choices_fr": [
+        "J'ai deux minutes.",
+        "Quatorze heures, ça me va.",
+        "Je travaille jusqu'à deux heures."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Sarah asks {name} for an invitation.",
+      "statement_fr": "Sarah demande une invitation à {name}.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Let me repeat that.",
+      "question_fr": "Pourquoi {name} dit ça ?",
+      "choices_fr": [
+        "Pour terminer l'appel",
+        "Pour changer d'heure",
+        "Pour vérifier l'adresse e-mail"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} spells Sarah's email wrong.",
+      "statement_fr": "{name} épelle mal l'e-mail de Sarah.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} will confirm everything by email.",
+      "statement_fr": "{name} va tout confirmer par e-mail.",
+      "answer": true
+    }
+  ],
+  "chunks": [
+    {
+      "en": "Hi, I'm calling about...",
+      "fr": "Bonjour, j'appelle au sujet de...",
+      "note_fr": "Après about, tu dis le sujet : my appointment, the website, my order."
+    },
+    {
+      "en": "Is this a good time?",
+      "fr": "C'est le bon moment ?",
+      "note_fr": "Une question polie quand tu appelles quelqu'un. Elle montre du respect."
+    },
+    {
+      "en": "Could I speak to Sarah, please?",
+      "fr": "Je pourrais parler à Sarah, s'il vous plaît ?",
+      "note_fr": "On dit speak to, ou speak with. Après could, le verbe reste tout seul."
+    },
+    {
+      "en": "Could you spell that, please?",
+      "fr": "Vous pourriez épeler ça, s'il vous plaît ?",
+      "note_fr": "Très utile pour un nom, une adresse ou un e-mail."
+    },
+    {
+      "en": "Hold on a second, please.",
+      "fr": "Un instant, s'il vous plaît.",
+      "note_fr": "Hold on veut dire « ne quittez pas » au téléphone."
+    },
+    {
+      "en": "I'd like to make an appointment.",
+      "fr": "Je voudrais prendre rendez-vous.",
+      "note_fr": "On dit make an appointment, pas take. I'd veut dire I would."
+    },
+    {
+      "en": "Are you free on Thursday?",
+      "fr": "Vous êtes libre jeudi ?",
+      "note_fr": "Free veut dire « disponible », pas seulement « gratuit »."
+    },
+    {
+      "en": "Can you hear me okay?",
+      "fr": "Vous m'entendez bien ?",
+      "note_fr": "Parfait quand la ligne est mauvaise ou que tu parles dans un café bruyant."
+    },
+    {
+      "en": "Sorry, I didn't catch that.",
+      "fr": "Pardon, je n'ai pas compris.",
+      "note_fr": "Catch veut dire « saisir ». C'est la façon naturelle de dire que tu n'as pas entendu."
+    },
+    {
+      "en": "Let me check my schedule.",
+      "fr": "Laisse-moi regarder mon emploi du temps.",
+      "note_fr": "Schedule se prononce « skèdjoul » aux États-Unis."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "Hi, I'm calling about the website.",
+      "text_fr": "Bonjour, j'appelle au sujet du site web."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Is this a good time?",
+      "choices_fr": [
+        "C'est le bon moment ?",
+        "C'est la bonne adresse ?",
+        "C'est le bon numéro ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande si c'est le bon moment pour parler.",
+      "accepted_en": [
+        "Is this a good time?",
+        "Is this a good time to talk?",
+        "Do you have a minute?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je pourrais parler à Sarah, s'il vous plaît ?",
+      "choices_en": [
+        "Could I to speak to Sarah, please?",
+        "Could I speak to Sarah, please?",
+        "Could I speaking to Sarah, please?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Could I speak to Sarah, please?",
+      "text_fr": "Je pourrais parler à Sarah, s'il vous plaît ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Could you spell that, please?",
+      "choices_fr": [
+        "Vous pourriez écrire ça, s'il vous plaît ?",
+        "Vous pourriez dire ça plus fort ?",
+        "Vous pourriez épeler ça, s'il vous plaît ?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande à quelqu'un d'épeler.",
+      "accepted_en": [
+        "Could you spell that, please?",
+        "Could you spell that?",
+        "How do you spell that?"
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Hold on",
+          "fr": "Ne quittez pas"
+        },
+        {
+          "en": "Free",
+          "fr": "Disponible"
+        },
+        {
+          "en": "Appointment",
+          "fr": "Rendez-vous"
+        },
+        {
+          "en": "Spell",
+          "fr": "Épeler"
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Hold on a second, please.",
+      "text_fr": "Un instant, s'il vous plaît."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je voudrais prendre rendez-vous.",
+      "choices_en": [
+        "I'd like to make an appointment.",
+        "I'd like to take an appointment.",
+        "I'd like to do an appointment."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'd like to make an appointment.",
+      "choices_fr": [
+        "Je voudrais annuler mon rendez-vous.",
+        "Je voudrais prendre rendez-vous.",
+        "Je voudrais changer de médecin."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu voudrais prendre rendez-vous.",
+      "accepted_en": [
+        "I'd like to make an appointment.",
+        "I would like to make an appointment.",
+        "I'd like an appointment."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Are you free on Thursday?",
+      "choices_fr": [
+        "Vous êtes gratuit jeudi ?",
+        "Vous partez jeudi ?",
+        "Vous êtes libre jeudi ?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande si la personne est libre jeudi.",
+      "accepted_en": [
+        "Are you free on Thursday?",
+        "Are you free Thursday?",
+        "Are you available on Thursday?"
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Can you hear me okay?",
+      "text_fr": "Vous m'entendez bien ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Sorry, I didn't catch that.",
+      "choices_fr": [
+        "Pardon, je n'ai pas compris.",
+        "Pardon, je suis en retard.",
+        "Pardon, je n'ai pas le temps."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu n'as pas compris.",
+      "accepted_en": [
+        "Sorry, I didn't catch that.",
+        "Sorry, I didn't get that.",
+        "Sorry, I didn't understand."
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Let me check my schedule.",
+      "text_fr": "Laisse-moi regarder mon emploi du temps."
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Can you hear me okay?",
+          "fr": "Vous m'entendez bien ?"
+        },
+        {
+          "en": "Sorry, I didn't catch that.",
+          "fr": "Pardon, je n'ai pas compris."
+        },
+        {
+          "en": "Is this a good time?",
+          "fr": "C'est le bon moment ?"
+        }
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Laisse-moi regarder mon emploi du temps.",
+      "choices_en": [
+        "Let me look my schedule.",
+        "Let me check my schedule.",
+        "Let me to check my schedule."
+      ],
+      "answer": 1
+    }
+  ],
+  "pattern": {
+    "title_fr": "Appeler poliment : I'm calling about, Could I, I'd like to",
+    "explain_fr": "Pour ouvrir un appel, dis I'm calling about + le sujet. Pour demander, utilise Could I + verbe tout seul (Could I speak to...?) ou I'd like to + verbe (I'd like to make an appointment). Pour épeler, dis les lettres une par une : S-A-R-A-H.",
+    "examples": [
+      {
+        "en": "I'm calling about your online shop.",
+        "fr": "J'appelle au sujet de votre boutique en ligne."
+      },
+      {
+        "en": "Could I speak to Sarah, please?",
+        "fr": "Je pourrais parler à Sarah, s'il vous plaît ?"
+      },
+      {
+        "en": "Could I leave a message?",
+        "fr": "Je pourrais laisser un message ?"
+      },
+      {
+        "en": "I'd like to make an appointment.",
+        "fr": "Je voudrais prendre rendez-vous."
+      },
+      {
+        "en": "I'd like to arrange a meeting.",
+        "fr": "Je voudrais organiser une réunion."
+      },
+      {
+        "en": "Our studio is Bluebird, B-L-U-E-B-I-R-D.",
+        "fr": "Notre studio s'appelle Bluebird, B-L-U-E-B-I-R-D."
+      },
+      {
+        "en": "It's important to make a good first impression.",
+        "fr": "Il est important de faire bonne impression dès le départ."
+      },
+      {
+        "en": "It's likely that I'll call back tomorrow.",
+        "fr": "Il est probable que je rappelle demain."
+      },
+      {
+        "en": "I'll call you back tomorrow.",
+        "fr": "Je te rappelle demain."
+      },
+      {
+        "en": "Yours faithfully, {name}.",
+        "fr": "Veuillez agréer mes salutations, {name}. (très formel, style britannique)"
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Je vous appelle au sujet de la réunion.",
+      "answer_en": "I'm calling about the meeting."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I'm calling about the website.",
+      "gap": "about",
+      "choices_en": [
+        "at",
+        "from",
+        "about"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu appelles au sujet de ton rendez-vous.",
+      "accepted_en": [
+        "I'm calling about my appointment.",
+        "Hi, I'm calling about my appointment.",
+        "I'm calling about an appointment."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je pourrais parler à Sarah, s'il vous plaît ?",
+      "choices_en": [
+        "Could I speak to Sarah, please?",
+        "Could I speaking to Sarah, please?",
+        "Could I to speak to Sarah, please?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Could I to speak to Sarah?",
+      "choices_en": [
+        "Could I speaking to Sarah?",
+        "Could I speak to Sarah?",
+        "Could I speaks to Sarah?"
+      ],
+      "answer": 1,
+      "explain_fr": "Après could, le verbe reste tout seul, sans to."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je voudrais prendre rendez-vous.",
+      "answer_en": "I'd like to make an appointment."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I'd like to make an appointment.",
+      "gap": "make",
+      "choices_en": [
+        "take",
+        "do",
+        "make"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu voudrais prendre rendez-vous jeudi.",
+      "accepted_en": [
+        "I'd like to make an appointment for Thursday.",
+        "I'd like to make an appointment on Thursday.",
+        "I'd like an appointment on Thursday."
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'd like to take an appointment.",
+      "choices_en": [
+        "I'd like to make an appointment.",
+        "I'd like to do an appointment.",
+        "I'd like to put an appointment."
+      ],
+      "answer": 0,
+      "explain_fr": "« Prendre rendez-vous » se dit make an appointment."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu pourrais épeler ton nom, s'il te plaît ?",
+      "choices_en": [
+        "Could you speak your name, please?",
+        "Could you spell your name, please?",
+        "Could you spelling your name, please?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Tu pourrais épeler ça, s'il te plaît ?",
+      "answer_en": "Could you spell that, please?"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande à quelqu'un d'épeler son nom.",
+      "accepted_en": [
+        "Could you spell your name, please?",
+        "How do you spell your name?",
+        "Could you spell that, please?"
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Could you spell that, please?",
+      "gap": "spell",
+      "choices_en": [
+        "spill",
+        "speak",
+        "spell"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Vous êtes libre jeudi ?",
+      "choices_en": [
+        "Are you free on Thursday?",
+        "You are free on Thursday?",
+        "Do you free on Thursday?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Vous êtes libre jeudi à deux heures ?",
+      "answer_en": "Are you free on Thursday at two?"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande si Sarah est libre vendredi.",
+      "accepted_en": [
+        "Is Sarah free on Friday?",
+        "Is Sarah free Friday?",
+        "Is she free on Friday?"
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I call you back tomorrow.",
+      "choices_en": [
+        "I'm call you back tomorrow.",
+        "I'll call you back tomorrow.",
+        "I calling you back tomorrow."
+      ],
+      "answer": 1,
+      "explain_fr": "Pour promettre quelque chose, on dit I'll (I will) : I'll call you back."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je te rappelle demain.",
+      "choices_en": [
+        "I call back you tomorrow.",
+        "I'll back call you tomorrow.",
+        "I'll call you back tomorrow."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu vas confirmer par e-mail.",
+      "accepted_en": [
+        "I'll confirm by email.",
+        "I will confirm by email.",
+        "I'll confirm everything by email.",
+        "I'll send you a confirmation by email."
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je pourrais laisser un message ?",
+      "answer_en": "Could I leave a message?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Could I leave a message?",
+      "gap": "leave",
+      "choices_en": [
+        "leave",
+        "live",
+        "love"
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Here is {name}.",
+      "choices_en": [
+        "It is here {name}.",
+        "This is {name}.",
+        "Here is it {name}."
+      ],
+      "answer": 1,
+      "explain_fr": "Au téléphone, « ici {name} » se dit This is {name} ou It's {name}."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Qui est à l'appareil ?",
+      "choices_en": [
+        "Who is at the device?",
+        "Who are you on the phone?",
+        "Who's calling?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande à quelqu'un d'attendre un instant.",
+      "accepted_en": [
+        "Hold on a second, please.",
+        "One second, please.",
+        "Could you hold on a second?",
+        "Just a moment, please."
+      ]
+    }
+  ],
+  "sound": {
+    "contrast_id": "uh-uw",
+    "tip_fr": "Il y a deux sons « ou » en anglais. Dans could, would, book et good, il est court et détendu, les lèvres presque au repos. Dans you, two, soon et new, il est long, les lèvres bien arrondies. Full et fool ne se disent pas pareil !",
+    "words": [
+      "could",
+      "would",
+      "book",
+      "good",
+      "you",
+      "two",
+      "soon",
+      "new"
+    ],
+    "sentences": [
+      "Could you book a room for two?",
+      "Would you call me soon?",
+      "The new book is good.",
+      "Talk to you soon!"
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "Could you spell that?",
+      "natural": "Couldja spell that?",
+      "tip_fr": "Could you se colle en « couldja »."
+    },
+    {
+      "careful": "Let me check.",
+      "natural": "Lemme check.",
+      "tip_fr": "Let me se prononce « lemme »."
+    },
+    {
+      "careful": "I'm going to send it.",
+      "natural": "I'm gonna send it.",
+      "tip_fr": "Going to devient « gonna »."
+    },
+    {
+      "careful": "Give me a call.",
+      "natural": "Gimme a call.",
+      "tip_fr": "Give me se colle en « gimme »."
+    },
+    {
+      "careful": "Talk to you soon.",
+      "natural": "Talk to ya soon.",
+      "tip_fr": "You devient « ya », très léger."
+    },
+    {
+      "careful": "What's your name?",
+      "natural": "Whatcher name?",
+      "tip_fr": "What's your se réduit à « whatcher »."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Tu appelles Sarah. Présente-toi ({name}, de Bluebird Studio) et dis que tu appelles au sujet du site web.",
+      "accepted_en": [
+        "Hi, it's {name} from Bluebird Studio. I'm calling about your website.",
+        "Hello, this is {name}. I'm calling about the website.",
+        "Hi, this is {name} from Bluebird Studio. I'm calling about the website."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir si c'est le bon moment pour parler.",
+      "accepted_en": [
+        "Is this a good time?",
+        "Is this a good time to talk?",
+        "Do you have a minute?",
+        "Am I calling at a bad time?"
+      ]
+    },
+    {
+      "prompt_fr": "Une personne répond à l'accueil. Tu veux parler à Sarah.",
+      "accepted_en": [
+        "Could I speak to Sarah, please?",
+        "Hi, could I speak to Sarah?",
+        "Is Sarah there, please?",
+        "Could I speak with Sarah, please?"
+      ]
+    },
+    {
+      "prompt_fr": "Au téléphone, on te demande : « Who's calling? » Tu es {name} de Bluebird Studio.",
+      "accepted_en": [
+        "It's {name} from Bluebird Studio.",
+        "This is {name} from Bluebird Studio.",
+        "{name}, from Bluebird Studio.",
+        "It's {name}."
+      ]
+    },
+    {
+      "prompt_fr": "Tu n'as pas compris ce que la personne vient de dire.",
+      "accepted_en": [
+        "Sorry, I didn't catch that. Could you repeat it?",
+        "Sorry, could you repeat that, please?",
+        "Sorry, I didn't get that.",
+        "Could you say that again, please?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux que la personne épelle son nom de famille.",
+      "accepted_en": [
+        "Could you spell your last name, please?",
+        "Could you spell that, please?",
+        "How do you spell your last name?",
+        "Could you spell your name, please?"
+      ]
+    },
+    {
+      "prompt_fr": "On te demande : « How do you spell Bluebird? » Épelle le nom du studio.",
+      "accepted_en": [
+        "B-L-U-E-B-I-R-D.",
+        "It's B-L-U-E-B-I-R-D.",
+        "Bluebird, B-L-U-E-B-I-R-D.",
+        "B, L, U, E, B, I, R, D."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux fixer un rendez-vous jeudi à quatorze heures.",
+      "accepted_en": [
+        "Are you free on Thursday at two?",
+        "Could we meet on Thursday at two?",
+        "I'd like to make an appointment for Thursday at two.",
+        "Are you available on Thursday at two?"
+      ]
+    },
+    {
+      "prompt_fr": "La ligne est mauvaise. Tu n'entends pas bien.",
+      "accepted_en": [
+        "Sorry, I can't hear you.",
+        "Sorry, the line is bad. Could you repeat that?",
+        "I can't hear you very well.",
+        "Sorry, can you speak louder?"
+      ]
+    },
+    {
+      "prompt_fr": "La personne n'est pas là. Tu veux laisser un message.",
+      "accepted_en": [
+        "Could I leave a message?",
+        "Yes, please. Could you tell her {name} called?",
+        "Could you ask her to call me back?",
+        "Can I leave a message, please?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu as appelé le mauvais numéro. Excuse-toi.",
+      "accepted_en": [
+        "Sorry, my fault! Wrong number.",
+        "Oh, sorry. I have the wrong number.",
+        "Sorry, wrong number. My fault!",
+        "Sorry, I'm so sorry. Wrong number."
+      ]
+    },
+    {
+      "prompt_fr": "Tu termines l'appel poliment.",
+      "accepted_en": [
+        "Thanks for your time. Talk to you soon!",
+        "Thank you, bye!",
+        "Thanks for calling. Have a good day!",
+        "Thank you. Talk soon!"
+      ]
+    }
+  ],
+  "dictation": [
+    "Hi, I'm calling about the website.",
+    "Is this a good time?",
+    "Could you spell that, please?",
+    "Are you free on Thursday at two?",
+    "I'd like to arrange a meeting.",
+    "Let me check my schedule.",
+    "I'll confirm everything by email.",
+    "The old page doesn't exist anymore.",
+    "Candles come in all shapes and sizes.",
+    "Our team is dedicated to your project.",
+    "Sorry, I can't hear you. The line is bad.",
+    "Talk to you soon, and thanks for calling!"
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "sarah",
+      "text_en": "Hi {name}, it's Sarah. My old website is a disaster, and I'm worried about the future of my shop. I want a clean site with a yellow heart icon and a square logo. Can you send me an estimate? Thanks!",
+      "text_fr": "Salut {name}, c'est Sarah. Mon ancien site est un désastre, et je m'inquiète pour l'avenir de ma boutique. Je veux un site propre avec une icône en forme de cœur jaune et un logo carré. Tu peux m'envoyer un devis ? Merci !",
+      "expected_keywords": [
+        "estimate",
+        "yes",
+        "sure",
+        "send",
+        "quote",
+        "price",
+        "thanks",
+        "tomorrow"
+      ]
+    },
+    {
+      "persona_id": "thompson",
+      "text_en": "Hello {name}, it's Mr. Thompson. I rang the bell, but nobody answered, so I'm calling you. A technician is coming on Wednesday morning to fix the heater. Will you be home? Call me on my direct line, two one two, five five five, zero one four two.",
+      "text_fr": "Bonjour {name}, c'est M. Thompson. J'ai sonné à la porte, mais personne n'a répondu, alors je vous appelle. Un technicien vient mercredi matin pour réparer le chauffage. Serez-vous à la maison ? Rappelez-moi sur ma ligne directe, deux un deux, cinq cinq cinq, zéro un quatre deux.",
+      "expected_keywords": [
+        "home",
+        "yes",
+        "no",
+        "Wednesday",
+        "morning",
+        "there",
+        "available",
+        "work"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}, it's Jess. I have a sore throat, so my voice is a little weak. I'm in bed with a hat and three blankets. I called the clinic, and the nurse says I need medicine and rest, but no big treatment. Can you take notes for me in class? Call me back!",
+      "text_fr": "Salut {name}, c'est Jess. J'ai mal à la gorge, alors ma voix est un peu faible. Je suis au lit avec un bonnet et trois couvertures. J'ai appelé la clinique, et l'infirmière dit qu'il me faut des médicaments et du repos, mais pas de gros traitement. Tu peux prendre des notes pour moi en cours ? Rappelle-moi !",
+      "expected_keywords": [
+        "notes",
+        "yes",
+        "sure",
+        "no",
+        "class",
+        "problem",
+        "better",
+        "send"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "email",
+    "text_en": "Hi {name}, thanks for the call! Here is what I want. First, please send an estimate before Thursday. The site itself must be easy for users on a phone. Which software do you use? Second, I want secure payment and a separate page for orders. My buyers are mostly in the US, so domestic shipping is free, but I also ship abroad. Third, my photos are a big asset. Please show them in the upper part of the page, with a heart icon. My vision is a calm site with nature photos and plastic-free packaging. I'd like my Instagram feed on the home page, too. The scope can grow in the future. My direct line is 917-555-0187. Sarah",
+    "text_fr": "Salut {name}, merci pour l'appel ! Voici ce que je veux. D'abord, envoie-moi un devis avant jeudi. Le site lui-même doit être facile à utiliser sur un téléphone. Quel logiciel utilises-tu ? Ensuite, je veux un paiement sécurisé et une page séparée pour les commandes. Mes acheteurs sont surtout aux États-Unis, donc la livraison nationale est gratuite, mais j'expédie aussi à l'étranger. Troisièmement, mes photos sont un gros atout. Montre-les dans la partie haute de la page, avec une icône en cœur. Ma vision, c'est un site calme avec des photos de nature et des emballages sans plastique. J'aimerais aussi mon fil Instagram sur la page d'accueil. Le projet pourra s'agrandir dans le futur. Ma ligne directe est le 917-555-0187. Sarah",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Que demande Sarah avant jeudi ?",
+        "choices_en": [
+          "An estimate.",
+          "A new logo.",
+          "A phone number."
+        ],
+        "answer": 0
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Sarah wants secure payment.",
+        "statement_fr": "Sarah veut un paiement sécurisé.",
+        "answer": true
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "Domestic shipping is free, but I also ship abroad.",
+        "question_fr": "Que dit Sarah ?",
+        "choices_fr": [
+          "Elle n'expédie qu'à l'étranger.",
+          "L'envoi national est gratuit, mais elle expédie aussi à l'étranger.",
+          "L'envoi coûte cher partout."
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Sarah's buyers are mostly in France.",
+        "statement_fr": "Les acheteurs de Sarah sont surtout en France.",
+        "answer": false
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Où veut-elle montrer ses photos ?",
+        "choices_en": [
+          "At the bottom of the page.",
+          "In a separate email.",
+          "In the upper part of the page."
+        ],
+        "answer": 2
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "My photos are a big asset.",
+        "question_fr": "Que veut dire Sarah ?",
+        "choices_fr": [
+          "Ses photos sont un gros point fort.",
+          "Ses photos sont trop grandes.",
+          "Ses photos sont chères."
+        ],
+        "answer": 0
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Demande à Sarah d'épeler son e-mail.",
+        "accepted_en": [
+          "Could you spell your email, please?",
+          "Could you spell that, please?",
+          "How do you spell your email?"
+        ]
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "My direct line is nine one seven, five five five, zero one eight seven.",
+        "text_fr": "Ma ligne directe est le 917-555-0187."
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "sarah",
+    "scenario_en": "You are Sarah, an American who makes handmade candles in Boston and sells them online. You answer your phone. {name}, a web designer at Bluebird Studio, a small agency in Brooklyn, calls to confirm your meeting on Thursday at two. The phone line is a bit bad, so ask {him|her} once to repeat. Then ask for {his|her} email and ask {him|her} to spell the studio name.",
+    "tutor_goal_en": "Help {name} practice a phone call. {He|She} should introduce {himself|herself}, say why {he|she} is calling, repeat the meeting day and time, give {his|her} email and spell a word letter by letter, and ask politely with Could you. If {he|she} makes a mistake, repeat the sentence correctly and kindly.",
+    "learner_goal_fr": "Tu appelles Sarah pour confirmer ta réunion de jeudi. Tu te présentes, tu répètes quand la ligne est mauvaise, tu donnes ton e-mail en l'épelant et tu demandes ses photos.",
+    "success_criteria": [
+      "{name} introduced {himself|herself} and said why {he|she} was calling",
+      "{name} said the day and time of the meeting",
+      "{name} spelled a word or {his|her} email letter by letter",
+      "{name} asked Sarah politely with Could you",
+      "{name} ended the call politely"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hello? Sarah speaking.",
+        "tutor_fr": "Allô ? Sarah à l'appareil.",
+        "learner_en": "Hi Sarah, it's {name} from Bluebird Studio. Is this a good time?",
+        "learner_fr": "Bonjour Sarah, c'est {name} de Bluebird Studio. C'est le bon moment ?",
+        "accepted_en": [
+          "Hi Sarah, it's {name} from Bluebird Studio. Is this a good time?",
+          "Hi Sarah, this is {name} from Bluebird Studio. Is this a good time?",
+          "Hello Sarah, it's {name} from Bluebird Studio. Do you have a minute?",
+          "Hi Sarah, it's {name}. Is this a good time?",
+          "Hi, Sarah. This is {name} from Bluebird Studio."
+        ]
+      },
+      {
+        "tutor_en": "Oh hi, {name}! Yes, go ahead. Sorry, the line is a bit bad.",
+        "tutor_fr": "Ah, bonjour {name} ! Oui, allez-y. Désolée, la ligne est un peu mauvaise.",
+        "learner_en": "No problem. I'm calling to confirm our meeting on Thursday.",
+        "learner_fr": "Pas de souci. J'appelle pour confirmer notre réunion de jeudi.",
+        "accepted_en": [
+          "No problem. I'm calling to confirm our meeting on Thursday.",
+          "I'm calling to confirm our meeting on Thursday.",
+          "No problem. I'm calling about our meeting on Thursday.",
+          "I'm calling to confirm our meeting.",
+          "No problem. I'm calling about our meeting."
+        ]
+      },
+      {
+        "tutor_en": "Sorry, I didn't catch that. Could you repeat it, please?",
+        "tutor_fr": "Désolée, je n'ai pas compris. Vous pourriez répéter, s'il vous plaît ?",
+        "learner_en": "Sure. Our meeting is on Thursday at two.",
+        "learner_fr": "Bien sûr. Notre réunion est jeudi à quatorze heures.",
+        "accepted_en": [
+          "Sure. Our meeting is on Thursday at two.",
+          "Sure. The meeting is on Thursday at two.",
+          "Of course. I'm calling about Thursday at two.",
+          "Sure. It's on Thursday at two.",
+          "Thursday at two."
+        ]
+      },
+      {
+        "tutor_en": "Thursday at two. Perfect! What's your email? I'll send you my photos.",
+        "tutor_fr": "Jeudi à quatorze heures. Parfait ! Quelle est votre adresse e-mail ? Je vous enverrai mes photos.",
+        "learner_en": "Sure. It's hello, H-E-L-L-O, at example dot com.",
+        "learner_fr": "Bien sûr. C'est hello, H-E-L-L-O, arobase example point com.",
+        "accepted_en": [
+          "Sure. It's hello, H-E-L-L-O, at example dot com.",
+          "It's hello at example dot com.",
+          "Sure. Hello, H-E-L-L-O, at example dot com.",
+          "It's hello, H-E-L-L-O, at example dot com.",
+          "Sure. It's hello at example dot com."
+        ]
+      },
+      {
+        "tutor_en": "Could you spell Bluebird for me, please?",
+        "tutor_fr": "Vous pourriez m'épeler Bluebird, s'il vous plaît ?",
+        "learner_en": "Of course. B-L-U-E-B-I-R-D.",
+        "learner_fr": "Bien sûr. B-L-U-E-B-I-R-D.",
+        "accepted_en": [
+          "Of course. B-L-U-E-B-I-R-D.",
+          "Sure. B-L-U-E-B-I-R-D.",
+          "B-L-U-E-B-I-R-D.",
+          "Sure. B-L-U-E, B-I-R-D.",
+          "Of course. It's B-L-U-E-B-I-R-D."
+        ]
+      },
+      {
+        "tutor_en": "Got it! Do you need anything from me before Thursday?",
+        "tutor_fr": "C'est noté ! Vous avez besoin de quelque chose avant jeudi ?",
+        "learner_en": "Yes. Could you send me your photos?",
+        "learner_fr": "Oui. Vous pourriez m'envoyer vos photos ?",
+        "accepted_en": [
+          "Yes. Could you send me your photos?",
+          "Yes, could you send me your photos, please?",
+          "Yes. Could you send me the photos?",
+          "Yes, please. Could you send me your photos?",
+          "Could you send me your photos?"
+        ]
+      },
+      {
+        "tutor_en": "Of course! Thanks for calling, {name}. Talk soon!",
+        "tutor_fr": "Bien sûr ! Merci d'avoir appelé, {name}. À bientôt !",
+        "learner_en": "Thank you, Sarah. Talk to you soon!",
+        "learner_fr": "Merci, Sarah. À bientôt !",
+        "accepted_en": [
+          "Thank you, Sarah. Talk to you soon!",
+          "Thanks, Sarah. Talk soon!",
+          "Thank you. Have a good day!",
+          "Thanks, Sarah. Talk to you soon!",
+          "Thank you, Sarah. Bye!"
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hello? Sarah speaking.",
+        "tutor_fr": "Allô ? Sarah à l'appareil.",
+        "hint_fr": "Présente-toi ({name}, Bluebird Studio) et demande si c'est le bon moment.",
+        "accepted_en": [
+          "Hi Sarah, it's {name} from Bluebird Studio. Is this a good time?",
+          "Hi Sarah, this is {name} from Bluebird Studio. Is this a good time?",
+          "Hello Sarah, it's {name} from Bluebird Studio. Do you have a minute?",
+          "Hi Sarah, it's {name}. Is this a good time?",
+          "Hi, Sarah. This is {name} from Bluebird Studio."
+        ]
+      },
+      {
+        "tutor_en": "Oh hi, {name}! Yes, go ahead. Sorry, the line is a bit bad.",
+        "tutor_fr": "Ah, bonjour {name} ! Oui, allez-y. Désolée, la ligne est un peu mauvaise.",
+        "hint_fr": "Dis que ce n'est pas grave et que tu appelles pour confirmer la réunion de jeudi.",
+        "accepted_en": [
+          "No problem. I'm calling to confirm our meeting on Thursday.",
+          "I'm calling to confirm our meeting on Thursday.",
+          "No problem. I'm calling about our meeting on Thursday.",
+          "I'm calling to confirm our meeting.",
+          "No problem. I'm calling about our meeting."
+        ]
+      },
+      {
+        "tutor_en": "Sorry, I didn't catch that. Could you repeat it, please?",
+        "tutor_fr": "Désolée, je n'ai pas compris. Vous pourriez répéter, s'il vous plaît ?",
+        "hint_fr": "Elle n'a pas compris. Répète : la réunion est jeudi à quatorze heures.",
+        "accepted_en": [
+          "Sure. Our meeting is on Thursday at two.",
+          "Sure. The meeting is on Thursday at two.",
+          "Of course. I'm calling about Thursday at two.",
+          "Sure. It's on Thursday at two.",
+          "Thursday at two."
+        ]
+      },
+      {
+        "tutor_en": "Thursday at two. Perfect! What's your email? I'll send you my photos.",
+        "tutor_fr": "Jeudi à quatorze heures. Parfait ! Quelle est votre adresse e-mail ? Je vous enverrai mes photos.",
+        "hint_fr": "Donne ton adresse e-mail : hello arobase example point com. Épelle hello.",
+        "accepted_en": [
+          "Sure. It's hello, H-E-L-L-O, at example dot com.",
+          "It's hello at example dot com.",
+          "Sure. Hello, H-E-L-L-O, at example dot com.",
+          "It's hello, H-E-L-L-O, at example dot com.",
+          "Sure. It's hello at example dot com."
+        ]
+      },
+      {
+        "tutor_en": "Could you spell Bluebird for me, please?",
+        "tutor_fr": "Vous pourriez m'épeler Bluebird, s'il vous plaît ?",
+        "hint_fr": "Épelle Bluebird lettre par lettre.",
+        "accepted_en": [
+          "Of course. B-L-U-E-B-I-R-D.",
+          "Sure. B-L-U-E-B-I-R-D.",
+          "B-L-U-E-B-I-R-D.",
+          "Sure. B-L-U-E, B-I-R-D.",
+          "Of course. It's B-L-U-E-B-I-R-D."
+        ]
+      },
+      {
+        "tutor_en": "Got it! Do you need anything from me before Thursday?",
+        "tutor_fr": "C'est noté ! Vous avez besoin de quelque chose avant jeudi ?",
+        "hint_fr": "Demande-lui poliment de t'envoyer ses photos.",
+        "accepted_en": [
+          "Yes. Could you send me your photos?",
+          "Yes, could you send me your photos, please?",
+          "Yes. Could you send me the photos?",
+          "Yes, please. Could you send me your photos?",
+          "Could you send me your photos?"
+        ]
+      },
+      {
+        "tutor_en": "Of course! Thanks for calling, {name}. Talk soon!",
+        "tutor_fr": "Bien sûr ! Merci d'avoir appelé, {name}. À bientôt !",
+        "hint_fr": "Remercie Sarah et dis à bientôt.",
+        "accepted_en": [
+          "Thank you, Sarah. Talk to you soon!",
+          "Thanks, Sarah. Talk soon!",
+          "Thank you. Have a good day!",
+          "Thanks, Sarah. Talk to you soon!",
+          "Thank you, Sarah. Bye!"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "I call you back tomorrow.",
+      "right": "I'll call you back tomorrow.",
+      "explain_fr": "Pour promettre quelque chose, on dit I'll (I will) : I'll call you back."
+    },
+    {
+      "wrong": "Here is {name}.",
+      "right": "This is {name}.",
+      "explain_fr": "Au téléphone, « ici {name} » se dit This is {name} ou It's {name}. Here is ne marche pas."
+    },
+    {
+      "wrong": "I'd like to take an appointment.",
+      "right": "I'd like to make an appointment.",
+      "explain_fr": "« Prendre rendez-vous » se dit make an appointment, pas take."
+    },
+    {
+      "wrong": "What's your number of phone?",
+      "right": "What's your phone number?",
+      "explain_fr": "En anglais, on met le mot phone devant number : phone number."
+    },
+    {
+      "wrong": "I'm calling for the website.",
+      "right": "I'm calling about the website.",
+      "explain_fr": "Pour dire « au sujet de », on utilise about. For veut dire « pour »."
+    },
+    {
+      "wrong": "Let me check my agenda.",
+      "right": "Let me check my calendar.",
+      "explain_fr": "Agenda veut dire « ordre du jour » en anglais. Pour un agenda de poche ou d'écran, on dit calendar ou schedule."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I call you back tomorrow.",
+      "choices_en": [
+        "I'm call you back tomorrow.",
+        "I'll call you back tomorrow.",
+        "I calling you back tomorrow."
+      ],
+      "answer": 1,
+      "explain_fr": "Pour promettre, on dit I'll (I will)."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ici {name}.",
+      "choices_en": [
+        "Here is {name}.",
+        "It is here {name}.",
+        "This is {name}."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Here is {name}.",
+      "choices_en": [
+        "This is {name}.",
+        "It is {name} here.",
+        "Here {name} is."
+      ],
+      "answer": 0,
+      "explain_fr": "Au téléphone, on dit This is {name} ou It's {name}."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "agenda",
+      "choices_fr": [
+        "un agenda",
+        "un ordre du jour",
+        "un calendrier"
+      ],
+      "answer": 1,
+      "explain_fr": "Agenda veut dire « ordre du jour » (d'une réunion). Pour ton agenda, dis calendar."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Quel est ton numéro de téléphone ?",
+      "choices_en": [
+        "What's your number of phone?",
+        "What's your telephone of number?",
+        "What's your phone number?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'd like to take an appointment.",
+      "choices_en": [
+        "I'd like to make an appointment.",
+        "I'd like to do an appointment.",
+        "I'd like to put an appointment."
+      ],
+      "answer": 0,
+      "explain_fr": "On dit make an appointment pour « prendre rendez-vous »."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'appelle au sujet du site web.",
+      "choices_en": [
+        "I'm calling for the website.",
+        "I'm calling about the website.",
+        "I call about the website."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm calling for the website.",
+      "choices_en": [
+        "I'm calling on the website.",
+        "I'm calling at the website.",
+        "I'm calling about the website."
+      ],
+      "answer": 2,
+      "explain_fr": "« Au sujet de » se dit about."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je voudrais prendre rendez-vous jeudi.",
+      "choices_en": [
+        "I'd like to make an appointment on Thursday.",
+        "I'd like to take a rendez-vous on Thursday.",
+        "I'd like to make an appointment at Thursday."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Laisse-moi regarder mon calendrier.",
+      "choices_en": [
+        "Let me check my agenda.",
+        "Let me check my calendar.",
+        "Let me watch my calendar."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "false_friend",
+      "word_en": "estimate",
+      "choices_fr": [
+        "une estime",
+        "un estimateur",
+        "un devis"
+      ],
+      "answer": 2,
+      "explain_fr": "Estimate (nom) veut dire « devis ». Le verbe veut dire « estimer »."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "What's your number of phone?",
+      "choices_en": [
+        "What's your phone number?",
+        "What's the number of your phone?",
+        "What's your number phone?"
+      ],
+      "answer": 0,
+      "explain_fr": "On dit phone number : le mot phone passe devant."
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte ton appel à Sarah : pourquoi tu as appelé, ce que vous avez décidé et ce que tu vas faire ensuite.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ],
+    "sentences": [
+      "I called Sarah about her website.",
+      "She makes handmade candles in Boston.",
+      "We arranged a meeting for Thursday at two.",
+      "She spelled her email, and I repeated it.",
+      "I'm going to send her an invitation and an estimate.",
+      "I'll confirm everything by email."
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Is this a good time?",
+      "choices_fr": [
+        "C'est la bonne adresse ?",
+        "C'est le bon moment ?",
+        "C'est le bon numéro ?"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Could you spell that, please?",
+      "question_fr": "Que demande-t-on ?",
+      "choices_fr": [
+        "De répéter le prix",
+        "D'écrire un e-mail",
+        "D'épeler le mot"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Sarah is on the East Coast.",
+      "statement_fr": "Sarah est sur la côte est.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "The meeting is on Friday.",
+      "statement_fr": "La réunion est vendredi.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Could I speak to Sarah, please?"
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "I'll confirm everything by email."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "Are you free on Thursday?",
+      "gap": "free",
+      "choices_en": [
+        "free",
+        "three",
+        "fly"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "uh-uw",
+      "heard": "full",
+      "other": "fool"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Demande à parler à Sarah.",
+      "accepted_en": [
+        "Could I speak to Sarah, please?",
+        "Could I speak with Sarah, please?",
+        "Is Sarah there, please?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Could you spell that, please?",
+      "text_fr": "Vous pourriez épeler ça, s'il vous plaît ?"
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu appelles pour la première fois. Présente-toi et dis pourquoi tu appelles.",
+      "accepted_en": [
+        "Hi, it's {name} from Bluebird Studio. I'm calling about your website.",
+        "Hello, this is {name}. I'm calling about the website.",
+        "Hi, this is {name}. I'm calling about an appointment."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu veux prendre rendez-vous jeudi.",
+      "accepted_en": [
+        "I'd like to make an appointment for Thursday.",
+        "I'd like to make an appointment on Thursday.",
+        "Are you free on Thursday?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu n'as pas compris ce que la personne a dit.",
+      "accepted_en": [
+        "Sorry, I didn't catch that.",
+        "Sorry, could you repeat that, please?",
+        "Could you say that again, please?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Au café, Marc te demande : « What can I get you? » Tu veux un grand café.",
+      "accepted_en": [
+        "Can I get a large coffee, please?",
+        "A large coffee, please.",
+        "I'd like a large coffee, please."
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "appointment",
+          "fr": "rendez-vous"
+        },
+        {
+          "en": "invitation",
+          "fr": "invitation"
+        },
+        {
+          "en": "estimate",
+          "fr": "devis"
+        },
+        {
+          "en": "message",
+          "fr": "message"
+        },
+        {
+          "en": "spell",
+          "fr": "épeler"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "un rendez-vous",
+      "choices_en": [
+        "an appointement",
+        "an appointment",
+        "a date meeting"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "agenda",
+      "choices_fr": [
+        "un agenda",
+        "un calendrier",
+        "un ordre du jour"
+      ],
+      "answer": 2,
+      "explain_fr": "Agenda veut dire « ordre du jour » (d'une réunion). Pour ton agenda, dis calendar."
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Hold on",
+          "fr": "Ne quittez pas"
+        },
+        {
+          "en": "Can you hear me?",
+          "fr": "Vous m'entendez ?"
+        },
+        {
+          "en": "Talk soon!",
+          "fr": "À bientôt !"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "épeler",
+      "choices_en": [
+        "to spell",
+        "to speak",
+        "to spill"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "rappeler (au téléphone)",
+      "choices_en": [
+        "to recall",
+        "to call back",
+        "to remember"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "un message vocal",
+      "choices_en": [
+        "a vocal message",
+        "a speaking mail",
+        "a voicemail"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "estimate",
+      "choices_fr": [
+        "un devis",
+        "une estime",
+        "un estimateur"
+      ],
+      "answer": 0,
+      "explain_fr": "Estimate (nom) veut dire « devis ». Le verbe veut dire « estimer »."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Je vous appelle au sujet de la réunion.",
+      "answer_en": "I'm calling about the meeting."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Je voudrais prendre rendez-vous.",
+      "answer_en": "I'd like to make an appointment."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "Could I leave a message?",
+      "gap": "leave",
+      "choices_en": [
+        "live",
+        "leave",
+        "love"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I call you back tomorrow.",
+      "choices_en": [
+        "I'm call you back tomorrow.",
+        "I calling you back tomorrow.",
+        "I'll call you back tomorrow."
+      ],
+      "answer": 2,
+      "explain_fr": "Pour promettre, on dit I'll (I will)."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ici {name}.",
+      "choices_en": [
+        "This is {name}.",
+        "Here is {name}.",
+        "It is here {name}."
+      ],
+      "answer": 0
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm calling for the website.",
+      "choices_en": [
+        "I'm calling on the website.",
+        "I'm calling about the website.",
+        "I'm calling at the website."
+      ],
+      "answer": 1,
+      "explain_fr": "« Au sujet de » se dit about."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Hier, j'ai appelé Sarah.",
+      "choices_en": [
+        "Yesterday, I have called Sarah.",
+        "Yesterday, I am call Sarah.",
+        "Yesterday, I called Sarah."
+      ],
+      "answer": 2
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je vais envoyer une invitation.",
+      "choices_en": [
+        "I'm going to send an invitation.",
+        "I go to send an invitation.",
+        "I'm going send an invitation."
+      ],
+      "answer": 0
+    }
+  ],
+  "culture_fr": "À New York, les numéros de téléphone commencent souvent par 212, 646 ou 917. Au téléphone, on dit les chiffres un par un, et le 0 se dit « oh » ou « zero ». Entre New York et la côte ouest, comme Los Angeles, il y a trois heures de décalage : vérifie l'heure avant d'appeler ! Pour répondre, on dit Hello? ou Hi, [ton prénom] speaking.",
+  "tip_ids": [
+    "tip-explain-me-4",
+    "tip-said-me-11",
+    "tip-do-you-can-17",
+    "tip-could-repeat-253",
+    "tip-hold-on-254",
+    "tip-im-not-sure-255"
+  ],
+  "mission_ids": [
+    "mission-phone-call-55"
+  ]
+}

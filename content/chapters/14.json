@@ -1,0 +1,1726 @@
+{
+  "number": 14,
+  "level": "A1",
+  "title_fr": "L'hiver à New York",
+  "title_en": "Winter in New York",
+  "can_do_fr": "Je sais parler de la météo et de l'hiver new-yorkais",
+  "vocab": [
+    "tonight",
+    "forget",
+    "run",
+    "drive",
+    "black",
+    "street",
+    "road",
+    "power",
+    "bad",
+    "bill",
+    "high",
+    "wear",
+    "head",
+    "keep",
+    "people",
+    "many",
+    "summer",
+    "week",
+    "degree",
+    "different",
+    "feel",
+    "dark",
+    "inside",
+    "dress",
+    "clothes",
+    "news",
+    "report",
+    "season",
+    "until",
+    "should",
+    "fall",
+    "hand",
+    "foot",
+    "probably",
+    "maybe",
+    "air",
+    "door",
+    "wind",
+    "layer"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Jess",
+        "persona_id": "jess",
+        "voice": "af_heart"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Jess",
+        "en": "Hey {name}! It's freezing today!",
+        "fr": "Salut {name} ! Il gèle aujourd'hui !"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Really? What's the temperature?",
+        "fr": "Vraiment ? Quelle température il fait ?"
+      },
+      {
+        "speaker": "Jess",
+        "en": "It's five degrees. And there's a snowstorm tonight.",
+        "fr": "Il fait cinq degrés. Et il y a une tempête de neige ce soir."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Five degrees? That's not so bad!",
+        "fr": "Cinq degrés ? C'est pas si terrible !"
+      },
+      {
+        "speaker": "Jess",
+        "en": "Five Fahrenheit! That's minus fifteen for you. Don't forget your beanie.",
+        "fr": "Cinq Fahrenheit ! Ça fait moins quinze pour toi. N'oublie pas ton bonnet."
+      },
+      {
+        "speaker": "{name}",
+        "en": "My beanie? What's a beanie?",
+        "fr": "Mon beanie ? C'est quoi, un beanie ?"
+      },
+      {
+        "speaker": "Jess",
+        "en": "It's a warm hat. It keeps your head warm.",
+        "fr": "C'est un bonnet chaud. Ça garde ta tête au chaud."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Cool! I need one. And a warm coat.",
+        "fr": "Cool ! Il m'en faut un. Et un manteau chaud."
+      },
+      {
+        "speaker": "Jess",
+        "en": "Yes! And watch out for black ice.",
+        "fr": "Oui ! Et fais attention au verglas."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Black ice? What's that?",
+        "fr": "Du verglas ? C'est quoi ?"
+      },
+      {
+        "speaker": "Jess",
+        "en": "Ice on the road. You can't see it. Don't run! You can fall.",
+        "fr": "De la glace sur la route. On ne la voit pas. Ne cours pas ! Tu peux tomber."
+      },
+      {
+        "speaker": "{name}",
+        "en": "OK! No running. I walk like a penguin.",
+        "fr": "OK ! Je ne cours pas. Je marche comme un pingouin."
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's freezing today!",
+      "question_fr": "Que dit Jess ?",
+      "choices_fr": [
+        "Il gèle aujourd'hui !",
+        "Il fait chaud aujourd'hui !",
+        "Il pleut aujourd'hui !"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "It's five degrees.",
+      "statement_fr": "Il fait cinq degrés.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What's a beanie?",
+      "question_fr": "Que demande {name} ?",
+      "choices_fr": [
+        "C'est quoi la neige ?",
+        "Il fait quel temps ?",
+        "C'est quoi un beanie ?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's a warm hat.",
+      "question_fr": "C'est quoi, un beanie ?",
+      "choices_fr": [
+        "Un gros manteau",
+        "Un bonnet chaud",
+        "Des gants"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "There's a snowstorm tonight.",
+      "statement_fr": "Il y a une tempête de neige ce soir.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Don't run!",
+      "question_fr": "Que dit Jess ?",
+      "choices_fr": [
+        "Ne cours pas !",
+        "Cours vite !",
+        "Marche !"
+      ],
+      "answer": 0
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "It's five degrees today.",
+      "statement_fr": "Il fait cinq degrés aujourd'hui.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess says: don't forget your beanie.",
+      "statement_fr": "Jess dit : n'oublie pas ton bonnet.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "A beanie is a coat.",
+      "statement_fr": "Un beanie est un manteau.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "There's a snowstorm tomorrow morning.",
+      "statement_fr": "Il y a une tempête de neige demain matin.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} knows the word beanie.",
+      "statement_fr": "{name} connaît le mot beanie.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Black ice is easy to see.",
+      "statement_fr": "Le verglas est facile à voir.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} needs a coat.",
+      "statement_fr": "{name} a besoin d'un manteau.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It keeps your head warm.",
+      "question_fr": "À quoi sert le beanie ?",
+      "choices_fr": [
+        "À marcher sur la glace",
+        "À ouvrir la porte",
+        "À garder la tête au chaud"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Ice on the road. You can't see it.",
+      "question_fr": "Qu'est-ce que le black ice ?",
+      "choices_fr": [
+        "De la neige noire",
+        "De la glace qu'on ne voit pas sur la route",
+        "Un café glacé"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} walks like a penguin.",
+      "statement_fr": "{name} marche comme un pingouin.",
+      "answer": true
+    }
+  ],
+  "chunks": [
+    {
+      "en": "It's freezing!",
+      "fr": "Il gèle !",
+      "note_fr": "Freezing est plus fort que cold. Ça veut dire « glacial »."
+    },
+    {
+      "en": "It's five degrees today.",
+      "fr": "Il fait cinq degrés aujourd'hui.",
+      "note_fr": "Aux États-Unis, la météo est en degrés Fahrenheit. Five degrees, c'est environ moins quinze chez toi : couvre-toi bien !"
+    },
+    {
+      "en": "Don't forget your beanie.",
+      "fr": "N'oublie pas ton bonnet.",
+      "note_fr": "Beanie, c'est le bonnet d'hiver des Américains. Tu peux aussi dire winter hat."
+    },
+    {
+      "en": "What's the weather like?",
+      "fr": "Il fait quel temps ?",
+      "note_fr": "Tu réponds avec It's… : It's cold. It's snowing."
+    },
+    {
+      "en": "There's a snowstorm tonight.",
+      "fr": "Il y a une tempête de neige ce soir.",
+      "note_fr": "There's veut dire « il y a ». Snowstorm, c'est snow (neige) + storm (tempête)."
+    },
+    {
+      "en": "Watch out for black ice!",
+      "fr": "Fais attention au verglas !",
+      "note_fr": "Black ice est une couche de glace presque invisible sur la route. C'est elle qui fait tomber les gens."
+    },
+    {
+      "en": "Don't worry!",
+      "fr": "Ne t'inquiète pas !",
+      "note_fr": "Don't + verbe, c'est la façon de dire « ne… pas » à quelqu'un."
+    },
+    {
+      "en": "It's snowing.",
+      "fr": "Il neige.",
+      "note_fr": "Snowing se dit pendant que la neige tombe."
+    },
+    {
+      "en": "How much is the electric bill in winter?",
+      "fr": "L'électricité, c'est combien en hiver ?",
+      "note_fr": "La facture d'électricité se dit the electric bill. Dans beaucoup d'immeubles new-yorkais, le chauffage est compris dans le loyer."
+    },
+    {
+      "en": "I need a warm coat.",
+      "fr": "Il me faut un manteau chaud.",
+      "note_fr": "Tu connais déjà I need… depuis le chapitre 13."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "It's freezing!",
+      "text_fr": "Il gèle !"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's fifteen degrees today.",
+      "question_fr": "Quelle température ?",
+      "choices_fr": [
+        "Cinquante degrés",
+        "Treize degrés",
+        "Quinze degrés"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : il gèle !",
+      "accepted_en": [
+        "It's freezing!",
+        "It's freezing.",
+        "It's so cold!"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "N'oublie pas ton bonnet.",
+      "choices_en": [
+        "Not forget your beanie.",
+        "Don't forget your beanie.",
+        "Don't forgive your beanie."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "freezing",
+          "fr": "glacial"
+        },
+        {
+          "en": "snowstorm",
+          "fr": "tempête de neige"
+        },
+        {
+          "en": "beanie",
+          "fr": "bonnet"
+        },
+        {
+          "en": "tonight",
+          "fr": "ce soir"
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Don't forget your beanie.",
+      "text_fr": "N'oublie pas ton bonnet."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What's the weather like?",
+      "choices_fr": [
+        "Il fait quel temps ?",
+        "Il est quelle heure ?",
+        "Il y a qui ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande quel temps il fait.",
+      "accepted_en": [
+        "What's the weather like?",
+        "What's the weather?",
+        "How's the weather?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Il y a une tempête de neige ce soir.",
+      "choices_en": [
+        "There's a snowstorm today.",
+        "There's a snowstorm tonight.",
+        "There's a snowman tonight."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "There's a snowstorm tonight.",
+      "text_fr": "Il y a une tempête de neige ce soir."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : il y a une tempête de neige ce soir.",
+      "accepted_en": [
+        "There's a snowstorm tonight.",
+        "There is a snowstorm tonight."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Watch out for black ice!",
+      "question_fr": "Que dit Jess ?",
+      "choices_fr": [
+        "Il fait nuit noire !",
+        "Mets de la glace dans ton verre !",
+        "Fais attention au verglas !"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Préviens {name} : attention au verglas !",
+      "accepted_en": [
+        "Watch out for black ice!",
+        "Watch out for black ice.",
+        "Be careful! Black ice!"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ne t'inquiète pas !",
+      "choices_en": [
+        "Don't worry!",
+        "Don't worries!",
+        "Not worrying!"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "It's freezing!",
+          "fr": "Il gèle !"
+        },
+        {
+          "en": "It's snowing.",
+          "fr": "Il neige."
+        },
+        {
+          "en": "Don't worry!",
+          "fr": "Ne t'inquiète pas !"
+        },
+        {
+          "en": "I need a warm coat.",
+          "fr": "Il me faut un manteau chaud."
+        }
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : il neige.",
+      "accepted_en": [
+        "It's snowing.",
+        "It's snowing!",
+        "Look! It's snowing."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "How much is the electric bill in winter?",
+      "question_fr": "Que demande-t-on ?",
+      "choices_fr": [
+        "Le prix du café en hiver",
+        "Le prix de l'électricité en hiver",
+        "Le prix d'un manteau"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "How much is the electric bill in winter?",
+      "text_fr": "L'électricité, c'est combien en hiver ?"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : il me faut un manteau chaud.",
+      "accepted_en": [
+        "I need a warm coat.",
+        "I need a coat.",
+        "I need a warm coat, please."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Il fait cinq degrés aujourd'hui.",
+      "choices_en": [
+        "He's five degrees today.",
+        "It makes five degrees today.",
+        "It's five degrees today."
+      ],
+      "answer": 2
+    }
+  ],
+  "pattern": {
+    "title_fr": "Le temps qu'il fait : It's… et Don't…",
+    "explain_fr": "Pour parler de la météo, dis It's puis un mot ou une température : It's cold. It's ten degrees. Pour dire à quelqu'un de ne pas faire quelque chose, commence par Don't puis le verbe : Don't forget your beanie.",
+    "examples": [
+      {
+        "en": "It's cold.",
+        "fr": "Il fait froid."
+      },
+      {
+        "en": "It's five degrees.",
+        "fr": "Il fait cinq degrés."
+      },
+      {
+        "en": "It's snowing.",
+        "fr": "Il neige."
+      },
+      {
+        "en": "Don't forget your beanie.",
+        "fr": "N'oublie pas ton bonnet."
+      },
+      {
+        "en": "Don't run.",
+        "fr": "Ne cours pas."
+      },
+      {
+        "en": "Don't worry!",
+        "fr": "Ne t'inquiète pas !"
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Il fait froid.",
+      "answer_en": "It's cold."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "It's freezing today.",
+      "gap": "freezing",
+      "choices_en": [
+        "freezing",
+        "friendly",
+        "fresh"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : il fait froid aujourd'hui.",
+      "accepted_en": [
+        "It's cold today.",
+        "It's very cold today.",
+        "It's cold."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Il fait dix degrés.",
+      "choices_en": [
+        "It does ten degrees.",
+        "He's ten degrees.",
+        "It's ten degrees."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "It makes cold today.",
+      "choices_en": [
+        "It's cold today.",
+        "It does cold today.",
+        "It has cold today."
+      ],
+      "answer": 0,
+      "explain_fr": "En français, on dit « il fait froid ». En anglais, on dit It's cold. Jamais It makes."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "N'oublie pas ton bonnet.",
+      "answer_en": "Don't forget your beanie."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Don't run on the ice.",
+      "gap": "Don't",
+      "choices_en": [
+        "Don't",
+        "Do",
+        "Not"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : n'oublie pas ton manteau.",
+      "accepted_en": [
+        "Don't forget your coat.",
+        "Don't forget your coat!"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ne cours pas.",
+      "choices_en": [
+        "No run.",
+        "Don't run.",
+        "Not to run."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "No forget your beanie.",
+      "choices_en": [
+        "Don't to forget your beanie.",
+        "Don't forget your beanie.",
+        "Not forget your beanie."
+      ],
+      "answer": 1,
+      "explain_fr": "Pour dire « ne… pas » à quelqu'un, mets Don't devant le verbe. Pas de no, pas de to."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Il neige aujourd'hui.",
+      "answer_en": "It's snowing today."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "That's minus fifteen for you.",
+      "gap": "minus",
+      "choices_en": [
+        "minus",
+        "plus",
+        "mini"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : il fait cinq degrés.",
+      "accepted_en": [
+        "It's five degrees.",
+        "It's five degrees today.",
+        "It's 5 degrees."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Il fait très froid.",
+      "choices_en": [
+        "It's very cold.",
+        "It has very cold.",
+        "Is very cold."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I have cold.",
+      "choices_en": [
+        "I do cold.",
+        "I have coldness.",
+        "I'm cold."
+      ],
+      "answer": 2,
+      "explain_fr": "« J'ai froid » se dit I'm cold. Ici, on est froid, on ne l'a pas. I have a cold veut dire « j'ai un rhume »."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "J'ai froid.",
+      "answer_en": "I'm cold."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'ai froid.",
+      "accepted_en": [
+        "I'm cold.",
+        "I am cold.",
+        "I'm freezing."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ne t'inquiète pas.",
+      "choices_en": [
+        "Not worry.",
+        "No worry you.",
+        "Don't worry."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : n'oublie pas le bonnet.",
+      "accepted_en": [
+        "Don't forget the beanie.",
+        "Don't forget your beanie.",
+        "Don't forget the beanie!"
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Don't forget your coat.",
+      "gap": "forget",
+      "choices_en": [
+        "forget",
+        "forgive",
+        "forgot"
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Don't forgets your beanie.",
+      "choices_en": [
+        "Don't forgetting your beanie.",
+        "Don't forget your beanie.",
+        "Not forget your beanie."
+      ],
+      "answer": 1,
+      "explain_fr": "Après Don't, le verbe reste tel quel : forget, sans s et sans ing."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Ne cours pas sur la glace.",
+      "answer_en": "Don't run on the ice."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Il fait chaud aujourd'hui.",
+      "choices_en": [
+        "He's hot today.",
+        "It's hots today.",
+        "It's hot today."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : il fait dix degrés, n'oublie pas ton bonnet.",
+      "accepted_en": [
+        "It's ten degrees. Don't forget your beanie.",
+        "It's ten degrees, so don't forget your beanie.",
+        "It's ten degrees, don't forget your beanie.",
+        "It's ten degrees. Don't forget your hat."
+      ]
+    }
+  ],
+  "sound": {
+    "contrast_id": "ae-e",
+    "tip_fr": "Dans bad, man et black, le « a » est très ouvert : baisse bien la mâchoire. Dans bed, men et ten, le « e » est plus fermé, proche du « è » de « lait ». Man (homme) et men (hommes) ne se distinguent que par là !",
+    "words": [
+      "bad",
+      "bed",
+      "black",
+      "man",
+      "men",
+      "hat",
+      "ten",
+      "wet"
+    ],
+    "sentences": [
+      "The weather is bad today.",
+      "That man has a black hat.",
+      "Ten men are in the snow.",
+      "I'm in bed. It's too cold!"
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "It's freezing.",
+      "natural": "It's freezin'.",
+      "tip_fr": "La fin -ing sonne souvent « -in » à l'oral."
+    },
+    {
+      "careful": "It's going to snow.",
+      "natural": "It's gonna snow.",
+      "tip_fr": "Going to se dit presque toujours « gonna »."
+    },
+    {
+      "careful": "A lot of snow.",
+      "natural": "A lotta snow.",
+      "tip_fr": "A lot of devient « a lotta »."
+    },
+    {
+      "careful": "Watch out for black ice.",
+      "natural": "Watch out fer black ice.",
+      "tip_fr": "Le petit mot for se dit « fer »."
+    },
+    {
+      "careful": "Do you want a hot drink?",
+      "natural": "D'ya wanna hot drink?",
+      "tip_fr": "Do you want a se dit « d'ya wanna »."
+    },
+    {
+      "careful": "Don't forget your beanie.",
+      "natural": "Don't fergit your beanie.",
+      "tip_fr": "Forget se dit presque « fergit »."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Jess te dit : « It's freezing today! » Tu es d'accord.",
+      "accepted_en": [
+        "Yes, it's freezing!",
+        "Yes! It's very cold.",
+        "I know! It's freezing!",
+        "It's cold! I'm cold."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir quel temps il fait.",
+      "accepted_en": [
+        "What's the weather like?",
+        "What's the weather?",
+        "How's the weather?"
+      ]
+    },
+    {
+      "prompt_fr": "Jess demande : « What's the temperature? » Il fait cinq degrés (Fahrenheit).",
+      "accepted_en": [
+        "It's five degrees.",
+        "It's five degrees today.",
+        "Five degrees.",
+        "It's five."
+      ]
+    },
+    {
+      "prompt_fr": "Tu as très froid. Tu le dis.",
+      "accepted_en": [
+        "I'm freezing.",
+        "I'm cold.",
+        "I'm very cold.",
+        "I'm so cold."
+      ]
+    },
+    {
+      "prompt_fr": "Jess te dit : « Don't forget your beanie! » Tu la rassures : tu l'as.",
+      "accepted_en": [
+        "OK! I have my beanie.",
+        "I have my beanie.",
+        "Don't worry. I have my beanie.",
+        "I have it, thanks!"
+      ]
+    },
+    {
+      "prompt_fr": "Il y a un courant d'air dans le café. Demande de fermer la porte.",
+      "accepted_en": [
+        "Close the door, please.",
+        "Can you close the door?",
+        "Please close the door."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux des vêtements chauds. Dis ce dont tu as besoin.",
+      "accepted_en": [
+        "I need warm clothes.",
+        "I need a warm coat and a beanie.",
+        "I need a coat.",
+        "I need a beanie."
+      ]
+    },
+    {
+      "prompt_fr": "Il y a une tempête de neige ce soir. Tu préviens Jess.",
+      "accepted_en": [
+        "There's a snowstorm tonight.",
+        "There's a snowstorm tonight!",
+        "A snowstorm is coming tonight."
+      ]
+    },
+    {
+      "prompt_fr": "Jess te dit : « Watch out for black ice! » Tu demandes ce que c'est.",
+      "accepted_en": [
+        "What's black ice?",
+        "What is black ice?",
+        "Black ice? What's that?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu as froid aux mains et aux pieds.",
+      "accepted_en": [
+        "My hands and feet are cold.",
+        "My hands are cold. My feet are cold.",
+        "My hands are freezing.",
+        "My feet are cold."
+      ]
+    },
+    {
+      "prompt_fr": "Jess a froid. Conseille-lui de mettre son bonnet.",
+      "accepted_en": [
+        "You should wear a beanie.",
+        "You should wear your beanie.",
+        "Wear your beanie!",
+        "Put on your beanie.",
+        "You should wear a hat."
+      ]
+    },
+    {
+      "prompt_fr": "Jess demande : « Is winter like France? » Tu dis que c'est très différent.",
+      "accepted_en": [
+        "No! It's very different.",
+        "It's very different.",
+        "No, it's different.",
+        "No. It's very different!"
+      ]
+    }
+  ],
+  "dictation": [
+    "It's freezing today!",
+    "It's five degrees.",
+    "Don't forget your beanie.",
+    "What's the weather like?",
+    "There's a snowstorm tonight.",
+    "Watch out for black ice.",
+    "The electric bill is high in winter.",
+    "It's five degrees, but it feels like minus ten.",
+    "Many people wear a beanie.",
+    "It's dark at five. Don't go out late.",
+    "I need a warm coat.",
+    "Don't worry. It's not that bad."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}, it's Jess! It's snowing. The air is freezing! Winter is a long season. Summer is far away. Do you have a beanie? Tell me!",
+      "text_fr": "Salut {name}, c'est Jess ! Il neige. L'air est glacial ! L'hiver est une longue saison. L'été est loin. Tu as un bonnet ? Dis-moi !",
+      "expected_keywords": [
+        "beanie",
+        "yes",
+        "no",
+        "have",
+        "hat",
+        "cold",
+        "winter",
+        "warm"
+      ]
+    },
+    {
+      "persona_id": "marc",
+      "text_en": "Hi {name}, it's Marc at the café. The news says it's freezing this week. It's probably five degrees tomorrow! Do you want a hot drink? Tell me. And don't forget your beanie!",
+      "text_fr": "Salut {name}, c'est Marc, au café. Les infos disent qu'il gèle cette semaine. Il fera sûrement cinq degrés Fahrenheit demain ! Tu veux une boisson chaude ? Dis-moi. Et n'oublie pas ton bonnet !",
+      "expected_keywords": [
+        "please",
+        "yes",
+        "no",
+        "coffee",
+        "tea",
+        "chocolate",
+        "thanks",
+        "hot"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "{name}, it's Jess. There's a snowstorm tonight. Dress warm, wear layers, and watch out for black ice and slush. Do you have a warm coat? Tell me!",
+      "text_fr": "{name}, c'est Jess. Il y a une tempête de neige ce soir. Habille-toi chaudement, mets plusieurs couches et fais attention au verglas et à la neige fondue. Tu as un manteau chaud ? Dis-moi !",
+      "expected_keywords": [
+        "coat",
+        "yes",
+        "no",
+        "have",
+        "warm",
+        "jacket",
+        "winter",
+        "boots"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "announcement",
+    "text_en": "Weather report for New York City. Tonight: a snowstorm. It's ten degrees until tomorrow, and the wind is strong between the buildings. There is black ice on many streets. Don't drive if you can. Take the subway. Stay inside and stay warm. Wear a beanie, layers and a warm coat. No power? Call 311.",
+    "text_fr": "Bulletin météo pour New York. Ce soir : une tempête de neige. Il fait dix degrés Fahrenheit jusqu'à demain, et le vent souffle fort entre les immeubles. Il y a du verglas dans beaucoup de rues. Ne conduis pas si tu peux. Prends le métro. Reste à l'intérieur et reste au chaud. Mets un bonnet, plusieurs couches et un manteau chaud. Plus de courant ? Appelle le 311.",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Quand arrive la tempête de neige ?",
+        "choices_en": [
+          "Tomorrow",
+          "Tonight",
+          "Yesterday"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "It's ten degrees.",
+        "statement_fr": "Il fait dix degrés.",
+        "answer": true
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "There is black ice on many streets.",
+        "question_fr": "Que dit le bulletin ?",
+        "choices_fr": [
+          "Les rues sont fermées.",
+          "Il n'y a plus d'électricité.",
+          "Il y a du verglas dans beaucoup de rues."
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The report says: drive fast.",
+        "statement_fr": "Le bulletin dit : roulez vite.",
+        "answer": false
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Que faire s'il n'y a plus de courant ?",
+        "choices_en": [
+          "Call 311",
+          "Call Jess",
+          "Go to the subway"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Dis : il fait dix degrés.",
+        "accepted_en": [
+          "It's ten degrees.",
+          "It's ten.",
+          "It's 10 degrees."
+        ]
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "Stay inside and stay warm.",
+        "question_fr": "Que conseille le bulletin ?",
+        "choices_fr": [
+          "Va à l'université.",
+          "Reste à l'intérieur et reste au chaud.",
+          "Sors et amuse-toi."
+        ],
+        "answer": 1
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "Don't drive if you can.",
+        "text_fr": "Ne conduis pas si tu peux."
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "jess",
+    "scenario_en": "You are Jess, a friendly student in New York. It is a very cold winter morning in Manhattan. {name} is spending a year in New York, and this is {his|her} first winter here. Speak slowly in short sentences. It is five degrees Fahrenheit (minus fifteen Celsius), it is snowing, the wind is strong between the buildings, there is a snowstorm tonight and there is black ice on the road.",
+    "tutor_goal_en": "Help {name} talk about the weather. Tell {him|her} about the beanie. Warn {him|her} about black ice. Be patient and kind.",
+    "learner_goal_fr": "Tu parles du froid avec Jess : tu dis qu'il gèle, tu demandes la température, tu demandes ce qu'est un beanie et tu dis que tu as besoin d'un manteau chaud.",
+    "success_criteria": [
+      "{name} said it is cold or freezing",
+      "{name} asked about the temperature or the weather",
+      "{name} asked what a beanie or black ice is",
+      "{name} said {he|she} needs a beanie or a warm coat"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hey {name}! Brrr! It's freezing!",
+        "tutor_fr": "Salut {name} ! Brrr ! Il gèle !",
+        "learner_en": "Yes! It's freezing!",
+        "learner_fr": "Oui ! Il gèle !",
+        "accepted_en": [
+          "Yes! It's freezing!",
+          "Yes, it's freezing!",
+          "I know! I'm freezing!",
+          "Yes! I'm cold.",
+          "It's very cold!"
+        ]
+      },
+      {
+        "tutor_en": "And look, it's snowing!",
+        "tutor_fr": "Et regarde, il neige !",
+        "learner_en": "Wow! What's the temperature?",
+        "learner_fr": "Waouh ! Quelle température il fait ?",
+        "accepted_en": [
+          "Wow! What's the temperature?",
+          "What's the temperature?",
+          "What's the weather like?",
+          "How cold is it?"
+        ]
+      },
+      {
+        "tutor_en": "It's five degrees. Don't forget your beanie!",
+        "tutor_fr": "Il fait cinq degrés. N'oublie pas ton bonnet !",
+        "learner_en": "My beanie? What's a beanie?",
+        "learner_fr": "Mon beanie ? C'est quoi, un beanie ?",
+        "accepted_en": [
+          "My beanie? What's a beanie?",
+          "What's a beanie?",
+          "What's a beanie, Jess?",
+          "A beanie? What's that?"
+        ]
+      },
+      {
+        "tutor_en": "It's a warm hat. Do you have one?",
+        "tutor_fr": "C'est un bonnet chaud. Tu en as un ?",
+        "learner_en": "No. I need a beanie.",
+        "learner_fr": "Non. Il me faut un bonnet.",
+        "accepted_en": [
+          "No. I need a beanie.",
+          "No, I need a beanie.",
+          "I need a beanie.",
+          "No, I don't. I need one."
+        ]
+      },
+      {
+        "tutor_en": "No problem! Maybe we can buy one. And watch out for black ice!",
+        "tutor_fr": "Pas de souci ! On peut peut-être en acheter un. Et fais attention au verglas !",
+        "learner_en": "Black ice? What's black ice?",
+        "learner_fr": "Du verglas ? C'est quoi ?",
+        "accepted_en": [
+          "Black ice? What's black ice?",
+          "What's black ice?",
+          "What's black ice, Jess?",
+          "Black ice? What's that?"
+        ]
+      },
+      {
+        "tutor_en": "It's ice on the road. You can't see it. Don't run!",
+        "tutor_fr": "C'est de la glace sur la route. On ne la voit pas. Ne cours pas !",
+        "learner_en": "OK! Don't run. Thanks, Jess!",
+        "learner_fr": "OK ! Je ne cours pas. Merci, Jess !",
+        "accepted_en": [
+          "OK! Don't run. Thanks, Jess!",
+          "OK, I won't run.",
+          "OK. Don't run. Thanks!",
+          "OK! Thanks, Jess!",
+          "Thanks, Jess! Don't run. OK!"
+        ]
+      },
+      {
+        "tutor_en": "Great! Tonight, there's a snowstorm. Are you ready?",
+        "tutor_fr": "Super ! Ce soir, il y a une tempête de neige. Tu es {prêt|prête} ?",
+        "learner_en": "A snowstorm? I need a warm coat!",
+        "learner_fr": "Une tempête de neige ? Il me faut un manteau chaud !",
+        "accepted_en": [
+          "A snowstorm? I need a warm coat!",
+          "I need a warm coat!",
+          "A snowstorm? Wow!",
+          "I need a coat!"
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hey {name}! Brrr! It's freezing!",
+        "tutor_fr": "Salut {name} ! Brrr ! Il gèle !",
+        "hint_fr": "Dis que oui, il gèle.",
+        "accepted_en": [
+          "Yes! It's freezing!",
+          "Yes, it's freezing!",
+          "I know! I'm freezing!",
+          "Yes! I'm cold.",
+          "It's very cold!"
+        ]
+      },
+      {
+        "tutor_en": "And look, it's snowing!",
+        "tutor_fr": "Et regarde, il neige !",
+        "hint_fr": "Demande la température.",
+        "accepted_en": [
+          "Wow! What's the temperature?",
+          "What's the temperature?",
+          "What's the weather like?",
+          "How cold is it?"
+        ]
+      },
+      {
+        "tutor_en": "It's five degrees. Don't forget your beanie!",
+        "tutor_fr": "Il fait cinq degrés. N'oublie pas ton bonnet !",
+        "hint_fr": "Demande ce qu'est un beanie.",
+        "accepted_en": [
+          "My beanie? What's a beanie?",
+          "What's a beanie?",
+          "What's a beanie, Jess?",
+          "A beanie? What's that?"
+        ]
+      },
+      {
+        "tutor_en": "It's a warm hat. Do you have one?",
+        "tutor_fr": "C'est un bonnet chaud. Tu en as un ?",
+        "hint_fr": "Dis que non, il t'en faut un.",
+        "accepted_en": [
+          "No. I need a beanie.",
+          "No, I need a beanie.",
+          "I need a beanie.",
+          "No, I don't. I need one."
+        ]
+      },
+      {
+        "tutor_en": "No problem! Maybe we can buy one. And watch out for black ice!",
+        "tutor_fr": "Pas de souci ! On peut peut-être en acheter un. Et fais attention au verglas !",
+        "hint_fr": "Demande ce qu'est le black ice.",
+        "accepted_en": [
+          "Black ice? What's black ice?",
+          "What's black ice?",
+          "What's black ice, Jess?",
+          "Black ice? What's that?"
+        ]
+      },
+      {
+        "tutor_en": "It's ice on the road. You can't see it. Don't run!",
+        "tutor_fr": "C'est de la glace sur la route. On ne la voit pas. Ne cours pas !",
+        "hint_fr": "Dis que tu ne cours pas, et remercie Jess.",
+        "accepted_en": [
+          "OK! Don't run. Thanks, Jess!",
+          "OK, I won't run.",
+          "OK. Don't run. Thanks!",
+          "OK! Thanks, Jess!",
+          "Thanks, Jess! Don't run. OK!"
+        ]
+      },
+      {
+        "tutor_en": "Great! Tonight, there's a snowstorm. Are you ready?",
+        "tutor_fr": "Super ! Ce soir, il y a une tempête de neige. Tu es {prêt|prête} ?",
+        "hint_fr": "Dis qu'il te faut un manteau chaud.",
+        "accepted_en": [
+          "A snowstorm? I need a warm coat!",
+          "I need a warm coat!",
+          "A snowstorm? Wow!",
+          "I need a coat!"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "It makes cold.",
+      "right": "It's cold.",
+      "explain_fr": "En français, on dit « il fait froid ». En anglais, on dit It's cold. Jamais It makes."
+    },
+    {
+      "wrong": "I have cold.",
+      "right": "I'm cold.",
+      "explain_fr": "« J'ai froid » se dit I'm cold. I have a cold veut dire « j'ai un rhume »."
+    },
+    {
+      "wrong": "I'm frozen!",
+      "right": "I'm freezing!",
+      "explain_fr": "Frozen veut dire « gelé, congelé » (comme une pizza surgelée). Quand tu as très froid, tu es freezing."
+    },
+    {
+      "wrong": "Don't to forget your beanie.",
+      "right": "Don't forget your beanie.",
+      "explain_fr": "Après Don't, on met le verbe seul, sans to."
+    },
+    {
+      "wrong": "What weather does it make?",
+      "right": "What's the weather like?",
+      "explain_fr": "« Il fait quel temps ? » ne se traduit pas mot à mot. On dit What's the weather like?"
+    },
+    {
+      "wrong": "Is cold today.",
+      "right": "It's cold today.",
+      "explain_fr": "En anglais, la phrase a toujours un sujet. Pour la météo, c'est it."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "It makes cold today.",
+      "choices_en": [
+        "It does cold today.",
+        "It has cold today.",
+        "It's cold today."
+      ],
+      "answer": 2,
+      "explain_fr": "On dit It's cold. Jamais It makes."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "a cold",
+      "choices_fr": [
+        "un manteau d'hiver",
+        "un rhume",
+        "une nuit glaciale"
+      ],
+      "answer": 1,
+      "explain_fr": "I have a cold veut dire « j'ai un rhume ». Pour « j'ai froid », dis I'm cold."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai froid.",
+      "choices_en": [
+        "I have cold.",
+        "I'm cold.",
+        "I make cold."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm frozen!",
+      "choices_en": [
+        "I'm freezing!",
+        "I'm freeze!",
+        "I'm freezed!"
+      ],
+      "answer": 0,
+      "explain_fr": "Frozen veut dire « congelé ». Pour très froid, on dit freezing."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "frozen",
+      "choices_fr": [
+        "en train de geler de froid",
+        "fragile",
+        "gelé, congelé"
+      ],
+      "answer": 2,
+      "explain_fr": "Frozen veut dire « gelé, congelé ». Pour « j'ai très froid », on dit I'm freezing."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Quel temps fait-il ?",
+      "choices_en": [
+        "What weather does it make?",
+        "What's the weather like?",
+        "How weather is it?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Is cold today.",
+      "choices_en": [
+        "It's cold today.",
+        "He's cold today.",
+        "Cold is today."
+      ],
+      "answer": 0,
+      "explain_fr": "Il faut un sujet : It's cold today."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "sensible",
+      "choices_fr": [
+        "sensible (au froid)",
+        "raisonnable, pratique",
+        "sensationnel"
+      ],
+      "answer": 1,
+      "explain_fr": "Sensible veut dire « raisonnable » : a sensible coat, c'est un manteau pratique. « Sensible au froid » se dit sensitive to cold."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "N'oublie pas ton manteau.",
+      "choices_en": [
+        "Not forget your coat.",
+        "No forget your coat.",
+        "Don't forget your coat."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Don't to forget your beanie.",
+      "choices_en": [
+        "Not to forget your beanie.",
+        "Don't forgetting your beanie.",
+        "Don't forget your beanie."
+      ],
+      "answer": 2,
+      "explain_fr": "Après Don't, on met le verbe seul : Don't forget."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "slip",
+      "choices_fr": [
+        "glisser",
+        "un slip (sous-vêtement)",
+        "une écharpe"
+      ],
+      "answer": 0,
+      "explain_fr": "To slip veut dire « glisser », comme sur le verglas. Le slip se dit underwear."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Il y a une tempête de neige.",
+      "choices_en": [
+        "It has a snowstorm.",
+        "He's a snowstorm.",
+        "There's a snowstorm."
+      ],
+      "answer": 2
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte l'hiver à New York : le froid, la neige, le vent et ce que tu portes.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ],
+    "sentences": [
+      "It's freezing today.",
+      "It's five degrees today.",
+      "It's snowing. It's five degrees.",
+      "There's a snowstorm tonight. Don't forget your beanie.",
+      "It's freezing! It's five degrees today. I need a warm coat and a beanie.",
+      "It's five degrees, and there's a snowstorm tonight. Watch out for black ice. Don't forget your beanie."
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's five degrees today.",
+      "question_fr": "Quelle température ?",
+      "choices_fr": [
+        "Quinze degrés",
+        "Cinq degrés",
+        "Neuf degrés"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Jess says it's freezing.",
+      "statement_fr": "Jess dit qu'il gèle.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Don't forget your beanie."
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "It's snowing today."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "There's a snowstorm tonight.",
+      "gap": "snowstorm",
+      "choices_en": [
+        "snowstorm",
+        "snowman",
+        "snowball"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Watch out for black ice.",
+      "choices_fr": [
+        "Il fait nuit noire.",
+        "Fais attention au verglas.",
+        "Mets de la glace dans ton café."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "A beanie is a warm hat.",
+      "statement_fr": "Un beanie est un bonnet chaud.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "ae-e",
+      "heard": "man",
+      "other": "men"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : il fait cinq degrés.",
+      "accepted_en": [
+        "It's five degrees.",
+        "It's five degrees today.",
+        "It's 5 degrees."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : n'oublie pas ton bonnet.",
+      "accepted_en": [
+        "Don't forget your beanie.",
+        "Don't forget the beanie.",
+        "Don't forget your beanie!"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "It's freezing!",
+      "text_fr": "Il gèle !"
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Jess dit : « It's freezing! » Tu es d'accord.",
+      "accepted_en": [
+        "Yes, it's freezing!",
+        "I know! It's freezing!",
+        "Yes! It's very cold.",
+        "Yes! I'm freezing."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu veux savoir quel temps il fait.",
+      "accepted_en": [
+        "What's the weather like?",
+        "What's the weather?",
+        "How's the weather?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Watch out for black ice.",
+      "text_fr": "Fais attention au verglas."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu as très froid. Dis-le.",
+      "accepted_en": [
+        "I'm freezing.",
+        "I'm cold.",
+        "I'm very cold.",
+        "I'm so cold."
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "beanie",
+          "fr": "bonnet"
+        },
+        {
+          "en": "snowstorm",
+          "fr": "tempête de neige"
+        },
+        {
+          "en": "black ice",
+          "fr": "verglas"
+        },
+        {
+          "en": "slush",
+          "fr": "neige fondue"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "froid",
+      "choices_en": [
+        "coal",
+        "cold",
+        "call"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "slip",
+      "choices_fr": [
+        "glisser",
+        "un slip (sous-vêtement)",
+        "une écharpe"
+      ],
+      "answer": 0,
+      "explain_fr": "To slip veut dire « glisser », comme sur le verglas. Le slip se dit underwear."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "la neige",
+      "choices_en": [
+        "snack",
+        "slow",
+        "snow"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "frozen",
+      "choices_fr": [
+        "en train de geler de froid",
+        "fragile",
+        "gelé, congelé"
+      ],
+      "answer": 2,
+      "explain_fr": "Frozen veut dire « gelé, congelé ». Pour « j'ai très froid », on dit I'm freezing."
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "cold",
+          "fr": "froid"
+        },
+        {
+          "en": "hot",
+          "fr": "très chaud"
+        },
+        {
+          "en": "warm",
+          "fr": "agréablement chaud"
+        },
+        {
+          "en": "freezing",
+          "fr": "glacial"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "sensible",
+      "choices_fr": [
+        "sensible (au froid)",
+        "raisonnable, pratique",
+        "sensationnel"
+      ],
+      "answer": 1,
+      "explain_fr": "Sensible veut dire « raisonnable » : a sensible coat, c'est un manteau pratique. « Sensible au froid » se dit sensitive to cold."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Il fait froid aujourd'hui.",
+      "answer_en": "It's cold today."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "N'oublie pas ton bonnet.",
+      "answer_en": "Don't forget your beanie."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "Don't run on the ice.",
+      "gap": "run",
+      "choices_en": [
+        "run",
+        "ran",
+        "runs"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "It makes cold today.",
+      "choices_en": [
+        "It does cold today.",
+        "It's cold today.",
+        "It has cold today."
+      ],
+      "answer": 1,
+      "explain_fr": "On dit It's cold. Jamais It makes."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I have cold.",
+      "choices_en": [
+        "I'm cold.",
+        "I do cold.",
+        "I have coldness."
+      ],
+      "answer": 0,
+      "explain_fr": "« J'ai froid » se dit I'm cold. I have a cold veut dire « j'ai un rhume »."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "Don't to forget your beanie.",
+      "choices_en": [
+        "Not to forget your beanie.",
+        "Don't forget your beanie.",
+        "Don't forgetting your beanie."
+      ],
+      "answer": 1,
+      "explain_fr": "Après Don't, on met le verbe seul : Don't forget."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Il fait dix degrés.",
+      "choices_en": [
+        "It makes ten degrees.",
+        "He's ten degrees.",
+        "It's ten degrees."
+      ],
+      "answer": 2
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Il neige à New York.",
+      "answer_en": "It's snowing in New York."
+    }
+  ],
+  "culture_fr": "À New York, la météo se donne en degrés Fahrenheit : 32 °F, c'est 0 °C, et 5 °F, environ moins quinze. Entre les grands immeubles, le vent glacial s'engouffre : mets plusieurs couches (layers), un bonnet et des gants. Après la neige, les trottoirs se couvrent de slush, une neige fondue et sale : prends des bottes imperméables. Et quand tu n'en peux plus, entre dans un café pour un chocolat chaud. Le métro, lui, est bien chauffé.",
+  "tip_ids": [
+    "tip-have-cold-50",
+    "tip-missing-subject-it-65",
+    "tip-there-is-plural-66",
+    "tip-winter-nt-131",
+    "tip-winter-layers-156",
+    "tip-beanie-157"
+  ],
+  "mission_ids": [
+    "mission-weather-20"
+  ]
+}

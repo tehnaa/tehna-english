@@ -1,0 +1,1786 @@
+{
+  "number": 33,
+  "level": "B1",
+  "title_fr": "Mon pitch",
+  "title_en": "My pitch",
+  "can_do_fr": "Je sais présenter Bluebird Studio en une minute",
+  "vocab": [
+    "promote",
+    "combine",
+    "speech",
+    "slide",
+    "core",
+    "curve",
+    "organic",
+    "visible",
+    "unknown",
+    "motivate",
+    "expansion",
+    "cooperation",
+    "association",
+    "celebrate",
+    "stable",
+    "trick",
+    "devote",
+    "perception",
+    "hunt",
+    "league",
+    "theory",
+    "index",
+    "cycle",
+    "tendency",
+    "presence",
+    "reaction",
+    "edge",
+    "branch",
+    "former",
+    "battle",
+    "decade",
+    "stock",
+    "abandon",
+    "differ",
+    "exception",
+    "closely",
+    "population",
+    "recruit",
+    "keen",
+    "prompt"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      },
+      {
+        "name": "Mike",
+        "persona_id": "mike",
+        "voice": "am_echo"
+      },
+      {
+        "name": "Priya",
+        "persona_id": "priya",
+        "voice": "af_bella"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Priya",
+        "en": "Mike, this is my friend {name}. {He|She} builds websites.",
+        "fr": "Mike, je te présente mon {ami|amie} {name}. {Il|Elle} crée des sites web."
+      },
+      {
+        "speaker": "Mike",
+        "en": "Nice to meet you, {name}. So, what exactly do you do?",
+        "fr": "Enchanté, {name}. Alors, tu fais quoi exactement ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "I help small businesses get modern websites. I work at a small agency called Bluebird Studio.",
+        "fr": "J'aide les petites entreprises à avoir des sites modernes. Je travaille dans une petite agence qui s'appelle Bluebird Studio."
+      },
+      {
+        "speaker": "Mike",
+        "en": "Interesting. I own a gym in Brooklyn, and honestly, my site is ten years old. I need a better online presence.",
+        "fr": "Intéressant. J'ai une salle de sport à Brooklyn et, franchement, mon site a dix ans. J'ai besoin d'une meilleure présence en ligne."
+      },
+      {
+        "speaker": "{name}",
+        "en": "That's common. Slow sites make visitors abandon the page, especially on phones.",
+        "fr": "C'est courant. Les sites lents font fuir les visiteurs, surtout sur téléphone."
+      },
+      {
+        "speaker": "Mike",
+        "en": "Yeah, my members always complain about booking classes online. I'd also like to open a second branch next year.",
+        "fr": "Oui, mes membres se plaignent toujours de la réservation des cours en ligne. J'aimerais aussi ouvrir une deuxième succursale l'an prochain."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Here's how it works. First, we talk about your goals, and I work closely with you. Then I design a simple site, and it's online in three weeks.",
+        "fr": "Voici comment ça marche. D'abord, on parle de tes objectifs, et je travaille de près avec toi. Ensuite je conçois un site simple, et il est en ligne en trois semaines."
+      },
+      {
+        "speaker": "Mike",
+        "en": "Three weeks? That's fast. How much does it cost?",
+        "fr": "Trois semaines ? C'est rapide. Ça coûte combien ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Most projects are between two and four thousand dollars, with monthly support if you want it.",
+        "fr": "La plupart des projets coûtent entre deux et quatre mille dollars, avec un support mensuel si tu veux."
+      },
+      {
+        "speaker": "Priya",
+        "en": "{He|She} built a site for my former boss. It looks great.",
+        "fr": "{Il|Elle} a fait un site pour mon ancien patron. C'est superbe."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Thanks, Priya! Mike, can I send you a few examples?",
+        "fr": "Merci, Priya ! Mike, je peux t'envoyer quelques exemples ?"
+      },
+      {
+        "speaker": "Mike",
+        "en": "Sure. Here's my card. Let's talk next week.",
+        "fr": "Bien sûr. Voici ma carte. On se parle la semaine prochaine."
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I help small businesses get modern websites.",
+      "question_fr": "Que fait {name} ?",
+      "choices_fr": [
+        "{Il|Elle} vend des ordinateurs.",
+        "{Il|Elle} aide les petites entreprises à avoir des sites modernes.",
+        "{Il|Elle} enseigne le design."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Mike owns a gym.",
+      "statement_fr": "Mike a une salle de sport.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "My site is ten years old.",
+      "question_fr": "Que dit Mike de son site ?",
+      "choices_fr": [
+        "Il est tout neuf.",
+        "Il est cassé.",
+        "Il est très ancien."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} says the site will be online in three months.",
+      "statement_fr": "{name} dit que le site sera en ligne dans trois mois.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Most projects are between two and four thousand dollars.",
+      "question_fr": "Combien coûtent la plupart des projets ?",
+      "choices_fr": [
+        "Entre 2 000 et 4 000 dollars",
+        "Moins de 500 dollars",
+        "Plus de 10 000 dollars"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Mike gives {name} his card.",
+      "statement_fr": "Mike donne sa carte à {name}.",
+      "answer": true
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya introduces {name} to Mike.",
+      "statement_fr": "Priya présente {name} à Mike.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} works at a small agency called Bluebird Studio.",
+      "statement_fr": "{name} travaille dans une petite agence qui s'appelle Bluebird Studio.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Mike's gym is in Chicago.",
+      "statement_fr": "La salle de sport de Mike est à Chicago.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Mike's website is about ten years old.",
+      "statement_fr": "Le site de Mike a environ dix ans.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Mike's members love booking classes online.",
+      "statement_fr": "Les membres de Mike adorent réserver leurs cours en ligne.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Mike wants to open a second gym next year.",
+      "statement_fr": "Mike veut ouvrir une deuxième salle l'an prochain.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} designs the site before talking about goals.",
+      "statement_fr": "{name} conçoit le site avant de parler des objectifs.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya says {name} built a site for her former boss.",
+      "statement_fr": "Priya dit que {name} a fait un site pour son ancien patron.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Here's my card. Let's talk next week.",
+      "question_fr": "Que propose Mike ?",
+      "choices_fr": [
+        "Annuler le projet",
+        "Se voir ce soir",
+        "Se reparler la semaine prochaine"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Three weeks? That's fast.",
+      "question_fr": "Que pense Mike du délai de trois semaines ?",
+      "choices_fr": [
+        "Que c'est trop long.",
+        "Que c'est rapide.",
+        "Que c'est impossible."
+      ],
+      "answer": 1
+    }
+  ],
+  "chunks": [
+    {
+      "en": "I help small businesses get modern websites.",
+      "fr": "J'aide les petites entreprises à avoir des sites modernes.",
+      "note_fr": "I help + qui + verbe, sans to. Une seule phrase qui dit pour qui et pour quoi."
+    },
+    {
+      "en": "Let me tell you a bit about what we do.",
+      "fr": "Laissez-moi vous dire quelques mots sur ce que nous faisons.",
+      "note_fr": "Une entrée en matière douce, qui évite de te lancer d'un coup dans ton sujet."
+    },
+    {
+      "en": "Here's how it works.",
+      "fr": "Voici comment ça marche.",
+      "note_fr": "Annonce les étapes. Tu enchaînes ensuite avec First, Then, After that, Finally."
+    },
+    {
+      "en": "First, we talk about your goals.",
+      "fr": "D'abord, on parle de vos objectifs.",
+      "note_fr": "First, Then, After that, Finally : les petits mots qui donnent du rythme à ton pitch."
+    },
+    {
+      "en": "Most projects take about three weeks.",
+      "fr": "La plupart des projets prennent environ trois semaines.",
+      "note_fr": "Most veut dire « la plupart ». Sans the : most projects."
+    },
+    {
+      "en": "I work closely with every client.",
+      "fr": "Je travaille de près avec chaque client.",
+      "note_fr": "Closely veut dire « de près ». Chaque client a un suivi personnel : c'est un argument fort."
+    },
+    {
+      "en": "What sets us apart is the personal service.",
+      "fr": "Ce qui nous distingue, c'est le service personnalisé.",
+      "note_fr": "Set apart veut dire « distinguer ». Une phrase clé pour parler de ce qui te rend différent."
+    },
+    {
+      "en": "No tricks and no hidden fees.",
+      "fr": "Pas de pièges et pas de frais cachés.",
+      "note_fr": "Hidden veut dire « caché ». Rassure toujours le client sur le prix."
+    },
+    {
+      "en": "Can I send you a few examples?",
+      "fr": "Je peux vous envoyer quelques exemples ?",
+      "note_fr": "A few veut dire « quelques ». Une façon polie de proposer la suite."
+    },
+    {
+      "en": "I'd love to stay in touch.",
+      "fr": "J'aimerais rester en contact.",
+      "note_fr": "Stay in touch veut dire « rester en contact ». Parfait pour finir un échange lors d'un événement."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "I help small businesses get modern websites.",
+      "text_fr": "J'aide les petites entreprises à avoir des sites modernes."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Here's how it works.",
+      "choices_fr": [
+        "Voici comment ça marche.",
+        "Voici ce que je fais.",
+        "Voici combien ça coûte."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis ce que tu fais en une phrase.",
+      "accepted_en": [
+        "I help small businesses get modern websites.",
+        "I help small businesses get online.",
+        "I help small companies get modern websites.",
+        "I help small businesses get a modern website."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je travaille de près avec chaque client.",
+      "choices_en": [
+        "I work close with every client.",
+        "I work closely with every client.",
+        "I work closely to every client."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "First, we talk about your goals.",
+      "text_fr": "D'abord, on parle de vos objectifs."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Most projects take about three weeks.",
+      "question_fr": "Combien de temps prend un projet ?",
+      "choices_fr": [
+        "Environ trois jours",
+        "Environ trois mois",
+        "Environ trois semaines"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que la plupart des projets prennent trois semaines.",
+      "accepted_en": [
+        "Most projects take about three weeks.",
+        "Most projects take three weeks.",
+        "Most projects take around three weeks.",
+        "Most of my projects take about three weeks."
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Here's how it works.",
+          "fr": "Voici comment ça marche."
+        },
+        {
+          "en": "No hidden fees.",
+          "fr": "Pas de frais cachés."
+        },
+        {
+          "en": "What sets us apart...",
+          "fr": "Ce qui nous distingue..."
+        },
+        {
+          "en": "Stay in touch.",
+          "fr": "Rester en contact."
+        }
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ce qui nous distingue, c'est le service personnalisé.",
+      "choices_en": [
+        "What sets us apart is the personal service.",
+        "What makes us apart is the personal service.",
+        "What sets us apart it is the personal service."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "No tricks and no hidden fees.",
+      "text_fr": "Pas de pièges et pas de frais cachés."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'd love to stay in touch.",
+      "choices_fr": [
+        "J'aimerais vous appeler ce soir.",
+        "J'aimerais prendre rendez-vous demain.",
+        "J'aimerais rester en contact."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Propose d'envoyer quelques exemples.",
+      "accepted_en": [
+        "Can I send you a few examples?",
+        "Can I send you some examples?",
+        "Could I send you a few examples?",
+        "Let me send you a few examples."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Laissez-moi vous dire quelques mots sur ce que nous faisons.",
+      "choices_en": [
+        "Let me say you a bit about what we do.",
+        "Let me tell you a bit about what we do.",
+        "Let me tell to you a bit about what we do."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Can I send you a few examples?",
+      "text_fr": "Je peux vous envoyer quelques exemples ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "No tricks and no hidden fees.",
+      "question_fr": "Que promet {name} ?",
+      "choices_fr": [
+        "Pas de frais cachés",
+        "Un prix très bas",
+        "Un site gratuit"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : d'abord, on parle de vos objectifs.",
+      "accepted_en": [
+        "First, we talk about your goals.",
+        "First, we'll talk about your goals.",
+        "First, we discuss your goals.",
+        "First, we talk about what you want."
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "a few",
+          "fr": "quelques"
+        },
+        {
+          "en": "most",
+          "fr": "la plupart"
+        },
+        {
+          "en": "closely",
+          "fr": "de près"
+        },
+        {
+          "en": "hidden",
+          "fr": "caché"
+        }
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je voudrais rester en contact.",
+      "choices_en": [
+        "I'd love to stay on touch.",
+        "I'd love to stay in touch.",
+        "I'd love to stay in the touch."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu travailles de près avec chaque client.",
+      "accepted_en": [
+        "I work closely with every client.",
+        "I work closely with each client.",
+        "I work closely with all my clients.",
+        "I work closely with every customer."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What sets us apart is the personal service.",
+      "question_fr": "Que veut dire {name} ?",
+      "choices_fr": [
+        "Le service est très lent.",
+        "Le service est trop cher.",
+        "Le service personnalisé fait la différence."
+      ],
+      "answer": 2
+    }
+  ],
+  "pattern": {
+    "title_fr": "Dire ce que tu fais : I help + qui + verbe",
+    "explain_fr": "Pour dire ce que tu fais en une phrase, utilise I help + les gens + verbe, sans to : I help small businesses get online. Ajoute le résultat avec so ou which means : ..., so more customers find you.",
+    "examples": [
+      {
+        "en": "I help small businesses get modern websites.",
+        "fr": "J'aide les petites entreprises à avoir des sites modernes."
+      },
+      {
+        "en": "I help restaurants take orders online.",
+        "fr": "J'aide les restaurants à prendre des commandes en ligne."
+      },
+      {
+        "en": "We help gyms get more members.",
+        "fr": "Nous aidons les salles de sport à avoir plus de membres."
+      },
+      {
+        "en": "I build fast sites, which means more customers.",
+        "fr": "Je crée des sites rapides, ce qui veut dire plus de clients."
+      },
+      {
+        "en": "I help you stand out, so people find you first.",
+        "fr": "Je t'aide à te démarquer, pour que les gens te trouvent en premier."
+      },
+      {
+        "en": "We help new shops get online in three weeks.",
+        "fr": "Nous aidons les nouvelles boutiques à se mettre en ligne en trois semaines."
+      },
+      {
+        "en": "I help owners spend less time on their website.",
+        "fr": "J'aide les propriétaires à passer moins de temps sur leur site."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "J'aide les petites entreprises à avoir un site.",
+      "answer_en": "I help small businesses get a website."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I help small businesses get modern websites.",
+      "gap": "help",
+      "choices_en": [
+        "held",
+        "help",
+        "hope"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'aide les restaurants à prendre des commandes en ligne.",
+      "accepted_en": [
+        "I help restaurants take orders online.",
+        "I help restaurants get orders online.",
+        "We help restaurants take orders online.",
+        "I help restaurants take online orders."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Nous aidons les salles de sport à avoir plus de membres.",
+      "choices_en": [
+        "We help gyms get more members.",
+        "We help gyms to getting more members.",
+        "We help to gyms get more members."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I help small businesses getting online.",
+      "choices_en": [
+        "I help to small businesses get online.",
+        "I help small businesses to getting online.",
+        "I help small businesses get online."
+      ],
+      "answer": 2,
+      "explain_fr": "Après help + quelqu'un, le verbe reste simple : get. Pas de -ing."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "J'aide les clients à gagner du temps.",
+      "answer_en": "I help clients save time."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I build fast sites, which means more customers.",
+      "gap": "means",
+      "choices_en": [
+        "mean",
+        "meant",
+        "means"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je crée des sites rapides, donc vous avez plus de clients.",
+      "accepted_en": [
+        "I build fast sites, so you get more customers.",
+        "I build fast sites, which means more customers.",
+        "I build fast websites, so you get more customers.",
+        "I build fast sites, which means you get more customers."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'aide mes clients à se démarquer.",
+      "choices_en": [
+        "I help my clients to stands out.",
+        "I help my clients stand out.",
+        "I help my clients stands out."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I help you for get more clients.",
+      "choices_en": [
+        "I help you get more clients.",
+        "I help you for getting more clients.",
+        "I help you to for get more clients."
+      ],
+      "answer": 0,
+      "explain_fr": "Pas de for ici : help + qui + verbe."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Nous aidons les nouvelles boutiques à se lancer en ligne.",
+      "answer_en": "We help new shops get started online."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "We help new shops get online in three weeks.",
+      "gap": "online",
+      "choices_en": [
+        "online",
+        "offline",
+        "inline"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'aide les propriétaires à passer moins de temps sur leur site.",
+      "accepted_en": [
+        "I help owners spend less time on their website.",
+        "I help owners spend less time on their site.",
+        "I help business owners spend less time on their website.",
+        "I help owners spend less time on their websites."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ça aide les gens à vous trouver en premier.",
+      "choices_en": [
+        "It helps people to found you first.",
+        "It helps people find you first.",
+        "It helps people finding you first."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "We helps small shops get online.",
+      "choices_en": [
+        "We helping small shops get online.",
+        "We helped small shops gets online.",
+        "We help small shops get online."
+      ],
+      "answer": 2,
+      "explain_fr": "Avec we, pas de s au verbe : we help."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : les prix changent d'un projet à l'autre.",
+      "accepted_en": [
+        "Prices differ from project to project.",
+        "Prices vary from project to project.",
+        "Prices differ depending on the project.",
+        "Prices vary by project."
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je cherche des commerces avec un vieux site.",
+      "accepted_en": [
+        "I'm hunting for businesses with old websites.",
+        "I'm looking for businesses with old websites.",
+        "I look for businesses with old websites.",
+        "I'm hunting for businesses with old sites."
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "A fast site gives you an edge.",
+      "gap": "edge",
+      "choices_en": [
+        "edge",
+        "age",
+        "hedge"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : on consacre le vendredi au support.",
+      "accepted_en": [
+        "We devote Fridays to support.",
+        "We devote every Friday to support.",
+        "I devote Fridays to support.",
+        "We devote Friday to support."
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I help small business get online.",
+      "choices_en": [
+        "I help small businesses get online.",
+        "I help small businesses getting online.",
+        "I help a small businesses get online."
+      ],
+      "answer": 0,
+      "explain_fr": "Businesses est au pluriel : on aide plusieurs petites entreprises."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : chaque client reçoit le même service, sans exception.",
+      "accepted_en": [
+        "Every client gets the same service, without exception.",
+        "Every client gets the same service, no exceptions.",
+        "All clients get the same service, without exception.",
+        "Every client gets the same personal service, without exception."
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Un site rapide change la perception de votre marque.",
+      "answer_en": "A fast site changes the perception of your brand."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "On répond rapidement à chaque message.",
+      "choices_en": [
+        "We give a prompt answering to every message.",
+        "We give a promptly answer to every message.",
+        "We give a prompt answer to every message."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I'm keen to hear about your project.",
+      "gap": "keen",
+      "choices_en": [
+        "key",
+        "keen",
+        "clean"
+      ]
+    }
+  ],
+  "sound": {
+    "contrast_id": "stress",
+    "tip_fr": "En anglais, chaque mot a une syllabe plus forte, plus longue et plus haute : WEBsite, BUSiness, CUStomer. Ce n'est presque jamais la dernière, comme en français. Si tu mets l'accent au mauvais endroit, on te comprend moins bien, même avec les bons sons.",
+    "words": [
+      "website",
+      "business",
+      "customer",
+      "company",
+      "different",
+      "example",
+      "project",
+      "agency"
+    ],
+    "sentences": [
+      "My company builds websites for small businesses.",
+      "Each customer gets a different design.",
+      "Let me show you an example.",
+      "This project is a big one for the agency."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "What do you do?",
+      "natural": "Whaddya do?",
+      "tip_fr": "What do you se colle en « whaddya »."
+    },
+    {
+      "careful": "I want to show you something.",
+      "natural": "I wanna show ya something.",
+      "tip_fr": "Want to devient « wanna », et you devient « ya »."
+    },
+    {
+      "careful": "It's kind of simple.",
+      "natural": "It's kinda simple.",
+      "tip_fr": "Kind of se dit « kinda » : ça adoucit la phrase."
+    },
+    {
+      "careful": "Let me show you an example.",
+      "natural": "Lemme show you an example.",
+      "tip_fr": "Let me se colle en « lemme »."
+    },
+    {
+      "careful": "Do you have a card?",
+      "natural": "D'ya have a card?",
+      "tip_fr": "Do you devient « d'ya », très rapide."
+    },
+    {
+      "careful": "A lot of small businesses need help.",
+      "natural": "A lotta small businesses need help.",
+      "tip_fr": "A lot of se dit « a lotta »."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Quelqu'un te demande : « What do you do? » Réponds en une phrase.",
+      "accepted_en": [
+        "I help small businesses get modern websites.",
+        "I help small businesses get online.",
+        "I build websites for small businesses.",
+        "I work at a small web agency called Bluebird Studio."
+      ]
+    },
+    {
+      "prompt_fr": "Dis le nom de l'agence où tu travailles.",
+      "accepted_en": [
+        "I work at a small agency called Bluebird Studio.",
+        "I work at Bluebird Studio, a small web agency.",
+        "Our agency is called Bluebird Studio.",
+        "It's called Bluebird Studio."
+      ]
+    },
+    {
+      "prompt_fr": "Annonce que tu vas expliquer comment ça marche.",
+      "accepted_en": [
+        "Here's how it works.",
+        "Let me explain how it works.",
+        "Let me tell you how it works.",
+        "This is how it works."
+      ]
+    },
+    {
+      "prompt_fr": "Explique la première étape : parler des objectifs.",
+      "accepted_en": [
+        "First, we talk about your goals.",
+        "First, we'll talk about your goals.",
+        "First, we discuss your goals.",
+        "First, I talk with you about your goals."
+      ]
+    },
+    {
+      "prompt_fr": "Dis combien de temps prend un projet.",
+      "accepted_en": [
+        "Most projects take about three weeks.",
+        "Most projects take three weeks.",
+        "A project takes about three weeks.",
+        "It takes about three weeks."
+      ]
+    },
+    {
+      "prompt_fr": "Dis que tu travailles de près avec chaque client.",
+      "accepted_en": [
+        "I work closely with every client.",
+        "I work closely with each client.",
+        "I work closely with all my clients.",
+        "I work closely with every customer."
+      ]
+    },
+    {
+      "prompt_fr": "Rassure le client sur le prix : pas de frais cachés.",
+      "accepted_en": [
+        "No tricks and no hidden fees.",
+        "There are no hidden fees.",
+        "There are no hidden costs.",
+        "No hidden fees."
+      ]
+    },
+    {
+      "prompt_fr": "Dis ce qui te distingue des grosses agences.",
+      "accepted_en": [
+        "What sets us apart is the personal service.",
+        "What makes us different is the personal service.",
+        "What sets us apart is that I work closely with you.",
+        "I give every client personal service."
+      ]
+    },
+    {
+      "prompt_fr": "Le client demande le prix. Donne une fourchette : entre deux et quatre mille dollars.",
+      "accepted_en": [
+        "Most projects are between two and four thousand dollars.",
+        "It's between two and four thousand dollars.",
+        "Most projects cost between two and four thousand dollars.",
+        "It's usually between two and four thousand dollars.",
+        "Prices differ from project to project, but most are between two and four thousand dollars."
+      ]
+    },
+    {
+      "prompt_fr": "Propose d'envoyer des exemples.",
+      "accepted_en": [
+        "Can I send you a few examples?",
+        "Can I send you some examples?",
+        "Could I send you a few examples?",
+        "Let me send you a few examples."
+      ]
+    },
+    {
+      "prompt_fr": "Le client est intéressé. Dis que tu aimerais rester en contact.",
+      "accepted_en": [
+        "I'd love to stay in touch.",
+        "I would love to stay in touch.",
+        "Let's stay in touch.",
+        "I'd like to stay in touch."
+      ]
+    },
+    {
+      "prompt_fr": "Le client dit : « Sounds great, here's my card. » Remercie et propose de se parler la semaine prochaine.",
+      "accepted_en": [
+        "Thanks! Let's talk next week.",
+        "Thank you! Let's talk next week.",
+        "Great, thanks. Let's talk next week.",
+        "Thanks! I'll call you next week."
+      ]
+    }
+  ],
+  "dictation": [
+    "I help small businesses get modern websites.",
+    "Here's how it works: first, we talk about your goals.",
+    "Slow sites make visitors abandon the page.",
+    "A fast site gives you an edge over your competitors.",
+    "I made three slides for my pitch.",
+    "A good pitch is a short story, not a long speech.",
+    "The learning curve is short, so you can update your pages.",
+    "A fast site is easier for Google to index.",
+    "Your site must be stable and secure.",
+    "We are thinking about expansion into New Jersey next year.",
+    "When a project is big, we recruit freelance designers.",
+    "Can I send you a few examples?"
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "mike",
+      "text_en": "Hi {name}, it's Mike from the gym. Great meeting you last night. I showed your examples to my team, and the reaction was really positive. In theory, three weeks sounds perfect. I just want good cooperation with whoever builds my site. How long does it really take? And what happens if I don't like the design? Call me back when you can.",
+      "text_fr": "Salut {name}, c'est Mike, de la salle de sport. C'était super de te rencontrer hier soir. J'ai montré tes exemples à mon équipe, et la réaction a été très positive. En théorie, trois semaines, c'est parfait. Je veux juste une bonne collaboration avec la personne qui fait mon site. Combien de temps ça prend vraiment ? Et que se passe-t-il si le design ne me plaît pas ? Rappelle-moi quand tu peux.",
+      "expected_keywords": [
+        "weeks",
+        "days",
+        "three",
+        "revisions",
+        "change",
+        "changes",
+        "feedback",
+        "fix"
+      ]
+    },
+    {
+      "persona_id": "priya",
+      "text_en": "Hey {name}, it's Priya. My cousin opens a bakery in Queens next month, and she needs a website. Her bakery is still unknown, and she wants to be visible on Google, with organic traffic, not just ads. She has a tendency to wait until the last minute, so please be clear and fast. Can you tell her, in one sentence, what you do?",
+      "text_fr": "Salut {name}, c'est Priya. Ma cousine ouvre une boulangerie dans le Queens le mois prochain, et elle a besoin d'un site. Sa boulangerie est encore inconnue, et elle veut être visible sur Google, avec du trafic naturel, pas seulement des pubs. Elle a tendance à attendre la dernière minute, alors sois {clair|claire} et rapide. Tu peux lui dire, en une phrase, ce que tu fais ?",
+      "expected_keywords": [
+        "help",
+        "websites",
+        "website",
+        "design",
+        "businesses",
+        "build",
+        "create",
+        "make"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hi {name}, Jess here! Your big pitch is tomorrow, right? Here's a game: you have one minute. Tell me who you help, how it works, and what makes you different. Remember, you're not in the same league as the big agencies, but you're faster and friendlier. I'm so motivated to hear it! Go!",
+      "text_fr": "Salut {name}, c'est Jess ! Ton grand pitch, c'est demain, non ? Voici un jeu : tu as une minute. Dis-moi qui tu aides, comment ça marche et ce qui te rend différent. Souviens-toi, tu n'es pas dans la même catégorie que les grosses agences, mais tu es plus rapide et plus sympa. J'ai trop hâte d'entendre ça ! Vas-y !",
+      "expected_keywords": [
+        "works",
+        "help",
+        "websites",
+        "design",
+        "fast",
+        "friendly",
+        "simple",
+        "businesses"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "article",
+    "text_en": "About Bluebird Studio. Bluebird Studio is a small web agency in Brooklyn. New York has a population of over eight million, and thousands of small shops. We help small businesses get modern websites and promote their work online. The web changed a lot in the last decade, but many local shops still have an old site. In the battle for attention, an unknown shop stays invisible. We combine clean design with fast code, so your site is visible on Google and easy to use on a phone. Our core services are websites, online stores and ongoing support. Our process follows a simple cycle: plan, design, launch, improve. Most projects take about three weeks. No tricks and no hidden fees. We use real photos, not stock photos, because your customers want to see you. We are members of the Brooklyn Small Business Association. Last month, we celebrated our tenth client! Want to know more? Write to us, and we will send you a few examples.",
+    "text_fr": "À propos de Bluebird Studio. Bluebird Studio est une petite agence web à Brooklyn. New York compte plus de huit millions d'habitants et des milliers de petits commerces. Nous aidons les petites entreprises à avoir des sites modernes et à promouvoir leur travail en ligne. Le web a beaucoup changé depuis dix ans, mais beaucoup de commerces locaux ont encore un vieux site. Dans la bataille pour l'attention, un commerce inconnu reste invisible. Nous combinons un design propre et du code rapide, pour que votre site soit visible sur Google et facile à utiliser sur téléphone. Nos services principaux sont les sites web, les boutiques en ligne et le support continu. Notre méthode suit un cycle simple : planifier, concevoir, lancer, améliorer. La plupart des projets prennent environ trois semaines. Pas de pièges et pas de frais cachés. Nous utilisons de vraies photos, pas des photos d'archives, parce que vos clients veulent vous voir. Nous sommes membres de l'Association des petites entreprises de Brooklyn. Le mois dernier, nous avons fêté notre dixième client ! Envie d'en savoir plus ? Écrivez-nous, et nous vous enverrons quelques exemples.",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Où est l'agence ?",
+        "choices_en": [
+          "In Boston",
+          "In Brooklyn",
+          "In Chicago"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Bluebird Studio is a big agency.",
+        "statement_fr": "Bluebird Studio est une grande agence.",
+        "answer": false
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "We combine clean design with fast code.",
+        "question_fr": "Que combine Bluebird Studio ?",
+        "choices_fr": [
+          "Un design propre et du code rapide",
+          "Des photos et des vidéos",
+          "Des prix bas et des délais longs"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Bluebird Studio uses stock photos.",
+        "statement_fr": "Bluebird Studio utilise des photos d'archives.",
+        "answer": false
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Combien de temps prend la plupart des projets ?",
+        "choices_en": [
+          "About three days",
+          "About three weeks",
+          "About three months"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Bluebird Studio has a hidden fee.",
+        "statement_fr": "Bluebird Studio a des frais cachés.",
+        "answer": false
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Dis : on travaille de près avec chaque client.",
+        "accepted_en": [
+          "We work closely with every client.",
+          "We work closely with each client.",
+          "We work closely with all our clients.",
+          "I work closely with every client."
+        ]
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "Our core services are websites, online stores and ongoing support.",
+        "text_fr": "Nos services principaux sont les sites web, les boutiques en ligne et le support continu."
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "mike",
+    "scenario_en": "You are Mike, a fitness coach who owns a small gym in Brooklyn, New York. You are at a small business networking evening. Your website is ten years old and your members complain about booking classes. You are interested but a bit skeptical: you heard bad stories about web agencies (late projects, hidden fees). {name} works at Bluebird Studio, a small web agency, and is pitching it to you. Ask what {he|she} does, how it works, how long it takes and how much it costs. At the end, give {him|her} your card if you are convinced. Speak naturally, and rephrase if {he|she} doesn't understand.",
+    "tutor_goal_en": "Help {name} pitch Bluebird Studio in about one minute: who the studio helps, how it works, how long and how much, and what makes it different. Answer like a real, busy gym owner, and correct {him|her} gently.",
+    "learner_goal_fr": "Tu présentes Bluebird Studio à Mike en une minute : ce que tu fais, comment ça marche, le délai, le prix et ce qui rend le studio différent. Tu finis en proposant d'envoyer des exemples.",
+    "success_criteria": [
+      "{name} said what {he|she} does in one sentence",
+      "{name} explained how it works with first and then",
+      "{name} gave a time and a price",
+      "{name} said what makes Bluebird Studio different",
+      "{name} offered to send examples"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hi, I'm Mike. I own a gym in Brooklyn. So, what do you do?",
+        "tutor_fr": "Salut, je suis Mike. J'ai une salle de sport à Brooklyn. Alors, tu fais quoi ?",
+        "learner_en": "I help small businesses get modern websites. I work at a small agency called Bluebird Studio.",
+        "learner_fr": "J'aide les petites entreprises à avoir des sites modernes. Je travaille dans une petite agence qui s'appelle Bluebird Studio.",
+        "accepted_en": [
+          "I help small businesses get modern websites. I work at a small agency called Bluebird Studio.",
+          "I help small businesses get modern websites.",
+          "I help small businesses get online. I work at Bluebird Studio.",
+          "I work at a small agency called Bluebird Studio. I help small businesses get websites.",
+          "I build modern websites for small businesses."
+        ]
+      },
+      {
+        "tutor_en": "Interesting. But my last web guy was slow, and the site was a mess.",
+        "tutor_fr": "Intéressant. Mais mon dernier développeur était lent, et le site était un désastre.",
+        "learner_en": "I'm sorry to hear that. Here's how it works. First, we talk about your goals.",
+        "learner_fr": "{Désolé|Désolée} de l'apprendre. Voici comment ça marche. D'abord, on parle de tes objectifs.",
+        "accepted_en": [
+          "I'm sorry to hear that. Here's how it works. First, we talk about your goals.",
+          "Here's how it works. First, we talk about your goals.",
+          "Sorry about that. Here's how it works. First, we talk about your goals.",
+          "Let me explain how it works. First, we talk about your goals.",
+          "Here's how it works. First, we discuss your goals."
+        ]
+      },
+      {
+        "tutor_en": "OK. And then?",
+        "tutor_fr": "OK. Et ensuite ?",
+        "learner_en": "Then I design a simple site, and I work closely with you.",
+        "learner_fr": "Ensuite je conçois un site simple, et je travaille de près avec toi.",
+        "accepted_en": [
+          "Then I design a simple site, and I work closely with you.",
+          "Then I design a simple site.",
+          "Then I design the site, and I work closely with you.",
+          "After that, I design a simple site.",
+          "Then I build a simple site, and I work closely with you."
+        ]
+      },
+      {
+        "tutor_en": "How long does all that take?",
+        "tutor_fr": "Et tout ça prend combien de temps ?",
+        "learner_en": "Most projects take about three weeks.",
+        "learner_fr": "La plupart des projets prennent environ trois semaines.",
+        "accepted_en": [
+          "Most projects take about three weeks.",
+          "Most projects take three weeks.",
+          "It takes about three weeks.",
+          "About three weeks.",
+          "Most projects take around three weeks."
+        ]
+      },
+      {
+        "tutor_en": "Three weeks? That's fast. And how much does it cost?",
+        "tutor_fr": "Trois semaines ? C'est rapide. Et ça coûte combien ?",
+        "learner_en": "Most projects are between two and four thousand dollars. There are no hidden fees.",
+        "learner_fr": "La plupart des projets coûtent entre deux et quatre mille dollars. Il n'y a pas de frais cachés.",
+        "accepted_en": [
+          "Most projects are between two and four thousand dollars. There are no hidden fees.",
+          "Most projects are between two and four thousand dollars.",
+          "It's between two and four thousand dollars, with no hidden fees.",
+          "Between two and four thousand dollars. No hidden fees.",
+          "Most projects cost between two and four thousand dollars."
+        ]
+      },
+      {
+        "tutor_en": "Fine. But why you? There are a lot of web agencies.",
+        "tutor_fr": "D'accord. Mais pourquoi toi ? Il y a beaucoup d'agences web.",
+        "learner_en": "What sets us apart is the personal service. I work closely with every client.",
+        "learner_fr": "Ce qui nous distingue, c'est le service personnalisé. Je travaille de près avec chaque client.",
+        "accepted_en": [
+          "What sets us apart is the personal service. I work closely with every client.",
+          "What sets us apart is the personal service.",
+          "What makes us different is the personal service.",
+          "I work closely with every client. That is what sets us apart.",
+          "I give every client personal service."
+        ]
+      },
+      {
+        "tutor_en": "I like that. What's the next step?",
+        "tutor_fr": "J'aime bien ça. C'est quoi la prochaine étape ?",
+        "learner_en": "Can I send you a few examples?",
+        "learner_fr": "Je peux t'envoyer quelques exemples ?",
+        "accepted_en": [
+          "Can I send you a few examples?",
+          "Can I send you some examples?",
+          "Could I send you a few examples?",
+          "Let me send you a few examples.",
+          "I can send you a few examples."
+        ]
+      },
+      {
+        "tutor_en": "Sure. Here's my card. Let's talk next week.",
+        "tutor_fr": "Bien sûr. Voici ma carte. On se parle la semaine prochaine.",
+        "learner_en": "Thanks, Mike! I'd love to stay in touch.",
+        "learner_fr": "Merci, Mike ! J'aimerais rester en contact.",
+        "accepted_en": [
+          "Thanks, Mike! I'd love to stay in touch.",
+          "I'd love to stay in touch.",
+          "Thanks, Mike! Let's stay in touch.",
+          "Thank you, Mike! Talk next week.",
+          "Thanks! I'd like to stay in touch."
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hi, I'm Mike. I own a gym in Brooklyn. So, what do you do?",
+        "tutor_fr": "Salut, je suis Mike. J'ai une salle de sport à Brooklyn. Alors, tu fais quoi ?",
+        "hint_fr": "Dis en une phrase ce que tu fais, et le nom de l'agence où tu travailles.",
+        "accepted_en": [
+          "I help small businesses get modern websites. I work at a small agency called Bluebird Studio.",
+          "I help small businesses get modern websites.",
+          "I help small businesses get online. I work at Bluebird Studio.",
+          "I work at a small agency called Bluebird Studio. I help small businesses get websites.",
+          "I build modern websites for small businesses."
+        ]
+      },
+      {
+        "tutor_en": "Interesting. But my last web guy was slow, and the site was a mess.",
+        "tutor_fr": "Intéressant. Mais mon dernier développeur était lent, et le site était un désastre.",
+        "hint_fr": "Excuse-toi, puis annonce comment ça marche : d'abord, on parle des objectifs.",
+        "accepted_en": [
+          "I'm sorry to hear that. Here's how it works. First, we talk about your goals.",
+          "Here's how it works. First, we talk about your goals.",
+          "Sorry about that. Here's how it works. First, we talk about your goals.",
+          "Let me explain how it works. First, we talk about your goals.",
+          "Here's how it works. First, we discuss your goals."
+        ]
+      },
+      {
+        "tutor_en": "OK. And then?",
+        "tutor_fr": "OK. Et ensuite ?",
+        "hint_fr": "Explique la suite : tu conçois un site simple, et tu travailles de près avec lui.",
+        "accepted_en": [
+          "Then I design a simple site, and I work closely with you.",
+          "Then I design a simple site.",
+          "Then I design the site, and I work closely with you.",
+          "After that, I design a simple site.",
+          "Then I build a simple site, and I work closely with you."
+        ]
+      },
+      {
+        "tutor_en": "How long does all that take?",
+        "tutor_fr": "Et tout ça prend combien de temps ?",
+        "hint_fr": "Dis que la plupart des projets prennent environ trois semaines.",
+        "accepted_en": [
+          "Most projects take about three weeks.",
+          "Most projects take three weeks.",
+          "It takes about three weeks.",
+          "About three weeks.",
+          "Most projects take around three weeks."
+        ]
+      },
+      {
+        "tutor_en": "Three weeks? That's fast. And how much does it cost?",
+        "tutor_fr": "Trois semaines ? C'est rapide. Et ça coûte combien ?",
+        "hint_fr": "Donne la fourchette (deux à quatre mille dollars) et dis qu'il n'y a pas de frais cachés.",
+        "accepted_en": [
+          "Most projects are between two and four thousand dollars. There are no hidden fees.",
+          "Most projects are between two and four thousand dollars.",
+          "It's between two and four thousand dollars, with no hidden fees.",
+          "Between two and four thousand dollars. No hidden fees.",
+          "Most projects cost between two and four thousand dollars."
+        ]
+      },
+      {
+        "tutor_en": "Fine. But why you? There are a lot of web agencies.",
+        "tutor_fr": "D'accord. Mais pourquoi toi ? Il y a beaucoup d'agences web.",
+        "hint_fr": "Dis ce qui te distingue : le service personnalisé et le travail de près.",
+        "accepted_en": [
+          "What sets us apart is the personal service. I work closely with every client.",
+          "What sets us apart is the personal service.",
+          "What makes us different is the personal service.",
+          "I work closely with every client. That is what sets us apart.",
+          "I give every client personal service."
+        ]
+      },
+      {
+        "tutor_en": "I like that. What's the next step?",
+        "tutor_fr": "J'aime bien ça. C'est quoi la prochaine étape ?",
+        "hint_fr": "Propose d'envoyer quelques exemples.",
+        "accepted_en": [
+          "Can I send you a few examples?",
+          "Can I send you some examples?",
+          "Could I send you a few examples?",
+          "Let me send you a few examples.",
+          "I can send you a few examples."
+        ]
+      },
+      {
+        "tutor_en": "Sure. Here's my card. Let's talk next week.",
+        "tutor_fr": "Bien sûr. Voici ma carte. On se parle la semaine prochaine.",
+        "hint_fr": "Remercie Mike et dis que tu aimerais rester en contact.",
+        "accepted_en": [
+          "Thanks, Mike! I'd love to stay in touch.",
+          "I'd love to stay in touch.",
+          "Thanks, Mike! Let's stay in touch.",
+          "Thank you, Mike! Talk next week.",
+          "Thanks! I'd like to stay in touch."
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "I help small businesses getting online.",
+      "right": "I help small businesses get online.",
+      "explain_fr": "Après help + quelqu'un, le verbe reste simple : get. Pas de -ing et pas de to obligatoire."
+    },
+    {
+      "wrong": "I am web developer.",
+      "right": "I'm a web developer.",
+      "explain_fr": "Devant un métier, on met a ou an : I'm a web developer. En français, on dit « je suis développeur » sans article."
+    },
+    {
+      "wrong": "Actually, we have ten clients.",
+      "right": "Right now, we have ten clients.",
+      "explain_fr": "Actually veut dire « en fait ». Pour « actuellement », dis currently ou right now."
+    },
+    {
+      "wrong": "We are in business since two years.",
+      "right": "We've been in business for two years.",
+      "explain_fr": "Pour une durée qui continue jusqu'à maintenant, on utilise have been + for : for two years. Since sert avec un point de départ (since 2024)."
+    },
+    {
+      "wrong": "Let me present you our agency.",
+      "right": "Let me tell you about our agency.",
+      "explain_fr": "On ne dit pas present you something. Pour parler de l'agence, dis tell you about ou show you. Introduce sert pour présenter une personne."
+    },
+    {
+      "wrong": "We are specialized in websites.",
+      "right": "We specialize in websites.",
+      "explain_fr": "On préfère le verbe : we specialize in. Tu peux aussi dire we focus on."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I help small businesses getting online.",
+      "choices_en": [
+        "I help to small businesses get online.",
+        "I help small businesses to getting online.",
+        "I help small businesses get online."
+      ],
+      "answer": 2,
+      "explain_fr": "Après help + quelqu'un, le verbe reste simple : get."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I am web developer.",
+      "choices_en": [
+        "I'm a web developer.",
+        "I am a developer web.",
+        "I'm web developer."
+      ],
+      "answer": 0,
+      "explain_fr": "Devant un métier, on met a ou an."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "actually",
+      "choices_fr": [
+        "actuellement",
+        "activement",
+        "en fait"
+      ],
+      "answer": 2,
+      "explain_fr": "Actually veut dire « en fait ». Pour « actuellement », dis currently ou right now."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Actuellement, nous avons dix clients.",
+      "choices_en": [
+        "Actually, we have ten clients.",
+        "Right now, we have ten clients.",
+        "Actual, we have ten clients."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "We are in business since two years.",
+      "choices_en": [
+        "We've been in business for two years.",
+        "We were in business for two years.",
+        "We are in business for two years."
+      ],
+      "answer": 0,
+      "explain_fr": "Pour une durée qui continue jusqu'à maintenant : have been + for."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "attend",
+      "choices_fr": [
+        "attendre",
+        "assister à, être présent à",
+        "tendre vers"
+      ],
+      "answer": 1,
+      "explain_fr": "Attend veut dire « assister à ». Pour « attendre », dis wait for."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Let me present you our agency.",
+      "choices_en": [
+        "Let me present you about our agency.",
+        "Let me say you about our agency.",
+        "Let me tell you about our agency."
+      ],
+      "answer": 2,
+      "explain_fr": "On ne dit pas present you something. Dis tell you about ou show you."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Nous sommes spécialisés dans les sites pour petits commerces.",
+      "choices_en": [
+        "We specialize in websites for small shops.",
+        "We are specialist in websites for small shops.",
+        "We specialize on websites for small shops."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "false_friend",
+      "word_en": "stage",
+      "choices_fr": [
+        "stade de football",
+        "stage en entreprise",
+        "étape, phase (ou scène)"
+      ],
+      "answer": 2,
+      "explain_fr": "Stage veut dire « étape » ou « scène ». Pour un stage en entreprise, dis internship."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'aide les entreprises à se démarquer.",
+      "choices_en": [
+        "I help businesses to stands out.",
+        "I help businesses stand out.",
+        "I help to businesses stand out."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Slow sites makes visitors leave.",
+      "choices_en": [
+        "Slow sites make visitors leave.",
+        "Slow sites making visitors leave.",
+        "Slow sites made visitors leaves."
+      ],
+      "answer": 0,
+      "explain_fr": "Sites est au pluriel : make, sans s."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Nous avons commencé il y a deux ans.",
+      "choices_en": [
+        "We started since two years.",
+        "We started two years ago.",
+        "We started there is two years."
+      ],
+      "answer": 1
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Présente Bluebird Studio en une minute : ce que tu fais, comment ça marche, le prix et ce qui vous distingue.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Here's how it works.",
+      "question_fr": "Que va faire {name} ?",
+      "choices_fr": [
+        "Dire au revoir",
+        "Donner le prix",
+        "Expliquer les étapes"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "What sets us apart is the personal service.",
+      "question_fr": "Que dit {name} ?",
+      "choices_fr": [
+        "Ce qui distingue son équipe, c'est le service personnel.",
+        "Son équipe n'a pas de service.",
+        "Son service est trop cher."
+      ],
+      "answer": 0
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Most projects take about three weeks.",
+      "statement_fr": "La plupart des projets prennent environ trois semaines.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Mike's gym is brand new.",
+      "statement_fr": "La salle de sport de Mike est toute neuve.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "I help small businesses get modern websites."
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "There are no hidden fees."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "I work closely with every client.",
+      "gap": "closely",
+      "choices_en": [
+        "close",
+        "closed",
+        "closely"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "stress",
+      "heard": "a present",
+      "other": "to present"
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Quelqu'un te demande : « What do you do? »",
+      "accepted_en": [
+        "I help small businesses get modern websites.",
+        "I help small businesses get online.",
+        "I build websites for small businesses.",
+        "I work at a small web agency called Bluebird Studio."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis le nom de l'agence où tu travailles.",
+      "accepted_en": [
+        "I work at a small agency called Bluebird Studio.",
+        "Our agency is called Bluebird Studio.",
+        "It's called Bluebird Studio.",
+        "I work at Bluebird Studio, a small web agency."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Here's how it works.",
+      "text_fr": "Voici comment ça marche."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Donne le délai et le prix d'un projet.",
+      "accepted_en": [
+        "Most projects take about three weeks and cost between two and four thousand dollars.",
+        "It takes about three weeks, and it costs two to four thousand dollars.",
+        "About three weeks, and between two and four thousand dollars.",
+        "Three weeks, and two to four thousand dollars."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Dis ce qui te rend différent des grosses agences.",
+      "accepted_en": [
+        "What sets us apart is the personal service.",
+        "What makes us different is the personal service.",
+        "I work closely with every client.",
+        "I give every client personal service."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "I'd love to stay in touch.",
+      "text_fr": "J'aimerais rester en contact."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Propose d'envoyer des exemples.",
+      "accepted_en": [
+        "Can I send you a few examples?",
+        "Can I send you some examples?",
+        "Could I send you a few examples?",
+        "Let me send you a few examples."
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "agency",
+          "fr": "agence"
+        },
+        {
+          "en": "goal",
+          "fr": "objectif"
+        },
+        {
+          "en": "fees",
+          "fr": "frais"
+        },
+        {
+          "en": "example",
+          "fr": "exemple"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "actually",
+      "choices_fr": [
+        "activement",
+        "actuellement",
+        "en fait"
+      ],
+      "answer": 2,
+      "explain_fr": "Actually veut dire « en fait ». Pour « actuellement », dis currently ou right now."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "des frais cachés",
+      "choices_en": [
+        "hided fees",
+        "hidden fees",
+        "hiding fees"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "most",
+          "fr": "la plupart"
+        },
+        {
+          "en": "a few",
+          "fr": "quelques"
+        },
+        {
+          "en": "closely",
+          "fr": "de près"
+        },
+        {
+          "en": "apart",
+          "fr": "à part, séparé"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "attend",
+      "choices_fr": [
+        "assister à, être présent à",
+        "tendre vers",
+        "attendre"
+      ],
+      "answer": 0,
+      "explain_fr": "Attend veut dire « assister à ». Pour « attendre », dis wait for."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "le service personnalisé",
+      "choices_en": [
+        "the personalized servicing",
+        "the personal service",
+        "the personnel service"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "stage",
+      "choices_fr": [
+        "stage en entreprise",
+        "stade de football",
+        "étape, phase (ou scène)"
+      ],
+      "answer": 2,
+      "explain_fr": "Stage veut dire « étape » ou « scène ». Pour un stage en entreprise, dis internship."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "J'aide les petites entreprises à avoir un site.",
+      "answer_en": "I help small businesses get a website."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Nous aidons les salles de sport à avoir plus de membres.",
+      "answer_en": "We help gyms get more members."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "I build fast sites, which means more customers.",
+      "gap": "means",
+      "choices_en": [
+        "means",
+        "mean",
+        "meant"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I help small businesses getting online.",
+      "choices_en": [
+        "I help small businesses get online.",
+        "I help to small businesses get online.",
+        "I help small businesses to getting online."
+      ],
+      "answer": 0,
+      "explain_fr": "Après help + quelqu'un, le verbe reste simple : get."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I am web developer.",
+      "choices_en": [
+        "I am a developer web.",
+        "I'm web developer.",
+        "I'm a web developer."
+      ],
+      "answer": 2,
+      "explain_fr": "Devant un métier, on met a ou an."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "We are in business since two years.",
+      "choices_en": [
+        "We are in business for two years.",
+        "We've been in business for two years.",
+        "We were in business for two years."
+      ],
+      "answer": 1,
+      "explain_fr": "Pour une durée qui continue jusqu'à maintenant : have been + for."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Actuellement, nous avons dix clients.",
+      "choices_en": [
+        "Right now, we have ten clients.",
+        "Actual, we have ten clients.",
+        "Actually, we have ten clients."
+      ],
+      "answer": 0
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "Slow sites makes visitors leave.",
+      "choices_en": [
+        "Slow sites making visitors leave.",
+        "Slow sites make visitors leave.",
+        "Slow sites made visitors leaves."
+      ],
+      "answer": 1,
+      "explain_fr": "Sites est au pluriel : make, sans s."
+    }
+  ],
+  "culture_fr": "À New York, les soirées de networking sont très courantes : après le travail, on échange des cartes de visite et on se présente en une minute. Ce court discours s'appelle un elevator pitch, car il tient dans un trajet d'ascenseur. Les Américains aiment qu'on aille droit au but : dis vite ce que tu fais et pour qui. Finis par une action simple, comme envoyer des exemples ou fixer un rendez-vous.",
+  "tip_ids": [
+    "tip-used-to-ing-98",
+    "tip-realize-do-106",
+    "tip-actual-current-107",
+    "tip-heads-up-263"
+  ],
+  "mission_ids": [
+    "mission-studio-intro-26",
+    "mission-pitch-studio-59"
+  ]
+}

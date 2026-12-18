@@ -1,0 +1,1780 @@
+{
+  "number": 40,
+  "level": "B1",
+  "title_fr": "Les émotions",
+  "title_en": "Feelings",
+  "can_do_fr": "Je sais dire comment je me sens, réagir aux émotions des autres et rassurer un ami",
+  "vocab": [
+    "relief",
+    "hardly",
+    "achievement",
+    "scare",
+    "celebration",
+    "insist",
+    "chocolate",
+    "cloud",
+    "lake",
+    "grin",
+    "joy",
+    "happiness",
+    "excitement",
+    "comfort",
+    "suffer",
+    "positive",
+    "negative",
+    "relax",
+    "luck",
+    "curious",
+    "honest",
+    "bore",
+    "criticism",
+    "aware",
+    "fairly",
+    "somewhat",
+    "literally",
+    "constant",
+    "recognition",
+    "winner",
+    "argument",
+    "compromise",
+    "self",
+    "certainly",
+    "treat",
+    "healthy",
+    "weight",
+    "lift",
+    "crash",
+    "hide"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Jess",
+        "persona_id": "jess",
+        "voice": "af_heart"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      },
+      {
+        "name": "Priya",
+        "persona_id": "priya",
+        "voice": "af_bella"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Jess",
+        "en": "Hey, you look wiped out. What's going on?",
+        "fr": "Salut, tu as l'air {lessivé|lessivée}. Qu'est-ce qui se passe ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "I'm stressed about my exams, and a client wants her website by Friday. I can hardly sleep.",
+        "fr": "Je suis {stressé|stressée} par mes examens, et une cliente veut son site pour vendredi. J'arrive à peine à dormir."
+      },
+      {
+        "speaker": "Jess",
+        "en": "That sucks. Do you want to talk about it?",
+        "fr": "Ça craint. Tu veux en parler ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Maybe later. I'm kind of overwhelmed right now.",
+        "fr": "Peut-être plus tard. Je suis un peu {dépassé|dépassée} en ce moment."
+      },
+      {
+        "speaker": "Priya",
+        "en": "Guys, guess what? I got the internship in Boston!",
+        "fr": "Les gars, devinez quoi ? J'ai eu le stage à Boston !"
+      },
+      {
+        "speaker": "Jess",
+        "en": "No way! Look at you, grinning from ear to ear! I'm so happy for you!",
+        "fr": "Pas possible ! Regarde-toi, tu souris jusqu'aux oreilles ! Je suis trop contente pour toi !"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Congrats, Priya! That's a real achievement. You're a winner!",
+        "fr": "Bravo, Priya ! C'est une vraie réussite. T'es une gagnante !"
+      },
+      {
+        "speaker": "Priya",
+        "en": "Thanks! I'm on cloud nine, but I'm also a bit scared. It's a big change.",
+        "fr": "Merci ! Je suis aux anges, mais j'ai aussi un peu peur. C'est un gros changement."
+      },
+      {
+        "speaker": "Jess",
+        "en": "This calls for a celebration. Hot chocolate is on me. I insist!",
+        "fr": "Ça se fête. Les chocolats chauds sont pour moi. J'insiste !"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Thanks, Jess. And Priya, I'm rooting for you.",
+        "fr": "Merci, Jess. Et Priya, je suis derrière toi."
+      },
+      {
+        "speaker": "Priya",
+        "en": "Thanks, {name}. And don't be so hard on yourself. You'll be fine.",
+        "fr": "Merci, {name}. Et ne sois pas si {dur|dure} avec toi-même. Ça va aller."
+      },
+      {
+        "speaker": "{name}",
+        "en": "You're right. I feel better already. What a relief to talk about it!",
+        "fr": "Tu as raison. Je me sens déjà mieux. Quel soulagement d'en parler !"
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm stressed about my exams, and a client wants her website by Friday.",
+      "question_fr": "Pourquoi {name} est-{il|elle} à bout ?",
+      "choices_fr": [
+        "{Il|Elle} a des examens et une cliente pressée.",
+        "{Il|Elle} a perdu son téléphone.",
+        "{Il|Elle} a raté son train."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} is sleeping well this week.",
+      "statement_fr": "{name} dort bien cette semaine.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I got the internship in Boston!",
+      "question_fr": "Quelle est la bonne nouvelle ?",
+      "choices_fr": [
+        "Jess a réussi son examen.",
+        "Priya a obtenu un stage à Boston.",
+        "{name} a trouvé un nouveau client."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya is happy, but she's also a bit scared.",
+      "statement_fr": "Priya est contente, mais elle a aussi un peu peur.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "This calls for a celebration.",
+      "question_fr": "Que propose Jess ?",
+      "choices_fr": [
+        "De réviser toute la nuit.",
+        "D'appeler un taxi.",
+        "De fêter la nouvelle avec un chocolat chaud."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} feels better at the end.",
+      "statement_fr": "{name} se sent mieux à la fin.",
+      "answer": true
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess thinks {name} looks tired.",
+      "statement_fr": "Jess trouve que {name} a l'air {fatigué|fatiguée}.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "A client wants her website by Monday.",
+      "statement_fr": "Une cliente veut son site pour lundi.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} wants to talk about it right away.",
+      "statement_fr": "{name} veut en parler tout de suite.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya got an internship in Boston.",
+      "statement_fr": "Priya a obtenu un stage à Boston.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess is jealous of Priya.",
+      "statement_fr": "Jess est jalouse de Priya.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} says Priya doesn't deserve the internship.",
+      "statement_fr": "{name} dit que Priya ne mérite pas le stage.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya is a bit scared of the change.",
+      "statement_fr": "Priya a un peu peur du changement.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Priya pays for the hot chocolates.",
+      "statement_fr": "C'est Priya qui paie les chocolats chauds.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Don't be so hard on yourself.",
+      "question_fr": "Que dit Priya à {name} ?",
+      "choices_fr": [
+        "Ne sois pas en retard demain.",
+        "Ne sois pas si {dur|dure} avec toi-même.",
+        "Ne travaille pas trop tard."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What a relief to talk about it!",
+      "question_fr": "Comment se sent {name} à la fin ?",
+      "choices_fr": [
+        "En colère",
+        "{Ennuyé|Ennuyée}",
+        "{Soulagé|Soulagée}"
+      ],
+      "answer": 2
+    }
+  ],
+  "chunks": [
+    {
+      "en": "I'm stressed about my exams.",
+      "fr": "Je suis {stressé|stressée} par mes examens.",
+      "note_fr": "Stressed est un adjectif : I'm stressed. On ne dit pas « I have stress ». About introduit la cause."
+    },
+    {
+      "en": "That sucks.",
+      "fr": "Ça craint.",
+      "note_fr": "Très courant et familier. Entre amis, c'est normal. Avec un prof ou un client, évite."
+    },
+    {
+      "en": "I'm so happy for you!",
+      "fr": "Je suis trop {content|contente} pour toi !",
+      "note_fr": "Happy for + une personne : tu te réjouis de sa chance. Pour ta propre joie, dis happy about ou happy with."
+    },
+    {
+      "en": "Do you want to talk about it?",
+      "fr": "Tu veux en parler ?",
+      "note_fr": "Une façon douce d'offrir ton écoute. On répond Yes, please ou Maybe later."
+    },
+    {
+      "en": "I'm sorry to hear that.",
+      "fr": "Je suis {désolé|désolée} de l'apprendre.",
+      "note_fr": "Plus doux que That sucks. Tu peux l'utiliser avec tout le monde."
+    },
+    {
+      "en": "I'm kind of overwhelmed right now.",
+      "fr": "Je suis un peu {dépassé|dépassée} en ce moment.",
+      "note_fr": "Overwhelmed veut dire « submergé, dépassé ». Kind of adoucit la phrase."
+    },
+    {
+      "en": "I'm rooting for you.",
+      "fr": "Je suis derrière toi.",
+      "note_fr": "Root for quelqu'un : l'encourager comme un fan encourage son équipe. Parfait avant un examen ou un entretien."
+    },
+    {
+      "en": "Don't be so hard on yourself.",
+      "fr": "Ne sois pas si dur avec toi-même.",
+      "note_fr": "Hard on yourself : tu te critiques trop. Une phrase très gentille pour un ami qui doute."
+    },
+    {
+      "en": "What a relief!",
+      "fr": "Quel soulagement !",
+      "note_fr": "Relief, c'est le soulagement après un stress ou une peur. Tu peux aussi dire That's such a relief!"
+    },
+    {
+      "en": "I'm on cloud nine.",
+      "fr": "Je suis aux anges.",
+      "note_fr": "C'est l'équivalent de « être au septième ciel ». Ne la traduis pas mot à mot."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "I'm stressed about my exams.",
+      "text_fr": "Je suis {stressé|stressée} par mes examens."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "That sucks.",
+      "choices_fr": [
+        "C'est super.",
+        "Ça m'est égal.",
+        "Ça craint."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu es {stressé|stressée} par tes examens.",
+      "accepted_en": [
+        "I'm stressed about my exams.",
+        "I'm really stressed about my exams.",
+        "I'm so stressed about my exams.",
+        "I'm stressed about the exams."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis trop {content|contente} pour toi !",
+      "choices_en": [
+        "I'm so happy to you!",
+        "I'm so happy for you!",
+        "I'm so happy of you!"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Do you want to talk about it?",
+      "text_fr": "Tu veux en parler ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm sorry to hear that.",
+      "choices_fr": [
+        "Je suis {content|contente} de te voir.",
+        "Je suis {désolé|désolée} du retard.",
+        "Je suis {désolé|désolée} de l'apprendre."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Une amie a l'air triste. Propose-lui d'en parler.",
+      "accepted_en": [
+        "Do you want to talk about it?",
+        "Wanna talk about it?",
+        "Do you want to talk?",
+        "Want to talk about it?"
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "That sucks.",
+          "fr": "Ça craint."
+        },
+        {
+          "en": "What a relief!",
+          "fr": "Quel soulagement !"
+        },
+        {
+          "en": "I'm on cloud nine.",
+          "fr": "Je suis aux anges."
+        },
+        {
+          "en": "I'm sorry to hear that.",
+          "fr": "Je suis {désolé|désolée} de l'apprendre."
+        }
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm kind of overwhelmed right now.",
+      "question_fr": "Que veut dire cette personne ?",
+      "choices_fr": [
+        "Elle a trop de choses à gérer.",
+        "Elle est très en colère.",
+        "Elle s'ennuie."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "I'm rooting for you.",
+      "text_fr": "Je suis derrière toi."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis à Priya que tu es derrière elle.",
+      "accepted_en": [
+        "I'm rooting for you.",
+        "I'm rooting for you, Priya.",
+        "I'm rooting for you!",
+        "We're all rooting for you."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ne sois pas si dur avec toi-même.",
+      "choices_en": [
+        "Don't be so hard on yourself.",
+        "Don't be so hard with you.",
+        "Don't be hard of yourself."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Don't be so hard on yourself.",
+      "text_fr": "Ne sois pas si dur avec toi-même."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm on cloud nine.",
+      "choices_fr": [
+        "Je suis dans la lune.",
+        "Je suis aux anges.",
+        "Je suis en retard."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu es aux anges.",
+      "accepted_en": [
+        "I'm on cloud nine.",
+        "I'm on cloud nine!",
+        "I'm over the moon.",
+        "I'm so happy!"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Quel soulagement !",
+      "choices_en": [
+        "What a relax!",
+        "What a relieve!",
+        "What a relief!"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "overwhelmed",
+          "fr": "dépassé"
+        },
+        {
+          "en": "relieved",
+          "fr": "soulagé"
+        },
+        {
+          "en": "disappointed",
+          "fr": "déçu"
+        },
+        {
+          "en": "proud",
+          "fr": "fier"
+        }
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "You'll be fine.",
+      "choices_fr": [
+        "Ça va aller.",
+        "Tu seras en retard.",
+        "Tu as fini."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Un ami te dit qu'il a raté son examen. Tu es {désolé|désolée} pour lui.",
+      "accepted_en": [
+        "I'm sorry to hear that.",
+        "That sucks.",
+        "Oh no, I'm sorry to hear that.",
+        "That's too bad. I'm sorry."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis un peu {dépassé|dépassée} en ce moment.",
+      "choices_en": [
+        "I'm kind of overweight right now.",
+        "I'm kind of overcome right now.",
+        "I'm kind of overwhelmed right now."
+      ],
+      "answer": 2
+    }
+  ],
+  "pattern": {
+    "title_fr": "Dire ce que tu ressens : I'm + émotion + préposition",
+    "explain_fr": "Pour dire comment tu te sens, utilise I'm + un adjectif (stressed, proud, happy), puis la petite préposition qui va avec : stressed about, proud of, happy for, disappointed with. L'adjectif en -ed décrit la personne qui ressent (I'm bored), celui en -ing décrit la chose qui provoque l'émotion (the class is boring).",
+    "examples": [
+      {
+        "en": "I'm stressed about my exams.",
+        "fr": "Je suis {stressé|stressée} par mes examens."
+      },
+      {
+        "en": "I'm so proud of you.",
+        "fr": "Je suis tellement {fier|fière} de toi."
+      },
+      {
+        "en": "She's really happy for her friend.",
+        "fr": "Elle est vraiment contente pour son amie."
+      },
+      {
+        "en": "He's scared of speaking in public.",
+        "fr": "Il a peur de parler en public."
+      },
+      {
+        "en": "We're worried about the deadline.",
+        "fr": "On s'inquiète pour la date limite."
+      },
+      {
+        "en": "I'm disappointed with my grade.",
+        "fr": "Je suis {déçu|déçue} de ma note."
+      },
+      {
+        "en": "I'm bored in class.",
+        "fr": "Je m'ennuie en cours."
+      },
+      {
+        "en": "This class is so boring.",
+        "fr": "Ce cours est tellement ennuyeux."
+      },
+      {
+        "en": "I'm tired of waiting.",
+        "fr": "J'en ai marre d'attendre."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Je suis {stressé|stressée} par mes examens.",
+      "answer_en": "I'm stressed about my exams."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I'm so proud of you.",
+      "gap": "of",
+      "choices_en": [
+        "of",
+        "for",
+        "about"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je suis {content|contente} pour toi.",
+      "accepted_en": [
+        "I'm happy for you.",
+        "I am happy for you.",
+        "I'm so happy for you.",
+        "I'm really happy for you."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Elle a peur des araignées.",
+      "choices_en": [
+        "She has fear of spiders.",
+        "She's scared from spiders.",
+        "She's scared of spiders."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm stressed for my exams.",
+      "choices_en": [
+        "I'm stressed about my exams.",
+        "I'm stressed of my exams.",
+        "I'm stressed on my exams."
+      ],
+      "answer": 0,
+      "explain_fr": "Stressed va avec about : stressed about my exams."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Nous sommes inquiets pour la date limite.",
+      "answer_en": "We're worried about the deadline."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "She's disappointed with her grade.",
+      "gap": "with",
+      "choices_en": [
+        "with",
+        "to",
+        "on"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'en ai marre d'attendre.",
+      "accepted_en": [
+        "I'm tired of waiting.",
+        "I'm so tired of waiting.",
+        "I'm sick of waiting.",
+        "I'm fed up with waiting."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis {fier|fière} de toi.",
+      "choices_en": [
+        "I'm proud for you.",
+        "I'm proud of you.",
+        "I'm proud about you."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm so happy to you!",
+      "choices_en": [
+        "I'm so happy for you!",
+        "I'm so happy at you!",
+        "I'm so happy of you!"
+      ],
+      "answer": 0,
+      "explain_fr": "Pour te réjouir de la chance de quelqu'un, dis happy for : I'm happy for you."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Il est déçu de sa note.",
+      "answer_en": "He's disappointed with his grade."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "We're so excited about the trip.",
+      "gap": "excited",
+      "choices_en": [
+        "excited",
+        "exciting",
+        "excite"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu as peur de parler en public.",
+      "accepted_en": [
+        "I'm scared of public speaking.",
+        "I'm afraid of public speaking.",
+        "I'm scared of speaking in public.",
+        "I'm afraid of speaking in public."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je m'ennuie en cours.",
+      "choices_en": [
+        "I'm boring in class.",
+        "I'm bored in class.",
+        "I bore in class."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I feel me tired today.",
+      "choices_en": [
+        "I feel myself tired today.",
+        "I feel tired today.",
+        "I'm feeling me tired today."
+      ],
+      "answer": 1,
+      "explain_fr": "Feel + adjectif suffit. Pas de me ni de myself : I feel tired."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Je suis un peu {jaloux|jalouse} de ses notes.",
+      "answer_en": "I'm a bit jealous of her grades."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I'm curious about her plans.",
+      "gap": "about",
+      "choices_en": [
+        "about",
+        "for",
+        "to"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que tu es {content|contente} de ta note.",
+      "accepted_en": [
+        "I'm happy with my grade.",
+        "I'm pleased with my grade.",
+        "I'm happy about my grade.",
+        "I'm really happy with my grade."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Elle est contente de son nouveau travail.",
+      "choices_en": [
+        "She's happy by her new job.",
+        "She's happy with her new job.",
+        "She's happy from her new job."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "This class is so bored.",
+      "choices_en": [
+        "This class is so boring.",
+        "This class is so bore.",
+        "This class is so boredom."
+      ],
+      "answer": 0,
+      "explain_fr": "Boring décrit la chose qui ennuie. Bored décrit la personne qui s'ennuie."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que ce film est ennuyeux.",
+      "accepted_en": [
+        "This movie is boring.",
+        "This film is boring.",
+        "That movie is so boring.",
+        "The movie is really boring."
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Elle est vraiment contente pour son amie.",
+      "answer_en": "She's really happy for her friend."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "He's jealous of her success.",
+      "gap": "jealous",
+      "choices_en": [
+        "jealous",
+        "jealousy",
+        "jealously"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis {inquiet|inquiète} pour ma sœur.",
+      "choices_en": [
+        "I'm worrying of my sister.",
+        "I'm worried to my sister.",
+        "I'm worried about my sister."
+      ],
+      "answer": 2
+    }
+  ],
+  "sound": {
+    "contrast_id": "intonation",
+    "tip_fr": "Ta voix dit ce que tu ressens avant même les mots. Une question oui ou non monte à la fin (Are you okay?). Une question en what descend (What's wrong?). Pour une bonne nouvelle, monte haut sur le mot qui compte : I'm SO happy for you! Une voix plate donne l'impression que tu t'en fiches.",
+    "words": [
+      "really",
+      "okay",
+      "wrong",
+      "congrats",
+      "seriously",
+      "sorry",
+      "awesome"
+    ],
+    "sentences": [
+      "Are you okay?",
+      "What's wrong?",
+      "Really? That's amazing!",
+      "I'm so happy for you!",
+      "That sucks. Do you want to talk about it?"
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "What's the matter?",
+      "natural": "Whatsa matter?",
+      "tip_fr": "What's the se colle en « whatsa »."
+    },
+    {
+      "careful": "I don't know what to do.",
+      "natural": "I dunno what to do.",
+      "tip_fr": "I don't know se réduit en « I dunno »."
+    },
+    {
+      "careful": "Do you want to talk about it?",
+      "natural": "Wanna talk about it?",
+      "tip_fr": "Do you want to devient « wanna »."
+    },
+    {
+      "careful": "You've got to relax.",
+      "natural": "Ya gotta relax.",
+      "tip_fr": "You've got to se dit « ya gotta »."
+    },
+    {
+      "careful": "I'm kind of tired.",
+      "natural": "I'm kinda tired.",
+      "tip_fr": "Kind of se dit « kinda » : ça adoucit la phrase."
+    },
+    {
+      "careful": "Let me know how it goes.",
+      "natural": "Lemme know how it goes.",
+      "tip_fr": "Let me se colle en « lemme »."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Un ami te dit : « I failed my driving test. » Tu es {désolé|désolée} pour lui.",
+      "accepted_en": [
+        "I'm sorry to hear that.",
+        "That sucks.",
+        "Oh no, I'm sorry to hear that.",
+        "Oh no, that sucks. I'm sorry."
+      ]
+    },
+    {
+      "prompt_fr": "Priya t'annonce qu'elle a eu son stage. Dis que tu es {content|contente} pour elle.",
+      "accepted_en": [
+        "I'm so happy for you!",
+        "I'm really happy for you!",
+        "I'm happy for you!",
+        "Congrats! I'm so happy for you!"
+      ]
+    },
+    {
+      "prompt_fr": "Une amie a l'air triste. Propose-lui d'en parler.",
+      "accepted_en": [
+        "Do you want to talk about it?",
+        "Wanna talk about it?",
+        "Are you okay? Do you want to talk about it?",
+        "Do you want to talk?"
+      ]
+    },
+    {
+      "prompt_fr": "Un camarade te demande comment tu vas avant l'examen. Tu es {stressé|stressée}.",
+      "accepted_en": [
+        "I'm stressed about the exam.",
+        "I'm really stressed about the exam.",
+        "I'm kind of stressed about my exam.",
+        "I'm stressed. I have an exam tomorrow."
+      ]
+    },
+    {
+      "prompt_fr": "Tu viens d'apprendre que tu as réussi ton examen. Dis ton soulagement.",
+      "accepted_en": [
+        "What a relief!",
+        "That's such a relief!",
+        "What a relief! That's a weight off my shoulders.",
+        "I'm so relieved!"
+      ]
+    },
+    {
+      "prompt_fr": "Ton amie dit qu'elle est nulle après un mauvais examen. Dis-lui de ne pas être si dure avec elle-même.",
+      "accepted_en": [
+        "Don't be so hard on yourself.",
+        "Don't be too hard on yourself.",
+        "Come on, don't be so hard on yourself.",
+        "Hey, don't be so hard on yourself."
+      ]
+    },
+    {
+      "prompt_fr": "Un ami passe un entretien demain. Encourage-le.",
+      "accepted_en": [
+        "Good luck! I'm rooting for you.",
+        "I'm rooting for you!",
+        "Good luck tomorrow!",
+        "You'll be fine. I'm rooting for you."
+      ]
+    },
+    {
+      "prompt_fr": "Tu viens de recevoir une superbe nouvelle. Dis que tu es aux anges.",
+      "accepted_en": [
+        "I'm on cloud nine!",
+        "I'm on cloud nine.",
+        "I'm over the moon!",
+        "I'm so happy!"
+      ]
+    },
+    {
+      "prompt_fr": "Tu as trop de choses à faire. Dis que tu es un peu {dépassé|dépassée}.",
+      "accepted_en": [
+        "I'm kind of overwhelmed right now.",
+        "I'm a bit overwhelmed.",
+        "I feel overwhelmed.",
+        "I'm really overwhelmed right now."
+      ]
+    },
+    {
+      "prompt_fr": "Ton ami dit qu'il s'ennuie en cours. Dis que toi aussi.",
+      "accepted_en": [
+        "I'm bored too.",
+        "Me too, I'm so bored.",
+        "Same, I'm bored.",
+        "I'm so bored too."
+      ]
+    },
+    {
+      "prompt_fr": "Une amie t'annonce qu'elle part vivre en Californie. Réagis avec étonnement.",
+      "accepted_en": [
+        "No way!",
+        "Really?",
+        "Seriously?",
+        "No way! That's amazing!"
+      ]
+    },
+    {
+      "prompt_fr": "Tu proposes de payer les chocolats chauds pour fêter ça. Insiste un peu.",
+      "accepted_en": [
+        "It's on me. I insist!",
+        "I insist. It's on me.",
+        "My treat. I insist!",
+        "Let me pay. I insist!"
+      ]
+    }
+  ],
+  "dictation": [
+    "I'm stressed about my exams, and I can hardly sleep.",
+    "That sucks. Do you want to talk about it?",
+    "I'm so happy for you, and I'm very proud of you.",
+    "She jumped for joy when she heard the news.",
+    "Getting that internship is a real achievement.",
+    "My website crashed during the demo, and I almost panicked.",
+    "Mac and cheese is my comfort food after a long day.",
+    "We had an argument, but we found a compromise.",
+    "Don't let one bad grade hurt your self-confidence.",
+    "A walk by the lake can lift your mood.",
+    "Real happiness comes from small things, like a good coffee.",
+    "Everyone wants some recognition for their hard work."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "jess",
+      "text_en": "Hi {name}, it's Jess. I failed my chemistry quiz this morning, and I feel awful. I studied for hours, so I certainly didn't expect that! I'm trying to stay positive, but I keep having negative thoughts. I'm curious: what do you do on days like this? Call me back, okay?",
+      "text_fr": "Salut {name}, c'est Jess. J'ai raté mon contrôle de chimie ce matin et je me sens nulle. J'ai révisé pendant des heures, alors je ne m'y attendais vraiment pas ! J'essaie de rester positive, mais j'ai sans cesse des pensées négatives. Je suis curieuse : qu'est-ce que tu fais les jours comme ça ? Rappelle-moi, d'accord ?",
+      "expected_keywords": [
+        "sorry",
+        "walk",
+        "talk",
+        "friends",
+        "music",
+        "relax",
+        "sleep",
+        "feel"
+      ]
+    },
+    {
+      "persona_id": "priya",
+      "text_en": "Hey {name}, it's Priya! I'm on the train to Boston, and I'm literally shaking. I'm excited, but I'm also nervous about meeting everyone on Monday. I have butterflies in my stomach! I can't hide my excitement, or my fear. Do you have any advice for a first day?",
+      "text_fr": "Salut {name}, c'est Priya ! Je suis dans le train pour Boston et je tremble littéralement. J'ai hâte, mais je suis aussi nerveuse à l'idée de rencontrer tout le monde lundi. J'ai des papillons dans le ventre ! Je n'arrive à cacher ni mon excitation ni ma peur. Tu as un conseil pour un premier jour ?",
+      "expected_keywords": [
+        "luck",
+        "fine",
+        "yourself",
+        "relax",
+        "smile",
+        "worry",
+        "nervous",
+        "questions"
+      ]
+    },
+    {
+      "persona_id": "mike",
+      "text_en": "Hi {name}, it's Coach Mike. You seemed a little down at practice yesterday. I'm aware you have a lot going on, but it's healthy to talk about it. Don't suffer in silence. Constant stress is no fun, so take it easy and relax this weekend. Be honest with me: how are you feeling? Call me back.",
+      "text_fr": "Salut {name}, c'est Coach Mike. Tu avais l'air un peu {abattu|abattue} à l'entraînement hier. Je sais que tu as beaucoup de choses en cours, mais c'est sain d'en parler. Ne souffre pas en silence. Le stress permanent n'a rien d'amusant, alors vas-y doucement et détends-toi ce week-end. Sois honnête avec moi : comment tu te sens ? Rappelle-moi.",
+      "expected_keywords": [
+        "stressed",
+        "tired",
+        "feel",
+        "better",
+        "exams",
+        "okay",
+        "fine",
+        "overwhelmed"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "message",
+    "text_en": "Hi Sami! It's been a crazy week. On Monday, I was really stressed about my exams, and I could hardly sleep. On Tuesday, a client sent me a long list of changes, and I felt completely overwhelmed. I almost cried in the library! Then Jess listened to me for an hour. She made me laugh, and there was no criticism, only support. Honestly, it was a huge relief. On Wednesday, my friend Priya got an internship in Boston. I'm so proud of her! She's on cloud nine, but she's also a little scared, so we went out to celebrate. Today, I feel much lighter. I finished my last exam, and the client loves the new design. I could jump for joy! I'm somewhat tired, but I'm happy. And you? Are you still bored at work? Tell me everything! {name}",
+    "text_fr": "Salut Sami ! La semaine a été dingue. Lundi, j'étais vraiment {stressé|stressée} par mes examens et j'arrivais à peine à dormir. Mardi, un client m'a envoyé une longue liste de modifications et je me suis {senti|sentie} complètement {dépassé|dépassée}. J'ai failli pleurer à la bibliothèque ! Ensuite, Jess m'a {écouté|écoutée} pendant une heure. Elle m'a fait rire, et il n'y avait aucune critique, seulement du soutien. Franchement, ça m'a fait un bien fou. Mercredi, mon amie Priya a décroché un stage à Boston. Je suis tellement {fier|fière} d'elle ! Elle est aux anges, mais elle a aussi un peu peur, alors on est {sortis|sorties} fêter ça. Aujourd'hui, je me sens beaucoup plus {léger|légère}. J'ai fini mon dernier examen, et le client adore le nouveau design. J'en sauterais de joie ! Je suis un peu {fatigué|fatiguée}, mais je suis {content|contente}. Et toi ? Tu t'ennuies toujours au travail ? Raconte-moi tout ! {name}",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Pourquoi {name} dort-{il|elle} mal lundi ?",
+        "choices_en": [
+          "{He|She} is sick.",
+          "{He|She} is stressed about {his|her} exams.",
+          "{He|She} is at a party."
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "A client sent {name} a long list of changes.",
+        "statement_fr": "Un client a envoyé à {name} une longue liste de modifications.",
+        "answer": true
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "She made me laugh, and there was no criticism, only support.",
+        "question_fr": "Comment Jess a-t-elle aidé {name} ?",
+        "choices_fr": [
+          "Elle l'a {écouté|écoutée} et fait rire sans {le|la} critiquer.",
+          "Elle a fait ses devoirs à sa place.",
+          "Elle lui a conseillé d'arrêter ses études."
+        ],
+        "answer": 0
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Priya isn't happy about her internship.",
+        "statement_fr": "Priya n'est pas contente de son stage.",
+        "answer": false
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Comment {name} se sent-{il|elle} aujourd'hui ?",
+        "choices_en": [
+          "Angry and alone",
+          "Bored and sleepy",
+          "Much lighter and happy"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The client doesn't like the new design.",
+        "statement_fr": "Le client n'aime pas le nouveau design.",
+        "answer": false
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Dis : j'étais très {stressé|stressée} par mes examens.",
+        "accepted_en": [
+          "I was really stressed about my exams.",
+          "I was very stressed about my exams.",
+          "I was so stressed about my exams.",
+          "I was stressed about my exams."
+        ]
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "I'm so proud of her!",
+        "text_fr": "Je suis tellement {fier|fière} d'elle !"
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "jess",
+    "scenario_en": "You are Jess, a funny and caring student in New York and one of {name}'s closest friends. It is a cold November evening and you meet {name} at a café near campus. {He|She} looks exhausted because of {his|her} exams and a client project. Ask what is going on, listen, and react like a good friend: say that sucks, ask if {he|she} wants to talk about it, and tell {him|her} not to be so hard on {himself|herself}. Then share your own good news: you got an A on a group presentation. Let {name} react. Speak naturally, with sentences short enough for a learner.",
+    "tutor_goal_en": "Help {name} talk about {his|her} feelings in English: say how {he|she} feels and why (stressed about..., overwhelmed), react to bad news and to good news (I'm sorry to hear that, I'm so happy for you!), and comfort a friend. Correct {him|her} gently, one thing at a time, and notice when {he|she} uses the right preposition.",
+    "learner_goal_fr": "Tu dis à Jess comment tu te sens et pourquoi, tu acceptes qu'elle t'écoute, puis tu réagis à sa bonne nouvelle et tu proposes de fêter ça.",
+    "success_criteria": [
+      "{name} said how {he|she} feels and why, for example stressed about {his|her} exams",
+      "{name} accepted Jess's offer to talk or said that talking helped",
+      "{name} reacted to Jess's good news with a phrase like I'm so happy for you",
+      "{name} used an adjective with the right preposition (stressed about, proud of, happy for)"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hey {name}! You look exhausted. What's going on?",
+        "tutor_fr": "Salut {name} ! Tu as l'air {épuisé|épuisée}. Qu'est-ce qui se passe ?",
+        "learner_en": "I'm stressed about my exams, and I can hardly sleep.",
+        "learner_fr": "Je suis {stressé|stressée} par mes examens, et j'arrive à peine à dormir.",
+        "accepted_en": [
+          "I'm stressed about my exams, and I can hardly sleep.",
+          "I'm stressed about my exams.",
+          "I'm really stressed about my exams.",
+          "I'm so stressed about the exams. I can hardly sleep.",
+          "I can hardly sleep. I'm stressed about my exams."
+        ]
+      },
+      {
+        "tutor_en": "That sucks. Is it only the exams?",
+        "tutor_fr": "Ça craint. C'est seulement les examens ?",
+        "learner_en": "No, I'm also overwhelmed by a client project.",
+        "learner_fr": "Non, je suis aussi {dépassé|dépassée} par un projet client.",
+        "accepted_en": [
+          "No, I'm also overwhelmed by a client project.",
+          "No, I'm also overwhelmed with a client project.",
+          "No, I also have a client project. I'm overwhelmed.",
+          "No. I'm overwhelmed by my client project.",
+          "No, I'm kind of overwhelmed by a client project."
+        ]
+      },
+      {
+        "tutor_en": "Wow, that's a lot. Do you want to talk about it?",
+        "tutor_fr": "Ouah, ça fait beaucoup. Tu veux en parler ?",
+        "learner_en": "Yes, please. I'm scared I'll fail.",
+        "learner_fr": "Oui, volontiers. J'ai peur de rater.",
+        "accepted_en": [
+          "Yes, please. I'm scared I'll fail.",
+          "Yes, please. I'm afraid I'll fail.",
+          "Yes, thanks. I'm scared of failing.",
+          "Yes. I'm scared I'll fail my exams.",
+          "Yes, please. I'm worried I'll fail."
+        ]
+      },
+      {
+        "tutor_en": "You won't fail. I'm fairly sure you work harder than anyone I know. Don't be so hard on yourself.",
+        "tutor_fr": "Tu ne vas pas rater. Je suis presque sûre que tu travailles plus dur que tout le monde. Ne sois pas si {dur|dure} avec toi-même.",
+        "learner_en": "Thanks, Jess. That helps a lot.",
+        "learner_fr": "Merci, Jess. Ça m'aide beaucoup.",
+        "accepted_en": [
+          "Thanks, Jess. That helps a lot.",
+          "Thanks, Jess. That helps.",
+          "Thank you. I feel better already.",
+          "Thanks. That means a lot.",
+          "Thanks, Jess. I feel better."
+        ]
+      },
+      {
+        "tutor_en": "Anytime! Oh, guess what? I got an A on my group presentation!",
+        "tutor_fr": "Quand tu veux ! Oh, devine quoi ? J'ai eu un A à mon exposé de groupe !",
+        "learner_en": "No way! I'm so happy for you!",
+        "learner_fr": "Pas possible ! Je suis trop {content|contente} pour toi !",
+        "accepted_en": [
+          "No way! I'm so happy for you!",
+          "I'm so happy for you!",
+          "Really? I'm so happy for you!",
+          "Congrats! I'm so happy for you!",
+          "That's awesome! I'm really happy for you!"
+        ]
+      },
+      {
+        "tutor_en": "Thanks! I was so nervous, but it went great. I'm on cloud nine!",
+        "tutor_fr": "Merci ! J'étais super nerveuse, mais ça s'est très bien passé. Je suis aux anges !",
+        "learner_en": "You deserve it. Let's celebrate. I'll buy you a hot chocolate.",
+        "learner_fr": "Tu le mérites. Fêtons ça. Je t'offre un chocolat chaud.",
+        "accepted_en": [
+          "You deserve it. Let's celebrate. I'll buy you a hot chocolate.",
+          "You deserve it. Let's celebrate!",
+          "You deserve it! I'll buy you a hot chocolate.",
+          "Let's celebrate! It's my treat.",
+          "You totally deserve it. Hot chocolate is on me."
+        ]
+      },
+      {
+        "tutor_en": "Deal! But I'm paying next time. Now be honest: are you feeling better?",
+        "tutor_fr": "Marché conclu ! Mais c'est moi qui paie la prochaine fois. Maintenant, sois honnête : tu te sens mieux ?",
+        "learner_en": "Yes, much better. What a relief to talk about it!",
+        "learner_fr": "Oui, beaucoup mieux. Quel soulagement d'en parler !",
+        "accepted_en": [
+          "Yes, much better. What a relief to talk about it!",
+          "Yes, much better. What a relief!",
+          "Yes, I feel much better. Thanks!",
+          "Yes. It's a relief to talk about it.",
+          "Yes, I feel better already."
+        ]
+      },
+      {
+        "tutor_en": "Good. Good luck on Monday! I'm rooting for you. Text me after your first exam!",
+        "tutor_fr": "Super. Bonne chance lundi ! Je suis derrière toi. Envoie-moi un message après ton premier examen !",
+        "learner_en": "I will. Thanks for listening, Jess.",
+        "learner_fr": "Promis. Merci de m'avoir {écouté|écoutée}, Jess.",
+        "accepted_en": [
+          "I will. Thanks for listening, Jess.",
+          "I will. Thanks, Jess!",
+          "Thanks for listening. I will!",
+          "I will. Thanks for everything, Jess.",
+          "Promise. Thanks for listening."
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hey {name}! You look exhausted. What's going on?",
+        "tutor_fr": "Salut {name} ! Tu as l'air {épuisé|épuisée}. Qu'est-ce qui se passe ?",
+        "hint_fr": "Dis que tu es {stressé|stressée} par tes examens et que tu dors à peine.",
+        "accepted_en": [
+          "I'm stressed about my exams, and I can hardly sleep.",
+          "I'm stressed about my exams.",
+          "I'm really stressed about my exams.",
+          "I'm so stressed about the exams. I can hardly sleep.",
+          "I can hardly sleep. I'm stressed about my exams."
+        ]
+      },
+      {
+        "tutor_en": "That sucks. Is it only the exams?",
+        "tutor_fr": "Ça craint. C'est seulement les examens ?",
+        "hint_fr": "Dis que tu es aussi {dépassé|dépassée} par un projet client.",
+        "accepted_en": [
+          "No, I'm also overwhelmed by a client project.",
+          "No, I'm also overwhelmed with a client project.",
+          "No, I also have a client project. I'm overwhelmed.",
+          "No. I'm overwhelmed by my client project.",
+          "No, I'm kind of overwhelmed by a client project."
+        ]
+      },
+      {
+        "tutor_en": "Wow, that's a lot. Do you want to talk about it?",
+        "tutor_fr": "Ouah, ça fait beaucoup. Tu veux en parler ?",
+        "hint_fr": "Dis oui, et que tu as peur de rater.",
+        "accepted_en": [
+          "Yes, please. I'm scared I'll fail.",
+          "Yes, please. I'm afraid I'll fail.",
+          "Yes, thanks. I'm scared of failing.",
+          "Yes. I'm scared I'll fail my exams.",
+          "Yes, please. I'm worried I'll fail."
+        ]
+      },
+      {
+        "tutor_en": "You won't fail. I'm fairly sure you work harder than anyone I know. Don't be so hard on yourself.",
+        "tutor_fr": "Tu ne vas pas rater. Je suis presque sûre que tu travailles plus dur que tout le monde. Ne sois pas si {dur|dure} avec toi-même.",
+        "hint_fr": "Remercie Jess : ça t'aide.",
+        "accepted_en": [
+          "Thanks, Jess. That helps a lot.",
+          "Thanks, Jess. That helps.",
+          "Thank you. I feel better already.",
+          "Thanks. That means a lot.",
+          "Thanks, Jess. I feel better."
+        ]
+      },
+      {
+        "tutor_en": "Anytime! Oh, guess what? I got an A on my group presentation!",
+        "tutor_fr": "Quand tu veux ! Oh, devine quoi ? J'ai eu un A à mon exposé de groupe !",
+        "hint_fr": "Réagis à sa bonne nouvelle : tu es {content|contente} pour elle.",
+        "accepted_en": [
+          "No way! I'm so happy for you!",
+          "I'm so happy for you!",
+          "Really? I'm so happy for you!",
+          "Congrats! I'm so happy for you!",
+          "That's awesome! I'm really happy for you!"
+        ]
+      },
+      {
+        "tutor_en": "Thanks! I was so nervous, but it went great. I'm on cloud nine!",
+        "tutor_fr": "Merci ! J'étais super nerveuse, mais ça s'est très bien passé. Je suis aux anges !",
+        "hint_fr": "Dis qu'elle le mérite et propose de fêter ça avec un chocolat chaud.",
+        "accepted_en": [
+          "You deserve it. Let's celebrate. I'll buy you a hot chocolate.",
+          "You deserve it. Let's celebrate!",
+          "You deserve it! I'll buy you a hot chocolate.",
+          "Let's celebrate! It's my treat.",
+          "You totally deserve it. Hot chocolate is on me."
+        ]
+      },
+      {
+        "tutor_en": "Deal! But I'm paying next time. Now be honest: are you feeling better?",
+        "tutor_fr": "Marché conclu ! Mais c'est moi qui paie la prochaine fois. Maintenant, sois honnête : tu te sens mieux ?",
+        "hint_fr": "Dis que tu te sens mieux : quel soulagement d'en parler.",
+        "accepted_en": [
+          "Yes, much better. What a relief to talk about it!",
+          "Yes, much better. What a relief!",
+          "Yes, I feel much better. Thanks!",
+          "Yes. It's a relief to talk about it.",
+          "Yes, I feel better already."
+        ]
+      },
+      {
+        "tutor_en": "Good. Good luck on Monday! I'm rooting for you. Text me after your first exam!",
+        "tutor_fr": "Super. Bonne chance lundi ! Je suis derrière toi. Envoie-moi un message après ton premier examen !",
+        "hint_fr": "Promets de lui écrire et remercie-la de t'avoir {écouté|écoutée}.",
+        "accepted_en": [
+          "I will. Thanks for listening, Jess.",
+          "I will. Thanks, Jess!",
+          "Thanks for listening. I will!",
+          "I will. Thanks for everything, Jess.",
+          "Promise. Thanks for listening."
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "I'm boring today.",
+      "right": "I'm bored today.",
+      "explain_fr": "Bored décrit ce que tu ressens. Boring décrit ce qui ennuie les autres : I'm boring veut dire « je suis {ennuyeux|ennuyeuse} »."
+    },
+    {
+      "wrong": "I have fear of the exam.",
+      "right": "I'm scared of the exam.",
+      "explain_fr": "En français, on « a peur ». En anglais, on est scared ou afraid : I'm scared of... On utilise be, pas have."
+    },
+    {
+      "wrong": "I'm worried for my exams.",
+      "right": "I'm worried about my exams.",
+      "explain_fr": "Pour la cause d'une inquiétude, on dit about. Worried for existe, mais seulement pour une personne : I'm worried for you."
+    },
+    {
+      "wrong": "I'm so happy to you!",
+      "right": "I'm so happy for you!",
+      "explain_fr": "Pour te réjouir de la chance de quelqu'un, la préposition est for : happy for you."
+    },
+    {
+      "wrong": "I feel me stressed.",
+      "right": "I feel stressed.",
+      "explain_fr": "En français, « je me sens » est réfléchi. En anglais, feel + adjectif suffit, sans me ni myself."
+    },
+    {
+      "wrong": "I'm very sensible.",
+      "right": "I'm very sensitive.",
+      "explain_fr": "Sensible veut dire « raisonnable » en anglais. Pour « sensible, émotif », dis sensitive."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm boring today.",
+      "choices_en": [
+        "I'm bored today.",
+        "I'm bore today.",
+        "I bore today."
+      ],
+      "answer": 0,
+      "explain_fr": "Bored décrit ce que tu ressens. Boring décrit ce qui ennuie."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai peur de l'examen.",
+      "choices_en": [
+        "I have fear of the exam.",
+        "I'm scared of the exam.",
+        "I'm fear of the exam."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "false_friend",
+      "word_en": "sensible",
+      "choices_fr": [
+        "sensible, émotif",
+        "raisonnable, sensé",
+        "sensuel"
+      ],
+      "answer": 1,
+      "explain_fr": "Sensible veut dire « raisonnable ». Pour « sensible », dis sensitive."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm worried for my exams.",
+      "choices_en": [
+        "I'm worried at my exams.",
+        "I'm worried to my exams.",
+        "I'm worried about my exams."
+      ],
+      "answer": 2,
+      "explain_fr": "Pour la cause d'une inquiétude, on dit about."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis tellement {content|contente} pour toi !",
+      "choices_en": [
+        "I'm so happy to you!",
+        "I'm so happy of you!",
+        "I'm so happy for you!"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "false_friend",
+      "word_en": "nervous",
+      "choices_fr": [
+        "énervé, en colère",
+        "anxieux avant quelque chose",
+        "excité par une fête"
+      ],
+      "answer": 1,
+      "explain_fr": "Nervous veut dire « anxieux » avant un examen ou un entretien. Pour « énervé », dis annoyed ou angry."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I feel me stressed.",
+      "choices_en": [
+        "I feel myself stressed.",
+        "I feel stressed.",
+        "I feel stress."
+      ],
+      "answer": 1,
+      "explain_fr": "Feel + adjectif suffit, sans me ni myself."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "deceive",
+      "choices_fr": [
+        "décevoir",
+        "tromper",
+        "décider"
+      ],
+      "answer": 1,
+      "explain_fr": "Deceive veut dire « tromper ». Pour « décevoir », dis disappoint : I'm disappointed."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ce film est ennuyeux.",
+      "choices_en": [
+        "This movie is bored.",
+        "This movie bores.",
+        "This movie is boring."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I have fear of flying.",
+      "choices_en": [
+        "I'm afraid of flying.",
+        "I'm fear of flying.",
+        "I'm feared of flying."
+      ],
+      "answer": 0,
+      "explain_fr": "Avec la peur, on utilise be + afraid ou scared : I'm afraid of flying."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je me sens {fatigué|fatiguée}.",
+      "choices_en": [
+        "I feel me tired.",
+        "I feel tired.",
+        "I'm feeling myself tired."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "He's so proud to his sister.",
+      "choices_en": [
+        "He's so proud at his sister.",
+        "He's so proud for his sister.",
+        "He's so proud of his sister."
+      ],
+      "answer": 2,
+      "explain_fr": "Proud va avec of : proud of his sister."
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte une semaine difficile : ce qui t'a {stressé|stressée}, comment tu t'es {senti|sentie}, qui t'a {aidé|aidée} et comment ça s'est fini.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "I'm stressed about my exams.",
+      "question_fr": "Comment se sent cette personne ?",
+      "choices_fr": [
+        "Contente",
+        "Stressée",
+        "Fâchée"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "That sucks. I'm sorry to hear that.",
+      "question_fr": "Que fait cette personne ?",
+      "choices_fr": [
+        "Elle félicite son ami.",
+        "Elle donne un rendez-vous.",
+        "Elle compatit à une mauvaise nouvelle."
+      ],
+      "answer": 2
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Priya is very happy about her internship.",
+      "statement_fr": "Priya est très contente de son stage.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "{name} feels worse at the end of the conversation.",
+      "statement_fr": "{name} se sent plus mal à la fin de la conversation.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "What a relief!"
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "I'm so happy for you!"
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "I'm worried about my sister.",
+      "gap": "worried",
+      "choices_en": [
+        "worry",
+        "worried",
+        "worrying"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "intonation",
+      "heard": "Really?",
+      "other": "Really."
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis que tu es {stressé|stressée} par tes examens.",
+      "accepted_en": [
+        "I'm stressed about my exams.",
+        "I'm really stressed about my exams.",
+        "I'm so stressed about my exams.",
+        "I'm stressed about the exams."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis à un ami que tu es {content|contente} pour lui.",
+      "accepted_en": [
+        "I'm so happy for you!",
+        "I'm really happy for you!",
+        "I'm happy for you!",
+        "I'm so happy for you."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Do you want to talk about it?",
+      "text_fr": "Tu veux en parler ?"
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Un ami a raté son bus et son premier cours. Réagis.",
+      "accepted_en": [
+        "That sucks.",
+        "I'm sorry to hear that.",
+        "Oh no, that sucks.",
+        "Oh no, I'm sorry."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Ton amie pense qu'elle va tout rater. Rassure-la.",
+      "accepted_en": [
+        "You'll be fine.",
+        "Don't be so hard on yourself.",
+        "I'm rooting for you.",
+        "You'll do great."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "I'm on cloud nine.",
+      "text_fr": "Je suis aux anges."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Un ami t'annonce qu'il a décroché un job. Réagis avec joie.",
+      "accepted_en": [
+        "I'm so happy for you!",
+        "Congrats!",
+        "That's amazing! I'm so happy for you!",
+        "No way! Congrats!"
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "relief",
+          "fr": "soulagement"
+        },
+        {
+          "en": "achievement",
+          "fr": "réussite"
+        },
+        {
+          "en": "celebration",
+          "fr": "fête"
+        },
+        {
+          "en": "luck",
+          "fr": "chance"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je m'ennuie.",
+      "choices_en": [
+        "I'm boring.",
+        "I'm bored.",
+        "I'm bore."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "sensible",
+      "choices_fr": [
+        "sensible, émotif",
+        "raisonnable, sensé",
+        "sensuel"
+      ],
+      "answer": 1,
+      "explain_fr": "Sensible veut dire « raisonnable ». Pour « sensible », dis sensitive."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "déçu",
+      "choices_en": [
+        "disappointed",
+        "deceived",
+        "decided"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "proud",
+          "fr": "fier"
+        },
+        {
+          "en": "jealous",
+          "fr": "jaloux"
+        },
+        {
+          "en": "overwhelmed",
+          "fr": "dépassé"
+        },
+        {
+          "en": "nervous",
+          "fr": "anxieux"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "nervous",
+      "choices_fr": [
+        "énervé, en colère",
+        "anxieux avant quelque chose",
+        "excité par une fête"
+      ],
+      "answer": 1,
+      "explain_fr": "Nervous veut dire « anxieux ». Pour « énervé », dis annoyed ou angry."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Bonne chance !",
+      "choices_en": [
+        "Good chance!",
+        "Good luck!",
+        "Nice fortune!"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Je suis {stressé|stressée} par mes examens.",
+      "answer_en": "I'm stressed about my exams."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Nous sommes très fiers de toi.",
+      "answer_en": "We're so proud of you."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "I'm so happy for you!",
+      "gap": "for",
+      "choices_en": [
+        "to",
+        "for",
+        "at"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm boring today.",
+      "choices_en": [
+        "I'm bore today.",
+        "I'm bored today.",
+        "I bore today."
+      ],
+      "answer": 1,
+      "explain_fr": "Bored décrit ce que tu ressens."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I have fear of the exam.",
+      "choices_en": [
+        "I'm scared of the exam.",
+        "I'm fear of the exam.",
+        "I'm feared of the exam."
+      ],
+      "answer": 0,
+      "explain_fr": "Avec la peur, on utilise be + scared ou afraid."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm worried for my exams.",
+      "choices_en": [
+        "I'm worried at my exams.",
+        "I'm worried to my exams.",
+        "I'm worried about my exams."
+      ],
+      "answer": 2,
+      "explain_fr": "Pour la cause d'une inquiétude, on dit about."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je me sens {fatigué|fatiguée}.",
+      "choices_en": [
+        "I feel me tired.",
+        "I feel tired.",
+        "I'm feeling myself tired."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis {fier|fière} de moi.",
+      "choices_en": [
+        "I'm proud of me.",
+        "I'm proud by myself.",
+        "I'm proud of myself."
+      ],
+      "answer": 2
+    }
+  ],
+  "culture_fr": "Aux États-Unis, « How are you? » est une formule de politesse : on répond Good, thanks! sans raconter sa vie. Entre amis, parler de ses émotions est bien vu, et dire I'm a bit stressed ne choque personne. La plupart des universités américaines ont un service d'écoute pour les étudiants (le counseling), souvent gratuit. À New York, beaucoup de gens parlent aussi du « winter blues », la petite déprime des mois sombres de novembre à février.",
+  "tip_ids": [
+    "tip-boring-bored-12",
+    "tip-excited-exciting-29",
+    "tip-sensible-sensitive-42",
+    "tip-stoked-271"
+  ],
+  "mission_ids": []
+}

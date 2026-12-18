@@ -1,0 +1,1718 @@
+{
+  "number": 13,
+  "level": "A1",
+  "title_fr": "Mon téléphone",
+  "title_en": "My phone",
+  "can_do_fr": "Je sais avoir une carte SIM et le wifi",
+  "vocab": [
+    "phone",
+    "charge",
+    "dead",
+    "text",
+    "screen",
+    "break",
+    "shop",
+    "send",
+    "wall",
+    "look",
+    "idea",
+    "thing",
+    "wrong",
+    "give",
+    "bring",
+    "use",
+    "fix",
+    "cheap",
+    "fast",
+    "message",
+    "call",
+    "buy",
+    "find",
+    "easy",
+    "price",
+    "off",
+    "cell",
+    "data",
+    "network",
+    "link",
+    "hold",
+    "type",
+    "bag",
+    "set",
+    "hope",
+    "quick",
+    "picture",
+    "back",
+    "lose"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      },
+      {
+        "name": "Jess",
+        "persona_id": "jess",
+        "voice": "af_heart"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "{name}",
+        "en": "Jess, my phone is dead!",
+        "fr": "Jess, mon téléphone n'a plus de batterie !"
+      },
+      {
+        "speaker": "Jess",
+        "en": "Oh no! Do you have a charger?",
+        "fr": "Oh non ! Tu as un chargeur ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "No. And I need a SIM card.",
+        "fr": "Non. Et il me faut une carte SIM."
+      },
+      {
+        "speaker": "Jess",
+        "en": "Oliver works at a phone shop. Go ask him.",
+        "fr": "Oliver travaille dans une boutique de téléphones. Va lui demander."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Good idea! Can I charge my phone here first?",
+        "fr": "Bonne idée ! Je peux charger mon téléphone ici d'abord ?"
+      },
+      {
+        "speaker": "Jess",
+        "en": "Sure. Take my charger. It's in my bag.",
+        "fr": "Bien sûr. Prends mon chargeur. Il est dans mon sac."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Thanks! What's the wifi password?",
+        "fr": "Merci ! C'est quoi le mot de passe du wifi ?"
+      },
+      {
+        "speaker": "Jess",
+        "en": "It's on the wall. Look! Then type it.",
+        "fr": "C'est écrit sur le mur. Regarde ! Puis tape-le."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Got it! My phone is charging. Life is good.",
+        "fr": "Compris ! Mon téléphone charge. La vie est belle."
+      },
+      {
+        "speaker": "Jess",
+        "en": "Ha! Now go buy your SIM card, then come back.",
+        "fr": "Ha ! Maintenant, va acheter ta carte SIM, puis reviens."
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "My phone is dead!",
+      "question_fr": "Que dit {name} ?",
+      "choices_fr": [
+        "Mon téléphone est cassé.",
+        "Mon téléphone n'a plus de batterie.",
+        "Mon téléphone est nouveau."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} needs a SIM card.",
+      "statement_fr": "{name} a besoin d'une carte SIM.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Oliver works at a phone shop.",
+      "question_fr": "Où travaille Oliver ?",
+      "choices_fr": [
+        "Dans un café",
+        "Dans une boutique de téléphones",
+        "À l'université"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess has no charger.",
+      "statement_fr": "Jess n'a pas de chargeur.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What's the wifi password?",
+      "question_fr": "Que demande {name} ?",
+      "choices_fr": [
+        "Le wifi est gratuit ?",
+        "Où est le wifi ?",
+        "C'est quoi le mot de passe du wifi ?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's on the wall. Look!",
+      "question_fr": "Où est le mot de passe ?",
+      "choices_fr": [
+        "Sur le mur",
+        "Sur la table",
+        "Sur le téléphone de {name}"
+      ],
+      "answer": 0
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name}'s phone is dead.",
+      "statement_fr": "Le téléphone de {name} n'a plus de batterie.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} has a charger.",
+      "statement_fr": "{name} a un chargeur.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} needs a SIM card.",
+      "statement_fr": "{name} a besoin d'une carte SIM.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Oliver works at a café.",
+      "statement_fr": "Oliver travaille dans un café.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess says: take my charger.",
+      "statement_fr": "Jess dit : prends mon chargeur.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} asks about the wifi password.",
+      "statement_fr": "{name} demande le mot de passe du wifi.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The password is on the table.",
+      "statement_fr": "Le mot de passe est sur la table.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name}'s phone is charging at the end.",
+      "statement_fr": "À la fin, le téléphone de {name} charge.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Go ask him.",
+      "question_fr": "Que dit Jess ?",
+      "choices_fr": [
+        "Appelle-le.",
+        "Va lui demander.",
+        "Attends-le."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Can I charge my phone here first?",
+      "question_fr": "Que veut {name} ?",
+      "choices_fr": [
+        "Charger son téléphone ici",
+        "Acheter un chargeur",
+        "Appeler Oliver"
+      ],
+      "answer": 0
+    }
+  ],
+  "chunks": [
+    {
+      "en": "I need a SIM card.",
+      "fr": "J'ai besoin d'une carte SIM.",
+      "note_fr": "Pour « avoir besoin de », il suffit de need. Pas de of ni de to devant l'objet."
+    },
+    {
+      "en": "What's the wifi password?",
+      "fr": "C'est quoi le mot de passe du wifi ?",
+      "note_fr": "Wifi se dit « ouaï-faï ». Et on met wifi avant password, pas après."
+    },
+    {
+      "en": "My phone is dead.",
+      "fr": "Mon téléphone n'a plus de batterie.",
+      "note_fr": "Dead veut dire « mort ». Pour un téléphone, c'est la batterie à plat."
+    },
+    {
+      "en": "Do you have a charger?",
+      "fr": "Tu as un chargeur ?"
+    },
+    {
+      "en": "Can I charge my phone here?",
+      "fr": "Je peux charger mon téléphone ici ?",
+      "note_fr": "To charge, c'est mettre en charge. Tu peux aussi dire : My phone is charging."
+    },
+    {
+      "en": "Is the wifi free?",
+      "fr": "Le wifi est gratuit ?",
+      "note_fr": "Dans un café, demande-le avant de commander ton latte."
+    },
+    {
+      "en": "How much is it a month?",
+      "fr": "C'est combien par mois ?",
+      "note_fr": "A month veut dire « par mois ». Pratique pour un forfait."
+    },
+    {
+      "en": "Can you text me?",
+      "fr": "Tu peux m'envoyer un texto ?",
+      "note_fr": "Aux États-Unis, to text, c'est envoyer un SMS. Text me suffit."
+    },
+    {
+      "en": "My screen is broken.",
+      "fr": "Mon écran est cassé."
+    },
+    {
+      "en": "I have no signal.",
+      "fr": "Je n'ai pas de réseau.",
+      "note_fr": "Signal veut dire « réseau ». No signal, c'est pas de réseau du tout."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "I need a SIM card.",
+      "text_fr": "J'ai besoin d'une carte SIM."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "My phone is dead.",
+      "choices_fr": [
+        "Mon téléphone est cassé.",
+        "Mon téléphone est nouveau.",
+        "Mon téléphone n'a plus de batterie."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'ai besoin d'une carte SIM.",
+      "accepted_en": [
+        "I need a SIM card.",
+        "I need a SIM card, please.",
+        "I need a SIM."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est quoi le mot de passe du wifi ?",
+      "choices_en": [
+        "Which is the wifi password?",
+        "What's the wifi password?",
+        "How is the wifi password?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "phone",
+          "fr": "téléphone"
+        },
+        {
+          "en": "screen",
+          "fr": "écran"
+        },
+        {
+          "en": "charger",
+          "fr": "chargeur"
+        },
+        {
+          "en": "month",
+          "fr": "mois"
+        }
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "What's the wifi password?",
+      "text_fr": "C'est quoi le mot de passe du wifi ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Is the wifi free?",
+      "choices_fr": [
+        "Le wifi est gratuit ?",
+        "Le wifi est rapide ?",
+        "Le wifi est ici ?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : mon téléphone n'a plus de batterie.",
+      "accepted_en": [
+        "My phone is dead.",
+        "My phone's dead.",
+        "My battery is dead."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu as un chargeur ?",
+      "choices_en": [
+        "Do you have a charge?",
+        "Do you have charging?",
+        "Do you have a charger?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Can I charge my phone here?",
+      "text_fr": "Je peux charger mon téléphone ici ?"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande si tu peux charger ton téléphone ici.",
+      "accepted_en": [
+        "Can I charge my phone here?",
+        "Can I charge my phone here, please?",
+        "Can I charge my phone?"
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "How much is it a month?",
+      "question_fr": "Que demande-t-on ?",
+      "choices_fr": [
+        "Ça coûte combien par jour ?",
+        "Ça coûte combien par mois ?",
+        "Ça dure combien de temps ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande le prix par mois.",
+      "accepted_en": [
+        "How much is it a month?",
+        "How much is it per month?",
+        "How much is it a month, please?",
+        "How much a month?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Mon écran est cassé.",
+      "choices_en": [
+        "My screen is broken.",
+        "My screen is dead.",
+        "My screen is closed."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Can you text me?",
+      "text_fr": "Tu peux m'envoyer un texto ?"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande à Jess de t'envoyer un texto.",
+      "accepted_en": [
+        "Can you text me?",
+        "Can you text me, please?",
+        "Text me, please."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I have no signal.",
+      "choices_fr": [
+        "Je n'ai pas de batterie.",
+        "Je n'ai pas de carte SIM.",
+        "Je n'ai pas de réseau."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "My phone is dead.",
+          "fr": "Mon téléphone n'a plus de batterie."
+        },
+        {
+          "en": "My screen is broken.",
+          "fr": "Mon écran est cassé."
+        },
+        {
+          "en": "I have no signal.",
+          "fr": "Je n'ai pas de réseau."
+        },
+        {
+          "en": "Is the wifi free?",
+          "fr": "Le wifi est gratuit ?"
+        }
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je n'ai pas de réseau.",
+      "accepted_en": [
+        "I have no signal.",
+        "I don't have a signal.",
+        "No signal.",
+        "I have no signal here."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je peux charger mon téléphone ici ?",
+      "choices_en": [
+        "Can I change my phone here?",
+        "Can I charge my phone here?",
+        "Can I charge here my phone?"
+      ],
+      "answer": 1
+    }
+  ],
+  "pattern": {
+    "title_fr": "Dire ce qu'il te faut : I need…, My… is…, What's… ?",
+    "explain_fr": "Dis I need puis l'objet pour dire ce qu'il te faut : I need a charger. Avec My phone is… tu décris ton téléphone, et What's… ? sert à poser une question simple.",
+    "examples": [
+      {
+        "en": "I need a SIM card.",
+        "fr": "J'ai besoin d'une carte SIM."
+      },
+      {
+        "en": "I need a charger.",
+        "fr": "J'ai besoin d'un chargeur."
+      },
+      {
+        "en": "My phone is dead.",
+        "fr": "Mon téléphone n'a plus de batterie."
+      },
+      {
+        "en": "My screen is broken.",
+        "fr": "Mon écran est cassé."
+      },
+      {
+        "en": "What's the wifi password?",
+        "fr": "C'est quoi le mot de passe du wifi ?"
+      },
+      {
+        "en": "What's your phone number?",
+        "fr": "C'est quoi ton numéro de téléphone ?"
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "J'ai besoin d'un chargeur.",
+      "answer_en": "I need a charger."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I need a SIM card.",
+      "gap": "need",
+      "choices_en": [
+        "need",
+        "needs",
+        "needed"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : j'ai besoin d'un chargeur.",
+      "accepted_en": [
+        "I need a charger.",
+        "I need a charger, please."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Mon téléphone est mort.",
+      "choices_en": [
+        "My phone are dead.",
+        "My phone is dead.",
+        "Me phone is dead."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I need of a charger.",
+      "choices_en": [
+        "I need to a charger.",
+        "I need for a charger.",
+        "I need a charger."
+      ],
+      "answer": 2,
+      "explain_fr": "En français, on dit « besoin DE ». En anglais, need se suffit : pas de of, de to ni de for devant l'objet."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Mon écran est cassé.",
+      "answer_en": "My screen is broken."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "My phone is dead.",
+      "gap": "is",
+      "choices_en": [
+        "is",
+        "are",
+        "am"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : mon écran est cassé.",
+      "accepted_en": [
+        "My screen is broken.",
+        "My screen's broken."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est quoi ton numéro ?",
+      "choices_en": [
+        "Which is your number?",
+        "Where's your number?",
+        "What's your number?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "What's the password of the wifi?",
+      "choices_en": [
+        "What's the password wifi?",
+        "What's the wifi password?",
+        "What's the password from wifi?"
+      ],
+      "answer": 1,
+      "explain_fr": "En anglais, le mot qui précise passe avant : wifi password, phone number. Pas de of."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "C'est quoi le mot de passe du wifi ?",
+      "answer_en": "What's the wifi password?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "What's the wifi password?",
+      "gap": "What's",
+      "choices_en": [
+        "What's",
+        "Where's",
+        "Who's"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande le mot de passe du wifi.",
+      "accepted_en": [
+        "What's the wifi password?",
+        "What's the password?",
+        "What's the wifi password, please?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai besoin d'une carte SIM.",
+      "choices_en": [
+        "I need SIM a card.",
+        "I need a card SIM.",
+        "I need a SIM card."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "My phone is died.",
+      "choices_en": [
+        "My phone is death.",
+        "My phone is dead.",
+        "My phone dead is."
+      ],
+      "answer": 1,
+      "explain_fr": "Died est le verbe (il est mort). Pour décrire le téléphone, l'adjectif est dead."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "C'est quoi ton numéro de téléphone ?",
+      "answer_en": "What's your phone number?"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande son numéro de téléphone à Jess.",
+      "accepted_en": [
+        "What's your phone number?",
+        "What's your number?",
+        "What's your phone number, Jess?"
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I need a charger.",
+      "gap": "charger",
+      "choices_en": [
+        "charger",
+        "changer",
+        "chance"
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I am need a SIM card.",
+      "choices_en": [
+        "I need a SIM card.",
+        "I have need a SIM card.",
+        "I'm needing a SIM card."
+      ],
+      "answer": 0,
+      "explain_fr": "Need est déjà le verbe : pas de am devant. C'est la même idée que I work."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Le wifi est gratuit.",
+      "choices_en": [
+        "The wifi are free.",
+        "The wifi free is.",
+        "The wifi is free."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : mon téléphone est éteint.",
+      "accepted_en": [
+        "My phone is off.",
+        "My phone's off."
+      ]
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "J'ai besoin d'une carte SIM, s'il vous plaît.",
+      "answer_en": "I need a SIM card, please."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Mon téléphone est vieux.",
+      "choices_en": [
+        "My phone old is.",
+        "My phone is old.",
+        "Me phone is old."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : mon écran est cassé et j'ai besoin d'aide.",
+      "accepted_en": [
+        "My screen is broken. I need help.",
+        "My screen is broken, and I need help.",
+        "My screen is broken and I need help."
+      ]
+    }
+  ],
+  "sound": {
+    "contrast_id": "ng",
+    "tip_fr": "À la fin de charging, nothing et thing, le « ng » est un seul son, qui sort par le nez. Ne dis pas de g à la fin et ne le remplace pas par un n : thin (mince) et thing (chose) ne sont pas le même mot !",
+    "words": [
+      "charging",
+      "nothing",
+      "thing",
+      "thin",
+      "morning",
+      "wrong",
+      "working"
+    ],
+    "sentences": [
+      "My phone is charging.",
+      "Nothing is wrong.",
+      "What's that thing?",
+      "This phone is thin.",
+      "Good morning! Is the wifi working?"
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "Do you have a charger?",
+      "natural": "Ya got a charger?",
+      "tip_fr": "Do you have devient souvent « ya got » à l'oral."
+    },
+    {
+      "careful": "What's the wifi password?",
+      "natural": "Whatsthe wifi password?",
+      "tip_fr": "What's et the se collent : on entend « ouatsse-the »."
+    },
+    {
+      "careful": "I need to charge my phone.",
+      "natural": "I needta charge my phone.",
+      "tip_fr": "Need to se dit « needta », en un seul mot."
+    },
+    {
+      "careful": "My phone is charging.",
+      "natural": "My phone's chargin'.",
+      "tip_fr": "La fin -ing sonne souvent « -in » à l'oral."
+    },
+    {
+      "careful": "Can you text me?",
+      "natural": "Kin ya text me?",
+      "tip_fr": "Can you se colle en « kinya »."
+    },
+    {
+      "careful": "Let me see.",
+      "natural": "Lemme see.",
+      "tip_fr": "Let me se dit « lemme », en un seul mot. Tu l'entendras partout."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Ton téléphone n'a plus de batterie. Tu le dis à Jess.",
+      "accepted_en": [
+        "My phone is dead.",
+        "My phone's dead.",
+        "Jess, my phone is dead!",
+        "My battery is dead."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir si Jess a un chargeur.",
+      "accepted_en": [
+        "Do you have a charger?",
+        "Do you have a charger, Jess?",
+        "Do you have a phone charger?",
+        "Can I use your charger?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux charger ton téléphone dans le café.",
+      "accepted_en": [
+        "Can I charge my phone here?",
+        "Can I charge my phone here, please?",
+        "Can I charge my phone?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu es dans la boutique d'Oliver. Tu veux une carte SIM.",
+      "accepted_en": [
+        "I need a SIM card.",
+        "I need a SIM card, please.",
+        "Can I get a SIM card?",
+        "Hi! I need a SIM card.",
+        "Where can I find a SIM card?",
+        "Can I buy a SIM card?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux le mot de passe du wifi.",
+      "accepted_en": [
+        "What's the wifi password?",
+        "What's the password?",
+        "What's the wifi password, please?",
+        "Can you give me the wifi password?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir si le wifi est gratuit.",
+      "accepted_en": [
+        "Is the wifi free?",
+        "Is the wifi free here?",
+        "Is it free?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu demandes le prix du forfait par mois.",
+      "accepted_en": [
+        "How much is it a month?",
+        "How much is it per month?",
+        "How much is the plan a month?",
+        "What's the price a month?"
+      ]
+    },
+    {
+      "prompt_fr": "Jess te dit : « Take my charger. » Tu la remercies.",
+      "accepted_en": [
+        "Thanks!",
+        "Thank you!",
+        "Thanks, Jess!",
+        "Thanks a lot!"
+      ]
+    },
+    {
+      "prompt_fr": "Ton écran est cassé. Demande à Oliver s'il peut le réparer.",
+      "accepted_en": [
+        "Can you fix my screen?",
+        "Can you fix it?",
+        "My screen is broken. Can you fix it?",
+        "Can you fix my phone?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu n'as pas de réseau.",
+      "accepted_en": [
+        "I have no signal.",
+        "I don't have a signal.",
+        "No signal.",
+        "I have no signal here."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux que Jess t'envoie un texto.",
+      "accepted_en": [
+        "Can you text me?",
+        "Can you text me, please?",
+        "Text me, please."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux demander son numéro de téléphone à Jess.",
+      "accepted_en": [
+        "What's your phone number?",
+        "What's your number?",
+        "What's your phone number, Jess?"
+      ]
+    }
+  ],
+  "dictation": [
+    "My phone is dead.",
+    "I need a SIM card.",
+    "What's the wifi password?",
+    "Do you have a charger?",
+    "Can I charge my phone here?",
+    "The wifi network is free and fast.",
+    "How much is it a month?",
+    "Can you text me?",
+    "My screen is broken, and I need help.",
+    "I have no signal here.",
+    "I can't find my charger.",
+    "My cell is dead. I need a charger."
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}, it's Jess! I'm at the café. Call me. Or send me a picture of your new SIM card. Is your phone still dead? Do you need to charge it? Tell me!",
+      "text_fr": "Salut {name}, c'est Jess ! Je suis au café. Appelle-moi ou envoie-moi une photo de ta nouvelle carte SIM. Ton téléphone n'a toujours plus de batterie ? Tu as besoin de le charger ? Dis-moi !",
+      "expected_keywords": [
+        "phone",
+        "charge",
+        "charger",
+        "dead",
+        "battery",
+        "yes",
+        "no",
+        "call"
+      ]
+    },
+    {
+      "persona_id": "oliver",
+      "text_en": "Hi {name}, it's Oliver from the phone shop. I sent you a message with the price. A SIM card is twenty dollars a month. Do you want it? Tell me what you need.",
+      "text_fr": "Salut {name}, c'est Oliver, de la boutique de téléphones. Je t'ai envoyé un message avec le prix. Une carte SIM coûte vingt dollars par mois. Tu la veux ? Dis-moi ce dont tu as besoin.",
+      "expected_keywords": [
+        "card",
+        "yes",
+        "no",
+        "want",
+        "need",
+        "price",
+        "month",
+        "sim"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "{name}, it's Jess. My phone is dead, so I'm using Marc's phone. Do you have a charger? Tell me!",
+      "text_fr": "{name}, c'est Jess. Mon téléphone n'a plus de batterie, alors j'utilise celui de Marc. Tu as un chargeur ? Dis-moi !",
+      "expected_keywords": [
+        "charger",
+        "yes",
+        "no",
+        "have",
+        "sorry",
+        "cable",
+        "phone",
+        "here"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "message",
+    "text_en": "Hi {name}! It's Oliver. Come to the shop on Broadway. Here is the link. We open at ten. A SIM card is twenty dollars a month. It's prepaid, so you don't need any papers. Bring your phone and a card to pay. The wifi is free in the shop. The password is bagel. I hope to see you soon!",
+    "text_fr": "Salut {name} ! C'est Oliver. Viens à la boutique sur Broadway. Voici le lien. On ouvre à dix heures. Une carte SIM coûte vingt dollars par mois. Elle est prépayée, donc tu n'as besoin d'aucun papier. Apporte ton téléphone et une carte pour payer. Le wifi est gratuit dans la boutique. Le mot de passe est bagel. J'espère te voir bientôt !",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Où est la boutique ?",
+        "choices_en": [
+          "At the airport",
+          "On Broadway",
+          "On Fifth Avenue"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The shop opens at ten.",
+        "statement_fr": "La boutique ouvre à dix heures.",
+        "answer": true
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "A SIM card is twenty dollars a month.",
+        "question_fr": "Combien coûte la carte SIM ?",
+        "choices_fr": [
+          "12 $ par mois",
+          "20 $ par an",
+          "20 $ par mois"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "The wifi in the shop is free.",
+        "statement_fr": "Le wifi de la boutique est gratuit.",
+        "answer": true
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Qu'est-ce que {name} doit apporter ?",
+        "choices_en": [
+          "Your phone and a card to pay",
+          "Your charger and your laptop",
+          "Your bag and your dog"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Demande à Oliver combien coûte la carte SIM par mois.",
+        "accepted_en": [
+          "How much is the SIM card a month?",
+          "How much is it a month?",
+          "How much is a SIM card a month?",
+          "How much is the SIM card?"
+        ]
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "The password is bagel.",
+        "question_fr": "C'est quoi le mot de passe ?",
+        "choices_fr": [
+          "wifi",
+          "bagel",
+          "Brooklyn"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "I need a SIM card.",
+        "text_fr": "J'ai besoin d'une carte SIM."
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "oliver",
+    "scenario_en": "You are Oliver, a friendly English exchange student with a part-time job in a phone shop in Brooklyn, New York. {name} is spending a year in New York and needs a prepaid SIM card. No papers are needed, just the phone and a card to pay. Speak slowly in short sentences. A SIM card costs twenty dollars a month. The wifi in the shop is free. The password is bagel.",
+    "tutor_goal_en": "Help {name} ask for a SIM card, ask the price, and ask for the wifi password. Let {him|her} charge {his|her} dead phone. Be patient.",
+    "learner_goal_fr": "Tu demandes une carte SIM et son prix par mois. Tu dis que ton téléphone n'a plus de batterie et tu demandes à le charger. Puis tu demandes le mot de passe du wifi.",
+    "success_criteria": [
+      "{name} asked for a SIM card",
+      "{name} asked how much it is a month",
+      "{name} said {his|her} phone is dead or asked to charge it",
+      "{name} asked for the wifi password"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hi! Can I help you?",
+        "tutor_fr": "Salut ! Je peux vous aider ?",
+        "learner_en": "Yes. I need a SIM card.",
+        "learner_fr": "Oui. J'ai besoin d'une carte SIM.",
+        "accepted_en": [
+          "Yes. I need a SIM card.",
+          "I need a SIM card.",
+          "Yes, I need a SIM card, please.",
+          "Hi! I need a SIM card."
+        ]
+      },
+      {
+        "tutor_en": "Sure! Hold on. Here is a small plan with lots of data.",
+        "tutor_fr": "Bien sûr ! Un instant. Voici un petit forfait avec plein de données.",
+        "learner_en": "How much is it a month?",
+        "learner_fr": "C'est combien par mois ?",
+        "accepted_en": [
+          "How much is it a month?",
+          "How much is it per month?",
+          "How much is the plan a month?",
+          "How much is it?"
+        ]
+      },
+      {
+        "tutor_en": "The price is twenty dollars a month. That's cheap! OK?",
+        "tutor_fr": "Le prix est de vingt dollars par mois. C'est pas cher ! Ça te va ?",
+        "learner_en": "Yes, that's OK.",
+        "learner_fr": "Oui, ça me va.",
+        "accepted_en": [
+          "Yes, that's OK.",
+          "Yes, that's good.",
+          "Yes, OK.",
+          "OK, thanks.",
+          "That's OK."
+        ]
+      },
+      {
+        "tutor_en": "Great! Show me your phone. I can set it up.",
+        "tutor_fr": "Super ! Montre-moi ton téléphone. Je peux le configurer.",
+        "learner_en": "Sorry, my phone is dead. Can I charge it here?",
+        "learner_fr": "{Désolé|Désolée}, mon téléphone n'a plus de batterie. Je peux le charger ici ?",
+        "accepted_en": [
+          "Sorry, my phone is dead. Can I charge it here?",
+          "My phone is dead. Can I charge it here?",
+          "Sorry, my phone is dead. Can I charge it?",
+          "My phone is dead. Can I charge it?",
+          "My phone's dead. Can I charge it?"
+        ]
+      },
+      {
+        "tutor_en": "Sure! I can give you a charger. Wait five minutes.",
+        "tutor_fr": "Bien sûr ! Je peux te donner un chargeur. Attends cinq minutes.",
+        "learner_en": "Thanks! What's the wifi password?",
+        "learner_fr": "Merci ! C'est quoi le mot de passe du wifi ?",
+        "accepted_en": [
+          "Thanks! What's the wifi password?",
+          "What's the wifi password?",
+          "Thank you! What's the wifi password?",
+          "What's the password?"
+        ]
+      },
+      {
+        "tutor_en": "It's bagel. Yes, bagel!",
+        "tutor_fr": "C'est bagel. Oui, bagel !",
+        "learner_en": "Bagel? I love it. Thanks!",
+        "learner_fr": "Bagel ? J'adore. Merci !",
+        "accepted_en": [
+          "Bagel? I love it. Thanks!",
+          "Bagel? Thanks!",
+          "Bagel. Thanks!",
+          "Thanks!",
+          "OK, thanks!"
+        ]
+      },
+      {
+        "tutor_en": "Your SIM card is ready. See? It's quick and easy! Welcome to New York!",
+        "tutor_fr": "Ta carte SIM est prête. Tu vois ? C'est rapide et facile ! Bienvenue à New York !",
+        "learner_en": "Thanks, Oliver! See you!",
+        "learner_fr": "Merci, Oliver ! À bientôt !",
+        "accepted_en": [
+          "Thanks, Oliver! See you!",
+          "Thank you, Oliver! See you!",
+          "Thanks! Bye!",
+          "See you!",
+          "Thanks, Oliver!"
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hi! Can I help you?",
+        "tutor_fr": "Salut ! Je peux vous aider ?",
+        "hint_fr": "Dis que tu as besoin d'une carte SIM.",
+        "accepted_en": [
+          "Yes. I need a SIM card.",
+          "I need a SIM card.",
+          "Yes, I need a SIM card, please.",
+          "Hi! I need a SIM card."
+        ]
+      },
+      {
+        "tutor_en": "Sure! Hold on. Here is a small plan with lots of data.",
+        "tutor_fr": "Bien sûr ! Un instant. Voici un petit forfait avec plein de données.",
+        "hint_fr": "Demande le prix par mois.",
+        "accepted_en": [
+          "How much is it a month?",
+          "How much is it per month?",
+          "How much is the plan a month?",
+          "How much is it?"
+        ]
+      },
+      {
+        "tutor_en": "The price is twenty dollars a month. That's cheap! OK?",
+        "tutor_fr": "Le prix est de vingt dollars par mois. C'est pas cher ! Ça te va ?",
+        "hint_fr": "Dis que ça te va.",
+        "accepted_en": [
+          "Yes, that's OK.",
+          "Yes, that's good.",
+          "Yes, OK.",
+          "OK, thanks.",
+          "That's OK."
+        ]
+      },
+      {
+        "tutor_en": "Great! Show me your phone. I can set it up.",
+        "tutor_fr": "Super ! Montre-moi ton téléphone. Je peux le configurer.",
+        "hint_fr": "Dis que ton téléphone n'a plus de batterie et demande à le charger.",
+        "accepted_en": [
+          "Sorry, my phone is dead. Can I charge it here?",
+          "My phone is dead. Can I charge it here?",
+          "Sorry, my phone is dead. Can I charge it?",
+          "My phone is dead. Can I charge it?",
+          "My phone's dead. Can I charge it?"
+        ]
+      },
+      {
+        "tutor_en": "Sure! I can give you a charger. Wait five minutes.",
+        "tutor_fr": "Bien sûr ! Je peux te donner un chargeur. Attends cinq minutes.",
+        "hint_fr": "Remercie Oliver et demande le mot de passe du wifi.",
+        "accepted_en": [
+          "Thanks! What's the wifi password?",
+          "What's the wifi password?",
+          "Thank you! What's the wifi password?",
+          "What's the password?"
+        ]
+      },
+      {
+        "tutor_en": "It's bagel. Yes, bagel!",
+        "tutor_fr": "C'est bagel. Oui, bagel !",
+        "hint_fr": "Réagis et dis merci.",
+        "accepted_en": [
+          "Bagel? I love it. Thanks!",
+          "Bagel? Thanks!",
+          "Bagel. Thanks!",
+          "Thanks!",
+          "OK, thanks!"
+        ]
+      },
+      {
+        "tutor_en": "Your SIM card is ready. See? It's quick and easy! Welcome to New York!",
+        "tutor_fr": "Ta carte SIM est prête. Tu vois ? C'est rapide et facile ! Bienvenue à New York !",
+        "hint_fr": "Remercie Oliver et dis à bientôt.",
+        "accepted_en": [
+          "Thanks, Oliver! See you!",
+          "Thank you, Oliver! See you!",
+          "Thanks! Bye!",
+          "See you!",
+          "Thanks, Oliver!"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "I need of a charger.",
+      "right": "I need a charger.",
+      "explain_fr": "En français, on dit « besoin DE ». En anglais, need se suffit : I need a charger."
+    },
+    {
+      "wrong": "What's the password of the wifi?",
+      "right": "What's the wifi password?",
+      "explain_fr": "En anglais, le mot qui précise passe avant : the wifi password, my phone number. Pas de of."
+    },
+    {
+      "wrong": "I lost my portable.",
+      "right": "I lost my phone.",
+      "explain_fr": "Portable est un adjectif en anglais : « qu'on peut porter ». Le téléphone, c'est phone (ou cell phone, aux États-Unis)."
+    },
+    {
+      "wrong": "My phone is died.",
+      "right": "My phone is dead.",
+      "explain_fr": "Died est le verbe (il est mort). Pour décrire le téléphone, il faut l'adjectif dead."
+    },
+    {
+      "wrong": "I have no more battery.",
+      "right": "My phone is dead.",
+      "explain_fr": "« Je n'ai plus de batterie » se dit My phone is dead. Tout le monde comprend, et c'est plus court."
+    },
+    {
+      "wrong": "Which is the wifi password?",
+      "right": "What's the wifi password?",
+      "explain_fr": "Which sert à choisir parmi quelques options. Pour une question ouverte, on commence par What."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I need of a SIM card.",
+      "choices_en": [
+        "I need a SIM card.",
+        "I need to a SIM card.",
+        "I have need SIM card."
+      ],
+      "answer": 0,
+      "explain_fr": "Need se suffit : pas de of devant l'objet."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "portable",
+      "choices_fr": [
+        "un téléphone portable",
+        "qu'on peut porter, transportable",
+        "un ordinateur"
+      ],
+      "answer": 1,
+      "explain_fr": "En anglais, portable est un adjectif : « transportable ». Ton téléphone portable, c'est ton phone."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Quel est le mot de passe du wifi ?",
+      "choices_en": [
+        "Which is the wifi password?",
+        "What's the password of wifi?",
+        "What's the wifi password?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "My phone is died.",
+      "choices_en": [
+        "My phone is die.",
+        "My phone dead.",
+        "My phone is dead."
+      ],
+      "answer": 2,
+      "explain_fr": "Died est un verbe au passé. Pour dire « mort », on emploie l'adjectif dead."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "forfeit",
+      "choices_fr": [
+        "un forfait de téléphone",
+        "abandonner, perdre un droit",
+        "un forfait de ski"
+      ],
+      "answer": 1,
+      "explain_fr": "Forfeit veut dire « abandonner, perdre un droit ». Un forfait de téléphone se dit plan."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je n'ai plus de batterie.",
+      "choices_en": [
+        "My phone is dead.",
+        "I have no more battery.",
+        "I am without battery."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I lost my portable.",
+      "choices_en": [
+        "I lost my portable phone.",
+        "I lost my carry.",
+        "I lost my phone."
+      ],
+      "answer": 2,
+      "explain_fr": "Portable n'est pas un nom en anglais. Dis simplement phone."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai besoin d'un forfait.",
+      "choices_en": [
+        "I need a forfeit.",
+        "I need a forfait.",
+        "I need a plan."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Which is your phone number?",
+      "choices_en": [
+        "What's your phone number?",
+        "What's your number phone?",
+        "What's your number of phone?"
+      ],
+      "answer": 0,
+      "explain_fr": "Pour une question ouverte, on commence par What. Et on dit phone number, dans cet ordre."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "agenda",
+      "choices_fr": [
+        "un carnet de rendez-vous",
+        "un ordre du jour, une liste de sujets",
+        "un calendrier"
+      ],
+      "answer": 1,
+      "explain_fr": "Agenda veut dire « ordre du jour » d'une réunion. Ton agenda, c'est ton calendar."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "J'ai perdu mon téléphone.",
+      "choices_en": [
+        "I lost my phone.",
+        "I lose my phone.",
+        "I lost me phone."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "The wifi are free.",
+      "choices_en": [
+        "The wifi be free.",
+        "The wifis free.",
+        "The wifi is free."
+      ],
+      "answer": 2,
+      "explain_fr": "Wifi est au singulier : the wifi is free."
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte comment tu trouves une carte SIM et le wifi.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ],
+    "sentences": [
+      "My phone is dead.",
+      "I need a SIM card.",
+      "My phone is dead, and I need a SIM card.",
+      "Can I charge my phone here? What's the wifi password?",
+      "Oliver works at a phone shop. I need a SIM card. It's twenty dollars a month.",
+      "My phone is dead. I'm at Oliver's shop. I need a SIM card, and I need the wifi password."
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "I need a SIM card.",
+      "choices_fr": [
+        "J'ai besoin d'un chargeur.",
+        "J'ai besoin d'une carte SIM.",
+        "J'ai besoin du wifi."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Jess has a charger.",
+      "statement_fr": "Jess a un chargeur.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "My phone is dead."
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "What's the wifi password?"
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "Do you have a charger?",
+      "gap": "charger",
+      "choices_en": [
+        "chance",
+        "charger",
+        "change"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "It's twenty dollars a month.",
+      "question_fr": "Combien ça coûte ?",
+      "choices_fr": [
+        "12 $ par mois",
+        "20 $ par an",
+        "20 $ par mois"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "The password is on the wall.",
+      "statement_fr": "Le mot de passe est sur le mur.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "ng",
+      "heard": "thing",
+      "other": "thin"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : j'ai besoin d'une carte SIM.",
+      "accepted_en": [
+        "I need a SIM card.",
+        "I need a SIM card, please.",
+        "I need a SIM."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Demande le mot de passe du wifi.",
+      "accepted_en": [
+        "What's the wifi password?",
+        "What's the password?",
+        "What's the wifi password, please?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "My phone is dead.",
+      "text_fr": "Mon téléphone n'a plus de batterie."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Jess te demande : « Is your phone OK? » Il n'a plus de batterie.",
+      "accepted_en": [
+        "No, my phone is dead.",
+        "My phone is dead.",
+        "No. My phone is dead.",
+        "No, it's dead."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu veux charger ton téléphone dans un café.",
+      "accepted_en": [
+        "Can I charge my phone here?",
+        "Can I charge my phone here, please?",
+        "Can I charge my phone?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Can you text me?",
+      "text_fr": "Tu peux m'envoyer un texto ?"
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu n'as pas de réseau.",
+      "accepted_en": [
+        "I have no signal.",
+        "I don't have a signal.",
+        "No signal.",
+        "I have no signal here."
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "phone",
+          "fr": "téléphone"
+        },
+        {
+          "en": "screen",
+          "fr": "écran"
+        },
+        {
+          "en": "charger",
+          "fr": "chargeur"
+        },
+        {
+          "en": "password",
+          "fr": "mot de passe"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "un écran",
+      "choices_en": [
+        "scream",
+        "screen",
+        "stream"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "forfeit",
+      "choices_fr": [
+        "un forfait de téléphone",
+        "abandonner, perdre un droit",
+        "un forfait de ski"
+      ],
+      "answer": 1,
+      "explain_fr": "Forfeit veut dire « abandonner, perdre un droit ». Un forfait de téléphone se dit plan."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "gratuit",
+      "choices_en": [
+        "fast",
+        "fee",
+        "free"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "portable",
+      "choices_fr": [
+        "un téléphone portable",
+        "qu'on peut porter, transportable",
+        "un ordinateur"
+      ],
+      "answer": 1,
+      "explain_fr": "En anglais, portable est un adjectif : « transportable ». Ton téléphone portable, c'est ton phone."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "par mois",
+      "choices_en": [
+        "a month",
+        "a minute",
+        "a morning"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "dead",
+          "fr": "à plat (batterie)"
+        },
+        {
+          "en": "broken",
+          "fr": "cassé"
+        },
+        {
+          "en": "free",
+          "fr": "gratuit"
+        },
+        {
+          "en": "signal",
+          "fr": "réseau"
+        }
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "J'ai besoin d'une carte SIM.",
+      "answer_en": "I need a SIM card."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "C'est quoi le mot de passe du wifi ?",
+      "answer_en": "What's the wifi password?"
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "My screen is broken.",
+      "gap": "broken",
+      "choices_en": [
+        "broken",
+        "brown",
+        "bread"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I need of a charger.",
+      "choices_en": [
+        "I need to a charger.",
+        "I need for a charger.",
+        "I need a charger."
+      ],
+      "answer": 2,
+      "explain_fr": "Need se suffit : pas de of, de to ni de for devant l'objet."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "What's the password of the wifi?",
+      "choices_en": [
+        "What's the wifi password?",
+        "What's the password wifi?",
+        "What's the wifi of password?"
+      ],
+      "answer": 0,
+      "explain_fr": "Le mot qui précise passe avant : the wifi password."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Mon téléphone est mort.",
+      "choices_en": [
+        "Me phone is dead.",
+        "My phone are dead.",
+        "My phone is dead."
+      ],
+      "answer": 2
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Mon écran est cassé.",
+      "answer_en": "My screen is broken."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "My phone is died.",
+      "choices_en": [
+        "My phone is die.",
+        "My phone is dead.",
+        "My phone dead is."
+      ],
+      "answer": 1,
+      "explain_fr": "Died est un verbe au passé. Pour dire « mort », on emploie l'adjectif dead."
+    }
+  ],
+  "culture_fr": "Aux États-Unis, on dit cell phone, ou juste phone. Oliver, lui, est anglais et dit mobile : ne sois pas {surpris|surprise}. Pour un an à New York, une carte SIM prépayée suffit : pas de contrat, pas de papiers, tu paies au mois. Les numéros new-yorkais commencent souvent par 212, 646 ou 917. Et dans les cafés, le mot de passe du wifi est souvent écrit au mur ou sur le ticket.",
+  "tip_ids": [
+    "tip-what-means-6",
+    "tip-uncountable-plural-7",
+    "tip-open-light-30",
+    "tip-close-tv-31",
+    "tip-noun-order-81",
+    "tip-phone-ow-130"
+  ],
+  "mission_ids": [
+    "mission-app-english-22",
+    "mission-wifi-46"
+  ]
+}

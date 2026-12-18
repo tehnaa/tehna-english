@@ -1,0 +1,1771 @@
+{
+  "number": 39,
+  "level": "B1",
+  "title_fr": "L'anglais des séries",
+  "title_en": "Series English",
+  "can_do_fr": "Je sais comprendre l'anglais des séries : phrasal verbs, argot courant et gros mots à reconnaître sans les dire",
+  "vocab": [
+    "pull",
+    "hit",
+    "body",
+    "performance",
+    "character",
+    "reference",
+    "appropriate",
+    "title",
+    "leg",
+    "apart",
+    "satisfy",
+    "audience",
+    "formal",
+    "slip",
+    "chip",
+    "silence",
+    "thick",
+    "entertainment",
+    "episode",
+    "edit",
+    "impressive",
+    "random",
+    "intense",
+    "fade",
+    "usual",
+    "violence",
+    "label",
+    "husband",
+    "male",
+    "menu",
+    "frequently",
+    "string",
+    "stir",
+    "deeply",
+    "mixture",
+    "veteran",
+    "express",
+    "stair",
+    "dirty",
+    "continuous"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Jess",
+        "persona_id": "jess",
+        "voice": "af_heart"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Jess",
+        "en": "Okay, I'll hit play. Ready for episode three?",
+        "fr": "Bon, je lance. {Prêt|Prête} pour l'épisode trois ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Ready, but keep the English subtitles on. Last time, I couldn't figure out half of it.",
+        "fr": "{Prêt|Prête}, mais garde les sous-titres anglais. La dernière fois, je n'ai pas compris la moitié."
+      },
+      {
+        "speaker": "Jess",
+        "en": "Good plan. Series English is tricky. The characters talk fast and use a lot of slang.",
+        "fr": "Bonne idée. L'anglais des séries est piégeux. Les personnages parlent vite et utilisent beaucoup d'argot."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Wait, pause it. He just said, 'I can't pull this off.' What does pull off mean?",
+        "fr": "Attends, mets sur pause. Il vient de dire « I can't pull this off ». Ça veut dire quoi, pull off ?"
+      },
+      {
+        "speaker": "Jess",
+        "en": "It means to manage something hard. Like, 'She pulled off the whole plan.' Look at that guy, though. He's so sketchy.",
+        "fr": "Ça veut dire réussir un truc difficile. Genre « elle a réussi tout le plan ». Regarde ce type, par contre. Il est super louche."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Sketchy? The subtitles say 'shady' too.",
+        "fr": "Sketchy ? Les sous-titres disent aussi « shady »."
+      },
+      {
+        "speaker": "Jess",
+        "en": "Both mean suspicious. Heads up, though: this show has some violence and strong language. Damn and crap are mild, but some words are really strong.",
+        "fr": "Les deux veulent dire louche. Petite alerte quand même : cette série a un peu de violence et un langage cru. Damn et crap sont légers, mais certains mots sont très forts."
+      },
+      {
+        "speaker": "{name}",
+        "en": "I just want to understand them, not say them.",
+        "fr": "Je veux juste les comprendre, pas les dire."
+      },
+      {
+        "speaker": "Jess",
+        "en": "Exactly. Never use them at work or with a client. They're not appropriate.",
+        "fr": "Exactement. Ne les utilise jamais au travail ni avec un client. Ça ne se fait pas."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Got it. Oh, look, he's about to freak out!",
+        "fr": "Compris. Oh, regarde, il va péter un câble !"
+      },
+      {
+        "speaker": "Jess",
+        "en": "Yep. Freak out means panic. Don't worry, you'll catch on. After ten episodes, you won't need the subtitles.",
+        "fr": "Ouais. Freak out veut dire paniquer. T'inquiète, tu vas piger. Après dix épisodes, tu n'auras plus besoin des sous-titres."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Ten episodes? Dude, that's a lot of chips!",
+        "fr": "Dix épisodes ? Mec, ça fait beaucoup de chips !"
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "I couldn't figure out half of it.",
+      "question_fr": "Que dit {name} ?",
+      "choices_fr": [
+        "{Il|Elle} a tout compris.",
+        "{Il|Elle} n'a pas regardé l'épisode.",
+        "{Il|Elle} n'a pas compris la moitié."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} wants the subtitles off.",
+      "statement_fr": "{name} veut enlever les sous-titres.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "It means to manage something hard.",
+      "question_fr": "Que veut dire pull off ?",
+      "choices_fr": [
+        "Réussir quelque chose de difficile",
+        "Arrêter une série",
+        "Enlever un vêtement"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Sketchy and shady both mean suspicious.",
+      "statement_fr": "Sketchy et shady veulent tous les deux dire louche.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Never use them at work or with a client.",
+      "question_fr": "Que conseille Jess ?",
+      "choices_fr": [
+        "De les dire souvent aux clients.",
+        "De ne jamais les utiliser au travail ni avec un client.",
+        "De les écrire dans ses e-mails."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess thinks {name} will need subtitles forever.",
+      "statement_fr": "Jess pense que {name} aura besoin des sous-titres pour toujours.",
+      "answer": false
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess hits play on episode three.",
+      "statement_fr": "Jess lance l'épisode trois.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} wants English subtitles.",
+      "statement_fr": "{name} veut des sous-titres anglais.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Jess says series English is easy.",
+      "statement_fr": "Jess dit que l'anglais des séries est facile.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} asks Jess to pause the show.",
+      "statement_fr": "{name} demande à Jess de mettre la série sur pause.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Pull off means to give up.",
+      "statement_fr": "Pull off veut dire abandonner.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "The show has some violence.",
+      "statement_fr": "La série a un peu de violence.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Damn and crap are very strong words.",
+      "statement_fr": "Damn et crap sont des mots très forts.",
+      "answer": false
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} wants to start saying strong words.",
+      "statement_fr": "{name} veut commencer à dire des gros mots.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Freak out means panic.",
+      "question_fr": "Que veut dire freak out ?",
+      "choices_fr": [
+        "S'endormir",
+        "Paniquer",
+        "Applaudir"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Ten episodes? Dude, that's a lot of chips!",
+      "question_fr": "Pourquoi {name} réagit-{il|elle} comme ça ?",
+      "choices_fr": [
+        "{Il|Elle} déteste les chips.",
+        "{Il|Elle} veut arrêter la série.",
+        "{Il|Elle} pense qu'il faudra beaucoup de chips pour dix épisodes."
+      ],
+      "answer": 2
+    }
+  ],
+  "chunks": [
+    {
+      "en": "I can't figure it out.",
+      "fr": "Je n'arrive pas à comprendre.",
+      "note_fr": "Figure out veut dire « comprendre, trouver la solution ». Avec it, le it se glisse au milieu."
+    },
+    {
+      "en": "Hold on, let me pause it.",
+      "fr": "Attends, je mets sur pause.",
+      "note_fr": "Hold on veut dire « attends » (hang on aussi). Let me + verbe veut dire « laisse-moi »."
+    },
+    {
+      "en": "What does pull off mean?",
+      "fr": "Ça veut dire quoi, pull off ?",
+      "note_fr": "What does X mean? marche pour n'importe quel mot ou expression. Pull off veut dire « réussir un truc difficile »."
+    },
+    {
+      "en": "Don't give up!",
+      "fr": "Ne lâche pas !",
+      "note_fr": "Give up veut dire « abandonner ». Pratique pour toi quand l'anglais te décourage."
+    },
+    {
+      "en": "Break a leg tonight!",
+      "fr": "Bonne chance ce soir !",
+      "note_fr": "Break a leg! se dit avant un spectacle ou un examen. À la lettre, « casse-toi une jambe » ; en vrai, « bonne chance »."
+    },
+    {
+      "en": "That guy is sketchy.",
+      "fr": "Ce type est louche.",
+      "note_fr": "Sketchy ou shady : suspect, pas fiable. C'est de l'argot, à garder pour tes amis."
+    },
+    {
+      "en": "No way! For real?",
+      "fr": "Pas possible ! Pour de vrai ?",
+      "note_fr": "No way! réagit à une surprise. For real? demande si c'est vrai. Entre amis seulement."
+    },
+    {
+      "en": "My bad, I missed that.",
+      "fr": "Pardon, c'est ma faute, j'ai raté ça.",
+      "note_fr": "My bad veut dire « ma faute ». Très courant entre amis, moins au travail."
+    },
+    {
+      "en": "We ran out of chips.",
+      "fr": "On n'a plus de chips.",
+      "note_fr": "Run out of veut dire « ne plus avoir de ». On dit aussi We're out of chips."
+    },
+    {
+      "en": "That word isn't appropriate at work.",
+      "fr": "Ce mot ne se dit pas au travail.",
+      "note_fr": "Appropriate veut dire « convenable ». Les gros mots des séries se reconnaissent, mais on ne les dit pas au travail."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "I can't figure it out.",
+      "text_fr": "Je n'arrive pas à comprendre."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Hold on, let me pause it.",
+      "choices_fr": [
+        "Attends, je mets sur pause.",
+        "Vas-y, je lance l'épisode.",
+        "Viens, on arrête la série."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : ça veut dire quoi, pull off ?",
+      "accepted_en": [
+        "What does pull off mean?",
+        "What does 'pull off' mean?",
+        "What does pull off mean here?",
+        "What does that mean?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ne lâche pas !",
+      "choices_en": [
+        "Don't give out!",
+        "Don't give it!",
+        "Don't give up!"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "Break a leg tonight!",
+      "text_fr": "Bonne chance ce soir !"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "That guy is sketchy.",
+      "choices_fr": [
+        "Ce type est drôle.",
+        "Ce type est louche.",
+        "Ce type est fatigué."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : on n'a plus de chips.",
+      "accepted_en": [
+        "We ran out of chips.",
+        "We're out of chips.",
+        "We ran out of chips again.",
+        "We have no chips left."
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "figure out",
+          "fr": "comprendre, trouver"
+        },
+        {
+          "en": "give up",
+          "fr": "abandonner"
+        },
+        {
+          "en": "Break a leg!",
+          "fr": "Bonne chance !"
+        },
+        {
+          "en": "run out of",
+          "fr": "ne plus avoir de"
+        }
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Pas possible !",
+      "choices_en": [
+        "No wait!",
+        "No way!",
+        "Not way!"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "My bad, I missed that.",
+      "text_fr": "Pardon, c'est ma faute, j'ai raté ça."
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : attends, je mets sur pause.",
+      "accepted_en": [
+        "Hold on, let me pause it.",
+        "Hold on, I'll pause it.",
+        "Hang on, let me pause it.",
+        "Hold on, I'm going to pause it."
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "No way! For real?",
+      "choices_fr": [
+        "Tout de suite ! Tu es sûr ?",
+        "Pas possible ! Pour de vrai ?",
+        "Pas question ! Tu me promets ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis que ce type est louche.",
+      "accepted_en": [
+        "That guy is sketchy.",
+        "He's sketchy.",
+        "That guy looks sketchy.",
+        "That guy is shady."
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Don't give up!",
+          "fr": "Ne lâche pas !"
+        },
+        {
+          "en": "My bad.",
+          "fr": "Ma faute."
+        },
+        {
+          "en": "No way!",
+          "fr": "Pas possible !"
+        },
+        {
+          "en": "That guy is sketchy.",
+          "fr": "Ce type est louche."
+        }
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "On n'a plus de chips.",
+      "choices_en": [
+        "We ran out chips.",
+        "We run away chips.",
+        "We ran out of chips."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "That word isn't appropriate at work.",
+      "text_fr": "Ce mot ne se dit pas au travail."
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Break a leg tonight!",
+      "choices_fr": [
+        "Casse-toi une jambe ce soir !",
+        "Bonne chance ce soir !",
+        "Ne tombe pas ce soir !"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je n'arrive pas à comprendre.",
+      "accepted_en": [
+        "I can't figure it out.",
+        "I can't figure that out.",
+        "I can't understand it.",
+        "I can't get it."
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Pardon, c'est ma faute.",
+      "choices_en": [
+        "My fault bad.",
+        "My bad.",
+        "Me bad."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : pas possible, pour de vrai ?",
+      "accepted_en": [
+        "No way! For real?",
+        "No way, for real?",
+        "For real? No way!",
+        "No way! Seriously?"
+      ]
+    }
+  ],
+  "pattern": {
+    "title_fr": "Les phrasal verbs : un verbe + un petit mot",
+    "explain_fr": "Un phrasal verb, c'est un verbe suivi d'un petit mot (up, out, off, on) qui change le sens : give veut dire donner, give up veut dire abandonner. Quand l'objet est it, him ou them, il se glisse au milieu : I figured it out, jamais I figured out it.",
+    "examples": [
+      {
+        "en": "I can't figure it out.",
+        "fr": "Je n'arrive pas à comprendre."
+      },
+      {
+        "en": "Don't give up now.",
+        "fr": "N'abandonne pas maintenant."
+      },
+      {
+        "en": "He showed up late again.",
+        "fr": "Il s'est encore pointé en retard."
+      },
+      {
+        "en": "We ran out of chips.",
+        "fr": "On n'a plus de chips."
+      },
+      {
+        "en": "She pulled off the whole plan.",
+        "fr": "Elle a réussi tout le plan."
+      },
+      {
+        "en": "Hold on, I'll pause it.",
+        "fr": "Attends, je mets sur pause."
+      },
+      {
+        "en": "They broke up last season.",
+        "fr": "Ils se sont séparés la saison dernière."
+      },
+      {
+        "en": "It turned out he was lying.",
+        "fr": "Il s'est avéré qu'il mentait."
+      },
+      {
+        "en": "He's always trying to stir up trouble.",
+        "fr": "Il essaie toujours de semer la zizanie."
+      },
+      {
+        "en": "Their friendship fell apart after one big lie.",
+        "fr": "Leur amitié s'est effondrée après un gros mensonge."
+      },
+      {
+        "en": "Don't slip up in front of the client.",
+        "fr": "Ne fais pas de gaffe devant le client."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Je n'arrive pas à comprendre.",
+      "answer_en": "I can't figure it out."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "I can't figure it out.",
+      "gap": "out",
+      "choices_en": [
+        "up",
+        "out",
+        "off"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Attends, je mets sur pause.",
+      "choices_en": [
+        "Wait on, I pause it.",
+        "Hold on, I'll pause it.",
+        "Hold it on, I pause."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je n'arrive pas à comprendre ce qu'il dit.",
+      "accepted_en": [
+        "I can't figure out what he's saying.",
+        "I can't figure out what he said.",
+        "I can't understand what he's saying.",
+        "I can't figure it out."
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I figured out it.",
+      "choices_en": [
+        "I figured it out.",
+        "I figured up it.",
+        "I figured it up."
+      ],
+      "answer": 0,
+      "explain_fr": "Avec it, him, her ou them, le petit mot passe après : I figured it out."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "N'abandonne pas maintenant.",
+      "answer_en": "Don't give up now."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Don't give up now.",
+      "gap": "up",
+      "choices_en": [
+        "up",
+        "in",
+        "off"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Il s'est avéré qu'elle mentait.",
+      "choices_en": [
+        "It turned out she was lying.",
+        "It turned out she lying.",
+        "It turned out that she lies yesterday."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je commence à piger.",
+      "accepted_en": [
+        "I'm starting to catch on.",
+        "I'm catching on.",
+        "I'm starting to get it.",
+        "I'm starting to understand."
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Let's look up it.",
+      "choices_en": [
+        "Let's look it out.",
+        "Let's up look it.",
+        "Let's look it up."
+      ],
+      "answer": 2,
+      "explain_fr": "Avec it, le petit mot passe après : look it up."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "On n'a plus de chips.",
+      "answer_en": "We ran out of chips."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "He showed up late again.",
+      "gap": "up",
+      "choices_en": [
+        "up",
+        "off",
+        "on"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "On n'a plus de popcorn.",
+      "choices_en": [
+        "We ran out popcorn.",
+        "We run away popcorn.",
+        "We ran out of popcorn."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : ne lâche pas, tu vas y arriver.",
+      "accepted_en": [
+        "Don't give up, you'll get there.",
+        "Don't give up, you can do it.",
+        "Don't give up. You'll make it.",
+        "Don't give up, you'll get it."
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "We ran out chips.",
+      "choices_en": [
+        "We ran out of chips.",
+        "We ran off of chips.",
+        "We ran out from chips."
+      ],
+      "answer": 0,
+      "explain_fr": "Run out est suivi de of : run out of."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Il s'est pointé en retard.",
+      "answer_en": "He showed up late."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "They broke up last season.",
+      "gap": "broke",
+      "choices_en": [
+        "break",
+        "broke",
+        "broken"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "On traîne ensemble le vendredi.",
+      "choices_en": [
+        "We hang on out Fridays.",
+        "We hanging out on Fridays.",
+        "We hang out on Fridays."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : on s'est séparés l'an dernier.",
+      "accepted_en": [
+        "We broke up last year.",
+        "We broke up a year ago.",
+        "We split up last year.",
+        "We broke up last summer."
+      ]
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "He shown up late.",
+      "choices_en": [
+        "He showed up late.",
+        "He show up late.",
+        "He showed late up."
+      ],
+      "answer": 0,
+      "explain_fr": "Le passé de show est showed : He showed up. Shown s'emploie avec has ou have."
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Elle a réussi tout le plan.",
+      "answer_en": "She pulled off the whole plan."
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "It turned out he was lying.",
+      "gap": "turned",
+      "choices_en": [
+        "turn",
+        "turned",
+        "turning"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ils se sont séparés la saison dernière.",
+      "choices_en": [
+        "They are broken up last season.",
+        "They broke off up last season.",
+        "They broke up last season."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : il s'est avéré qu'il mentait.",
+      "accepted_en": [
+        "It turned out he was lying.",
+        "It turned out that he was lying.",
+        "It turned out he lied.",
+        "It turned out he was a liar."
+      ]
+    }
+  ],
+  "sound": {
+    "contrast_id": "flap-t",
+    "tip_fr": "Entre deux voyelles, le t américain devient un d très rapide : better sonne « bedder » et getting sonne « guéding ». Dans les séries, tu l'entends tout le temps, par exemple dans a little ou pretty good. Tape une seule fois avec la langue derrière les dents du haut, sans souffler.",
+    "words": [
+      "better",
+      "getting",
+      "pretty",
+      "little",
+      "totally",
+      "later"
+    ],
+    "sentences": [
+      "It's getting better, but I'm still a little lost.",
+      "That's pretty funny, but I'm not totally sure why.",
+      "Let's watch another episode later.",
+      "Wait a minute, I'm getting a text."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "That is not right.",
+      "natural": "That ain't right.",
+      "tip_fr": "Ain't remplace isn't, aren't ou hasn't dans l'argot. Très courant dans les séries, à éviter dans un e-mail."
+    },
+    {
+      "careful": "Are you all ready?",
+      "natural": "Y'all ready?",
+      "tip_fr": "Y'all vient de you all. C'est typique du sud des États-Unis. À New York, on dit plutôt you guys."
+    },
+    {
+      "careful": "Get out of here!",
+      "natural": "Get outta here!",
+      "tip_fr": "Dans une série, c'est souvent « Non, c'est pas vrai ! » et pas un ordre."
+    },
+    {
+      "careful": "What do you mean?",
+      "natural": "Whaddaya mean?",
+      "tip_fr": "What do you se réduit à « whaddaya »."
+    },
+    {
+      "careful": "Don't you know?",
+      "natural": "Dontcha know?",
+      "tip_fr": "Don't you se colle en « dontcha »."
+    },
+    {
+      "careful": "Come here.",
+      "natural": "C'mere.",
+      "tip_fr": "Come here se prononce « c'mere » : le o disparaît et les deux mots se collent."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Tu ne comprends pas une expression dans une série. Demande ce que « pull off » veut dire.",
+      "accepted_en": [
+        "What does pull off mean?",
+        "What does 'pull off' mean?",
+        "What does pull off mean here?",
+        "What does that mean?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux mettre l'épisode sur pause pour poser une question à Jess.",
+      "accepted_en": [
+        "Hold on, let me pause it.",
+        "Hold on, I'll pause it.",
+        "Let me pause it.",
+        "Pause it for a second.",
+        "Hang on, can you pause it?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux dire que tu n'arrives pas à comprendre ce qu'il dit.",
+      "accepted_en": [
+        "I can't figure out what he's saying.",
+        "I can't figure it out.",
+        "I can't understand what he said.",
+        "I can't get what he's saying."
+      ]
+    },
+    {
+      "prompt_fr": "Dis à Jess de ne pas abandonner : elle doit finir la série.",
+      "accepted_en": [
+        "Don't give up!",
+        "Don't give up, Jess!",
+        "Don't give up. Finish the series!",
+        "Don't give up, finish the show!"
+      ]
+    },
+    {
+      "prompt_fr": "Tu dis que le personnage est louche.",
+      "accepted_en": [
+        "That guy is sketchy.",
+        "He's sketchy.",
+        "He looks shady.",
+        "That character is sketchy.",
+        "He looks sketchy."
+      ]
+    },
+    {
+      "prompt_fr": "Demande à Jess si tu peux mettre les sous-titres en anglais.",
+      "accepted_en": [
+        "Can we turn on the English subtitles?",
+        "Can I turn on the English subtitles?",
+        "Can you put on the English subtitles?",
+        "Are there English subtitles?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux dire que tu comprends les gros mots mais que tu ne les dis pas.",
+      "accepted_en": [
+        "I understand them, but I don't say them.",
+        "I know what they mean, but I don't use them.",
+        "I understand them, but I don't use them.",
+        "I know them, but I don't say them."
+      ]
+    },
+    {
+      "prompt_fr": "On te demande si tu as aimé l'épisode. Tu l'as trouvé impressionnant.",
+      "accepted_en": [
+        "It was impressive.",
+        "It was really impressive!",
+        "I thought it was impressive.",
+        "The episode was really good."
+      ]
+    },
+    {
+      "prompt_fr": "Dis que vous n'avez plus de chips.",
+      "accepted_en": [
+        "We ran out of chips.",
+        "We're out of chips.",
+        "We ran out of chips again.",
+        "We have no chips left."
+      ]
+    },
+    {
+      "prompt_fr": "Un ami te raconte un truc incroyable. Réagis.",
+      "accepted_en": [
+        "No way!",
+        "For real?",
+        "Seriously?",
+        "Are you serious?",
+        "That's wild!"
+      ]
+    },
+    {
+      "prompt_fr": "Tu t'excuses d'avoir mal compris. Dis « my bad ».",
+      "accepted_en": [
+        "My bad!",
+        "My bad.",
+        "Oops, my bad.",
+        "Sorry, my bad."
+      ]
+    },
+    {
+      "prompt_fr": "Tu demandes à quelqu'un de te recommander une série.",
+      "accepted_en": [
+        "Can you recommend a series?",
+        "Which series should I watch?",
+        "What series should I watch?",
+        "Do you have a series to recommend?",
+        "Any good series to recommend?"
+      ]
+    }
+  ],
+  "dictation": [
+    "Hold on, I'm going to pause it.",
+    "I can't figure out what he just said.",
+    "She pulled off the plan, and nobody noticed.",
+    "We ran out of chips halfway through the episode.",
+    "Don't give up, because you'll catch on in a few weeks.",
+    "That guy is sketchy, so don't trust him.",
+    "The male lead gave an impressive performance.",
+    "The scene fades to black after a long silence.",
+    "It turned out the husband was lying the whole time.",
+    "Their friendship fell apart after a string of lies.",
+    "The ending was intense and deeply satisfying.",
+    "Can you recommend a good series?"
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}, it's Jess! Quick question. What's your favorite series right now? I love a mixture of comedy and crime. Tell me about the main character, and what you think of the performance. No spoilers, okay? Oh, and do you use subtitles?",
+      "text_fr": "Salut {name}, c'est Jess ! Petite question. C'est quoi ta série préférée en ce moment ? Moi, j'adore le mélange de comédie et de policier. Parle-moi du personnage principal et de ce que tu penses du jeu des acteurs. Pas de spoilers, d'accord ? Et au fait, tu mets des sous-titres ?",
+      "expected_keywords": [
+        "series",
+        "show",
+        "character",
+        "favorite",
+        "crime",
+        "comedy",
+        "subtitles",
+        "actor"
+      ]
+    },
+    {
+      "persona_id": "oliver",
+      "text_en": "Hi {name}, it's Oliver. I'm watching a British show with veteran actors, and the accent is so thick that I need subtitles! My friends laugh at me. Do you ever turn the subtitles on, in English or in French? Tell me your trick.",
+      "text_fr": "Salut {name}, c'est Oliver. Je regarde une série britannique avec des acteurs chevronnés, et l'accent est tellement épais que j'ai besoin de sous-titres ! Mes amis se moquent de moi. Toi, tu mets parfois les sous-titres, en anglais ou en français ? Dis-moi ton astuce.",
+      "expected_keywords": [
+        "subtitles",
+        "English",
+        "French",
+        "yes",
+        "no",
+        "sometimes",
+        "always",
+        "trick"
+      ]
+    },
+    {
+      "persona_id": "priya",
+      "text_en": "Hey {name}, Priya here. My little brother and I tried to watch a series in English, but we kept pausing to look up words. Then a random joke with a pop culture reference confused us completely. Do you have any tips? What do you do when you don't understand a word?",
+      "text_fr": "Salut {name}, c'est Priya. Mon petit frère et moi, on a essayé de regarder une série en anglais, mais on n'arrêtait pas de faire pause pour chercher des mots. Ensuite, une blague sortie de nulle part, avec une référence à la culture populaire, nous a complètement perdus. Tu as des conseils ? Qu'est-ce que tu fais quand tu ne comprends pas un mot ?",
+      "expected_keywords": [
+        "look",
+        "ask",
+        "guess",
+        "pause",
+        "context",
+        "subtitles",
+        "dictionary",
+        "translate"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "article",
+    "text_en": "Series English: my quick guide. I learned a lot of my English from series, so here is what worked for me. Pick one show and stay with it. Open the settings menu and choose English subtitles, because the title, the characters and the main words come back all the time. Don't pause every ten seconds. Let the scene play, then watch it again if you missed something. Write down one or two phrasal verbs per episode, like give up or turn out. They come back frequently, so they stay in your head. Slang is full of feelings, because characters need to express emotions quickly. Words like sketchy or legit are fine with friends, but they sound odd in a formal email. Many shows also have violence and strong language, and a label before the episode usually warns you. You should recognize those words, but they are not appropriate at work. Watch the body language too, because it often tells you what the words don't. If the actors have a thick accent, watch the scene twice. Some scenes are edited so fast that you can't read the subtitles. It feels pretty hard at first, and that's totally normal. These shows are written for a native audience, so they never slow down for you, but a series is entertainment, so you actually want to keep watching. Short, regular sessions work better than one continuous marathon on Sunday. Your ear is getting used to the speed, and you can look up the words later. Have fun, and keep a bag of chips nearby. Jess",
+    "text_fr": "L'anglais des séries : mon petit guide. J'ai appris une bonne partie de mon anglais avec des séries, alors voici ce qui a marché pour moi. Choisis une série et reste dessus. Ouvre le menu des paramètres et choisis les sous-titres anglais, parce que le titre, les personnages et les mots principaux reviennent tout le temps. Ne mets pas pause toutes les dix secondes. Laisse la scène passer, puis regarde-la de nouveau si tu as raté quelque chose. Note un ou deux phrasal verbs par épisode, comme give up ou turn out. Ils reviennent souvent, donc ils restent dans ta tête. L'argot est plein d'émotions, parce que les personnages doivent exprimer leurs sentiments vite. Des mots comme sketchy (louche) ou legit (authentique, réglo) vont bien avec des amis, mais ils sonnent bizarre dans un e-mail formel. Beaucoup de séries ont aussi de la violence et un langage cru, et une mention avant l'épisode te prévient en général. Tu dois reconnaître ces mots, mais ils ne conviennent pas au travail. Regarde aussi le langage corporel, car il dit souvent ce que les mots ne disent pas. Si les acteurs ont un accent très marqué, regarde la scène deux fois. Certaines scènes sont montées si vite qu'on n'a pas le temps de lire les sous-titres. Au début, ça paraît assez dur, et c'est tout à fait normal. Ces séries sont écrites pour un public natif : elles ne ralentissent jamais pour toi, mais une série, c'est du divertissement, donc tu as vraiment envie de continuer. Des séances courtes et régulières marchent mieux qu'un marathon d'une traite le dimanche. Ton oreille s'habitue petit à petit à la vitesse, et tu peux chercher les mots plus tard. Amuse-toi bien, et garde un sac de chips à portée de main. Jess",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Quels sous-titres Jess conseille-t-elle ?",
+        "choices_en": [
+          "English subtitles",
+          "French subtitles",
+          "No subtitles"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Jess says you should pause every ten seconds.",
+        "statement_fr": "Jess dit qu'il faut mettre pause toutes les dix secondes.",
+        "answer": false
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "Words like sketchy or legit are fine with friends, but they sound odd in a formal email.",
+        "question_fr": "Que dit Jess de l'argot ?",
+        "choices_fr": [
+          "Il est obligatoire au travail.",
+          "Il va bien avec des amis, mais pas dans un e-mail formel.",
+          "Il est interdit partout."
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Strong words are appropriate at work.",
+        "statement_fr": "Les gros mots conviennent au travail.",
+        "answer": false
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Que faire si l'accent des acteurs est épais ?",
+        "choices_en": [
+          "Turn the volume off.",
+          "Stop the show.",
+          "Watch the scene twice."
+        ],
+        "answer": 2
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "Short, regular sessions work better than one continuous marathon on Sunday.",
+        "question_fr": "Que conseille Jess ?",
+        "choices_fr": [
+          "Regarder toute la journée le dimanche.",
+          "Faire des séances courtes et régulières.",
+          "Ne regarder qu'une série par mois."
+        ],
+        "answer": 1
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Dis : je vais regarder la scène deux fois.",
+        "accepted_en": [
+          "I'll watch the scene twice.",
+          "I'm going to watch the scene twice.",
+          "I will watch the scene twice.",
+          "I'll watch it twice."
+        ]
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "It feels pretty hard at first, and that's totally normal.",
+        "text_fr": "Au début, ça paraît assez dur, et c'est tout à fait normal."
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "jess",
+    "scenario_en": "You are Jess. It is Friday night, and you and {name} are watching a crime series at your apartment in New York with the English subtitles on. You pause the show from time to time to ask what {he|she} understood and to explain a phrasal verb or a slang word (figure out, give up, show up, sketchy, legit). Speak naturally in short sentences. If strong language comes up, remind {him|her} that {he|she} can recognize those words but should not use them at work.",
+    "tutor_goal_en": "Help {name} talk about a series and learn series English. Ask what happened in the scene, explain one or two expressions in simple English, and let {him|her} ask 'What does ... mean?'. Make {him|her} use one phrasal verb in {his|her} own sentence. End by asking for a series recommendation.",
+    "learner_goal_fr": "Tu regardes une série avec Jess. Tu lui demandes ce que veut dire une expression, tu racontes la scène avec un phrasal verb, et tu lui dis que tu comprends les gros mots mais que tu ne les utilises pas.",
+    "success_criteria": [
+      "{name} asked what an expression means",
+      "{name} told what happens in the scene in {his|her} own words",
+      "{name} used a phrasal verb in a sentence",
+      "{name} said {he|she} understands strong words but does not use them",
+      "{name} gave or asked for a series recommendation"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Okay, I'll hit play! Wait, pause. Did you get that? He said, 'I can't pull this off.'",
+        "tutor_fr": "Bon, je lance ! Attends, pause. Tu as compris ? Il a dit « I can't pull this off ».",
+        "learner_en": "Not really. What does pull off mean?",
+        "learner_fr": "Pas vraiment. Ça veut dire quoi, pull off ?",
+        "accepted_en": [
+          "Not really. What does pull off mean?",
+          "What does pull off mean?",
+          "What does 'pull off' mean?",
+          "No. What does pull off mean?"
+        ]
+      },
+      {
+        "tutor_en": "It means to succeed at something hard. Like, 'She pulled off the whole plan.' So, what's happening in this scene?",
+        "tutor_fr": "Ça veut dire réussir un truc difficile. Genre « elle a réussi tout le plan ». Alors, que se passe-t-il dans cette scène ?",
+        "learner_en": "He's running up the stairs. He's about to freak out.",
+        "learner_fr": "Il monte l'escalier en courant. Il va paniquer.",
+        "accepted_en": [
+          "He's running up the stairs. He's about to freak out.",
+          "He's about to freak out.",
+          "He's running up the stairs.",
+          "He's freaking out.",
+          "He lost the money. He's freaking out."
+        ]
+      },
+      {
+        "tutor_en": "Yes! Good. And that guy in the suit? She gave him a dirty look earlier.",
+        "tutor_fr": "Oui ! Bien. Et le type en costume ? Elle lui a lancé un regard noir tout à l'heure.",
+        "learner_en": "He's sketchy. I don't trust him.",
+        "learner_fr": "Il est louche. Je ne lui fais pas confiance.",
+        "accepted_en": [
+          "He's sketchy. I don't trust him.",
+          "He is sketchy. I don't trust him.",
+          "He looks sketchy.",
+          "He's shady. I don't trust him.",
+          "I don't trust him. He's sketchy."
+        ]
+      },
+      {
+        "tutor_en": "Ha, same. Okay, use a phrasal verb in a sentence. How about 'run out of'?",
+        "tutor_fr": "Ha, pareil. Bon, fais une phrase avec un phrasal verb. Par exemple « run out of » ?",
+        "learner_en": "We ran out of chips.",
+        "learner_fr": "On n'a plus de chips.",
+        "accepted_en": [
+          "We ran out of chips.",
+          "We ran out of popcorn.",
+          "I ran out of chips.",
+          "We're running out of chips.",
+          "We're out of chips."
+        ]
+      },
+      {
+        "tutor_en": "Ha! True. I'll buy more next time. Hey, this show has strong language. Did you notice?",
+        "tutor_fr": "Ha ! C'est vrai. J'en achèterai plus la prochaine fois. Au fait, cette série a un langage cru. Tu l'as remarqué ?",
+        "learner_en": "Yes. I understand those words, but I don't say them.",
+        "learner_fr": "Oui. Je comprends ces mots, mais je ne les dis pas.",
+        "accepted_en": [
+          "Yes. I understand those words, but I don't say them.",
+          "Yes, I understand them, but I don't use them.",
+          "I understand them, but I don't say them.",
+          "Yes, but I won't say them at work.",
+          "I know what they mean, but I don't use them."
+        ]
+      },
+      {
+        "tutor_en": "Smart. Okay, the usual question: was the episode good?",
+        "tutor_fr": "Malin. Bon, la question habituelle : l'épisode était bien ?",
+        "learner_en": "It was impressive! The ending was a surprise.",
+        "learner_fr": "Il était impressionnant ! La fin était une surprise.",
+        "accepted_en": [
+          "It was impressive! The ending was a surprise.",
+          "It was impressive!",
+          "It was great! I loved the ending.",
+          "Yes, it was really good!",
+          "It was intense!"
+        ]
+      },
+      {
+        "tutor_en": "Right? Now tell me, what series should I watch next?",
+        "tutor_fr": "N'est-ce pas ? Maintenant dis-moi, quelle série je devrais regarder ensuite ?",
+        "learner_en": "You should watch a comedy. It's a lot less intense.",
+        "learner_fr": "Tu devrais regarder une comédie. C'est beaucoup moins intense.",
+        "accepted_en": [
+          "You should watch a comedy. It's a lot less intense.",
+          "You should watch a comedy.",
+          "You should try a comedy.",
+          "I recommend a comedy.",
+          "Try a comedy. It's less intense."
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Okay, I'll hit play! Wait, pause. Did you get that? He said, 'I can't pull this off.'",
+        "tutor_fr": "Bon, je lance ! Attends, pause. Tu as compris ? Il a dit « I can't pull this off ».",
+        "hint_fr": "Dis que non, pas vraiment, et demande ce que veut dire pull off.",
+        "accepted_en": [
+          "Not really. What does pull off mean?",
+          "What does pull off mean?",
+          "What does 'pull off' mean?",
+          "No. What does pull off mean?"
+        ]
+      },
+      {
+        "tutor_en": "It means to succeed at something hard. Like, 'She pulled off the whole plan.' So, what's happening in this scene?",
+        "tutor_fr": "Ça veut dire réussir un truc difficile. Genre « elle a réussi tout le plan ». Alors, que se passe-t-il dans cette scène ?",
+        "hint_fr": "Raconte la scène : il monte l'escalier en courant et il va paniquer (freak out).",
+        "accepted_en": [
+          "He's running up the stairs. He's about to freak out.",
+          "He's about to freak out.",
+          "He's running up the stairs.",
+          "He's freaking out.",
+          "He lost the money. He's freaking out."
+        ]
+      },
+      {
+        "tutor_en": "Yes! Good. And that guy in the suit? She gave him a dirty look earlier.",
+        "tutor_fr": "Oui ! Bien. Et le type en costume ? Elle lui a lancé un regard noir tout à l'heure.",
+        "hint_fr": "Dis qu'il est louche et que tu ne lui fais pas confiance.",
+        "accepted_en": [
+          "He's sketchy. I don't trust him.",
+          "He is sketchy. I don't trust him.",
+          "He looks sketchy.",
+          "He's shady. I don't trust him.",
+          "I don't trust him. He's sketchy."
+        ]
+      },
+      {
+        "tutor_en": "Ha, same. Okay, use a phrasal verb in a sentence. How about 'run out of'?",
+        "tutor_fr": "Ha, pareil. Bon, fais une phrase avec un phrasal verb. Par exemple « run out of » ?",
+        "hint_fr": "Dis que vous n'avez plus de chips, avec run out of.",
+        "accepted_en": [
+          "We ran out of chips.",
+          "We ran out of popcorn.",
+          "I ran out of chips.",
+          "We're running out of chips.",
+          "We're out of chips."
+        ]
+      },
+      {
+        "tutor_en": "Ha! True. I'll buy more next time. Hey, this show has strong language. Did you notice?",
+        "tutor_fr": "Ha ! C'est vrai. J'en achèterai plus la prochaine fois. Au fait, cette série a un langage cru. Tu l'as remarqué ?",
+        "hint_fr": "Dis que tu comprends ces mots, mais que tu ne les dis pas.",
+        "accepted_en": [
+          "Yes. I understand those words, but I don't say them.",
+          "Yes, I understand them, but I don't use them.",
+          "I understand them, but I don't say them.",
+          "Yes, but I won't say them at work.",
+          "I know what they mean, but I don't use them."
+        ]
+      },
+      {
+        "tutor_en": "Smart. Okay, the usual question: was the episode good?",
+        "tutor_fr": "Malin. Bon, la question habituelle : l'épisode était bien ?",
+        "hint_fr": "Dis que l'épisode était impressionnant et que la fin était une surprise.",
+        "accepted_en": [
+          "It was impressive! The ending was a surprise.",
+          "It was impressive!",
+          "It was great! I loved the ending.",
+          "Yes, it was really good!",
+          "It was intense!"
+        ]
+      },
+      {
+        "tutor_en": "Right? Now tell me, what series should I watch next?",
+        "tutor_fr": "N'est-ce pas ? Maintenant dis-moi, quelle série je devrais regarder ensuite ?",
+        "hint_fr": "Conseille une comédie, moins intense. Commence par You should...",
+        "accepted_en": [
+          "You should watch a comedy. It's a lot less intense.",
+          "You should watch a comedy.",
+          "You should try a comedy.",
+          "I recommend a comedy.",
+          "Try a comedy. It's less intense."
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "I can't figure out it.",
+      "right": "I can't figure it out.",
+      "explain_fr": "Avec it, him, her ou them, le petit mot passe après : figure it out, look it up, turn it on."
+    },
+    {
+      "wrong": "We ran out chips.",
+      "right": "We ran out of chips.",
+      "explain_fr": "Run out est suivi de of : run out of. Tu peux aussi dire We're out of chips."
+    },
+    {
+      "wrong": "I watch a serie every night.",
+      "right": "I watch a series every night.",
+      "explain_fr": "Series ne change pas au pluriel : a series, two series. Serie n'existe pas."
+    },
+    {
+      "wrong": "I look series in English.",
+      "right": "I watch series in English.",
+      "explain_fr": "Pour regarder une série ou un film, on dit watch. Look at sert pour regarder un objet ou une photo."
+    },
+    {
+      "wrong": "Hey dude, thanks for your email.",
+      "right": "Hi Mr. Lee, thanks for your email.",
+      "explain_fr": "Dude et bro se disent entre amis. Dans un e-mail ou avec un client, utilise son nom."
+    },
+    {
+      "wrong": "The sushi is crude.",
+      "right": "The sushi is raw.",
+      "explain_fr": "Crude veut dire « grossier » : a crude joke. Pour « cru », dis raw."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I can't figure out it.",
+      "choices_en": [
+        "I can't figure it out.",
+        "I can't figure up it.",
+        "I can't figure it up."
+      ],
+      "answer": 0,
+      "explain_fr": "Avec it, le petit mot passe après : figure it out."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "crude",
+      "choices_fr": [
+        "cru, pas cuit",
+        "grossier, vulgaire",
+        "cruel"
+      ],
+      "answer": 1,
+      "explain_fr": "Crude veut dire « grossier » : a crude joke. Pour « cru », dis raw."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je regarde une série tous les soirs.",
+      "choices_en": [
+        "I look a serie every night.",
+        "I see a series every night.",
+        "I watch a series every night."
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "We ran out chips.",
+      "choices_en": [
+        "We ran off of chips.",
+        "We ran out of chips.",
+        "We ran out from chips."
+      ],
+      "answer": 1,
+      "explain_fr": "Run out est suivi de of : run out of."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Cherche-le sur Internet.",
+      "choices_en": [
+        "Look up it online.",
+        "Look it up online.",
+        "Look it out online."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "false_friend",
+      "word_en": "rude",
+      "choices_fr": [
+        "impoli, malpoli",
+        "rude, dur (comme un hiver rude)",
+        "brutal"
+      ],
+      "answer": 0,
+      "explain_fr": "Rude veut dire « impoli » : It's rude to interrupt. Pour « rude » au sens de dur, dis harsh."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I look series in English.",
+      "choices_en": [
+        "I watch series in English.",
+        "I look at series in English.",
+        "I see series in English."
+      ],
+      "answer": 0,
+      "explain_fr": "Pour regarder une série, on dit watch."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Ton prof te raconte quelque chose d'incroyable. Tu réagis poliment.",
+      "choices_en": [
+        "Oh wow, really?",
+        "Dude, no way!",
+        "Bro, seriously?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Hey dude, thanks for your email.",
+      "choices_en": [
+        "Yo dude, thanks for your email.",
+        "Hey bro, thanks for your email.",
+        "Hi Mr. Lee, thanks for your email."
+      ],
+      "answer": 2,
+      "explain_fr": "Avec un client, utilise son nom : dude et bro, c'est entre amis."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "intrigue",
+      "choices_fr": [
+        "l'intrigue d'une histoire",
+        "le mystère, les manigances",
+        "l'enquête"
+      ],
+      "answer": 1,
+      "explain_fr": "Intrigue veut dire « mystère » ou « manigances ». L'intrigue d'une série se dit the plot."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "edit",
+      "choices_fr": [
+        "publier, éditer un livre",
+        "corriger, monter (un texte, une vidéo)",
+        "éditorial"
+      ],
+      "answer": 1,
+      "explain_fr": "Edit veut dire « corriger » ou « monter » une vidéo. Pour « éditer un livre », dis publish."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Mets les sous-titres en anglais.",
+      "choices_en": [
+        "Turn on the English subtitles.",
+        "Put the subtitles in the English.",
+        "Turn the English subtitles up it."
+      ],
+      "answer": 0
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte ce qui se passe dans une série que tu aimes : les personnages, un moment fort, et deux expressions que tu as apprises.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "I can't figure out what he's saying.",
+      "question_fr": "Quel est le problème ?",
+      "choices_fr": [
+        "La personne ne comprend pas ce que le personnage dit.",
+        "La personne n'entend rien du tout.",
+        "La personne connaît déjà la phrase."
+      ],
+      "answer": 0
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "That guy is sketchy.",
+      "choices_fr": [
+        "Ce type est drôle.",
+        "Ce type est louche.",
+        "Ce type est fatigué."
+      ],
+      "answer": 1
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "Oh, crap! I forgot the remote.",
+      "question_fr": "Que veut dire « crap » ici ?",
+      "choices_fr": [
+        "Super !",
+        "Merci !",
+        "Zut ! (mot léger et familier)"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Jess says strong words are fine to use at work.",
+      "statement_fr": "Jess dit que les gros mots sont acceptables au travail.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "Hold on, let me pause it."
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "We ran out of chips."
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "She pulled off the whole plan.",
+      "gap": "off",
+      "choices_en": [
+        "off",
+        "out",
+        "up"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "flap-t",
+      "heard": "city",
+      "other": "silly"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : attends, je mets sur pause.",
+      "accepted_en": [
+        "Hold on, let me pause it.",
+        "Hold on, I'll pause it.",
+        "Hang on, let me pause it."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : je n'arrive pas à le comprendre.",
+      "accepted_en": [
+        "I can't figure it out.",
+        "I can't understand it.",
+        "I can't figure that out."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "Don't give up. You'll catch on.",
+      "text_fr": "Ne lâche pas. Tu vas piger."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu veux savoir ce que veut dire « show up ».",
+      "accepted_en": [
+        "What does show up mean?",
+        "What does 'show up' mean?",
+        "What does show up mean here?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Un ami te raconte un truc incroyable. Réagis.",
+      "accepted_en": [
+        "No way!",
+        "For real?",
+        "Seriously?",
+        "Are you serious?",
+        "That's wild!"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "That guy is sketchy, so don't trust him.",
+      "text_fr": "Ce type est louche, alors ne lui fais pas confiance."
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu t'excuses d'avoir mal compris. Dis « my bad ».",
+      "accepted_en": [
+        "My bad!",
+        "My bad.",
+        "Oops, my bad.",
+        "Sorry, my bad."
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "figure out",
+          "fr": "comprendre, trouver"
+        },
+        {
+          "en": "give up",
+          "fr": "abandonner"
+        },
+        {
+          "en": "show up",
+          "fr": "se pointer"
+        },
+        {
+          "en": "run out of",
+          "fr": "ne plus avoir de"
+        },
+        {
+          "en": "turn out",
+          "fr": "s'avérer"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "louche",
+      "choices_en": [
+        "sleepy",
+        "sketchy",
+        "sticky"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "crude",
+      "choices_fr": [
+        "cru, pas cuit",
+        "grossier, vulgaire",
+        "cruel"
+      ],
+      "answer": 1,
+      "explain_fr": "Crude veut dire « grossier » : a crude joke. Pour « cru », dis raw."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "se pointer",
+      "choices_en": [
+        "show off",
+        "show in",
+        "show up"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "episode",
+          "fr": "épisode"
+        },
+        {
+          "en": "character",
+          "fr": "personnage"
+        },
+        {
+          "en": "audience",
+          "fr": "public, spectateurs"
+        },
+        {
+          "en": "performance",
+          "fr": "jeu d'acteur, prestation"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "intrigue",
+      "choices_fr": [
+        "l'intrigue d'une histoire",
+        "le mystère, les manigances",
+        "l'enquête"
+      ],
+      "answer": 1,
+      "explain_fr": "Intrigue veut dire « mystère » ou « manigances ». L'intrigue d'une série se dit the plot."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "impressionnant",
+      "choices_en": [
+        "impressive",
+        "impression",
+        "impress"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "rude",
+      "choices_fr": [
+        "impoli, malpoli",
+        "rude, dur (comme un hiver rude)",
+        "brutal"
+      ],
+      "answer": 0,
+      "explain_fr": "Rude veut dire « impoli » : It's rude to interrupt. Pour « rude » au sens de dur, dis harsh."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Il s'est avéré qu'il mentait.",
+      "answer_en": "It turned out he was lying."
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "N'abandonne pas maintenant.",
+      "answer_en": "Don't give up now."
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "They broke up last season.",
+      "gap": "up",
+      "choices_en": [
+        "off",
+        "up",
+        "out"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "I figured out it.",
+      "choices_en": [
+        "I figured it out.",
+        "I figured up it.",
+        "I figured it up."
+      ],
+      "answer": 0,
+      "explain_fr": "Avec it, le petit mot passe après : I figured it out."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "We ran out chips.",
+      "choices_en": [
+        "We ran out from chips.",
+        "We ran off of chips.",
+        "We ran out of chips."
+      ],
+      "answer": 2,
+      "explain_fr": "Run out est suivi de of : run out of."
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "Hey dude, thanks for your email.",
+      "choices_en": [
+        "Hi Mr. Lee, thanks for your email.",
+        "Yo dude, thanks for your email.",
+        "Hey bro, thanks for your email."
+      ],
+      "answer": 0,
+      "explain_fr": "Avec un client, utilise son nom."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est l'intrigue de la série.",
+      "choices_en": [
+        "That's the intrigue of the series.",
+        "That's the plot of the series.",
+        "That's the trick of the series."
+      ],
+      "answer": 1
+    }
+  ],
+  "culture_fr": "Dans les séries, damn (« mince ») et crap (« zut ») sont des jurons légers. Il y en a de bien plus forts : tu les reconnais, mais tu ne les dis ni au travail ni avec un client. Sur la plupart des plateformes, les sous-titres pour sourds et malentendants (closed captions) notent aussi les bruits, comme [door slams], ce qui t'aide à entendre. Bonne nouvelle : aux États-Unis, des chips, ce sont des chips, comme chez nous. Les frites, ce sont des fries. Les Britanniques, eux, disent crisps.",
+  "tip_ids": [
+    "tip-gonna-wanna-143",
+    "tip-swamped-269",
+    "tip-beat-270"
+  ],
+  "mission_ids": [
+    "mission-series-en-sub-28"
+  ]
+}

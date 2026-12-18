@@ -1,0 +1,1763 @@
+{
+  "number": 18,
+  "level": "A1",
+  "title_fr": "Faire connaissance",
+  "title_en": "Small talk",
+  "can_do_fr": "Je sais faire connaissance",
+  "vocab": [
+    "who",
+    "remember",
+    "kid",
+    "seem",
+    "man",
+    "believe",
+    "parent",
+    "girl",
+    "anybody",
+    "local",
+    "difficult",
+    "teach",
+    "language",
+    "mathematics",
+    "especially",
+    "law",
+    "father",
+    "subject",
+    "explain",
+    "rule",
+    "surprise",
+    "correct",
+    "history",
+    "himself",
+    "technology",
+    "common",
+    "culture",
+    "recently",
+    "international",
+    "region",
+    "introduce",
+    "capital",
+    "science",
+    "dream",
+    "agency",
+    "traditional",
+    "sense",
+    "world"
+  ],
+  "dialogue": {
+    "speakers": [
+      {
+        "name": "Oliver",
+        "persona_id": "oliver",
+        "voice": "bm_george"
+      },
+      {
+        "name": "{name}",
+        "persona_id": "learner",
+        "voice": "{am_puck|af_nicole}"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Oliver",
+        "en": "Hi! I'm Oliver. How's it going?",
+        "fr": "Salut ! Moi, c'est Oliver. Ça va ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Good, thanks! I'm {name}. And you?",
+        "fr": "Bien, merci ! Moi, c'est {name}. Et toi ?"
+      },
+      {
+        "speaker": "Oliver",
+        "en": "Not bad! Where are you from, {name}?",
+        "fr": "Pas mal ! Tu viens d'où, {name} ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "I'm from France. What do you study?",
+        "fr": "Je viens de France. Tu étudies quoi ?"
+      },
+      {
+        "speaker": "Oliver",
+        "en": "Architecture. How long are you here for?",
+        "fr": "L'architecture. Tu es ici pour combien de temps ?"
+      },
+      {
+        "speaker": "{name}",
+        "en": "For a year. I study English, and I work at a web agency.",
+        "fr": "Pour un an. J'étudie l'anglais, et je travaille dans une agence web."
+      },
+      {
+        "speaker": "Oliver",
+        "en": "No way! That's so cool!",
+        "fr": "Pas possible ! C'est trop cool !"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Thanks! Why New York, Oliver?",
+        "fr": "Merci ! Pourquoi New York, Oliver ?"
+      },
+      {
+        "speaker": "Oliver",
+        "en": "I love the city. And I love hockey!",
+        "fr": "J'adore la ville. Et j'adore le hockey !"
+      },
+      {
+        "speaker": "{name}",
+        "en": "Really? Who's your favorite team?",
+        "fr": "Vraiment ? C'est qui, ton équipe préférée ?"
+      },
+      {
+        "speaker": "Oliver",
+        "en": "New York, of course! Let's grab a coffee sometime.",
+        "fr": "New York, évidemment ! On prend un café un de ces jours."
+      },
+      {
+        "speaker": "{name}",
+        "en": "Sounds great! See you soon!",
+        "fr": "Avec plaisir ! À bientôt !"
+      }
+    ]
+  },
+  "discovery_questions": [
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "How's it going?",
+      "question_fr": "Que dit Oliver ?",
+      "choices_fr": [
+        "Tu vas où ?",
+        "Ça va ?",
+        "Comment tu t'appelles ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Oliver studies architecture.",
+      "statement_fr": "Oliver étudie l'architecture.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "What do you study?",
+      "question_fr": "Que demande {name} ?",
+      "choices_fr": [
+        "Tu travailles où ?",
+        "Tu habites où ?",
+        "Tu étudies quoi ?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} is from London.",
+      "statement_fr": "{name} vient de Londres.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "No way! That's so cool!",
+      "question_fr": "Comment réagit Oliver ?",
+      "choices_fr": [
+        "Il est impressionné.",
+        "Il est fâché.",
+        "Il n'écoute pas."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Oliver loves hockey.",
+      "statement_fr": "Oliver adore le hockey.",
+      "answer": true
+    }
+  ],
+  "listening_questions": [
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} is from France.",
+      "statement_fr": "{name} vient de France.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Oliver studies design.",
+      "statement_fr": "Oliver étudie le design.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "How long are you here for?",
+      "question_fr": "Que veut savoir Oliver ?",
+      "choices_fr": [
+        "Où {name} habite",
+        "Combien de temps {name} reste ici",
+        "Quand {name} arrive"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} is here for a year.",
+      "statement_fr": "{name} est ici pour un an.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "{name} works at a web agency.",
+      "statement_fr": "{name} travaille dans une agence web.",
+      "answer": true
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Oliver is the boss of a company.",
+      "statement_fr": "Oliver est le patron d'une entreprise.",
+      "answer": false
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Why New York?",
+      "question_fr": "Que demande {name} ?",
+      "choices_fr": [
+        "Où est New York ?",
+        "Pourquoi New York ?",
+        "Quand New York ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "true_false_audio",
+      "statement_en": "Oliver loves the city.",
+      "statement_fr": "Oliver adore la ville.",
+      "answer": true
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Who's your favorite team?",
+      "question_fr": "Que demande {name} ?",
+      "choices_fr": [
+        "Quel est ton sport préféré ?",
+        "Où est ton équipe ?",
+        "C'est qui, ton équipe préférée ?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Let's grab a coffee sometime.",
+      "question_fr": "Que propose Oliver ?",
+      "choices_fr": [
+        "Un café un de ces jours",
+        "Un match ce soir",
+        "Un dîner demain"
+      ],
+      "answer": 0
+    }
+  ],
+  "chunks": [
+    {
+      "en": "How's it going?",
+      "fr": "Ça va ?",
+      "note_fr": "Un salut décontracté. Tu réponds simplement : Good, thanks! ou Not bad."
+    },
+    {
+      "en": "Not bad, and you?",
+      "fr": "Pas mal, et toi ?",
+      "note_fr": "Not bad est une réponse très courante. Elle veut dire « ça va bien »."
+    },
+    {
+      "en": "Where are you from?",
+      "fr": "Tu viens d'où ?",
+      "note_fr": "On dit from, jamais of : I'm from France."
+    },
+    {
+      "en": "What do you study?",
+      "fr": "Tu étudies quoi ?",
+      "note_fr": "Pas de the devant la matière : I study history, I study law."
+    },
+    {
+      "en": "How long are you here for?",
+      "fr": "Tu es ici pour combien de temps ?",
+      "note_fr": "How long veut dire « combien de temps »."
+    },
+    {
+      "en": "Why New York?",
+      "fr": "Pourquoi New York ?",
+      "note_fr": "Une question très courte : change le mot et tu as Why Brooklyn? ou Why law?"
+    },
+    {
+      "en": "That's so cool!",
+      "fr": "C'est trop cool !",
+      "note_fr": "So renforce le mot : that's so cool, c'est vraiment cool."
+    },
+    {
+      "en": "No way!",
+      "fr": "Pas possible !",
+      "note_fr": "Tu le dis pour montrer ta surprise, en bien comme en mal."
+    },
+    {
+      "en": "Really?",
+      "fr": "Vraiment ?",
+      "note_fr": "Le ton monte à la fin. Ça montre que tu écoutes."
+    },
+    {
+      "en": "Let's grab a coffee sometime.",
+      "fr": "On prend un café un de ces jours.",
+      "note_fr": "Grab veut dire « prendre vite fait ». C'est la phrase classique pour proposer de se revoir."
+    }
+  ],
+  "chunk_exercises": [
+    {
+      "type": "repeat_sentence",
+      "text_en": "How's it going?",
+      "text_fr": "Ça va ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Not bad, and you?",
+      "choices_fr": [
+        "Pas question, et toi ?",
+        "Pas encore, et toi ?",
+        "Pas mal, et toi ?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Réponds à « How's it going? » : ça va bien, merci.",
+      "accepted_en": [
+        "Good, thanks!",
+        "Good, thanks. And you?",
+        "Not bad, thanks!",
+        "Pretty good, thanks!"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu viens d'où ?",
+      "choices_en": [
+        "Where are you from?",
+        "Where do you from?",
+        "Where you from are?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "What do you study?",
+      "text_fr": "Tu étudies quoi ?"
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "How long are you here for?",
+      "choices_fr": [
+        "Tu es ici avec qui ?",
+        "Tu es ici pour combien de temps ?",
+        "Tu es ici pour quoi faire ?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande à Oliver d'où il vient.",
+      "accepted_en": [
+        "Where are you from?",
+        "Where are you from, Oliver?"
+      ]
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "How long are you here for?",
+      "text_fr": "Tu es ici pour combien de temps ?"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande à Oliver ce qu'il étudie.",
+      "accepted_en": [
+        "What do you study?",
+        "What do you study, Oliver?",
+        "And you? What do you study?"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : je viens de France.",
+      "accepted_en": [
+        "I'm from France.",
+        "I am from France.",
+        "I come from France."
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Really?",
+          "fr": "Vraiment ?"
+        },
+        {
+          "en": "No way!",
+          "fr": "Pas possible !"
+        },
+        {
+          "en": "That's so cool!",
+          "fr": "C'est trop cool !"
+        },
+        {
+          "en": "Not bad.",
+          "fr": "Pas mal."
+        }
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Pourquoi New York ?",
+      "choices_en": [
+        "When New York?",
+        "What New York?",
+        "Why New York?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "repeat_sentence",
+      "text_en": "That's so cool!",
+      "text_fr": "C'est trop cool !"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : c'est trop cool !",
+      "accepted_en": [
+        "That's so cool!",
+        "That's really cool!",
+        "That's cool!"
+      ]
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "No way!",
+      "choices_fr": [
+        "Sans problème !",
+        "Pas de souci !",
+        "Pas possible !"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Dis : pas possible !",
+      "accepted_en": [
+        "No way!",
+        "No way.",
+        "No way! Really?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Vraiment ?",
+      "choices_en": [
+        "Really?",
+        "Real?",
+        "Reality?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq_audio_meaning",
+      "audio_en": "Let's grab a coffee sometime.",
+      "choices_fr": [
+        "Je prends un café tout de suite.",
+        "On prend un café un de ces jours.",
+        "On a pris un café hier."
+      ],
+      "answer": 1
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Propose un café à Oliver, un de ces jours.",
+      "accepted_en": [
+        "Let's grab a coffee sometime!",
+        "Let's grab a coffee sometime.",
+        "Let's get a coffee sometime!",
+        "Do you want to grab a coffee sometime?"
+      ]
+    },
+    {
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Why New York?",
+          "fr": "Pourquoi New York ?"
+        },
+        {
+          "en": "Let's grab a coffee sometime.",
+          "fr": "On prend un café un de ces jours."
+        },
+        {
+          "en": "Sounds great!",
+          "fr": "Avec plaisir !"
+        }
+      ]
+    }
+  ],
+  "pattern": {
+    "title_fr": "Poser des questions avec what, where, why… et réagir",
+    "explain_fr": "Pour poser une question, commence par le petit mot de la question (what, where, why, who, how long), puis ajoute do ou are : What do you study? Where are you from? Pour réagir à une réponse, dis simplement That's so cool!, No way! ou Really?",
+    "examples": [
+      {
+        "en": "What do you study?",
+        "fr": "Tu étudies quoi ?"
+      },
+      {
+        "en": "Where are you from?",
+        "fr": "Tu viens d'où ?"
+      },
+      {
+        "en": "How long are you here for?",
+        "fr": "Tu es ici pour combien de temps ?"
+      },
+      {
+        "en": "Why do you like New York?",
+        "fr": "Pourquoi tu aimes New York ?"
+      },
+      {
+        "en": "Who's your favorite team?",
+        "fr": "C'est qui, ton équipe préférée ?"
+      },
+      {
+        "en": "What languages do you speak?",
+        "fr": "Tu parles quelles langues ?"
+      },
+      {
+        "en": "That's so cool!",
+        "fr": "C'est trop cool !"
+      },
+      {
+        "en": "No way!",
+        "fr": "Pas possible !"
+      },
+      {
+        "en": "Really?",
+        "fr": "Vraiment ?"
+      },
+      {
+        "en": "That's interesting!",
+        "fr": "C'est intéressant !"
+      },
+      {
+        "en": "That makes sense.",
+        "fr": "C'est logique."
+      }
+    ]
+  },
+  "pattern_exercises": [
+    {
+      "type": "order_words",
+      "prompt_fr": "Tu étudies quoi ?",
+      "answer_en": "What do you study?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "Where are you from?",
+      "gap": "Where",
+      "choices_en": [
+        "When",
+        "Where",
+        "What"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande à Oliver quelles langues il parle.",
+      "accepted_en": [
+        "What languages do you speak?",
+        "Which languages do you speak?",
+        "What language do you speak?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu habites où ?",
+      "choices_en": [
+        "Where you live?",
+        "Where are you live?",
+        "Where do you live?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Where you are from?",
+      "choices_en": [
+        "Where are you from?",
+        "Where you from are?",
+        "From where you are?"
+      ],
+      "answer": 0,
+      "explain_fr": "Dans une question, are passe avant you : Where are you from?"
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Tu es ici pour combien de temps ?",
+      "answer_en": "How long are you here for?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "What do you study?",
+      "gap": "do",
+      "choices_en": [
+        "are",
+        "do",
+        "does"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande à Oliver pourquoi il étudie le droit.",
+      "accepted_en": [
+        "Why do you study law?",
+        "Why are you studying law?",
+        "Why law?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Qu'est-ce que tu fais dans la vie ?",
+      "choices_en": [
+        "What do you do?",
+        "What are you do?",
+        "What you do?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "What you study?",
+      "choices_en": [
+        "What are you study?",
+        "What study you?",
+        "What do you study?"
+      ],
+      "answer": 2,
+      "explain_fr": "Avec un verbe comme study, il faut do après what : What do you study?"
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Pourquoi tu aimes New York ?",
+      "answer_en": "Why do you like New York?"
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "How long are you staying?",
+      "gap": "long",
+      "choices_en": [
+        "much",
+        "long",
+        "many"
+      ]
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande à Oliver qui est son joueur préféré.",
+      "accepted_en": [
+        "Who's your favorite player?",
+        "Who is your favorite player?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est qui, ces enfants ?",
+      "choices_en": [
+        "What are those kids?",
+        "Where are those kids?",
+        "Who are those kids?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Where do you from?",
+      "choices_en": [
+        "Where you do from?",
+        "Where from you are?",
+        "Where are you from?"
+      ],
+      "answer": 2,
+      "explain_fr": "From n'est pas un verbe : il faut are. Where are you from?"
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Tu connais quelqu'un ici ?",
+      "answer_en": "Do you know anybody here?"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Réponds à « What do you study? » : les mathématiques.",
+      "accepted_en": [
+        "I study mathematics.",
+        "I study math.",
+        "I'm studying mathematics.",
+        "Mathematics."
+      ]
+    },
+    {
+      "type": "cloze_audio",
+      "audio_en": "That's so cool!",
+      "gap": "cool",
+      "choices_en": [
+        "cool",
+        "cold",
+        "cook"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "C'est qui, cet homme ?",
+      "choices_en": [
+        "What's that man?",
+        "Who's that man?",
+        "Where's that man?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "How long you are here for?",
+      "choices_en": [
+        "How long you here for are?",
+        "How long are you here for?",
+        "How much long are you here?"
+      ],
+      "answer": 1,
+      "explain_fr": "Dans une question, are passe avant you : How long are you here for?"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande à Oliver de quelle région il vient.",
+      "accepted_en": [
+        "Which region are you from?",
+        "What region are you from?",
+        "Which part of England are you from?"
+      ]
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu étudies où ?",
+      "choices_en": [
+        "Where do you study?",
+        "Where are you study?",
+        "Where you study?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "order_words",
+      "prompt_fr": "Quelle est la capitale des États-Unis ?",
+      "answer_en": "What's the capital of the United States?"
+    },
+    {
+      "type": "say_it",
+      "prompt_fr": "Demande à Oliver quelle est sa matière préférée.",
+      "accepted_en": [
+        "What's your favorite subject?",
+        "What is your favorite subject?",
+        "Which subject do you like?"
+      ]
+    }
+  ],
+  "sound": {
+    "contrast_id": "stress",
+    "tip_fr": "En anglais, chaque mot a une syllabe plus forte que les autres : plus longue, plus haute, plus claire. C'est la première dans STUdent et BROOKlyn, et la deuxième dans manHATtan. En français, l'accent tombe presque toujours à la fin du mot : attention à ne pas dire tous les mots comme ça !",
+    "words": [
+      "student",
+      "Brooklyn",
+      "Manhattan",
+      "international",
+      "architecture",
+      "interesting"
+    ],
+    "sentences": [
+      "I'm a student in Brooklyn.",
+      "Manhattan is big, and Brooklyn is interesting.",
+      "Oliver studies architecture.",
+      "He's an international student."
+    ]
+  },
+  "real_speech": [
+    {
+      "careful": "How's it going?",
+      "natural": "Howzit goin'?",
+      "tip_fr": "How's it going se dit presque en un seul mot : « howzit-goin' »."
+    },
+    {
+      "careful": "What do you study?",
+      "natural": "Whaddaya study?",
+      "tip_fr": "What do you se colle en un seul mot : « whaddaya »."
+    },
+    {
+      "careful": "Where are you from?",
+      "natural": "Where're ya from?",
+      "tip_fr": "Are you se réduit à « ya », très léger."
+    },
+    {
+      "careful": "That's so cool!",
+      "natural": "Thatsso cool!",
+      "tip_fr": "That's so se colle : « thatsso »."
+    },
+    {
+      "careful": "Do you want to grab a coffee?",
+      "natural": "Wanna grab a coffee?",
+      "tip_fr": "Do you want to devient « wanna »."
+    },
+    {
+      "careful": "How long are you here for?",
+      "natural": "How long ya here for?",
+      "tip_fr": "Are you devient « ya », presque muet."
+    }
+  ],
+  "situations": [
+    {
+      "prompt_fr": "Oliver te dit : « Hi! I'm Oliver. How's it going? » Tu vas bien.",
+      "accepted_en": [
+        "Good, thanks! And you?",
+        "Good, thanks.",
+        "Not bad, thanks. And you?",
+        "Pretty good! And you?"
+      ]
+    },
+    {
+      "prompt_fr": "Oliver demande : « Where are you from? » Tu viens de France.",
+      "accepted_en": [
+        "I'm from France. And you?",
+        "I'm from France.",
+        "France. And you?",
+        "I'm from France. Where are you from?"
+      ]
+    },
+    {
+      "prompt_fr": "Oliver dit : « You're from France, right? » C'est exact.",
+      "accepted_en": [
+        "That's correct!",
+        "Yes, that's correct.",
+        "Yes, that's right!",
+        "Right!"
+      ]
+    },
+    {
+      "prompt_fr": "Oliver dit : « I study architecture and technology. » Tu trouves ça intéressant.",
+      "accepted_en": [
+        "That's interesting!",
+        "That's so cool!",
+        "That's cool!",
+        "Interesting!"
+      ]
+    },
+    {
+      "prompt_fr": "Oliver dit : « I have a pet snake. » Tu es très {surpris|surprise}.",
+      "accepted_en": [
+        "No way!",
+        "Really?",
+        "Seriously?",
+        "No way! Really?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir ce qu'Oliver étudie.",
+      "accepted_en": [
+        "What do you study?",
+        "And you? What do you study?",
+        "What do you study, Oliver?"
+      ]
+    },
+    {
+      "prompt_fr": "Oliver demande : « What do you do? » Tu travailles dans une agence web.",
+      "accepted_en": [
+        "I work at a web agency.",
+        "I work for a web agency.",
+        "I make websites. I work at a web agency.",
+        "I work at Bluebird Studio."
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir combien de temps Oliver reste à New York.",
+      "accepted_en": [
+        "How long are you here for?",
+        "How long are you staying?",
+        "How long are you staying in New York?"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux savoir pourquoi Oliver a choisi New York.",
+      "accepted_en": [
+        "Why New York?",
+        "Why did you choose New York?",
+        "Why do you like New York?",
+        "Why did you come to New York?"
+      ]
+    },
+    {
+      "prompt_fr": "Oliver dit : « I love sports! » Tu aimes le sport aussi, surtout le hockey.",
+      "accepted_en": [
+        "Me too! I love sports, especially hockey.",
+        "Me too! Especially hockey.",
+        "I love sports, especially hockey!",
+        "Me too!"
+      ]
+    },
+    {
+      "prompt_fr": "Oliver dit : « I know Priya! She's my neighbor! » Tu n'en reviens pas.",
+      "accepted_en": [
+        "I can't believe it!",
+        "What a surprise!",
+        "No way! I can't believe it!",
+        "Really? What a surprise!"
+      ]
+    },
+    {
+      "prompt_fr": "Tu veux proposer un café à Oliver un de ces jours.",
+      "accepted_en": [
+        "Let's grab a coffee sometime!",
+        "Let's get a coffee sometime!",
+        "Do you want to grab a coffee?",
+        "Want to grab a coffee sometime?"
+      ]
+    }
+  ],
+  "dictation": [
+    "How's it going?",
+    "Where are you from?",
+    "What do you study?",
+    "I'm an international student.",
+    "I study English, and I work at a web agency.",
+    "English is difficult, but I love it.",
+    "How long are you here for?",
+    "I love the local culture.",
+    "Sorry, I don't remember your name.",
+    "Can you explain the rules?",
+    "My dream is to have clients here.",
+    "Let's grab a coffee sometime!"
+  ],
+  "voice_notes": [
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}, it's Jess! I have a new friend, a girl from Spain. Her name is Lucia, and she studies science. She's here for six months. What do you ask a new friend? Give me two questions!",
+      "text_fr": "Salut {name}, c'est Jess ! J'ai une nouvelle amie, une fille venue d'Espagne. Elle s'appelle Lucia, et elle étudie les sciences. Elle est ici pour six mois. Qu'est-ce que tu demandes à une nouvelle amie ? Donne-moi deux questions !",
+      "expected_keywords": [
+        "where",
+        "from",
+        "name",
+        "study",
+        "live",
+        "old",
+        "like",
+        "what"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hi {name}, Jess here! Guess what? My parents are coming to New York next week! They never travel, so I'm super excited. I'm going to show them the whole city. What do you say?",
+      "text_fr": "Salut {name}, c'est Jess ! Devine quoi ? Mes parents viennent à New York la semaine prochaine ! Ils ne voyagent jamais, alors je suis super contente. Je vais leur montrer toute la ville. Tu me dis quoi ?",
+      "expected_keywords": [
+        "cool",
+        "great",
+        "nice",
+        "wow",
+        "excited",
+        "fun",
+        "happy",
+        "amazing"
+      ]
+    },
+    {
+      "persona_id": "jess",
+      "text_en": "Hey {name}, it's Jess. Oliver says you work at a web agency! That's so cool. What's it called? And who are your clients? Tell me everything about it!",
+      "text_fr": "Salut {name}, c'est Jess. Oliver dit que tu travailles dans une agence web ! C'est trop cool. Elle s'appelle comment ? Et qui sont vos clients ? Raconte-moi tout !",
+      "expected_keywords": [
+        "Bluebird",
+        "called",
+        "name",
+        "clients",
+        "agency",
+        "web",
+        "websites",
+        "businesses"
+      ]
+    }
+  ],
+  "reading": {
+    "kind": "message",
+    "text_en": "Hi Léa! How's it going? New York is great. I arrived recently, but I already know a lot of people. Oliver introduced himself first. He's an international student from London. He studies architecture and technology, and his parents live in London. He loves hockey, but he can't explain the rules! We have a lot in common: we love history and good food. Priya seems shy, but she's very funny. I love the local culture. People here come from all over the world. A hot dog from a street cart is a traditional lunch here. It's fast and cheap, so it makes sense! Tell me everything about home! {name}",
+    "text_fr": "Salut Léa ! Ça va ? New York, c'est super. Je suis {arrivé|arrivée} récemment, mais je connais déjà plein de monde. Oliver s'est présenté en premier. C'est un étudiant international de Londres. Il étudie l'architecture et la technologie, et ses parents vivent à Londres. Il adore le hockey, mais il ne sait pas expliquer les règles ! Nous avons beaucoup de points communs : nous adorons l'histoire et la bonne cuisine. Priya a l'air timide, mais elle est très drôle. J'adore la culture locale. Les gens viennent du monde entier. Un hot-dog acheté à un chariot dans la rue, c'est le déjeuner traditionnel ici. C'est rapide et pas cher, alors ça se comprend ! Raconte-moi tout sur la maison ! {name}",
+    "questions": [
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "D'où vient Oliver ?",
+        "choices_en": [
+          "London",
+          "Paris",
+          "Chicago"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Oliver studies design.",
+        "statement_fr": "Oliver étudie le design.",
+        "answer": false
+      },
+      {
+        "type": "mcq_fr_to_en",
+        "prompt_fr": "Qui a l'air timide ?",
+        "choices_en": [
+          "Oliver",
+          "Priya",
+          "Léa"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Oliver can explain the rules of hockey.",
+        "statement_fr": "Oliver sait expliquer les règles du hockey.",
+        "answer": false
+      },
+      {
+        "type": "mcq_audio_meaning",
+        "audio_en": "I arrived recently, but I already know a lot of people.",
+        "question_fr": "Que dit {name} sur {lui|elle} ?",
+        "choices_fr": [
+          "{Il|Elle} part bientôt et connaît beaucoup de monde.",
+          "{Il|Elle} est {arrivé|arrivée} il y a longtemps et ne connaît personne.",
+          "{Il|Elle} est {arrivé|arrivée} récemment et connaît déjà beaucoup de monde."
+        ],
+        "answer": 2
+      },
+      {
+        "type": "true_false_audio",
+        "statement_en": "Oliver's parents live in London.",
+        "statement_fr": "Les parents d'Oliver vivent à Londres.",
+        "answer": true
+      },
+      {
+        "type": "say_it",
+        "prompt_fr": "Demande à un nouvel ami d'où il vient.",
+        "accepted_en": [
+          "Where are you from?",
+          "Where are you from, Oliver?",
+          "Where do you come from?"
+        ]
+      },
+      {
+        "type": "repeat_sentence",
+        "text_en": "I love the local culture.",
+        "text_fr": "J'adore la culture locale."
+      }
+    ]
+  },
+  "roleplay": {
+    "persona_id": "oliver",
+    "scenario_en": "You are Oliver, a friendly student from London who studies architecture in New York. You are at a student party and you meet {name}. Speak slowly in short sentences. Ask how it is going, where {he|she} is from, what {he|she} studies and how long {he|she} is here. React with Really?, No way! and That's so cool!",
+    "tutor_goal_en": "Help {name} make small talk. Ask: How's it going? Where are you from? What do you study? How long are you here for? React to {his|her} answers. Be warm and patient.",
+    "learner_goal_fr": "Tu fais connaissance avec Oliver : tu réponds à « How's it going? », tu dis d'où tu viens et ce que tu étudies, tu lui poses une question et tu réagis à ses réponses.",
+    "success_criteria": [
+      "{name} answered how's it going",
+      "{name} said where {he|she} is from",
+      "{name} said what {he|she} studies",
+      "{name} asked Oliver a question with a Wh- word",
+      "{name} reacted to something Oliver said"
+    ],
+    "guided_script": [
+      {
+        "tutor_en": "Hi! I'm Oliver. How's it going?",
+        "tutor_fr": "Salut ! Moi, c'est Oliver. Ça va ?",
+        "learner_en": "Good, thanks! I'm {name}.",
+        "learner_fr": "Bien, merci ! Moi, c'est {name}.",
+        "accepted_en": [
+          "Good, thanks! I'm {name}.",
+          "Good, thanks! And you?",
+          "Good, thanks. I'm {name}. And you?",
+          "Not bad, thanks! I'm {name}.",
+          "Hi, Oliver! Good, thanks. I'm {name}."
+        ]
+      },
+      {
+        "tutor_en": "Nice to meet you, {name}! Where are you from?",
+        "tutor_fr": "Enchanté, {name} ! Tu viens d'où ?",
+        "learner_en": "I'm from France. And you?",
+        "learner_fr": "Je viens de France. Et toi ?",
+        "accepted_en": [
+          "I'm from France. And you?",
+          "I'm from France. Where are you from?",
+          "France. And you?",
+          "I'm from France."
+        ]
+      },
+      {
+        "tutor_en": "I'm from London. I study architecture. My father teaches it, too!",
+        "tutor_fr": "Je viens de Londres. J'étudie l'architecture. Mon père l'enseigne aussi !",
+        "learner_en": "That's so cool! How long are you here for?",
+        "learner_fr": "C'est trop cool ! Tu es ici pour combien de temps ?",
+        "accepted_en": [
+          "That's so cool! How long are you here for?",
+          "Cool! How long are you here for?",
+          "That's cool! How long are you staying?",
+          "That's so cool! How long are you staying?",
+          "How long are you here for?"
+        ]
+      },
+      {
+        "tutor_en": "One year. And you? What do you study?",
+        "tutor_fr": "Un an. Et toi ? Tu étudies quoi ?",
+        "learner_en": "I study English. And I work at a web agency.",
+        "learner_fr": "J'étudie l'anglais. Et je travaille dans une agence web.",
+        "accepted_en": [
+          "I study English. And I work at a web agency.",
+          "I study English. I work at a web agency.",
+          "I study English.",
+          "I study English, and I work at a web agency.",
+          "I study English. I also work at a web agency."
+        ]
+      },
+      {
+        "tutor_en": "No way! A web agency? Brilliant!",
+        "tutor_fr": "Pas possible ! Une agence web ? Génial !",
+        "learner_en": "Thanks! It's called Bluebird Studio.",
+        "learner_fr": "Merci ! Elle s'appelle Bluebird Studio.",
+        "accepted_en": [
+          "Thanks! It's called Bluebird Studio.",
+          "Thanks! It's Bluebird Studio.",
+          "Thank you! It's called Bluebird Studio.",
+          "Thanks! Bluebird Studio.",
+          "Thank you! It's Bluebird Studio."
+        ]
+      },
+      {
+        "tutor_en": "I love that name! Why New York, {name}?",
+        "tutor_fr": "J'adore ce nom ! Pourquoi New York, {name} ?",
+        "learner_en": "I love the city, and I study here.",
+        "learner_fr": "J'adore la ville, et j'étudie ici.",
+        "accepted_en": [
+          "I love the city, and I study here.",
+          "I love the city.",
+          "I love New York.",
+          "Because I love the city.",
+          "Because I study here."
+        ]
+      },
+      {
+        "tutor_en": "Same here! We have a lot in common. Let's grab a coffee sometime.",
+        "tutor_fr": "Pareil ! On a beaucoup de points communs. On prend un café un de ces jours.",
+        "learner_en": "Sounds great! See you soon!",
+        "learner_fr": "Avec plaisir ! À bientôt !",
+        "accepted_en": [
+          "Sounds great! See you soon!",
+          "Sounds great!",
+          "Great idea! See you soon!",
+          "Yes! Sounds great!",
+          "Sure! See you soon!"
+        ]
+      }
+    ],
+    "fallback_script": [
+      {
+        "tutor_en": "Hi! I'm Oliver. How's it going?",
+        "tutor_fr": "Salut ! Moi, c'est Oliver. Ça va ?",
+        "hint_fr": "Dis que ça va bien et donne ton prénom.",
+        "accepted_en": [
+          "Good, thanks! I'm {name}.",
+          "Good, thanks! And you?",
+          "Good, thanks. I'm {name}. And you?",
+          "Not bad, thanks! I'm {name}.",
+          "Hi, Oliver! Good, thanks. I'm {name}."
+        ]
+      },
+      {
+        "tutor_en": "Nice to meet you, {name}! Where are you from?",
+        "tutor_fr": "Enchanté, {name} ! Tu viens d'où ?",
+        "hint_fr": "Dis que tu viens de France, puis demande-lui.",
+        "accepted_en": [
+          "I'm from France. And you?",
+          "I'm from France. Where are you from?",
+          "France. And you?",
+          "I'm from France."
+        ]
+      },
+      {
+        "tutor_en": "I'm from London. I study architecture. My father teaches it, too!",
+        "tutor_fr": "Je viens de Londres. J'étudie l'architecture. Mon père l'enseigne aussi !",
+        "hint_fr": "Réagis, puis demande combien de temps il reste ici.",
+        "accepted_en": [
+          "That's so cool! How long are you here for?",
+          "Cool! How long are you here for?",
+          "That's cool! How long are you staying?",
+          "That's so cool! How long are you staying?",
+          "How long are you here for?"
+        ]
+      },
+      {
+        "tutor_en": "One year. And you? What do you study?",
+        "tutor_fr": "Un an. Et toi ? Tu étudies quoi ?",
+        "hint_fr": "Dis que tu étudies l'anglais et que tu travailles dans une agence web.",
+        "accepted_en": [
+          "I study English. And I work at a web agency.",
+          "I study English. I work at a web agency.",
+          "I study English.",
+          "I study English, and I work at a web agency.",
+          "I study English. I also work at a web agency."
+        ]
+      },
+      {
+        "tutor_en": "No way! A web agency? Brilliant!",
+        "tutor_fr": "Pas possible ! Une agence web ? Génial !",
+        "hint_fr": "Remercie-le et donne le nom : Bluebird Studio.",
+        "accepted_en": [
+          "Thanks! It's called Bluebird Studio.",
+          "Thanks! It's Bluebird Studio.",
+          "Thank you! It's called Bluebird Studio.",
+          "Thanks! Bluebird Studio.",
+          "Thank you! It's Bluebird Studio."
+        ]
+      },
+      {
+        "tutor_en": "I love that name! Why New York, {name}?",
+        "tutor_fr": "J'adore ce nom ! Pourquoi New York, {name} ?",
+        "hint_fr": "Dis que tu aimes la ville.",
+        "accepted_en": [
+          "I love the city, and I study here.",
+          "I love the city.",
+          "I love New York.",
+          "Because I love the city.",
+          "Because I study here."
+        ]
+      },
+      {
+        "tutor_en": "Same here! We have a lot in common. Let's grab a coffee sometime.",
+        "tutor_fr": "Pareil ! On a beaucoup de points communs. On prend un café un de ces jours.",
+        "hint_fr": "Accepte et dis à bientôt.",
+        "accepted_en": [
+          "Sounds great! See you soon!",
+          "Sounds great!",
+          "Great idea! See you soon!",
+          "Yes! Sounds great!",
+          "Sure! See you soon!"
+        ]
+      }
+    ]
+  },
+  "pitfalls": [
+    {
+      "wrong": "Where do you from?",
+      "right": "Where are you from?",
+      "explain_fr": "From n'est pas un verbe. Il faut are : Where are you from?"
+    },
+    {
+      "wrong": "What you study?",
+      "right": "What do you study?",
+      "explain_fr": "Dans une question avec un verbe comme study, il faut do après what : What do you study?"
+    },
+    {
+      "wrong": "How many time are you here for?",
+      "right": "How long are you here for?",
+      "explain_fr": "« Combien de temps » se dit how long. How many time ne se dit pas."
+    },
+    {
+      "wrong": "I'm here since two weeks.",
+      "right": "I arrived two weeks ago.",
+      "explain_fr": "« Depuis deux semaines » ne se dit pas since two weeks. Le plus simple : I arrived two weeks ago (« je suis {arrivé|arrivée} il y a deux semaines »)."
+    },
+    {
+      "wrong": "I present you my friend.",
+      "right": "This is my friend.",
+      "explain_fr": "« Je te présente mon ami » se dit This is my friend. Present veut dire « offrir » ou « présenter un exposé »."
+    },
+    {
+      "wrong": "I'm of France.",
+      "right": "I'm from France.",
+      "explain_fr": "« De » se dit from quand on parle de l'endroit d'où tu viens."
+    }
+  ],
+  "pitfall_exercises": [
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Where do you from?",
+      "choices_en": [
+        "Where you do from?",
+        "Where from you are?",
+        "Where are you from?"
+      ],
+      "answer": 2,
+      "explain_fr": "From n'est pas un verbe : il faut are."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu étudies quoi ?",
+      "choices_en": [
+        "What you study?",
+        "What are you study?",
+        "What do you study?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "How many time are you here for?",
+      "choices_en": [
+        "How much long are you here for?",
+        "How long are you here for?",
+        "How many times you are here for?"
+      ],
+      "answer": 1,
+      "explain_fr": "« Combien de temps » se dit how long."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "introduce",
+      "choices_fr": [
+        "introduire",
+        "présenter quelqu'un",
+        "inviter"
+      ],
+      "answer": 1,
+      "explain_fr": "Introduce veut dire « présenter quelqu'un » : Let me introduce my friend. Pour « introduire », on dit put in."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je suis {arrivé|arrivée} il y a deux semaines.",
+      "choices_en": [
+        "I arrived two weeks ago.",
+        "I arrived since two weeks.",
+        "I'm arrived two weeks ago."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I'm of France.",
+      "choices_en": [
+        "I'm in France.",
+        "I'm France.",
+        "I'm from France."
+      ],
+      "answer": 2,
+      "explain_fr": "« De » se dit from quand on parle de l'endroit d'où tu viens."
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Pourquoi tu aimes New York ?",
+      "choices_en": [
+        "Why you like New York?",
+        "Why do you like New York?",
+        "Why are you like New York?"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "I present you my friend.",
+      "choices_en": [
+        "This is my friend.",
+        "I show you my friend.",
+        "I give you my friend."
+      ],
+      "answer": 0,
+      "explain_fr": "« Je te présente mon ami » se dit This is my friend."
+    },
+    {
+      "type": "false_friend",
+      "word_en": "relatives",
+      "choices_fr": [
+        "des membres de la famille",
+        "des relatifs",
+        "des relations d'affaires"
+      ],
+      "answer": 0,
+      "explain_fr": "Relatives veut dire « membres de la famille » (oncles, cousins…). Rien à voir avec « relatif »."
+    },
+    {
+      "type": "fix_the_mistake",
+      "wrong_en": "Why you like New York?",
+      "choices_en": [
+        "Why do you like New York?",
+        "Why are you like New York?",
+        "Why like you New York?"
+      ],
+      "answer": 0,
+      "explain_fr": "Avec un verbe comme like, il faut do après why : Why do you like New York?"
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Tu es ici pour combien de temps ?",
+      "choices_en": [
+        "How much time you are here?",
+        "How many time are you here?",
+        "How long are you here for?"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je te présente mon ami.",
+      "choices_en": [
+        "I present you my friend.",
+        "This is my friend.",
+        "I introduce you at my friend."
+      ],
+      "answer": 1
+    }
+  ],
+  "retell": {
+    "prompt_fr": "Raconte ta rencontre avec Oliver : qui il est, ce qu'il étudie et ce que tu lui as dit.",
+    "durations_s": [
+      90,
+      60,
+      45
+    ],
+    "sentences": [
+      "Hi! I'm {name}.",
+      "I met Oliver. He's from London.",
+      "I'm from France, and I study English.",
+      "He studies architecture, and he's here for one year.",
+      "I asked: where are you from? He said: I'm from London.",
+      "I work at a web agency. Oliver said: no way, that's so cool!"
+    ]
+  },
+  "boss": [
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "How's it going?",
+      "choices_fr": [
+        "Ça va ?",
+        "Tu vas où ?",
+        "Tu es qui ?"
+      ],
+      "answer": 0
+    },
+    {
+      "part": "listening",
+      "type": "mcq_audio_meaning",
+      "audio_en": "How long are you here for?",
+      "question_fr": "Que demande-t-on ?",
+      "choices_fr": [
+        "Tu es ici depuis quand ?",
+        "Tu habites où ?",
+        "Tu es ici pour combien de temps ?"
+      ],
+      "answer": 2
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "Oliver studies architecture.",
+      "statement_fr": "Oliver étudie l'architecture.",
+      "answer": true
+    },
+    {
+      "part": "listening",
+      "type": "true_false_audio",
+      "statement_en": "{name} is here for six months.",
+      "statement_fr": "{name} est ici pour six mois.",
+      "answer": false
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "What do you study?"
+    },
+    {
+      "part": "listening",
+      "type": "type_what_you_hear",
+      "audio_en": "That's so cool!"
+    },
+    {
+      "part": "listening",
+      "type": "cloze_audio",
+      "audio_en": "Where are you from?",
+      "gap": "from",
+      "choices_en": [
+        "for",
+        "from",
+        "form"
+      ]
+    },
+    {
+      "part": "listening",
+      "type": "minimal_pair",
+      "contrast_id": "stress",
+      "heard": "desert",
+      "other": "dessert"
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Demande à Oliver ce qu'il étudie.",
+      "accepted_en": [
+        "What do you study?",
+        "What do you study, Oliver?",
+        "And you? What do you study?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "say_it",
+      "prompt_fr": "Dis : je viens de France.",
+      "accepted_en": [
+        "I'm from France.",
+        "I am from France.",
+        "I come from France."
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "repeat_sentence",
+      "text_en": "How long are you here for?",
+      "text_fr": "Tu es ici pour combien de temps ?"
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Oliver te dit : « How's it going? » Tu vas bien.",
+      "accepted_en": [
+        "Good, thanks! And you?",
+        "Good, thanks.",
+        "Not bad, thanks. And you?",
+        "Pretty good! And you?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Oliver dit : « I have a pet snake. » Tu es très {surpris|surprise}.",
+      "accepted_en": [
+        "No way!",
+        "Really?",
+        "Seriously?",
+        "No way! Really?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Tu veux demander à Oliver pourquoi il aime New York.",
+      "accepted_en": [
+        "Why do you like New York?",
+        "Why New York?",
+        "Why did you choose New York?"
+      ]
+    },
+    {
+      "part": "speaking",
+      "type": "situation_response",
+      "situation_fr": "Au café, Marc te demande : « What can I get you? » Tu veux un café moyen.",
+      "accepted_en": [
+        "Can I get a medium coffee, please?",
+        "Can I get a medium coffee?",
+        "A medium coffee, please."
+      ]
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "where",
+          "fr": "où"
+        },
+        {
+          "en": "why",
+          "fr": "pourquoi"
+        },
+        {
+          "en": "when",
+          "fr": "quand"
+        },
+        {
+          "en": "who",
+          "fr": "qui"
+        },
+        {
+          "en": "how long",
+          "fr": "combien de temps"
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "pourquoi",
+      "choices_en": [
+        "when",
+        "why",
+        "where"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "introduce",
+      "choices_fr": [
+        "introduire",
+        "présenter quelqu'un",
+        "inviter"
+      ],
+      "answer": 1,
+      "explain_fr": "Introduce veut dire « présenter quelqu'un » : Let me introduce my friend. Pour « introduire », on dit put in."
+    },
+    {
+      "part": "words",
+      "type": "match_pairs",
+      "pairs": [
+        {
+          "en": "Really?",
+          "fr": "Vraiment ?"
+        },
+        {
+          "en": "No way!",
+          "fr": "Pas possible !"
+        },
+        {
+          "en": "That's so cool!",
+          "fr": "C'est trop cool !"
+        },
+        {
+          "en": "Not bad.",
+          "fr": "Pas mal."
+        }
+      ]
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Où sont les toilettes ?",
+      "choices_en": [
+        "Where is restroom the?",
+        "Where is the restroom?",
+        "Where are restroom?"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "words",
+      "type": "false_friend",
+      "word_en": "relatives",
+      "choices_fr": [
+        "des membres de la famille",
+        "des relatifs",
+        "des relations d'affaires"
+      ],
+      "answer": 0,
+      "explain_fr": "Relatives veut dire « membres de la famille » (oncles, cousins…). Rien à voir avec « relatif »."
+    },
+    {
+      "part": "words",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "une langue",
+      "choices_en": [
+        "a lecture",
+        "a language",
+        "a line"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Tu viens d'où ?",
+      "answer_en": "Where are you from?"
+    },
+    {
+      "part": "structures",
+      "type": "order_words",
+      "prompt_fr": "Tu étudies quoi ?",
+      "answer_en": "What do you study?"
+    },
+    {
+      "part": "structures",
+      "type": "cloze_audio",
+      "audio_en": "How long are you here for?",
+      "gap": "long",
+      "choices_en": [
+        "long",
+        "much",
+        "many"
+      ]
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "Where do you from?",
+      "choices_en": [
+        "Where are you from?",
+        "Where you do from?",
+        "Where from you are?"
+      ],
+      "answer": 0,
+      "explain_fr": "From n'est pas un verbe : il faut are."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Pourquoi tu aimes New York ?",
+      "choices_en": [
+        "Why you like New York?",
+        "Why do you like New York?",
+        "Why are you like New York?"
+      ],
+      "answer": 1
+    },
+    {
+      "part": "structures",
+      "type": "fix_the_mistake",
+      "wrong_en": "How many time are you here for?",
+      "choices_en": [
+        "How much long are you here for?",
+        "How many times you are here for?",
+        "How long are you here for?"
+      ],
+      "answer": 2,
+      "explain_fr": "« Combien de temps » se dit how long."
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Je vais étudier ce soir.",
+      "choices_en": [
+        "I go to study tonight.",
+        "I'm going study tonight.",
+        "I'm going to study tonight."
+      ],
+      "answer": 2
+    },
+    {
+      "part": "structures",
+      "type": "mcq_fr_to_en",
+      "prompt_fr": "Hier, j'ai regardé un match.",
+      "choices_en": [
+        "Yesterday, I have watched a game.",
+        "Yesterday, I watched a game.",
+        "Yesterday, I am watched a game."
+      ],
+      "answer": 1
+    }
+  ],
+  "culture_fr": "Aux États-Unis, le small talk est partout : dans la file d'attente, dans l'ascenseur, avec le barista. « How's it going? » n'attend pas une longue réponse : « Good, thanks! » suffit. Oliver est anglais, alors il dit parfois brilliant, un mot très britannique. À New York, tu entendras plutôt awesome ou great.",
+  "tip_ids": [
+    "tip-chance-luck-43",
+    "tip-question-inversion-62",
+    "tip-double-negative-91",
+    "tip-peoples-92",
+    "tip-much-many-93",
+    "tip-schedule-na-136",
+    "tip-weather-chat-165",
+    "tip-right-tag-172",
+    "tip-for-sure-249",
+    "tip-my-bad-250",
+    "tip-no-big-deal-251",
+    "tip-what-do-you-mean-252"
+  ],
+  "mission_ids": [
+    "mission-talk-classmate-34"
+  ]
+}
